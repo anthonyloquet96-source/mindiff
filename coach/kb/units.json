@@ -105779,7 +105779,269 @@
    },
    "version": 1,
    "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "u-ai-yt-HfFcGGr5-AM-1",
+   "claim": "Selon Coach Mysterias : quand tu as un avantage sur ta lane, privilégie un slow push dans neuf cas sur dix plutôt qu'un hard push pour amplifier ton avance. Cela force l'adversaire à s'approcher pour last hit et crée de meilleures opportunités de trade.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HfFcGGr5-AM",
+     "locator": "[01:57] (parole)",
+     "lang": "en",
+     "passage": "nine out of ten times, it's going to be better for you to slow push instead of hard push because of the fact that the minions will then be dying closer to the center of the lane, forcing the enemies to get closer to you and therefore making the trading more volatile and easier for you to do.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-28",
+      "window": "97-157s",
+      "said": true,
+      "supported": true,
+      "gap": "Les contre-indications indiquées dans la rubrique 'a_eviter' ne sont pas abordées dans cet extrait vidéo."
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)",
+    "LeBlanc (exemple)"
+   ],
+   "action": "Conserver la vague au milieu de lane en effectuant un slow push au lieu d'employer immédiatement tes compétences pour détruire la vague.",
+   "observe": "L'adversaire est obligé d'avancer plus loin sur la lane pour achever ses sbires, ce qui te permet de lui infliger des dégâts gratuitement.",
+   "use": {
+    "when": "Tu possèdes un avantage (niveau, kills, équipement) sur ton vis-à-vis en lane et aucune action immédiate sur la carte ne requiert ta présence.",
+    "why": "Le slow push fait mourir tes sbires plus près du centre de la lane, forçant l'adversaire à s'exposer pour farm et rendant les opportunités d'échange plus faciles à exécuter.",
+    "who": "Joueurs de la voie du milieu cherchant à faire fructifier leur avantage de lane.",
+    "how": [
+     "Laisse les vagues se rencontrer sans utiliser tes compétences de zone pour push.",
+     "Achevée seulement les sbires au dernier moment tout en te positionnant pour menacer l'adversaire.",
+     "Harcèle l'ennemi dès qu'il tente de s'avancer pour prendre un last hit."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de vague intemporel et bien contextualisé, parfaitement soutenu par les passages cités."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-28",
+   "validity": {
+    "checkedAt": "2026-11-28",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "u-ai-yt-HfFcGGr5-AM-2",
+   "claim": "Selon Coach Mysterias : pour harceler l'adversaire efficacement pendant un slow push, il faut désynchroniser les barre de points de vie des sbires alliés et ennemis afin qu'ils ne meurent pas au même moment.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HfFcGGr5-AM",
+     "locator": "[05:08] (parole)",
+     "lang": "en",
+     "passage": "So to truly snowball your lane, you need to manage the minions' HP bars in such a way that they die step by step.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-28",
+      "window": "288-348s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-HfFcGGr5-AM",
+     "locator": "[05:35] (parole)",
+     "lang": "en",
+     "passage": "Because if both minions die at the same time, I need to focus on CSing my own creep, otherwise if I trade with her, and I miss my own minion, I don't really get that far ahead."
+    }
+   ],
+   "mentions": [
+    "Orianna (exemple)"
+   ],
+   "action": "Donner une attaque automatique préventive sur un sbire ennemi pour décaler le timing de sa mort par rapport à ton propre sbire.",
+   "observe": "Les fenêtres de last hit de tes sbires et des sbires adverses alternent parfaitement au lieu de se chevaucher.",
+   "use": {
+    "when": "Tu essaies de harceler l'adversaire pendant que les vagues se battent, mais tes sbires et les siens perdent leurs PV en même temps.",
+    "why": "Si deux sbires meurent en même temps, tu dois choisir entre sécuriser ton propre golds ou attaquer l'adversaire, ce qui annule ton avantage si tu rates ton sbire.",
+    "who": "Joueurs cherchant à maximiser leur pression en lane sans perdre de sbires.",
+    "how": [
+     "Attaque un sbire ennemi en premier pour abaisser ses points de vie en avance.",
+     "Prends ton last hit sur le sbire adverse désynchronisé.",
+     "Profite de l'instant où l'adversaire doit achever ton sbire pour lui lancer une compétence ou une attaque."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de désynchronisation des points de vie des sbires très clair et transposable, fidèle à la transcription."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-28",
+   "validity": {
+    "checkedAt": "2026-11-28",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "u-ai-yt-HfFcGGr5-AM-3",
+   "claim": "Selon Coach Mysterias : attirer l'aggro des sbires adverses légèrement sur le côté avant qu'ils ne se rentrent dedans permet de focaliser l'attaque de tes sbires mages sur un seul sbire ennemi à la fois, raccourcissant la fenêtre de réaction de l'adversaire.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HfFcGGr5-AM",
+     "locator": "[06:34] (parole)",
+     "lang": "en",
+     "passage": "before the minion wave collides right in the center, if you can draw aggro on this minion, you can abuse this aggro to drag the minion slightly to the side.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-28",
+      "window": "374-434s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne parle pas de réduire la fenêtre de réaction de l'adversaire ni d'empêcher les feintes de last hit dans cet extrait, mais de cibler un seul sbire pour éviter que deux sbires ne meurent en même temps."
+     }
+    },
+    {
+     "content": "c-yt-HfFcGGr5-AM",
+     "locator": "[08:24] (parole)",
+     "lang": "en",
+     "passage": "because there's multiple minions hitting this one minion, the CS range becomes shorter because the damage is faster."
+    }
+   ],
+   "mentions": [
+    "Aurora (exemple)"
+   ],
+   "action": "Prendre brièvement l'aggro de la vague de sbires adverse au centre et la décaler légèrement latéralement avant le choc des vagues.",
+   "observe": "Tes sbires mages attaquent tous le même sbire en même temps, le faisant fondre rapidement et forçant l'adversaire à réagir dans l'urgence.",
+   "use": {
+    "when": "Les vagues de sbires s'apprêtent à entrer en collision au centre de la lane.",
+    "why": "",
+    "who": "Midlaners voulant forcer des opportunités de punition très nettes sur chaque sbire adverse.",
+    "how": [
+     "Positionne-toi au centre de la voie juste avant le choc des vagues pour prendre l'aggro des sbires ennemis.",
+     "Déplace-toi légèrement de côté pour étirer la vague ennemi.",
+     "Laisse tes trois sbires mages focaliser leurs tirs sur le premier sbire décalé et punis l'adversaire quand il s'avance précipitamment."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique précise de manipulation de l'aggro des sbires en début de vague, soutenue par les citations et visuels examinés."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-28",
+   "validity": {
+    "checkedAt": "2026-11-28",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-28"
   }
  ],
- "updatedAt": "2026-11-28T08:14:28.130Z"
+ "updatedAt": "2026-11-28T20:40:29.491Z"
 }

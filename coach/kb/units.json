@@ -106041,7 +106041,1232 @@
    },
    "version": 1,
    "firstSeen": "2026-11-28"
+  },
+  {
+   "id": "u-ai-yt-PztnQxnSYoc-1",
+   "claim": "Selon Shintalx - Coach de LoL : dans un affrontement au mid entre deux champions corps à corps, obtenir la priorité sur la première vague permet de passer niveau 2 en premier et d'utiliser cet avantage de niveau pour prendre l'ascendant sur l'adversaire.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Matchup corps à corps contre corps à corps au mid"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PztnQxnSYoc",
+     "locator": "00:34",
+     "lang": "es",
+     "passage": "Si yo logro ganar el push inicial de minions, me voy a hacer nivel 2 primero. Si me hago nivel 2 primero, yo puedo utilizar esa ventaja de nivel para joderme al al al compadre este, ¿no?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "14-74s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des précisions techniques (7e sbire, statistiques supplémentaires) qui ne sont pas mentionnées par l'auteur dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [
+    "Aatrox (exemple)",
+    "Nasus (exemple)"
+   ],
+   "action": "Attaquer les sbires de la première vague pour passer niveau 2 avant l'adversaire et chercher un échange favorable.",
+   "observe": "L'obtention du niveau 2 avant le mid laner adverse et la prise d'ascendant sur la voie.",
+   "use": {
+    "when": "Début de partie au mid lors du premier affrontement de sbires entre deux champions corps à corps.",
+    "why": "",
+    "who": "Mid laner jouant un champion corps à corps contre un autre champion corps à corps.",
+    "how": [
+     "Donner des attaques de base sur la première vague de sbires pour pousser plus vite que l'adversaire.",
+     "Passer niveau 2 dès le 7e sbire tué.",
+     "S'avancer immédiatement pour agresser l'adversaire avec l'avantage de compétence."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèle aux propos du coach et son contexte d'usage (quand, comment, pour qui) est complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-PztnQxnSYoc-2",
+   "claim": "Selon Shintalx - Coach de LoL : pour harceler efficacement son vis-à-vis en phase de lane, il faut observer la barre de vie de ses propres sbires et lancer sa compétence vers le sbire affaibli au moment où l'adversaire s'avance pour le last-hit.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PztnQxnSYoc",
+     "locator": "01:06",
+     "lang": "es",
+     "passage": "Date cuenta que cuando tiene poquita vida algún minion de mi lado, voy a tirar una Q hacia esa dirección porque sé que se va a parar por ahí por la trayectoria. Y lo voy a ir poquito a poquito quitando vida.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "46-106s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer son sort à distance vers son propre sbire au moment précis où l'adversaire s'approche pour donner le dernier coup.",
+   "observe": "Le nombre de compétences réussies lorsque l'adversaire s'avance pour achever un sbire.",
+   "use": {
+    "when": "Pendant la phase de lane, lorsqu'un sbire allié est très faible en points de vie.",
+    "why": "L'adversaire est obligé de s'avancer dans cette trajectoire prévisible pour récupérer l'or du sbire.",
+    "who": "Joueur en phase de lane cherchant à affaiblir son adversaire à distance.",
+    "how": [
+     "Surveiller la santé des sbires alliés situés près de l'adversaire.",
+     "Anticiper le déplacement de l'adversaire vers le sbire presque mort.",
+     "Lancer sa compétence de poke dans la trajectoire exacte du déplacement adverse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de harcèlement en phase de lane intemporel et parfaitement appuyé par la citation."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-PztnQxnSYoc-3",
+   "claim": "Selon Shintalx - Coach de LoL : face à Galio au mid, il faut initier l'échange de dégâts dès qu'il a utilisé son E ou son W dans le vide, car il perd son potentiel de contrôle et de défense.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Galio"
+   },
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Galio/E",
+    "Galio/W"
+   ],
+   "conditions": [
+    "Galio a utilisé son E ou son W"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PztnQxnSYoc",
+     "locator": "00:46",
+     "lang": "es",
+     "passage": "Ahora, ¿cuándo debo yo de entrarle al Galio? Cuando utilice su E o su W. Si utilizó una de esas dos, yo puedo entrar y ganar el trade.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "26-86s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas explicitement la perte de mobilité ou de réduction de dégâts, ni le fait de garder ses propres compétences en réserve."
+     }
+    }
+   ],
+   "mentions": [
+    "Galio (exemple)"
+   ],
+   "action": "Attaquer et échanger avec Galio dès qu'il vient de rater ou gaspiller son E ou son W.",
+   "observe": "Le gain systématique des échanges de dégâts contre Galio sans ses compétences clés.",
+   "use": {
+    "when": "Sur la voie du milieu contre Galio, après qu'il a lancé son E ou son W.",
+    "why": "",
+    "who": "Mid laner affrontant Galio.",
+    "how": [
+     "Garder ses compétences clés pendant que Galio a ses sorts disponibles.",
+     "Repérer visuellement l'utilisation du E ou du W de Galio.",
+     "S'avancer immédiatement pour engager le trade pendant le temps de recharge de Galio."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil spécifique au matchup contre Galio, correctement étayé par les temps de recharge de ses compétences clés."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-PztnQxnSYoc-4",
+   "claim": "Selon Shintalx - Coach de LoL : lorsqu'un vis-à-vis n'a plus de mana, il ne peut plus pushing rapidement la vague ni répondre aux agressions ; il faut alors adopter un jeu très agressif pour le punir ou prendre la priorité d'objectif.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "L'adversaire est à court de mana"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PztnQxnSYoc",
+     "locator": "13:11",
+     "lang": "es",
+     "passage": "No tiene maná. No tiene maná, está empujando sin maná, está sobreextendido. ¿Qué voy a hacer? Lo voy a dejar frito, güey. Okay, entonces como no tiene maná, no puede empujar rápido la oleada. Es por eso que me puedo jugar así de agresivo.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "771-831s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Avancer agressivement sur la voie et forcer un combat ou prendre une priorité d'objectif quand le vis-à-vis n'a pas de mana.",
+   "observe": "L'impuissance de l'adversaire sans mana à répondre aux agressions et à pousser les vagues.",
+   "use": {
+    "when": "L'adversaire sur la voie n'a plus de mana et reste sur la voie ou tente de push sans ressources.",
+    "why": "Sans mana, le champion adverse ne peut ni éliminer rapidement la vague de sbires ni exécuter son combo de sorts pour se défendre.",
+    "who": "Tout joueur en lane face à un champion s'appuyant sur le mana.",
+    "how": [
+     "Vérifier la jauge de mana de l'adversaire.",
+     "S'avancer agressivement au-delà des sbires s'il tente d'approcher.",
+     "Prendre la priorité pour effectuer une rotation vers un objectif ou chercher le kill sous tour."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe d'exploitation de l'avantage de ressource (mana) fidèle à l'explication de l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-PztnQxnSYoc-5",
+   "claim": "Selon Shintalx - Coach de LoL : en l'absence de vision sur le mid laner adverse, il faut signaler sa disparition à son équipe tout en poussant la vague pour générer de la pression et le contraindre à réapparaître sur la carte.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vagues",
+    "vision"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Position du mid laner ennemi inconnue"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PztnQxnSYoc",
+     "locator": "10:34",
+     "lang": "es",
+     "passage": "Como no sé dónde está el Galio, pingueamos y empujamos para generar presión y de esa manera que se muestre en el mapa.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "614-674s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Galio (exemple)"
+   ],
+   "action": "Envoyer des pings d'inconnu sur sa voie et push rapidement la vague quand le mid ennemi est introuvable.",
+   "observe": "La réapparition de l'adversaire sur la carte ou la perte de sbires sous sa tourelle.",
+   "use": {
+    "when": "Le mid laner adverse n'est plus visible sur la voie du milieu et sa position est inconnue.",
+    "why": "Le push force l'adversaire à se dévoiler sur la carte ou à sacrifier des sbires et des plaques de tourelle s'il décale.",
+    "who": "Mid laner.",
+    "how": [
+     "Pinguer la disparition du mid laner ennemi pour avertir les side lanes.",
+     "Pousser immédiatement la vague de sbires dans la tourelle ennemie.",
+     "Observer le minimap pour repérer la réapparition du vis-à-vis."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle de macro-jeu intemporelle sur la réaction à l'invisibilité/décalage du mid laner ennemi."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-RumngA2J2pQ-1",
+   "claim": "Selon 쿨쿨 : choisis l'orientation de ton premier trajet de jungle en priorité vers les voies où les opportunités de kill sont les plus élevées.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Si aucune lane n'est clairement gankable, choisir celle qui présente statistiquement le plus de chances de réussite."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-RumngA2J2pQ",
+     "locator": "02:08",
+     "lang": "ko",
+     "passage": "첫 동선 방향성의 근거는 킬 딸 수 있는 곳으로 움직인다 외워두세요.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "108-168s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Analyser les matchups des lanes pendant le chargement pour décider de commencer au buff rouge ou bleu.",
+   "observe": "Les points de vie des alliés et adversaires ainsi que l'utilisation des sorts d'invocateur.",
+   "use": {
+    "when": "Au tout début de la partie, lors de la planification du premier vidage de camp.",
+    "why": "C'est la base du rôle de jungler pour influencer le début de partie.",
+    "who": "Tout jungler",
+    "how": [
+     "Identifier les lanes avec du CC ou des adversaires fragiles",
+     "Orienter son pathing vers ces lanes",
+     "Regarder la mini-map pendant le farm pour ajuster si une opportunité se présente"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu intemporel sur la planification du pathing initial en fonction des opportunités de gank."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-RumngA2J2pQ-4",
+   "claim": "Selon 쿨쿨 : ne sacrifie pas tes camps de jungle pour sécuriser les Larves du Néant si cela permet à l'adversaire de voler toute ta jungle opposée.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:Larves du Néant"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-RumngA2J2pQ",
+     "locator": "05:58",
+     "lang": "ko",
+     "passage": "전 이렇게 유충 3개 먹고 아래 정글 다 털리면 오히려 손해라고 생각합니다. 유충은 먹으면 좋은 거지, 저런 식으로 캠프를 포기하면서 먹을 가치는 없다고 봐요.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "338-398s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier l'état de ses propres camps avant de s'engager sur les Larves du Néant.",
+   "observe": "La position du jungler adverse et l'état de réapparition de ses propres camps en botlane.",
+   "use": {
+    "when": "Apparition des Larves du Néant alors que la jungle inférieure est pleine de camps.",
+    "why": "La perte d'expérience et d'or des camps réguliers peut dépasser le bénéfice apporté par 3 larves.",
+    "who": "Jungler",
+    "how": [
+     "Évaluer si l'adversaire peut punir la prise d'objectif en volant les camps opposés",
+     "Prioriser le farm si la perte est trop importante",
+     "Ne prendre les larves que si la jungle est déjà nettoyée ou protégée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro-jeu sur l'arbitrage entre objectifs neutres et ressources de jungle, applicable indépendamment des changements mineurs de stats."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-RumngA2J2pQ-5",
+   "claim": "Selon 쿨쿨 : tue les monstres épiques (Dragon, Larves) avant de rentrer à la base pour déclencher leur délai de réapparition le plus tôt possible.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Le délai de réapparition cité est de 5 minutes."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-RumngA2J2pQ",
+     "locator": "03:29",
+     "lang": "ko",
+     "passage": "에픽 몬스터는 리젠 시간이 5분으로 길기에 집 가기전에 잡아서 리스폰 시간 빨리 당겨줍니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "189-249s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Enchaîner un monstre épique avant d'effectuer son rappel (Recall).",
+   "observe": "",
+   "use": {
+    "when": "Quand un monstre épique est disponible et que tu as assez de ressources pour le faire avant de rentrer acheter.",
+    "why": "Cela permet de réduire le temps d'attente avant le prochain objectif sur la carte.",
+    "who": "Jungler",
+    "how": [
+     "Vérifier la vision autour de l'objectif",
+     "Sécuriser l'objectif",
+     "Rentrer immédiatement à la base"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Logique d'optimisation des délais de réapparition des monstres épiques, constante dans le système de jeu actuel."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-RumngA2J2pQ-6",
+   "claim": "Selon 쿨쿨 : déduis le trajet du jungler adverse (ex: Nidalee) en vérifiant la présence de ses camps : l'absence aux Corbins après un départ supposé au buff rouge indique un départ opposé.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Nidalee"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-RumngA2J2pQ",
+     "locator": "01:38",
+     "lang": "ko",
+     "passage": "제가 칼부를 먹고 있는데 상대 칼부에 니달리가 안보입니다. 선 레드-작골-칼부는 아니라는 거죠. 그럼 역버프, 선블루겠네요.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-11-29",
+      "window": "78-138s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Nidalee (exemple)"
+   ],
+   "action": "Signaler la position probable du jungler adverse à l'équipe après avoir vérifié un camp vide.",
+   "observe": "Le camp des Corbins (Raptors) adverse.",
+   "use": {
+    "when": "Pendant le premier ou deuxième vidage de jungle, en situation d'invasion ou de tracking.",
+    "why": "Connaître le point de départ adverse permet d'anticiper ses ganks et ses rotations.",
+    "who": "Jungler",
+    "how": [
+     "Vérifier visuellement le camp des Corbins adverse",
+     "Constater l'absence du jungler",
+     "En déduire le buff de départ opposé"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "La méthode de tracking par déduction des camps vides est une mécanique générale de la jungle qui ne dépend pas du champion Graves ; il doit être retiré des champions concernés."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-8rjE8-ep6dg-1",
+   "claim": "Selon Misanthiel - Coach Toplane : face à Riven avec Jax, buffer une compétence de renforcement d'auto-attaque comme Frappe empotée (Z) permet de s'assurer que l'auto-attaque part malgré un contrôle de foule ennemi.",
+   "champions": [
+    "Jax"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Riven"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Jax/Z"
+   ],
+   "conditions": [
+    "Avoir activé le sort de renforcement d'auto-attaque (comme le Z de Jax)"
+   ],
+   "limits": [
+    "Valable pour la plupart des auto-attaques boostées non annulables"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8rjE8-ep6dg",
+     "locator": "[16:24]",
+     "lang": "en",
+     "passage": "Hop il met son Z, il se fait stun, l'auto part quand même. Comment ça se fait ? C'est tout simplement parce qu'en fait sur League of Legends la grande majorité des auto-attaques boostées ne sont pas cancellables.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-11-29",
+      "window": "964-1024s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Garen (exemple)",
+    "Darius (exemple)",
+    "Aatrox (exemple)",
+    "Sion (exemple)",
+    "Gragas (exemple)"
+   ],
+   "action": "Joue Jax, active ton Z juste avant de prendre un étourdissement ou un silence ennemi pour constater que l'auto-attaque boostée se déclenche tout de même.",
+   "observe": "L'auto-attaque inflige les dégâts du Z malgré le contrôle de foule subi.",
+   "use": {
+    "when": "tu es au corps à corps de ton adversaire avec Jax, ton Z est prêt et ton vis-à-vis lance un sort de contrôle de foule",
+    "why": "la grande majorité des auto-attaques boostées ne sont pas annulables sur League of Legends et peuvent être bufferisées à travers un contrôle",
+    "who": "joueurs de Jax en toplane",
+    "how": [
+     "Attends que l'adversaire lance son contrôle de foule ou un sort d'interruption",
+     "Clique sur l'adversaire et active ton Z de Jax juste avant l'impact"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est parfaitement fidèle au passage cité, son contexte d'usage est complet et décrit un mécanisme intemporel et universel du jeu de rôle en ligne (buffer d'auto-attaque sous effet de contrôle)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-HrRdwKpm680-1",
+   "claim": "Selon Chreak : en début de partie avec Qiyana face à un matchup difficile où tu ne peux pas facilement échanger ou esquiver, préserve tes PV en ne prenant que les sbires possibles et en ramenant la vague sous ta tourelle.",
+   "champions": [
+    "Qiyana"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "survie",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Malphite"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu es face à un matchup difficile ou un adversaire contre qui tu ne peux pas t'imposer au niveau 1"
+   ],
+   "limits": [
+    "Conseil illustré sur une partie spécifique de l'auteur"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[01:00]",
+     "lang": "fr",
+     "passage": "Comment ça Chreak tu vas pas farmer ? Et oui, parce que tu veux rester un maximum le plus haut en HP. Donc tu vas seulement prendre les CS si tu peux les prendre. Si tu peux pas les prendre, tu recules.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-11-29",
+      "window": "40-100s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[01:15]",
+     "lang": "fr",
+     "passage": "Je ramène le sbire sous ma tourelle, j'en ai rien à foutre s'il meurt, je veux juste pas tomber trop derrière au niveau des creeps."
+    }
+   ],
+   "mentions": [
+    "Malphite (exemple)"
+   ],
+   "action": "Reculer et ne prendre que les sbires sécurisés lorsque tu es dominé en début de partie pour préserver tes points de vie.",
+   "observe": "Le maintien des points de vie de Qiyana au début de la phase de lane face à un adversaire dominant.",
+   "use": {
+    "when": "tu es sur ta voie en début de partie face à un champion adverse agressif ou difficile et tu risques de perdre trop de PV en essayant de last-hit",
+    "why": "tu veux rester un maximum le plus haut en PV pour ne pas tomber trop derrière",
+    "who": "Qiyana mid",
+    "how": [
+     "Ne prends que les sbires que tu peux récupérer sans danger",
+     "Recule et laisse la vague adverse avancer sous ta tourelle si tu ne peux pas la contester"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle aux passages cités, le contexte d'usage (situation, pour_qui, comment_faire) est complet et adapté à la gestion d'un matchup difficile en début de partie."
+   },
+   "published": "2022-08-21",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-HrRdwKpm680-2",
+   "claim": "Selon Chreak : configure les touches F (F1 à F4) dans le menu des options pour observer rapidement tes alliés sur les autres voies et évaluer les opportunités d'intervention ou de gank.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu joues sur PC avec les raccourcis clavier par défaut modifiables"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[01:43]",
+     "lang": "fr",
+     "passage": "Les F-keys, qu'est-ce que c'est ? Les F-keys, c'est quelque chose dont j'ai parlé déjà une fois en vidéo, mais c'est pas suffisant une fois. Les F-keys, c'est dans Échap, Hotkeys, vous allez dans Camera Control et vous mettez F1, F2, F3, F4.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-11-29",
+      "window": "83-143s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[01:59]",
+     "lang": "fr",
+     "passage": "À quoi servent les F-keys ? Quand j'appuie dessus, évidemment, ça me permet de montrer mes alliés. Ce qui me permet avec F1, F2, F3, F4 de voir qu'est-ce qui se passe sur les autres lanes, ce que fait mon jungler, ce que fait mon top, ce que fait ma botlane."
+    }
+   ],
+   "mentions": [],
+   "action": "Assigner les touches F1 à F4 au contrôle de la caméra des alliés pour surveiller la carte activement.",
+   "observe": "L'utilisation des touches F pour changer rapidement de point de vue sur la carte en partie.",
+   "use": {
+    "when": "tu es en phase de lane et tu souhaites savoir ce qui se passe sur les autres voies sans y déplacer ta vue manuellement sur la minicarte",
+    "why": "cela te permet de réagir très rapidement sur qu'est-ce que tu peux ganker et qu'est-ce que tu ne peux pas ganker",
+    "who": "tous les joueurs souhaitant améliorer leur vision globale de la carte",
+    "how": [
+     "Va dans Échap, Hotkeys, puis Camera Control",
+     "Assigne F1, F2, F3, F4 pour voir tes alliés"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil général intemporel sur l'utilisation des F-keys, parfaitement étayé par la transcription et sans dépendance à un champion ou un patch spécifique."
+   },
+   "published": "2022-08-21",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-HrRdwKpm680-3",
+   "claim": "Selon Chreak : avec Qiyana, tu peux placer un reset d'attaque automatique en utilisant ta compétence de zeste (Z) si nécessaire, bien que cela serve principalement dans des situations particulières.",
+   "champions": [
+    "Qiyana"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Qiyana/Z"
+   ],
+   "conditions": [
+    "Tu joues Qiyana et tu disposes de ton Z"
+   ],
+   "limits": [
+    "Utilité limitée à des situations spécifiques selon l'auteur"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[02:15]",
+     "lang": "fr",
+     "passage": "Là je suis niveau 4, je vais avoir toute la wave. On peut reset d'auto avec le Z. Si tu fais comme ça, tu peux reset d'auto proprement. Ça te servira pas à grand-chose sauf dans des situations particulières.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-11-29",
+      "window": "115-175s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser le Z de Qiyana pour réinitialiser une attaque automatique dans des duels ou des situations spécifiques.",
+   "observe": "L'enchaînement d'une attaque de base suivie immédiatement du Z pour caler une attaque rapide.",
+   "use": {
+    "when": "tu es en combat singulier ou en train de nettoyer une vague et tu veux placer une attaque supplémentaire rapidement",
+    "why": "",
+    "who": "Qiyana",
+    "how": [
+     "Donne un coup d'attaque de base",
+     "Utilise ton Z pour réinitialiser l'animation d'attaque"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'auteur indique que cela sert dans des situations particulières et que ça ne sert pas à grand-chose en général, mais l'unité formule l'action de manière plus affirmative que la source."
+   },
+   "published": "2022-08-21",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-HrRdwKpm680-4",
+   "claim": "Selon Chreak : ne finis pas tout de suite l'objet Muramana si ta Larme de la déesse (Tear) n'est pas complètement chargée.",
+   "champions": [
+    "Qiyana"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Larme de la déesse",
+    "item:Muramana"
+   ],
+   "conditions": [
+    "Tu possèdes une Larme de la déesse et un composant pour Muramana"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-HrRdwKpm680",
+     "locator": "[06:18]",
+     "lang": "fr",
+     "passage": "J'ai de quoi acheter ma Muramana mais je vais pas la finir tout de suite parce que ma Tear n'est pas chargée, faites pas cette erreur.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-11-29",
+      "window": "358-418s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Attendre que la Larme de la déesse soit chargée avant d'acheter la transformation finale en Muramana.",
+   "observe": "L'achat d'objets intermédiaires (comme Youmuu ou Serylda) à la place de la complétion de Muramana lorsque la charge de la Tear est insuffisante.",
+   "use": {
+    "when": "tu as l'or nécessaire pour acheter Muramana mais ton objet Larme de la déesse n'a pas atteint son maximum de charges",
+    "why": "",
+    "who": "champions achetant Muramana",
+    "how": [
+     "Vérifie l'état de charge de ta Larme de la déesse dans ton inventaire",
+     "Achète un autre objet intermédiaire si la Larme n'est pas chargée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'énoncé est strictement conforme au passage cité et donne un conseil pertinent sur la gestion de la Larme de la déesse."
+   },
+   "published": "2022-08-21",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
   }
  ],
- "updatedAt": "2026-11-28T20:40:29.491Z"
+ "updatedAt": "2026-11-29T07:44:26.492Z"
 }

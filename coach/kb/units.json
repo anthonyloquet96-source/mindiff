@@ -107266,7 +107266,194 @@
    },
    "version": 1,
    "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-X7w5nY1GEi8-1",
+   "claim": "Selon 로어 Roar : en jungle, si la botlane adverse n'a pas pris le sort d'invocateur Purification et que la botlane alliée possède une bonne synergie de gank, adapter son parcours initial (Corbins, Red) pour réaliser un gank précoce au bot.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "summoner:Purification"
+   ],
+   "conditions": [
+    "La botlane adverse n'a pas équipé le sort Purification",
+    "La botlane alliée a un bon potentiel d'initialisation de gank"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X7w5nY1GEi8",
+     "locator": "11:18",
+     "lang": "ko",
+     "passage": "아니요 칼부 칼부 레드 돌고래 하고 바텀 갱 찌르거나 약간 그렇게 하려고요",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-29",
+      "window": "658-718s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-X7w5nY1GEi8",
+     "locator": "11:23",
+     "lang": "ko",
+     "passage": "상대 정화가 없어서 정화 안 들었죠"
+    },
+    {
+     "content": "c-yt-X7w5nY1GEi8",
+     "locator": "11:26",
+     "lang": "ko",
+     "passage": "바텀 초반에 갱 가면 좋은 조합이라서"
+    }
+   ],
+   "mentions": [],
+   "action": "Planifier un pathing court menant vers la botlane dès le niveau 3 pour ganker une botlane sans Purification.",
+   "observe": "L'efficacité du gank précoce en l'absence de purge adverse.",
+   "use": {
+    "when": "Au début de la partie lors de la planification du premier parcours de jungle.",
+    "why": "Les adversaires n'ont pas de sort d'invocateur pour dissiper les contrôles de foule et la composition botlane alliée facilite le gank précoce.",
+    "who": "Junglers cherchant à impacter la botlane en début de partie.",
+    "how": [
+     "Vérifier les sorts d'invocateur adverses pendant le chargement ou en début de partie.",
+     "Adapter sa route de jungle pour terminer du côté de la botlane.",
+     "Ganker le bot dès la fin du nettoyage des camps ciblés."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "L'unité propose une adaptation pertinente du pathing jungle, mais la remarque est faite en cours d'une seule partie et provient d'une lecture IA de vidéo."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-X7w5nY1GEi8-2",
+   "claim": "Selon 로어 Roar : lorsque le jungler adverse est repéré sur le bas de la carte (botlane), sécuriser immédiatement les Larves du Néant sur le haut de la carte.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "monster:VoidGrubs"
+   ],
+   "conditions": [
+    "Le jungler adverse est visible sur la partie inférieure de la carte"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X7w5nY1GEi8",
+     "locator": "14:10",
+     "lang": "ko",
+     "passage": "엘리스 아래 있고 이러면 유충 우리 거다",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-29",
+      "window": "830-890s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison expliquant pourquoi l'objectif est garanti n'est pas explicitement développée par l'auteur, qui mentionne seulement la position d'Élise en bas de la carte."
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)"
+   ],
+   "action": "Engager les Larves du Néant dès la confirmation visuelle du jungler ennemi au bot.",
+   "observe": "Sécurisation incontestée de l'objectif sur le côté opposé.",
+   "use": {
+    "when": "En phase d'objectifs neutres, lorsqu'une information visuelle confirme la position du jungler adverse au bot.",
+    "why": "",
+    "who": "Junglers en position de prendre un objectif cross-map.",
+    "how": [
+     "Observer la minimap pour localiser le jungler ennemi au bot.",
+     "Se diriger immédiatement vers la fosse des Larves du Néant pour les sécuriser."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Principe macro cross-map valide pour les junglers, mais formulé en réaction directe à une situation précise d'une partie et issu d'une lecture IA."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-29",
+   "validity": {
+    "checkedAt": "2026-11-29",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-29"
   }
  ],
- "updatedAt": "2026-11-29T07:44:26.492Z"
+ "updatedAt": "2026-11-29T21:13:01.882Z"
 }

@@ -107453,7 +107453,172 @@
    },
    "version": 1,
    "firstSeen": "2026-11-29"
+  },
+  {
+   "id": "u-ai-yt-liUch7K5NrI-1",
+   "claim": "Selon BIZYZE Coaching | League of Legends : avoir assez d'or pour acheter un objet majeur ne suffit pas à valider un rappel : si la vague est gelée par l'adversaire et que tu as assez de PV sans risque de mourir, il faut d'abord pousser la vague sous tourelle.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "vagues",
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "13.18"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-liUch7K5NrI",
+     "locator": "14:31",
+     "lang": "fr",
+     "passage": "Yes, first rule is, do I have enough cash to buy a significant item... But second question is always, okay, but how is my wave? Because if I have enough cash, but the wave is frozen, as long as if I have enough HP, and I'm not risking dying, I can always consider crashing the wave.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-30",
+      "window": "851-911s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Regarder l'état de la vague au sol avant d'appuyer sur la touche de rappel, même avec un gros montant d'or.",
+   "observe": "Éviter de laisser une vague gelée à l'adversaire en rentrant en base.",
+   "use": {
+    "when": "Tu possèdes l'or nécessaire pour acheter un objet important mais la vague de sbires est gelée devant la tourelle ennemie.",
+    "why": "Rappeler sur une vague gelée offre un contrôle de vague gratuit à l'adversaire et te fait perdre des sbires.",
+    "who": "Tous les joueurs de lane, particulièrement en bot lane.",
+    "how": [
+     "Observe la position et le nombre de sbires des deux côtés.",
+     "Si tes PV le permettent et que le jungler ennemi n'est pas une menace immédiate, pousse la vague sous la tourelle.",
+     "Enclenche ton rappel seulement une fois la vague crashée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le principe de vérifier et pusher la vague gelée avant de valider son rappel est fidèle à la citation et intemporel."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-30",
+   "validity": {
+    "checkedAt": "2026-11-30",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "u-ai-yt-liUch7K5NrI-3",
+   "claim": "Selon BIZYZE Coaching | League of Legends : si ton support commence son rappel alors que la vague est mal positionnée (slow push vers la tourelle ennemie), signale-lui immédiatement via des pings d'aide sur lui et sur la vague pour qu'il t'aide à la pousser.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "vagues",
+    "synergie",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "13.18"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-liUch7K5NrI",
+     "locator": "17:09",
+     "lang": "fr",
+     "passage": "Then the moment she recalls, now you need to ping assistance assistance on her head. Only two pings, one on her, one on the wave. But now, not in 5 seconds when she's in the shop",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-11-30",
+      "window": "1009-1069s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison expliquée dans le champ pourquoi n'est pas explicitement énoncée par l'auteur dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Envoyer exactement un ping d'aide sur le support et un sur la vague dès l'animation de rappel du support si la vague est mal placée.",
+   "observe": "Réactivité du support pour aider à crash la vague avant de réinitialiser.",
+   "use": {
+    "when": "La vague de sbires est mal positionnée (slow push vers l'ennemi) et le support commence à canaliser son rappel.",
+    "why": "",
+    "who": "Joueurs d'ADC en solo queue.",
+    "how": [
+     "Réagis dès la première seconde où le support commence son rappel.",
+     "Place un ping 'Demandé d'aide' sur le personnage du support.",
+     "Place un ping 'Demandé d'aide' directement sur la vague de sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil de communication par pings ciblés pour demander l'aide du support sur la vague est parfaitement étayé par le passage."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-11-30",
+   "validity": {
+    "checkedAt": "2026-11-30",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-11-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-11-30"
   }
  ],
- "updatedAt": "2026-11-29T21:13:01.882Z"
+ "updatedAt": "2026-11-30T09:08:33.532Z"
 }

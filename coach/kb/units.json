@@ -107618,7 +107618,1396 @@
    },
    "version": 1,
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "u-ai-yt-2k7YaMIigr4-3",
+   "claim": "Selon RamyAura : pour réussir le matchup contre Aatrox, la clé pour esquiver son A consiste à varier constamment tes schémas de déplacement au lieu de conserver une trajectoire prévisible.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Aatrox"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Aatrox/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2k7YaMIigr4",
+     "locator": "21:07",
+     "lang": "en",
+     "passage": "Essentially, you just have to try and switch up your dodging patterns. Sometimes dodge sideways, sometimes up and down.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "1247-1307s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne formule pas explicitement la raison (empêcher l'anticipation et l'impact des zones critiques) fournie dans le conseil."
+     }
+    }
+   ],
+   "mentions": [
+    "Aatrox (exemple)"
+   ],
+   "action": "Varier ses esquives face au A d'Aatrox en alternant déplacements latéraux et d'avant en arrière.",
+   "observe": "",
+   "use": {
+    "when": "Lorsqu'Aatrox prépare ou lance les instances de sa compétence A (Q).",
+    "why": "",
+    "who": "Tout toplaner affrontant Aatrox.",
+    "how": [
+     "Esquiver latéralement sur certaines occurrences",
+     "Esquiver de haut en bas ou d'avant en arrière sur les occurrences suivantes"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité résume fidèlement la méthode recommandée par l'auteur pour varier ses trajectoires d'esquive face à Aatrox."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-1",
+   "claim": "Selon Dishake : le meilleur ward est celui dont l'adversaire ignore l'existence. Pour y parvenir, tu ne dois pas être vu par l'ennemi au moment où tu places ta balise.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Ne pas être vu par l'adversaire lors de la pose"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "00:17",
+     "lang": "es",
+     "passage": "El ward que gana partidas es el que el rival no sabe que está puesto, es el que el rival no sabe que existe.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "0-57s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil mentionne des rôles et des objets spécifiques (support, jungler, brouilleur optique) qui ne sont pas cités dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "01:06",
+     "lang": "es",
+     "passage": "lo importante para lograr que no trackeen tus wards, que no sepan dónde están, es que no te vean a vos en el momento de colocarlo."
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser un Brouilleur optique avant de poser une balise pour s'assurer de ne pas être sur une zone déjà vue.",
+   "observe": "",
+   "use": {
+    "when": "Tu t'apprêtes à poser une balise de vision dans une zone où l'ennemi pourrait passer.",
+    "why": "Si l'ennemi ne sait pas que le ward existe, il se sentira en sécurité et commettra des erreurs de placement que ton équipe pourra punir.",
+    "who": "Tous les joueurs, particulièrement le support et le jungler.",
+    "how": [
+     "Vérifier l'absence de vision ennemie avec un Brouilleur optique ou une Balise de contrôle",
+     "Poser la balise de vision",
+     "Quitter la zone sans avoir été repéré par un champion ou un sbire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'auteur mentionne l'importance de ne pas être vu, mais ne prescrit pas spécifiquement l'usage du Brouilleur optique pour y parvenir."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-2",
+   "claim": "Selon Dishake : erreur fréquente : tenter de warder la jungle adverse alors que tes propres vagues sont sous tes tours. L'auteur conseille de d'abord pousser les vagues pour obtenir la sécurité nécessaire.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vagues",
+    "vision",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir la priorité sur les lignes"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "03:13",
+     "lang": "es",
+     "passage": "Vos no vas a guardear acá la jungla enemiga mientras te están rompiendo toda la base, ¿no? Se te cae esta torre, se te cae esta torre y vos, \"No, no, la visión, la visión\".",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "173-233s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas le rôle de support ni le fait que l'ennemi est forcé de farmer ; il explique que les sbires sont la source de vision principale."
+     }
+    },
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "03:30",
+     "lang": "es",
+     "passage": "tenés que interpretar que hay un requisito para poder guardear y para también reducir las probabilidades de que te detecten guardeando, que es tener las líneas presionadas"
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser ta vague de sbires au-delà de la moitié de la carte avant d'entrer dans la jungle ennemie pour warder.",
+   "observe": "",
+   "use": {
+    "when": "Tes tours sont sous pression ou tes vagues de sbires sont proches de ta base.",
+    "why": "Pousser les vagues force l'ennemi à rester sur sa ligne pour farm, ce qui te libère pour warder sans être vu et réduit le risque de te faire attraper.",
+    "who": "Tous les rôles, pour permettre au support de faire son travail.",
+    "how": [
+     "Nettoyer la vague de sbires sur ta ligne",
+     "Avancer la vague le plus loin possible vers la base ennemie",
+     "Utiliser cette fenêtre de temps pour entrer dans la jungle et poser la vision"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle aux passages cités et définit correctement l'erreur à éviter ainsi que la condition de pression des vagues."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-3",
+   "claim": "Selon Dishake : il faut distinguer les wards d'information (profonds) des wards tactiques (proches). Les wards tactiques dans les buissons permettent de ne pas perdre de vue l'adversaire pendant un combat pour maintenir la pression ou placer ses compétences.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "10:50",
+     "lang": "es",
+     "passage": "una cosa son los wards que recaudan información, como estos, y otra cosa son los wards tácticos.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "630-690s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "11:24",
+     "lang": "es",
+     "passage": "Los wards tácticos nos dan ventajas durante la batalla... es la clásica que cuando se está por meter el rival al bush, alguien tiene que poner el ward porque si no perdés visión durante 1 o 2 segundos"
+    }
+   ],
+   "mentions": [
+    "Ahri (exemple)",
+    "Zoe (exemple)",
+    "Cassiopeia (exemple)",
+    "Ezreal (exemple)",
+    "Ornn (exemple)"
+   ],
+   "action": "Poser une balise dans le buisson où l'adversaire vient de se cacher pendant un échange.",
+   "observe": "",
+   "use": {
+    "when": "Un combat est sur le point d'éclater ou un adversaire tente de s'échapper par les buissons.",
+    "why": "Cela évite de perdre la cible de vue, permettant de continuer à attaquer ou de lancer des sorts de contrôle avec précision.",
+    "who": "Mages de contrôle, tireurs à skillshots ou initiateurs.",
+    "how": [
+     "Identifier le buisson où l'ennemi se cache",
+     "Placer une balise directement à l'intérieur",
+     "Lancer tes compétences immédiatement sur la cible révélée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'avantage tactique de la vision en combat s'applique à tous les rôles et non uniquement aux mages ou tireurs ; l'auteur ne restreint pas son conseil à ces catégories."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-4",
+   "claim": "Selon Dishake : pour préparer un objectif neutre, pousse la vague au milieu (mid) pour forcer un adversaire à la réceptionner. Cela crée une supériorité numérique pour ton équipe afin de sécuriser la vision du fleuve.",
+   "champions": [],
+   "roles": [
+    "bottom",
+    "support",
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "vagues",
+    "vision"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir l'ADC sur la ligne du milieu"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "15:00",
+     "lang": "es",
+     "passage": "presionar la mid lane dándole cobertura a quien sea que esté intentando presionar, generalmente debería ser el ADC.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "880-940s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "15:25",
+     "lang": "es",
+     "passage": "alguien tiene que estar recibiendo, del equipo enemigo, la oleada en medio... y ahí tenemos la garantía de que somos uno más para avanzar, limpiarles la visión que hayan puesto y avanzar lo máximo posible nuestra visión."
+    }
+   ],
+   "mentions": [],
+   "action": "Accompagner ton ADC pour pousser la vague mid avant de pivoter vers le Dragon ou le Baron.",
+   "observe": "",
+   "use": {
+    "when": "Un objectif neutre (Dragon, Baron) va apparaître dans moins d'une minute.",
+    "why": "La pression au milieu oblige l'ennemi à choisir entre perdre des ressources (sbires/tour) ou contester la vision en infériorité numérique.",
+    "who": "Le trio ADC, Support et Jungler.",
+    "how": [
+     "Pousser la vague de sbires au milieu avec l'ADC",
+     "Le support et le jungler restent à proximité pour couvrir l'ADC",
+     "Dès que la vague est poussée, pivoter ensemble vers l'objectif pour poser la vision"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil de macro sur la priorité mid avant un objectif est bien étayé par la transcription et inclut les conditions nécessaires."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-5",
+   "claim": "Selon Dishake : en tant que support, si tes alliés ne sont pas assez proches pour te protéger, utilise les murs pour lancer tes balises de vision en toute sécurité sans t'aventurer trop loin.",
+   "champions": [],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "vision",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Alliés trop éloignés pour une protection directe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "16:23",
+     "lang": "es",
+     "passage": "Desde acá voy a tirar el ward por la pared, no voy a cruzar porque si voy hasta allá me pueden oneshotear sin que ellos lleguen a defenderme",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "963-1023s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Karma (exemple)"
+   ],
+   "action": "Lancer une balise par-dessus le mur du Blue Buff ou du Red Buff au lieu de faire le tour par l'entrée.",
+   "observe": "",
+   "use": {
+    "when": "Tu dois warder la jungle ennemie mais ton équipe est encore un peu en retrait.",
+    "why": "S'aventurer seul dans le brouillard de guerre sans couverture immédiate est le meilleur moyen de se faire éliminer instantanément.",
+    "who": "Supports fragiles.",
+    "how": [
+     "Rester du côté sécurisé d'un mur épais",
+     "Cliquer sur le mur pour que la balise soit placée au maximum de sa portée de l'autre côté",
+     "Reculer immédiatement après la pose"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de sécurité pertinent pour les supports, directement tiré de l'exemple et de l'explication de l'auteur sur le risque de 'oneshot'."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-y3qAo_2WANw-6",
+   "claim": "Selon Dishake : il existe un emplacement de balise derrière l'enclos du Baron Nashor qui survit souvent aux nettoyages de vision classiques car les joueurs ne pensent pas à vérifier cet endroit précis.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3qAo_2WANw",
+     "locator": "18:36",
+     "lang": "es",
+     "passage": "este ward en Barón tiende a sobrevivir. Es un ward muy viejo, no es ninguna novedad, pero al que le resulte una novedad esto le va a servir.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "1096-1156s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Placer une balise jaune derrière le mur extérieur de l'enclos du Baron.",
+   "observe": "",
+   "use": {
+    "when": "Préparation ou surveillance du Baron Nashor.",
+    "why": "Les supports adverses placent souvent leurs balises de contrôle à l'intérieur de l'enclos ou dans les buissons proches, ignorant ce point mort.",
+    "who": "Tous les joueurs.",
+    "how": [
+     "Se placer derrière l'enclos du Baron (côté jungle rouge)",
+     "Poser une balise de vision classique juste derrière le mur",
+     "Vérifier que la balise couvre bien le passage sans être dans l'enclos"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité décrit un 'trick' spécifique de vision mentionné par l'auteur comme une technique classique mais efficace."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-PZvF3--kAqg-2",
+   "claim": "Selon JapaneseKoreanUG : dans une stratégie de lane swap, il est conseillé de déplacer la botlane vers la voie du haut pour sécuriser l'apparition des Larves du Néant (Grubs).",
+   "champions": [],
+   "roles": [
+    "support",
+    "bottom"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "competition",
+    "rank": "pro",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "25.S1.1"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:larves-du-neant"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PZvF3--kAqg",
+     "locator": "[11:18]",
+     "lang": "ja",
+     "passage": "グラブが沸くので、グラブのためにトップ行って。"
+    }
+   ],
+   "mentions": [
+    "Ashe (exemple)",
+    "Leona (exemple)"
+   ],
+   "action": "Déplacer le duo bot vers le top avant 6 minutes de jeu.",
+   "observe": "",
+   "use": {
+    "when": "Juste avant l'apparition des Larves du Néant (Grubs).",
+    "why": "Pour assurer la supériorité numérique et sécuriser l'objectif.",
+    "who": "Duo botlane (ADC et Support).",
+    "how": [
+     "Quitter la voie du bas vers 5:30.",
+     "Se regrouper avec le jungler au niveau de la fosse des Larves."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "ranked-competition"
+    ],
+    "why": "Cette rotation pour les Larves du Néant s'inscrit dans une macro de lane swap pro, peu applicable sans une équipe organisée."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-PZvF3--kAqg-4",
+   "claim": "Selon JapaneseKoreanUG : l'objectif Atakhan offre un avantage tel qu'il devient extrêmement difficile de combattre ou de défendre contre l'équipe qui le possède.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "competition",
+    "rank": "pro",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "25.S1.1"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:Atakhan"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-PZvF3--kAqg",
+     "locator": "[32:45]",
+     "lang": "ja",
+     "passage": "アタカン持ち持たれたらもう戦えないぞ。何も守れないぞ。",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-01",
+      "window": "1945-2005s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas de prioriser la vision avant l'apparition de l'Atakhan, il souligne seulement l'impossibilité de lutter une fois le buff acquis."
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Lorsqu'une équipe a sécurisé l'objectif Atakhan.",
+    "why": "La puissance du buff empêche toute défense efficace selon l'auteur.",
+    "who": "Toute l'équipe.",
+    "how": [
+     "Prioriser la vision autour de l'Atakhan avant son apparition.",
+     "Éviter les combats directs si l'adversaire possède déjà le buff."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Opinion claire et tranchée de l'auteur sur l'impact d'un nouvel objectif majeur de la saison 2025."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-1",
+   "claim": "Selon hybradge : en milieu de partie, tu dois être présent à l'emplacement d'un objectif neutre 15 à 25 secondes avant son apparition pour poser de la vision et éviter de te faire surprendre en face-check.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "vision"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Un objectif neutre va apparaître"
+   ],
+   "limits": [
+    "Conseil général pour le rôle de jungler"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[01:54]",
+     "lang": "en",
+     "passage": "you have to be at the objective 15 seconds before it spawns, okay? So why do you have to do that?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "94-154s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[02:35]",
+     "lang": "en",
+     "passage": "Ideally, you're there 20 to 25 seconds before it spawns so you can also go in and push the mid wave, right?"
+    }
+   ],
+   "mentions": [],
+   "action": "Arriver à l'emplacement de l'objectif entre 15 et 25 secondes avant son spawn.",
+   "observe": "Le timer de l'objectif et la position du jungler sur la minicarte.",
+   "use": {
+    "when": "Un objectif neutre (dragon, héraut, baron) s'apprête à apparaître sur la carte.",
+    "why": "Pour permettre à ton équipe d'entrer et de placer de la vision sans subir de désavantage lié au face-check.",
+    "who": "Jungler",
+    "how": [
+     "Estimer le temps de trajet pour arriver à l'objectif.",
+     "Te positionner dans la zone de l'objectif 15 à 25 secondes avant son apparition."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est parfaitement soutenu par les passages et décrit un principe macro intemporel pour le jungler."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-2",
+   "claim": "Selon hybradge : pour préparer un objectif, tu dois effectuer ton cheminement de camps en direction de cet objectif afin de rester proche des combats et d'empêcher l'ennemi de voler tes camps de l'autre côté de la carte.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Un objectif va spawn et tu as des camps à nettoyer"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[02:51]",
+     "lang": "en",
+     "passage": "Second thing you need to understand is that you always want to clear towards the objective.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "151-211s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[03:55]",
+     "lang": "en",
+     "passage": "First thing is you're more proximate. Second thing is you will be able to not be cross-mapped easier, right?"
+    }
+   ],
+   "mentions": [],
+   "action": "Planifier ton clear pour terminer tes camps du côté de l'objectif à venir.",
+   "observe": "La position des camps de jungle restants et le timer de l'objectif.",
+   "use": {
+    "when": "Tu dois nettoyer tes camps dans les minutes précédant l'apparition d'un objectif.",
+    "why": "Pour être plus proche des escarmouches et priver l'ennemi d'une opportunité de cross-map sur tes ressources.",
+    "who": "Jungler",
+    "how": [
+     "Identifier quel objectif va apparaître.",
+     "Nettoyer les camps en direction de cet objectif en partant du côté opposé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'énoncé est fidèle au contenu et explique clairement le cheminement vers l'objectif."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-3",
+   "claim": "Selon hybradge : tu peux calculer le nombre de camps que tu peux prendre avant un objectif en comptant environ 15 secondes par camp en incluant les déplacements.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu planifies ton cheminement avant l'apparition d'un objectif"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[04:29]",
+     "lang": "en",
+     "passage": "Each camp takes around 15 seconds to clear, so let me say if the dragon is up in 60 seconds, what camps can I take?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "249-309s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[05:20]",
+     "lang": "en",
+     "passage": "Assume 15 seconds, estimate 15 seconds takes per camp, how many camps can I take, okay?"
+    }
+   ],
+   "mentions": [],
+   "action": "Estimer le nombre de camps réalisables selon le temps restant avant le spawn de l'objectif.",
+   "observe": "Le timer de l'objectif et l'état de tes camps.",
+   "use": {
+    "when": "Le timer d'un objectif est affiché et tu veux optimiser ton farm avant de t'y rendre.",
+    "why": "Pour ne pas rater la fenêtre d'arrivée de 15 secondes avant l'objectif tout en maximisant l'or et l'expérience.",
+    "who": "Jungler",
+    "how": [
+     "Regarder le temps restant avant le spawn de l'objectif.",
+     "Diviser le temps disponible (en retirant 15 secondes de marge) par 15 secondes pour obtenir le nombre de camps."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La méthode de calcul par camp est explicitement mentionnée et fournit un repère pratique."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-4",
+   "claim": "Selon hybradge : avant de sécuriser un objectif, tu dois passer par la voie du milieu pour obtenir la priorité sur la vagues de sbires, ce qui force l'adversaire à défendre et crée un avantage numérique.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu te diriges vers un objectif avec ton équipe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[09:55]",
+     "lang": "en",
+     "passage": "the second important step to secure the objectives, as remember right, is that we have to go through mid.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "575-635s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[10:41]",
+     "lang": "en",
+     "passage": "if you go through mid, right, what you're doing is you're forcing someone to catch the wave."
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser la vague du milieu avec ton laner avant de bouger vers l'objectif.",
+   "observe": "La position de la vague de sbires au mid et les mouvements du laner adverse.",
+   "use": {
+    "when": "Tu prépares un objectif et tu te déplaces depuis ta jungle vers la rivière.",
+    "why": "Pour bloquer l'adversaire sous sa tourelle et créer un surnombre dans l'action qui suit.",
+    "who": "Jungler et midlaner",
+    "how": [
+     "Passer par la voie du milieu en route vers l'objectif.",
+     "Aider à pousser la vague sous la tourelle ennemie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le rôle du passage par la voie du milieu est correctement retranscrit depuis la source."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-5",
+   "claim": "Selon hybradge : lorsque tu fais un objectif contesté, ne reste pas bloqué immobile dans l'antre : tire l'objectif vers l'extérieur pour garder de la mobilité et éviter de te faire encercler.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu réalises un objectif neutre qui peut être déplacé (comme le Héraut)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[16:11]",
+     "lang": "en",
+     "passage": "when you're doing an objective that can be moved, always, always, always drag it out.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "951-1011s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[16:11]",
+     "lang": "en",
+     "passage": "The biggest mistake I see people I coach make is they always stay in the pit."
+    }
+   ],
+   "mentions": [],
+   "action": "Sortir l'objectif de son antre en le tirant vers la zone où ton équipe a de la vision.",
+   "observe": "La position des ennemis et l'emplacement de l'objectif dans ou hors de l'antre.",
+   "use": {
+    "when": "Ton équipe attaque un objectif neutre déplaçable alors que l'équipe ennemie rôde pour le contester.",
+    "why": "Pour ne pas être coincé par les murs et pouvoir esquiver ou riposter en cas de regroupement adverse.",
+    "who": "Jungler",
+    "how": [
+     "Attaquer l'objectif puis reculer pour le forcer à sortir de l'antre.",
+     "Le positionner du côté où ton équipe possède de la vision."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'action de sortir l'objectif de l'antre est claire, justifiée et appuyée par le texte."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-jZedt8YgdmU-6",
+   "claim": "Selon hybradge : quand les objectifs neutres ne sont pas disponibles, tu dois jouer pour ton point fort (strongside), c'est-à-dire ton coéquipier ou ta lane la plus avancée en termes d'or et de kills.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Aucun objectif neutre n'est actif sur la carte"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jZedt8YgdmU",
+     "locator": "[18:24]",
+     "lang": "en",
+     "passage": "No objectives up, remember, because if there are objectives up, we want to play for what? Objectives, okay?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "1084-1144s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Orienter ton cheminement et tes interventions vers le joueur ou la lane qui possède l'avantage.",
+   "observe": "Les scores, les objets et l'état des vagues sur les lignes latérales.",
+   "use": {
+    "when": "Les objectifs majeurs sont morts et tu cherches quoi faire sur la carte.",
+    "why": "Pour capitaliser sur l'avance d'un membre de l'équipe et éviter de perdre du temps à errer sans but.",
+    "who": "Jungler",
+    "how": [
+     "Identifier quel coéquipier est le plus fort (kills, avance d'or).",
+     "Nettoyer tes camps en direction de sa lane et l'accompagner lorsqu'il s'avance."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La gestion de la strongside en l'absence d'objectifs est un principe de macro intemporel valide."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
+  },
+  {
+   "id": "u-ai-yt-9G-GyN1xz5c-1",
+   "claim": "Selon rebrrt : face à certains matchups difficiles en début de partie sur une voie en solo, laisser la vague de sbires s'écraser sous sa tourelle peut compliquer fortement la phase de lane selon l'analyse de la vidéo.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "matchup": {
+    "vs": "Rengar"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster / Challenger EUW",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Jouer un matchup difficile en haut",
+    "La vague menace de s'écraser sous la tourelle"
+   ],
+   "limits": [
+    "Échantillon d'une seule partie montrée dans la vidéo"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-9G-GyN1xz5c",
+     "locator": "01:01",
+     "lang": "en",
+     "passage": "If you let this wave crash, it's GG, simple as that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-01",
+      "window": "41-101s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Gérer les sbires pour empêcher le crash de la vague sous sa propre tourelle en début de partie.",
+   "observe": "Le positionnement de la vague et du joueur avant le crash sous tourelle.",
+   "use": {
+    "when": "la vague de sbires s'approche de ta tourelle en début de partie contre un matchup difficile",
+    "why": "laisser la vague s'écraser entraîne une perte de sbires et compromet irrémédiablement la phase de lane",
+    "who": "joueur d'Aurora en haut",
+    "how": [
+     "Empêcher la vague ennemie d'atteindre la tourelle",
+     "Tuer les sbires à temps ou reculer si le risque est trop grand"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "une-partie",
+     "sur-generalisation"
+    ],
+    "why": "L'énoncé affirme une règle absolue ('il ne faut absolument pas') à partir d'une seule partie montrée dans une vidéo lue par IA, ce qui constitue une sur-généralisation par rapport à la source unique."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-01",
+   "validity": {
+    "checkedAt": "2026-12-01",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-01"
   }
  ],
- "updatedAt": "2026-11-30T09:08:33.532Z"
+ "updatedAt": "2026-12-01T02:21:15.778Z"
 }

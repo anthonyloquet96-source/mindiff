@@ -10264,12 +10264,12 @@
    "lang": "fr",
    "published": "2022-04-10",
    "retrievedAt": "2026-10-21",
-   "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "patch": "S12",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
    "descriptionExcerpt": "En live : https://www.twitch.tv/chreak\nDiscord à rejoindre impérativement ! : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol\n\n00:00 Vote\n00:14 Summoners, runes et tears\n02:03 Phase de lane\n05:18 Premier kill\n06:06 Dark seal et quand pick Kaisa\n06:53 Gameplay\n09:17 void st",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.6-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -10282,6 +10282,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-02",
+    "sha256": "34066b48a019827b5f036d002357599bd16324e7339996a0ce54e409d6bda788",
+    "segments": 28,
+    "observations": 36,
+    "duration": "14:48",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 93215
    }
   },
   {
@@ -10988,7 +11001,9 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 87174
-   }
+   },
+   "attempts": 1,
+   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-02)"
   },
   {
    "id": "c-yt-sNJL1ZsuKr8",
@@ -11071,7 +11086,9 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 84991
-   }
+   },
+   "attempts": 1,
+   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-02)"
   },
   {
    "id": "c-yt-mKvJIp08Wb4",
@@ -33252,7 +33269,8 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
-   }
+   },
+   "queueRank": 222
   },
   {
    "id": "c-yt-O49s_MW8uQ8",
@@ -103947,7 +103965,7 @@
    "retrievedAt": "2026-11-28",
    "patch": "aucun",
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 210,
@@ -103976,7 +103994,17 @@
     "tokens": 56241
    },
    "attempts": 2,
-   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-01)"
+   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-01)",
+   "analyzedAt": "2026-12-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 2,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Comment accentuer son avantage en mid lane en alternant entre le gel de vague pour priver l'adversaire de sbires et la pousse rapide pour poser de la vision ou jouer les objectifs.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration très claire des principes de gestion de vagues et de prise de vision par un créateur haut niveau sur une partie commentée pas à pas."
+   }
   },
   {
    "id": "c-yt-RkvNn9scGx0",
@@ -104878,7 +104906,7 @@
    "retrievedAt": "2026-11-29",
    "patch": "none",
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 214,
@@ -104906,7 +104934,17 @@
     "tokens": 73502
    },
    "attempts": 1,
-   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-01)"
+   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-01)",
+   "analyzedAt": "2026-12-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Face à Warwick sur la toplane, il faut viser l'achat rapide de Tiamat et bloquer son accès aux sbires pour couper sa régénération de points de vie.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Partie Challenger commentée en direct apportant deux conseils tactiques clairs sur le matchup contre Warwick, bien que l'auteur réagisse à chaud."
+   }
   },
   {
    "id": "c-yt-PZvF3--kAqg",
@@ -105847,7 +105885,7 @@
    "retrievedAt": "2026-12-01",
    "patch": "none",
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 219,
@@ -105871,7 +105909,112 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 72669
+   },
+   "analyzedAt": "2026-12-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Comprendre le calcul d'efficacité du maxing W sur Aphelios avec un build AD brut, et adapter sa gestion de vague en bot lane en fonction des réapparitions de camps du jungler adverse.",
+   "quality": {
+    "level": "élevée",
+    "why": "Explication mathématique claire sur la rentabilité des statistiques d'Aphelios couplée à une analyse théorique et pratique de macro-jeu basée sur un replay Challenger."
    }
+  },
+  {
+   "id": "c-yt-tzY5qVGgLmI",
+   "sourceId": "yt-9fhrv-_tww",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=tzY5qVGgLmI",
+   "title": "High-elo Syndra shows you how to counter Fizz—the matchup low-elo players struggle with!",
+   "author": "수라차",
+   "lang": "ko",
+   "published": null,
+   "retrievedAt": "2026-12-02",
+   "patch": "null",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 220,
+   "note": "Lue par gemini-3.6-flash : transcription et 12 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 13,
+    "matched": [
+     "how to",
+     "matchup"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-02",
+    "sha256": "828f7d3f3de738765b11b853c1df62c776c087be4ac7e1a96a94782099bb5dcc",
+    "segments": 41,
+    "observations": 12,
+    "duration": "11:21",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 66704
+   },
+   "analyzedAt": "2026-12-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 7,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Comment gérer le matchup Syndra contre Fizz (gestion de la distance du A, timing du E, gestion du niveau 6 et feintes de gank) ainsi que l'entame du niveau 1 contre Yasuo.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Le contenu propose des conseils de matchup très précis et directement applicables pour Syndra contre Fizz et Yasuo, basés sur des paroles de haut niveau, bien que le rang précis et le patch ne soient pas formellement précisés."
+   }
+  },
+  {
+   "id": "c-yt-XoWTvOf8qho",
+   "sourceId": "yt-yamato-natsuna-lol-katarina",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=XoWTvOf8qho",
+   "title": "[LoL] Katarina vs Akali: Keep XX in mind when trading! A complete matchup guide!",
+   "author": "Yamato Natsuna-LoL Katarina Guide",
+   "lang": "ja",
+   "published": null,
+   "retrievedAt": "2026-12-02",
+   "patch": "14.2",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 221,
+   "note": "Lue par gemini-3.6-flash : transcription et 31 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 13,
+    "matched": [
+     "guide",
+     "trading",
+     "matchup"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-02",
+    "sha256": "7763e5d2131b26f5b8d7029d49ff052cd4b835fa4c27bb355e92fcf8fbf774ce",
+    "segments": 55,
+    "observations": 31,
+    "duration": "16:41",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 99769
+   },
+   "attempts": 1,
+   "lastError": "gemini-3-flash-preview : réponse tronquée (2026-12-02)"
   }
  ]
 }

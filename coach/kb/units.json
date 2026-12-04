@@ -109995,7 +109995,653 @@
    },
    "version": 1,
    "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-1",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : sur Katarina au mid contre Akali ou d'autres assassins, privilégie la rune Électrocution car les adversaires ne permettent pas d'échanges prolongés.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "build",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Akali"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Électrocution"
+   ],
+   "conditions": [
+    "Jouer Katarina au milieu contre Akali ou un autre assassin (ex. LeBlanc)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[00:24]",
+     "lang": "ja",
+     "passage": "で、まあアカリ相手、アカリに限らずアサシン全般対面するときは電撃の方がいいかな。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "4-64s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[00:36]",
+     "lang": "ja",
+     "passage": "理由はね、ショートトレードができないんだよね、アサシン相手ってあんまり。アカリだったらすぐ煙幕で消えちゃうし、例えばルブラン相手だったらWで入ってきてもすぐWでいなくなっちゃうみたいな。ってことがあるんで電撃持った方が強いです。"
+    }
+   ],
+   "mentions": [
+    "LeBlanc (exemple)"
+   ],
+   "action": "Choisir Électrocution comme rune principale avant d'affronter un assassin en lane.",
+   "observe": "Capturer des opportunités de dégâts instantanés lors de courts échanges.",
+   "use": {
+    "when": "Lors de la préparation de la partie contre un assassin comme Akali ou LeBlanc au mid.",
+    "why": "Les assassins utilisent leurs compétences pour s'échapper rapidement, rendant les longs combats inefficaces.",
+    "who": "Joueur de Katarina au mid confronté à un assassin.",
+    "how": [
+     "Equiper la rune Électrocution dans la page de runes.",
+     "Favoriser les échanges courts et rapides dès l'activation de la rune."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil dépend des runes et de la méta du patch 14.2, ce qui nécessite une revalidation sur le patch courant."
+   },
+   "published": null,
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-2",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : contre Akali, profite de l'animation d'immobilisation de son A pour utiliser ton E (Shunpo) dans son dos et réussir un échange favorable.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Akali"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Katarina/E",
+    "Akali/Q"
+   ],
+   "conditions": [
+    "Affronter Akali au niveau 1"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[02:02]",
+     "lang": "ja",
+     "passage": "アカリ相手はQ振る瞬間、アカリが一瞬硬直するから、その瞬間Eで相手の裏回れるといいトレードができる。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "102-162s",
+      "said": true,
+      "supported": false,
+      "gap": "L'ajout d'une attaque automatique pour conclure l'échange n'est ni mentionné dans l'audio ni dans les sous-titres."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E de Katarina pour passer derrière Akali dès qu'elle active son Q.",
+   "observe": "L'esquive du Q d'Akali et la prise d'un échange favorable.",
+   "use": {
+    "when": "Au niveau 1 sur la lane, lorsque Akali avance et lance son sort Q (A).",
+    "why": "Akali subit un court temps d'arrêt pendant l'animation de son A.",
+    "who": "Joueur de Katarina affrontant Akali au mid.",
+    "how": [
+     "Guetter le déclenchement de l'animation du Q d'Akali.",
+     "Activer le E (Shunpo) pour réapparaître derrière elle.",
+     "Placer une attaque automatique pour conclure l'échange."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante",
+     "sur-generalisation"
+    ],
+    "why": "Le passage cité ne spécifie pas le niveau 1 (Katarina débloque Shunpo au niveau 2 dans la plupart des cas)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-3",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : si le E d'Akali te touche, ne ramasse pas immédiatement ta dague au sol : temporise et attends qu'elle réactive son E vers toi pour appliquer les dégâts de ton passif à son arrivée.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Akali"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Katarina/passive",
+    "Akali/E"
+   ],
+   "conditions": [
+    "Une dague de Katarina est au sol et le E d'Akali t'a atteint"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[03:15]",
+     "lang": "ja",
+     "passage": "アカリのEは、まあ避けられたら最高なんだけど、当たっちゃったときはすぐ短剣拾わないで、相手がEで入ってきた瞬間にパッシブ解除する。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "175-235s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison expliquée dans 'pourquoi' (dissiper les dégâts dans le vide) n'est pas explicitement énoncée par l'auteur dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Attendre le vol d'Akali avant de marcher sur la dague pour lui infliger le passif de Katarina.",
+   "observe": "Une réplique instantanée qui remporte le trade malgré la touche du E adverse.",
+   "use": {
+    "when": "Lorsque Akali te touche avec son E et qu'une dague se trouve à proximité.",
+    "why": "",
+    "who": "Joueur de Katarina contre Akali.",
+    "how": [
+     "Garder ton calme en cas d'impact du E d'Akali.",
+     "Rester près de la dague sans la déclencher instantanément.",
+     "Marcher sur la dague au moment précis où Akali fonce sur toi."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil mécanique clair et fidèle à la source avec un contexte d'usage complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-4",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : aux niveaux 1 à 3, initie un échange agressif au moment précis où tu élimines le sbire qui te donne le niveau supérieur avant ton adversaire.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top",
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "En tout début de partie (niveaux 1 à 3)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[02:52]",
+     "lang": "ja",
+     "passage": "レベルアップの瞬間、特に1、2、3レベルがすごい重要で、今みたいにあと1個で3レベルになるって瞬間とかに入るといい感じなトレードができるね。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "152-212s",
+      "said": true,
+      "supported": true,
+      "gap": "La justification précisant que le pic de puissance et de compétences prend l'adversaire au dépourvu n'est pas explicitement énoncée par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Engager le combat au moment exact de la prise de niveau 2 ou 3.",
+   "observe": "Un avantage significatif en statistiques et en compétences disponibles lors de l'échange.",
+   "use": {
+    "when": "En phase de laning au début de partie, lorsqu'il ne reste plus qu'un sbire à achever pour passer au niveau supérieur.",
+    "why": "",
+    "who": "Tout laner voulant créer une opportunité de trade avantageux.",
+    "how": [
+     "Compter le nombre de sbires nécessaires au gain de niveau.",
+     "S'avancer vers l'adversaire au moment de porter le dernier coup au sbire.",
+     "Enchaîner immédiatement avec l'apprentissage et le lancement du nouveau sort."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de gestion des vagues et de prise de niveau applicable à toutes les voies."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-5",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : sur Katarina au corps à corps, effectue une attaque automatique avant le E puis une autre après (AA-E-AA) si l'ennemi est à portée, plutôt que de faire directement E-AA.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Katarina/E"
+   ],
+   "conditions": [
+    "L'ennemi est déjà à portée d'attaque automatique"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[04:51]",
+     "lang": "ja",
+     "passage": "今のもし最初にAA挟まないでただE AAだけするとワンチャン追いつけなくなる可能性があるから、ちゃんとAAで届く範囲だったらAAしてからE AAを挟む。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "271-331s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Placer une attaque automatique avant de réinitialiser avec le E (Shunpo).",
+   "observe": "Une optimisation maximale du burst d'attaques automatiques sans perdre l'ennemi.",
+   "use": {
+    "when": "Pendant un échange rapproché où l'adversaire n'a pas de sort de fuite immédiat et se trouve à portée de frappe.",
+    "why": "Si tu fais E sans attaque préalable, la cible risque de créer de la distance et de sortir de la portée de tes coups suivants.",
+    "who": "Joueur de Katarina.",
+    "how": [
+     "Donner une attaque automatique si la cible est à portée.",
+     "Réinitialiser le délai avec le E (Shunpo).",
+     "Enchaîner aussitôt avec une seconde attaque automatique."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil d'exécution mécanique propre à Katarina et parfaitement appuyé par l'extrait."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-6",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : au mid, opte pour le Brouilleur oraculaire (trinket rouge) quand tu domines pour roamer en nettoyant les balises, et pour l'Altération oraculaire (trinket bleu) quand tu es en retard pour signaler la position adverse de loin en sécurité.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Brouilleur oraculaire",
+    "item:Altération oraculaire"
+   ],
+   "conditions": [
+    "Choix de la relique de vision en milieu/fin de phase de laning"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[11:21]",
+     "lang": "ja",
+     "passage": "自分の場合は負けてるときこそ、ん？負けてるときほど青トリンケット、で勝ってるときほど赤トリンケット。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "661-721s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[11:44]",
+     "lang": "ja",
+     "passage": "勝ってるから先にロームできてワード壊しながら行けるから赤トリにするけど、負けてるときって相手の方のローム早いじゃんね。だから青トリ置いて味方にミッド対面ロームしてるよとか教えてあげる。"
+    }
+   ],
+   "mentions": [],
+   "action": "Changer sa relique en boutique selon la situation de domination ou de retard de sa ligne.",
+   "observe": "Une meilleure efficacité de roam ou une vision sécurisée sans risque de mort en vérifiant les buissons.",
+   "use": {
+    "when": "Au cours du milieu de partie en tant que midlaner selon ton score et l'état de ta ligne.",
+    "why": "En avance, nettoyer la vision permet d'avoir la priorité sur les décalages. En retard, la relique bleue offre une vision à distance de sécurité sans risquer de tomber dans un piège.",
+    "who": "Midlaners (notamment les assassins/roamers).",
+    "how": [
+     "Prendre le trinket rouge si tu as la priorité de ligne et l'avantage.",
+     "Prendre le trinket bleu si l'ennemi a l'initiative et roame plus vite que toi."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel sur le choix des reliques selon la priorité de ligne."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-XoWTvOf8qho-7",
+   "claim": "Selon Yamato Natsuna-LoL Katarina Guide : sur Katarina AP, privilégie l'achat d'une Baguette trop grosse dès que tu as 1200 pièces d'or au lieu de compléter prématurément les Chaussures du sorcier, afin de terminer plus rapidement tes objets clés.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Baguette trop grosse",
+    "item:Chaussures du sorcier"
+   ],
+   "conditions": [
+    "Posséder 1200 pièces d'or lors du retour en base"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[07:20]",
+     "lang": "ja",
+     "passage": "ソーラシューズとか作るより普通に1コア完成させた方が強いから。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "420-480s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-XoWTvOf8qho",
+     "locator": "[12:59]",
+     "lang": "ja",
+     "passage": "ソーラーシューズ作るより全然コア完成させた方が強いから、無駄にでかいロッド買えるんだったら優先的に買っていった方がいい。"
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter la Baguette trop grosse en priorité sur les bottes de pénétration.",
+   "observe": "Une finalisation plus rapide des objets majeurs (Fléau de liche / Flamme d'ombre).",
+   "use": {
+    "when": "Lors du rappel en base avec au moins 1200 pièces d'or en réserve.",
+    "why": "Compléter un objet majeur apporte un pic de puissance plus important que l'achat intermédiaire de bottes avancées.",
+    "who": "Joueur de Katarina sur un build AP.",
+    "how": [
+     "Vérifier son capital d'or à 1200 gold ou plus.",
+     "Acheter en priorité la Baguette trop grosse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'ordre d'achat d'objets et les valeurs en gold dépendent de l'équilibrage des objets du patch 14.2."
+   },
+   "published": null,
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-04",
+   "validity": {
+    "checkedAt": "2026-12-04",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-04",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-04"
   }
  ],
- "updatedAt": "2026-12-02T02:52:47.487Z"
+ "updatedAt": "2026-12-04T08:28:24.107Z"
 }

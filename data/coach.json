@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T08:28:25.523Z",
+ "generatedAt": "2026-12-04T21:16:40.338Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -207,7 +207,7 @@
      "Milio",
      "Nami"
     ],
-    "units": 60
+    "units": 61
    }
   },
   "champions": {
@@ -444,17 +444,19 @@
    },
    "Blitzcrank": {
     "role": null,
-    "units": 5,
+    "units": 6,
     "themes": [
      "champion",
      "matchup",
      "macro",
      "lane",
-     "vagues"
+     "vagues",
+     "synergie",
+     "teamfight"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 4,
-    "coaching": 1
+    "coaching": 2
    },
    "Brand": {
     "role": null,
@@ -1169,15 +1171,16 @@
    },
    "Maokai": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "champion",
-     "matchup"
+     "matchup",
+     "synergie",
+     "teamfight"
     ],
-    "actions": 0,
+    "actions": 1,
     "official": 6,
-    "coaching": 0,
-    "officialOnly": true
+    "coaching": 1
    },
    "Maître Yi": {
     "role": null,
@@ -1501,15 +1504,16 @@
    },
    "Riven": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "champion",
      "matchup",
-     "lane"
+     "lane",
+     "methode"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 5,
-    "coaching": 1
+    "coaching": 2
    },
    "Rumble": {
     "role": null,
@@ -2413,15 +2417,15 @@
    }
   },
   "themes": {
-   "lane": 260,
-   "survie": 63,
-   "teamfight": 42,
-   "synergie": 11,
-   "matchup": 55,
-   "methode": 69,
-   "vagues": 141,
+   "lane": 264,
+   "survie": 64,
+   "teamfight": 43,
+   "synergie": 12,
+   "matchup": 56,
+   "methode": 73,
+   "vagues": 144,
    "vision": 50,
-   "macro": 197,
+   "macro": 198,
    "jungle": 117
   },
   "partial": [
@@ -3358,7 +3362,9 @@
    "u-ai-yt-y3qAo_2WANw-2",
    "u-ai-yt-y3qAo_2WANw-3",
    "u-ai-yt-y3qAo_2WANw-6",
-   "u-ai-yt-XoWTvOf8qho-6"
+   "u-ai-yt-XoWTvOf8qho-6",
+   "u-ai-yt-6x_QhujzqaU-5",
+   "u-ai-yt-VnHMLWJTWwU-6"
   ]
  },
  "sources": [
@@ -14677,11 +14683,11 @@
    "published": "2022-03-06",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
    "descriptionExcerpt": "Vous voulez une séance de coaching avec Chreak en tête à tête ? C'est possible ! Deux options s'offrent à vous (70€/session de 1h15) : \nPasser par l'abonnement mensuel sur Patreon pour avoir 1 heure de coaching par mois sur ce lien : https://www.patreon.com/c/ChreakLoL\nContacter directement Chreak p",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.6-flash : transcription et 32 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -14693,6 +14699,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-04",
+    "sha256": "6094ebd1f329420a127798bac4218c995180c998185acaef39eb3dd8bafe45dd",
+    "segments": 53,
+    "observations": 32,
+    "duration": "15:52",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 102195
    }
   },
   {
@@ -18294,11 +18313,11 @@
    "lang": "es",
    "published": "2026-10-03",
    "retrievedAt": "2026-10-21",
-   "patch": null,
+   "patch": "14.1",
    "views": 15351,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.6-flash : transcription et 43 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Guía para ADULTOS OCUPADOS que quieren subir a DIAMANTE con POCAS RANKED\n\n0:00 Cómo subir de liga en TOP sin depender del equipo\n1:16 El error con la wave que te hace perder la línea\n3:12 Buscar revancha: cómo una muerte se convierte en dos\n5:42 Vas 3/0: cómo convertir tu ventaja",
    "triage": {
     "score": 3,
@@ -18310,7 +18329,20 @@
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
-   "queueRank": 1295
+   "queueRank": 1295,
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-04",
+    "sha256": "a52ad9d8b85a90abf626a05a59d60086ef3450c0ac5415a1909de4ae82d382f7",
+    "segments": 222,
+    "observations": 43,
+    "duration": "30:02",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 193702
+   }
   },
   {
    "id": "c-yt-Xc_CS1JFoFc",
@@ -20514,7 +20546,7 @@
    "published": "2026-10-08",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 18000,
+   "views": 19000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -21100,7 +21132,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 791,
+   "views": 792,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -21158,7 +21190,7 @@
    "published": "2026-03-18",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 985,
+   "views": 989,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28489,7 +28521,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": "null",
-   "views": 9100,
+   "views": 9200,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.5-flash-lite : transcription et 17 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -28695,7 +28727,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 402,
+   "views": 407,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28972,7 +29004,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 2400,
+   "views": 2500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -35805,7 +35837,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 104000,
+   "views": 105000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -35891,7 +35923,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 3,
+   "views": 4,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36416,7 +36448,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-07",
    "patch": null,
-   "views": 6500,
+   "views": 6600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36659,7 +36691,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-08",
    "patch": null,
-   "views": 210000,
+   "views": 211000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37168,7 +37200,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 4400,
+   "views": 4500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37223,7 +37255,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 392,
+   "views": 393,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37951,7 +37983,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-10",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39316,7 +39348,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-13",
    "patch": null,
-   "views": 121000,
+   "views": 122000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39636,7 +39668,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-14",
    "patch": null,
-   "views": 6500,
+   "views": 6600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39969,7 +40001,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": null,
-   "views": 154000,
+   "views": 156000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -45808,7 +45840,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 135000,
+   "views": 136000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -45834,7 +45866,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 33000,
+   "views": 34000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46135,7 +46167,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 49000,
+   "views": 51000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46163,7 +46195,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 42000,
+   "views": 43000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46586,7 +46618,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 6900,
+   "views": 7000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47206,7 +47238,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 8000,
+   "views": 8100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47233,7 +47265,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 8700,
+   "views": 8800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47344,7 +47376,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47469,7 +47501,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 7400,
+   "views": 7500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47684,7 +47716,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 7100,
+   "views": 7200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48120,7 +48152,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-28",
    "patch": null,
-   "views": 7300,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48690,7 +48722,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 9000,
+   "views": 9300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48719,7 +48751,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48745,7 +48777,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 3,
+   "views": 4,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48772,7 +48804,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 3100,
+   "views": 3200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48799,7 +48831,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 1300,
+   "views": 1400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49029,7 +49061,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 19000,
+   "views": 30000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49057,7 +49089,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 17000,
+   "views": 18000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49114,7 +49146,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 4000,
+   "views": 4900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49141,7 +49173,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 5400,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49196,7 +49228,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 2600,
+   "views": 4100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49223,7 +49255,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 38000,
+   "views": 39000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49252,7 +49284,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49304,7 +49336,7 @@
    "retrievedAt": "2026-12-04",
    "patch": null,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 223,
@@ -49326,6 +49358,16 @@
     "at": "2026-12-03",
     "duration": "08:52",
     "reused": true
+   },
+   "analyzedAt": "2026-12-04",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Maîtriser les échanges de sorts au tour par tour selon les temps de recharge, punir les derniers coups adverses sur les sbires, et orienter son placement à l'opposé d'un ganker allié pour rabattre l'ennemi.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration pédagogique claire articulant des explications théoriques en mode entraînement avec des séquences commentées de parties réelles, détaillant précisément la gestion des vagues et les interactions de compétences au milieu."
    }
   },
   {
@@ -49340,7 +49382,7 @@
    "retrievedAt": "2026-12-04",
    "patch": null,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 224,
@@ -49361,6 +49403,192 @@
     "at": "2026-12-03",
     "duration": "46:56",
     "reused": true
+   },
+   "analyzedAt": "2026-12-04",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 2,
+   "alertes": [],
+   "learn": "Ce contenu enseigne la synergie d'attrape entre Maokai et Blitzcrank, l'adaptation des runes de Maokai face à Ivern, le matchup Rumble contre Jax et le principe de macro-jeu distinguant l'apport d'or des structures/sbires par rapport aux objectifs neutres.",
+   "quality": {
+    "level": "élevée",
+    "why": "Analyse de niveau professionnel réalisée par Jankos lors des Worlds 2024, offrant des explications claires et motivées sur la draft, les runes et la macro-économie de la partie."
+   }
+  },
+  {
+   "id": "c-yt-wbaS4MQbq5s",
+   "sourceId": "yt-sixen",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=wbaS4MQbq5s",
+   "title": "RANK #1 HWEI WORLD: NO ONE KNOWS HOW TO STOP HIM...",
+   "author": "Sixen",
+   "lang": "fr",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-04",
+   "patch": null,
+   "views": 8300,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 4,
+    "matched": [
+     "Hwei",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-H6PRqNrhtIY",
+   "sourceId": "yt-dovahndo",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=H6PRqNrhtIY",
+   "title": "RANKING UP WON'T SAVE YOU FROM TROLLS! I'll show you how to carry | 1v9 in MASTER",
+   "author": "DovahNDo",
+   "lang": "pt",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-04",
+   "patch": null,
+   "views": 1800,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 2,
+    "matched": [
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-MeBXaNoNXJw",
+   "sourceId": "yt-krugz",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=MeBXaNoNXJw",
+   "title": "3-Lane Heavy Load Handling Guide",
+   "author": "KRUGZ",
+   "lang": "tr",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-04",
+   "patch": null,
+   "views": 949,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 2,
+    "matched": [
+     "guide"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-VnHMLWJTWwU",
+   "sourceId": "yt-aloisnl",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=VnHMLWJTWwU",
+   "title": "MID LANE FUNDAMENTALS.",
+   "author": "AloisNL",
+   "lang": "en",
+   "published": null,
+   "retrievedAt": "2026-12-04",
+   "patch": "14.3",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 225,
+   "note": "Lue par gemini-3.8-flash : transcription et 20 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 16,
+    "matched": [
+     "mid",
+     "fundamentals"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-04",
+    "sha256": "d5717a667b7231f3944b89d8f40031d84afda23a321480ed17a8a503f80dd2ba",
+    "segments": 26,
+    "observations": 20,
+    "duration": "27:49",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 154690
+   },
+   "analyzedAt": "2026-12-04",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 1,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "Les termes 'Maw' (Gueule de Malmortius) et 'Death's Dance' (Danse de la Mort) ont été traduits selon les noms officiels français."
+    }
+   ],
+   "learn": "Ce contenu enseigne l'importance des fondamentaux en midlane, notamment la gestion des montées de niveau (level up timers), la discipline de ne pas mourir pour un sbire, et l'optimisation du build de Riven contre des compositions mixtes.",
+   "quality": {
+    "level": "élevée",
+    "why": "AloisNL fournit une démonstration en temps réel sur le serveur coréen à haut niveau, expliquant ses choix d'objets, de sorts d'invocateur et ses erreurs de macro avec précision."
+   }
+  },
+  {
+   "id": "c-yt-rEGb4VtB4_g",
+   "sourceId": "yt-coach-chippys",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=rEGb4VtB4_g",
+   "title": "League Macro Explained In 10 Minutes (All Roles)",
+   "author": "Coach Chippys",
+   "lang": "en",
+   "published": null,
+   "retrievedAt": "2026-12-04",
+   "patch": "14.17",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 226,
+   "note": "Lue par gemini-3.7-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 13,
+    "matched": [
+     "explained",
+     "macro"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.7-flash",
+    "fps": 1,
+    "at": "2026-12-04",
+    "sha256": "a98e986aa6947078507e9cb9bbed0725a3860bc5c894872076caf8e0f366c2d2",
+    "segments": 56,
+    "observations": 40,
+    "duration": "09:59",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 62002
    }
   }
  ],
@@ -139292,6 +139520,892 @@
     {
      "code": "patch-incompatible",
      "why": "Dépend de la méta, patch 14.2 : 309 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-U8QhxOg-Qg4-1",
+   "claim": "Selon 쭌베  : en phase de lane au milieu, applique le principe du « tour par tour » : dès que l'adversaire utilise une compétence sur les sbires, avance immédiatement pour le toucher ou lui mettre la pression pendant qu'il est en récupération, puis recule aussitôt sans prolonger l'échange.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "L'adversaire a utilisé sa compétence sur la vague ou dans le vide alors que tes propres sorts sont disponibles"
+   ],
+   "limits": [
+    "Ne pas poursuivre l'adversaire s'il recule profondément derrière ses sbires pour ne pas subir l'aggro"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-U8QhxOg-Qg4",
+     "locator": "[02:42]",
+     "lang": "ko",
+     "passage": "둘 다 치는 상태에서 얘가 갑자기 스킬을 미니언한테 써버렸어 이 친구가 그러면 이제 누가 스킬이 있어요 내가 스킬이 있잖아 그때 이제 이 스킬 갖고 있는 걸로 압박하셔야 됩니다 상대가 거리 주면 딜교하고 빠지면 되고요 여기서 딜교를 오래하면 누가 더 이득이에요 상대가 또 스킬이 돌기 때문에",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "142-202s",
+      "said": true,
+      "supported": true,
+      "gap": "La mise en garde concernant l'aggro des sbires à éviter n'est pas mentionnée dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-U8QhxOg-Qg4",
+     "locator": "[02:42]",
+     "lang": "ko",
+     "passage": "빨리 가서 내 스킬만 쓰고 도망가는 거예요 이게 턴 제도고요"
+    }
+   ],
+   "mentions": [
+    "Orianna (exemple)"
+   ],
+   "action": "Avancer vers le vis-à-vis dès qu'il lance une compétence sur un sbire, lui placer un sort et se replier immédiatement.",
+   "observe": "L'adversaire ne peut pas répliquer car son sort principal est en récupération et il subit des dégâts gratuits ou recule en concédant les sbires.",
+   "use": {
+    "when": "Ton vis-à-vis en midlane vient d'utiliser une compétence sur les sbires pour farmer, alors que tes propres compétences sont prêtes.",
+    "why": "L'auteur explique que prolonger l'échange permettrait à l'adversaire de récupérer ses délais de récupération et de répliquer ; un échange court et immédiat garantit de remporter le trade.",
+    "who": "Midlaners (en particulier les mages basés sur des temps de récupération de sorts).",
+    "how": [
+     "Avance vers ton vis-à-vis dès l'instant où son sort frappe les sbires.",
+     "Lance ta compétence s'il reste à portée, ou maintiens la pression pour lui refuser l'accès à la wave s'il recule.",
+     "Recule immédiatement après avoir porté ton coup sans prolonger l'échange."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-U8QhxOg-Qg4 : le vérificateur note un écart sur l'extrait 142-202s (La mise en garde concernant l'aggro des sbires à éviter n'est pas mentionnée dans l'extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-U8QhxOg-Qg4 : lu par gemini-3-flash-preview (1 image/s) ; passage à vérifier sur la vidéo ([02:42])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-U8QhxOg-Qg4-2",
+   "claim": "Selon 쭌베  : quand l'un de tes sbires (notamment un sbire canon) est sur le point d'être achevé, avance pour menacer l'adversaire : son animation de coup l'immobilise brièvement, ce qui l'enferme dans le dilemme de prendre le sbire en subissant ton sort ou de renoncer au sbire.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Un sbire allié a très peu de points de vie et l'adversaire s'approche pour le dernier coup"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-U8QhxOg-Qg4",
+     "locator": "[04:44]",
+     "lang": "ko",
+     "passage": "상대방이 우리 팀 cs 막타 칠 때 챔피언이 보시면 이게 cs 때릴 때 다 멈춰요 보시면 이게 멈춘단 말이야 그래가지고 이걸 이용해가지고 상대방이 우리 cs 먹을 때 막타 칠 때 가가지고 스킬 던지고 빠지면 돼요",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "264-324s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Regarder la barre de vie de ses propres sbires et envoyer un sort sur l'ennemi au moment exact où il déclenche son auto-attaque pour last-hit.",
+   "observe": "Le champion adverse s'immobilise pour donner son coup sur le sbire et ne peut pas esquiver la compétence.",
+   "use": {
+    "when": "Un sbire allié a sa barre de vie presque vide et le vis-à-vis s'avance pour donner le last hit.",
+    "why": "L'auteur explique que chaque champion doit marquer un temps d'arrêt pour achever un sbire ; profiter de cette immobilité permet de placer un sort à coup sûr ou de lui faire rater son or.",
+    "who": "Tout joueur en phase de lane (particulièrement au milieu).",
+    "how": [
+     "Surveille les points de vie de tes propres sbires en même temps que ceux des sbires ennemis.",
+     "Avance vers ton vis-à-vis dès qu'il entame son approche vers le sbire mourant.",
+     "Lance ton sort au moment où son animation d'attaque démarre, puis recule."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-U8QhxOg-Qg4-3",
+   "claim": "Selon 쭌베  : en jouant un champion de mêlée contre un champion à distance au milieu, si tu obtiens la priorité sur la première wave, pousse rapidement la deuxième wave quitte à encaisser des dégâts pour que la troisième wave se réinitialise au centre de la lane au lieu d'être bloquée devant la tourelle ennemie.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Champion de mêlée contre champion à distance au milieu ayant pris la priorité sur la première vague"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-U8QhxOg-Qg4",
+     "locator": "[01:16]",
+     "lang": "ko",
+     "passage": "그리고 내가 근거리예요 내가 근거리고 상대가 이제 원거리야 근데 내가 라인을 밀었어 상대가 이제 라인 안 때려 내가 밀었어요 미는 구조가 되어버렸어 근데 이때 보시면 이 라인을 내가 늦게 밀어버리면 이 세번째 라인이 여기서 앞에 걸린단 말이야",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "56-116s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-U8QhxOg-Qg4",
+     "locator": "[01:16]",
+     "lang": "ko",
+     "passage": "그래서 근거리인데 내가 어 첫번째 웨이브 주도권 잡았네 그러시면 두번째 웨이브를 빨리 밀고 이 세번째 웨이브가 이 중간에 오도록 만들면 제일 좋습니다 그래서 두번째 웨이브를 맞으면서 빨리 미셔야 됩니다"
+    }
+   ],
+   "mentions": [
+    "Akali (exemple)",
+    "Syndra (exemple)"
+   ],
+   "action": "En mêlée contre distant au mid, après avoir push la 1re vague, éliminer immédiatement la 2e vague au corps-à-corps pour crasher sous tour avant la 3e vague.",
+   "observe": "La 3e vague de sbires (vague canon) se rencontre au centre exact de la voie au lieu d'être retenue devant la tour ennemie.",
+   "use": {
+    "when": "Tu joues un champion de mêlée contre un champion à distance au milieu et tu as poussé la première wave.",
+    "why": "L'auteur explique que si la deuxième wave est poussée trop lentement, la troisième wave va se figer devant la tour adverse, ce qui expose le mêlée aux ganks et au poke continu sans pouvoir contester les sbires.",
+    "who": "Midlaner jouant un champion de mêlée contre un champion à distance.",
+    "how": [
+     "Attaque agressivement la 2e wave dès son arrivée quitte à encaisser des attaques.",
+     "Fais s'écraser la 2e wave sous la tourelle adverse avant l'arrivée de la wave suivante.",
+     "Laisse la 3e wave se rencontrer au milieu de la lane pour réinitialiser la position de la lane."
+    ],
+    "notWhen": "Ne fais pas de push lent (slow push) si la wave risque de rester bloquée juste devant la tour ennemie."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.10) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6x_QhujzqaU-2",
+   "claim": "Selon Jankos : au poste de laner haut, Rumble gagne à déverrouiller son sort E (Harpon électrique) au niveau 1 dans la grande majorité des matchups.",
+   "champions": [
+    "Rumble"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "build"
+   ],
+   "context": {
+    "queue": "competition",
+    "rank": "pro",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6x_QhujzqaU",
+     "locator": "[02:06]",
+     "lang": "pl",
+     "passage": "Rumble started E and not Q. Rumble always starts E in pretty much every matchup.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-04",
+      "window": "106-166s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison donnée dans le champ pourquoi ('meilleur contrôle et portée sécurisée') n'est pas mentionnée par l'intervenant."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Apprendre le sort E au niveau 1 avec Rumble.",
+   "observe": "La facilité à farmer à distance et à appliquer du contrôle sans s'exposer au niveau 1.",
+   "use": {
+    "when": "Au niveau 1 lors de l'arrivée sur la lane.",
+    "why": "",
+    "who": "Joueur de Rumble au top.",
+    "how": [
+     "Choisir le sort E (Harpon électrique) au niveau 1 au lieu du Q."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.18) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-6x_QhujzqaU : le vérificateur note un écart sur l'extrait 106-166s (La raison donnée dans le champ pourquoi ('meilleur contrôle et portée sécurisée') n'est pas mentionnée par l'intervenant.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.18 : 293 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6x_QhujzqaU-4",
+   "claim": "Selon Jankos : blitzcrank et Maokai possèdent une excellente synergie : l'ult de Maokai permet à Blitzcrank de harponner très facilement des cibles contrôlées à grande distance.",
+   "champions": [
+    "Blitzcrank",
+    "Maokai"
+   ],
+   "roles": [
+    "support",
+    "jungle"
+   ],
+   "themes": [
+    "synergie",
+    "teamfight"
+   ],
+   "synergy": {
+    "with": [
+     "Maokai",
+     "Blitzcrank"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "competition",
+    "rank": "pro",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6x_QhujzqaU",
+     "locator": "[00:46]",
+     "lang": "pl",
+     "passage": "Blitzcrank and Maokai are really good champions together because when Maokai ults, Blitzcrank can really hook someone from far away.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "26-86s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le grappin de Blitzcrank sur un ennemi touché par l'ultime de Maokai.",
+   "observe": "L'attrapé réussi de très loin sur un ennemi immobilisé par les racines.",
+   "use": {
+    "when": "En phase de regroupement ou d'skirmish lorsque Maokai déclenche son ult.",
+    "why": "L'immobilisation étendue de Maokai garantit un lancer de grappin facile et à grande distance pour Blitzcrank.",
+    "who": "Joueurs alignant la combinaison Maokai et Blitzcrank.",
+    "how": [
+     "Attendre que l'ult de Maokai touche et immobilise la cible adverse.",
+     "Lancer le grappin de Blitzcrank sur la cible ainsi fixée."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.18) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6x_QhujzqaU-5",
+   "claim": "Selon Jankos : les dragons et les larves du Néant n'accordent pas d'avantage financier direct aux pièces d'or ; ce sont la destruction de tourelles et le farm de sbires qui créent un écart d'or.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "competition",
+    "rank": "pro",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6x_QhujzqaU",
+     "locator": "[17:05]",
+     "lang": "pl",
+     "passage": "Because drakes and grubs don't do anything with gold, it's towers and minions.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "1005-1065s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prioriser la destruction des structures et la prise de vagues de sbires pour creuser l'écart de pièces d'or.",
+   "observe": "L'augmentation effective du total d'or sur le tableau des scores.",
+   "use": {
+    "when": "Lors de l'évaluation des priorités macro et du gain d'or global de l'équipe.",
+    "why": "Les drakes et grubs apportent des effets d'équipe et du buff, mais ce sont les sbires et tourelles qui génèrent les pièces d'or.",
+    "who": "Tous les joueurs.",
+    "how": [
+     "Maintenir la pression sur les waves et récolter l'or des tourelles."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VnHMLWJTWwU-1",
+   "claim": "Selon AloisNL : dans le matchup Riven contre Vladimir en mid lane, Vladimir possède l'avantage avant le premier back, mais Riven prend le dessus techniquement une fois ses premiers items acquis.",
+   "champions": [
+    "Riven"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Vladimir"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond III",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.3"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Avoir effectué son premier rappel (first base)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "01:29",
+     "lang": "en",
+     "passage": "Vladimir only wins this matchup before first base. Afterwards, I hard outskill.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "69-129s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas l'objet Éclipse ni les raisons (portée, sustain) de l'avantage initial de Vladimir dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "00:03",
+     "lang": "en",
+     "passage": "Riven looks pretty good against these champions."
+    }
+   ],
+   "mentions": [
+    "Vladimir (exemple)"
+   ],
+   "action": "Joue de manière défensive contre Vladimir jusqu'à ton premier achat d'objet majeur.",
+   "observe": "Le pic de puissance de Riven après son premier rappel par rapport à Vladimir.",
+   "use": {
+    "when": "Tu joues Riven mid contre Vladimir en début de partie.",
+    "why": "",
+    "who": "Joueur de Riven mid",
+    "how": [
+     "Reste à distance de sécurité avant ton premier back.",
+     "Achète tes composants de duel (comme l'Éclipse).",
+     "Cherche des opportunités d'agression après ton retour sur la lane."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.3) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-VnHMLWJTWwU : l'extrait 69-129s ne dit pas exactement cela (L'auteur ne mentionne pas l'objet Éclipse ni les raisons (portée, sustain) de l'avantage initial de Vladimir dans cet extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-VnHMLWJTWwU : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo (00:03)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.3 : 308 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VnHMLWJTWwU-2",
+   "claim": "Selon AloisNL : la Téléportation est une alternative viable à l'Embrasement sur Riven mid si vous avez une grande confiance en votre supériorité mécanique pour gagner vos duels sans l'apport de dégâts du sort offensif.",
+   "champions": [
+    "Riven"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond III",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.3"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Confiance dans sa capacité à surpasser techniquement l'adversaire (outskill)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "00:12",
+     "lang": "en",
+     "passage": "Actually maybe I should play a bit more TP now that I think of it, like TP is completely fine. I outskill these guys ultra hard, I don't need Ignite.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "0-52s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des justifications (sécurité, présence globale) et des utilisations spécifiques (timings de rappel, punition de décalages) non mentionnées par l'auteur."
+     }
+    },
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "00:03",
+     "lang": "en",
+     "passage": "Riven looks pretty good against these champions."
+    }
+   ],
+   "mentions": [],
+   "action": "Choisis la Téléportation au lieu de l'Embrasement en sélection de champions.",
+   "observe": "Ta capacité à gagner ta lane sans le bonus de dégâts de l'Embrasement.",
+   "use": {
+    "when": "Tu es en sélection de champions et tu joues Riven mid.",
+    "why": "",
+    "who": "Joueur de Riven mid confiant en ses mécaniques",
+    "how": [
+     "Sélectionne la Téléportation.",
+     "Utilise-la pour optimiser tes timings de back ou punir des décalages adverses."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.3) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-VnHMLWJTWwU : l'extrait 0-52s ne dit pas exactement cela (Le conseil ajoute des justifications (sécurité, présence globale) et des utilisations spécifiques (timings de rappel, punition de décalages) non mentionnées par l'auteur.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-VnHMLWJTWwU : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo (00:03)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : Le conseil repose sur une évaluation subjective de l'auteur ('I outskill these guys') dans une partie spécifique, ce qui constitue une sur-généralisation risquée pour un joueur de même niveau que ses adversaires."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VnHMLWJTWwU-4",
+   "claim": "Selon AloisNL : il ne faut jamais mourir pour un simple sbire mage (caster minion), car une seule mort évitable peut ruiner ta phase de lane et entraîner une série de morts punitives.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond III",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "04:31",
+     "lang": "en",
+     "passage": "He's playing the whole game perfect and he dies for a caster.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "251-311s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur critique une erreur ponctuelle sans formuler de règle générale, de conséquences sur la partie ou de conseils techniques précis comme le fait le texte."
+     }
+    },
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "06:01",
+     "lang": "en",
+     "passage": "This Vladimir I think has died three times in a row now, not getting a single minion. And that all was a result of one caster minion.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Vladimir (exemple)"
+   ],
+   "action": "Laisse mourir un sbire si t'avancer pour le prendre permet à l'adversaire de te tuer.",
+   "observe": "La stabilité de ta lane lorsque tu acceptes de perdre quelques PO pour rester en vie.",
+   "use": {
+    "when": "Un sbire mage est sur le point de mourir mais l'adversaire a ses sorts de contrôle ou de burst disponibles.",
+    "why": "",
+    "who": "Tout joueur de mid lane",
+    "how": [
+     "Évalue la menace adverse avant de t'avancer pour un last hit.",
+     "Renonce au sbire si le risque de mort est réel.",
+     "Reste à portée d'expérience sans prendre de dégâts inutiles."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-VnHMLWJTWwU : l'extrait 251-311s ne dit pas exactement cela (L'auteur critique une erreur ponctuelle sans formuler de règle générale, de conséquences sur la partie ou de conseils techniques précis comme le fait le texte.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-VnHMLWJTWwU : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo (06:01)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Formulation absolue (« toujours », « uniquement »…) absente des passages cités."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VnHMLWJTWwU-5",
+   "claim": "Selon AloisNL : utilise tes 'level up timers' (moments de montée de niveau) pour surprendre et éliminer ton adversaire, en engageant le combat juste avant ou au moment précis où tu gagnes un niveau.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond III",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir une avance d'expérience ou être sur le point de passer un niveau clé (ex: niv 6)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "14:15",
+     "lang": "en",
+     "passage": "AloisNL élimine Akali sous la tour adverse et crie 'Level up timer'.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Akali (exemple)",
+    "Riven (exemple)"
+   ],
+   "action": "Engage ton adversaire au moment où tu tues le sbire qui te donne ton niveau supérieur.",
+   "observe": "L'avantage de statistiques et de compétences immédiat lors de la montée de niveau.",
+   "use": {
+    "when": "Tu es sur le point de passer un niveau avant ton adversaire direct.",
+    "why": "La montée de niveau offre un gain soudain de PV et de dégâts que l'adversaire ne peut pas compenser s'il est encore au niveau inférieur.",
+    "who": "Tout joueur de lane, particulièrement sur des champions à fort potentiel de kill",
+    "how": [
+     "Surveille ta barre d'expérience.",
+     "Prépare ton combo d'attaque.",
+     "Déclenche l'agression dès que le sbire meurt et que tu montes de niveau."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-VnHMLWJTWwU : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo (14:15)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VnHMLWJTWwU-6",
+   "claim": "Selon AloisNL : être un 'one-trick' (ne jouer qu'un seul champion) est l'une des stratégies les plus efficaces pour progresser et comprendre les subtilités du jeu.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Diamond III",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VnHMLWJTWwU",
+     "locator": "21:08",
+     "lang": "en",
+     "passage": "This is why being a one-trick is one of the best things to do in League of Legends.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-04",
+      "window": "1248-1308s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur explique que le 'one-trick' apporte de la confiance et une connaissance des matchups et de l'optimisation, plutôt que de mentionner la libération de l'attention pour la carte et les objectifs."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Limite ton pool de champions à un seul personnage principal pour tes parties classées.",
+   "observe": "Ta progression dans la compréhension des matchups et de la macro-gestion.",
+   "use": {
+    "when": "Tu cherches une méthode pour monter en rang de manière constante.",
+    "why": "",
+    "who": "Joueurs souhaitant optimiser leur progression en ranked",
+    "how": [
+     "Choisis un champion que tu apprécies jouer sur le long terme.",
+     "Joue-le dans toutes les situations possibles pour apprendre ses limites.",
+     "Ne change pas de champion après une défaite."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-04",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-VnHMLWJTWwU : le vérificateur note un écart sur l'extrait 1248-1308s (L'auteur explique que le 'one-trick' apporte de la confiance et une connaissance des matchups et de l'optimisation, plutôt que de mentionner la libération de l'attention pour la carte et les objectifs.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T08:03:37.253Z",
+ "generatedAt": "2026-12-05T20:53:32.603Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -552,7 +552,7 @@
    },
    "Darius": {
     "role": null,
-    "units": 8,
+    "units": 9,
     "themes": [
      "champion",
      "matchup",
@@ -562,13 +562,13 @@
      "teamfight",
      "lane"
     ],
-    "actions": 2,
+    "actions": 3,
     "official": 5,
-    "coaching": 3
+    "coaching": 4
    },
    "Diana": {
     "role": null,
-    "units": 9,
+    "units": 11,
     "themes": [
      "champion",
      "matchup",
@@ -577,9 +577,9 @@
      "lane",
      "vagues"
     ],
-    "actions": 3,
+    "actions": 5,
     "official": 6,
-    "coaching": 3
+    "coaching": 5
    },
    "Draven": {
     "role": null,
@@ -2438,19 +2438,34 @@
     "actions": 1,
     "official": 0,
     "coaching": 1
+   },
+   "Fiddlesticks": {
+    "role": null,
+    "units": 4,
+    "themes": [
+     "lane",
+     "champion",
+     "survie",
+     "vagues",
+     "teamfight",
+     "matchup"
+    ],
+    "actions": 4,
+    "official": 0,
+    "coaching": 4
    }
   },
   "themes": {
-   "lane": 275,
-   "survie": 65,
-   "teamfight": 46,
+   "lane": 279,
+   "survie": 67,
+   "teamfight": 48,
    "synergie": 14,
-   "matchup": 56,
-   "methode": 78,
-   "vagues": 147,
+   "matchup": 59,
+   "methode": 80,
+   "vagues": 149,
    "vision": 52,
-   "macro": 210,
-   "jungle": 121
+   "macro": 214,
+   "jungle": 124
   },
   "partial": [
    "Ashe"
@@ -3394,7 +3409,10 @@
    "u-ai-yt-rEGb4VtB4_g-5",
    "u-ai-yt-uwT5hPDx8oA-2",
    "u-ai-yt-uwT5hPDx8oA-3",
-   "u-ai-yt-BKtl9KT6-xI-3"
+   "u-ai-yt-BKtl9KT6-xI-3",
+   "u-ai-yt-X07beO695DM-1",
+   "u-ai-yt-X07beO695DM-2",
+   "u-ai-yt-X07beO695DM-3"
   ]
  },
  "sources": [
@@ -7554,7 +7572,7 @@
    "published": "2025-11-20",
    "retrievedAt": "2026-10-20",
    "patch": null,
-   "views": 263000,
+   "views": 264000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -16294,11 +16312,11 @@
    "published": "2022-01-26",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
    "descriptionExcerpt": "En live tous les jours à 9h30 et + encore : https://www.twitch.tv/chreak\nDiscord pas suspect : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.8-flash : transcription et 37 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -16310,6 +16328,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-05",
+    "sha256": "c495c2789bd86a2ed6dcdfd4c5e413066365eded192deb34429fcfd8a99ccbdd",
+    "segments": 74,
+    "observations": 37,
+    "duration": "16:45",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 102454
    }
   },
   {
@@ -17357,11 +17388,11 @@
    "lang": "en",
    "published": "2026-10-10",
    "retrievedAt": "2026-10-21",
-   "patch": null,
+   "patch": "none",
    "views": 41097,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "https://kirei.gg/courses Jungle Courses with Permanent access and updates\nhttps://kirei.gg for personalized 1 on 1 sessions \n\nSign up on bootcamp how to play like a pro individually and how to play midgame - tinyurl.com/2f54hvb7\n\nFree course videos\nSpacing - https://kirei.gg/cour",
    "triage": {
     "score": 8,
@@ -17376,7 +17407,30 @@
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
-   "queueRank": 1557
+   "queueRank": 1557,
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-05",
+    "sha256": "d09d62cc6cc9456a8c8bd26cac35cf3d5d1a54c44f1b08a2f63fc84f72a60a8f",
+    "segments": 81,
+    "observations": 40,
+    "duration": "39:13",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 228554
+   },
+   "analyzedAt": "2026-12-05",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Comment dominer le tempo en jungle grâce à la règle des 25 secondes de rappel, au respect strict du séquençage des camps et à la consolidation de ses avances par le farm après chaque objectif.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration pédagogique limpide en partie Challenger/Grandmaster, articulant des règles de décision claires (timing de rappel, séquençage, gestion des temps faibles) appuyées par des justifications économiques concrètes."
+   }
   },
   {
    "id": "c-yt-Jtml1Onron0",
@@ -21207,7 +21261,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 792,
+   "views": 793,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -21803,7 +21857,7 @@
    "published": "2026-09-13",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 131000,
+   "views": 132000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -26458,7 +26512,7 @@
    "published": "2026-10-26",
    "retrievedAt": "2026-10-28",
    "patch": null,
-   "views": 49000,
+   "views": 50000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28802,7 +28856,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 409,
+   "views": 410,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -30480,7 +30534,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-03",
    "patch": null,
-   "views": 35000,
+   "views": 36000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -35912,7 +35966,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 106000,
+   "views": 107000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36495,7 +36549,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-07",
    "patch": null,
-   "views": 3,
+   "views": 4,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37275,7 +37329,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 4600,
+   "views": 4700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37330,7 +37384,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 394,
+   "views": 398,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39423,7 +39477,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-13",
    "patch": null,
-   "views": 123000,
+   "views": 124000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40076,7 +40130,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": null,
-   "views": 158000,
+   "views": 159000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40364,7 +40418,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-16",
    "patch": null,
-   "views": 9300,
+   "views": 9400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46078,7 +46132,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 30000,
+   "views": 31000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46242,7 +46296,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 51000,
+   "views": 52000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47313,7 +47367,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 8100,
+   "views": 8200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47340,7 +47394,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 8900,
+   "views": 9000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47451,7 +47505,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 24000,
+   "views": 25000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47576,7 +47630,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 7700,
+   "views": 7800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47634,7 +47688,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 1300,
+   "views": 1400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47764,7 +47818,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 20000,
+   "views": 21000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47791,7 +47845,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 7200,
+   "views": 7300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48797,7 +48851,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 9600,
+   "views": 9800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48826,7 +48880,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 24000,
+   "views": 25000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48852,7 +48906,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 4,
+   "views": 5,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48879,7 +48933,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 3200,
+   "views": 3300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49136,7 +49190,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 35000,
+   "views": 39000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49221,7 +49275,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 5200,
+   "views": 5400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49248,7 +49302,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 6100,
+   "views": 6400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49303,7 +49357,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 4900,
+   "views": 5400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49330,7 +49384,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 40000,
+   "views": 41000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49502,7 +49556,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 22000,
+   "views": 28000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49529,7 +49583,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 3800,
+   "views": 4700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49555,7 +49609,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 2200,
+   "views": 3200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49784,6 +49838,225 @@
    "quality": {
     "level": "moyenne",
     "why": "L'auteur utilise des schémas clairs sur Photoshop pour expliquer des concepts de macro complexes, mais l'absence de gameplay direct pour illustrer les exemples (notamment la partie Naafiri) limite la compréhension des timings réels."
+   }
+  },
+  {
+   "id": "c-yt-jf-Y_JJFYos",
+   "sourceId": "yt-coach-kirei",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=jf-Y_JJFYos",
+   "title": "How to Escape LOW ELO as Jungle - Guide to Grandmaster",
+   "author": "Coach Kirei",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "views": 2300,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "jungle",
+     "guide",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-b4vti0A4ujs",
+   "sourceId": "yt-wtl",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=b4vti0A4ujs",
+   "title": "How to Climb with Jayce Guide - Challenger Teaches Me ft. Thien | Jayce Build & Gameplay",
+   "author": "We Teach League (YouTube)",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "views": 1100,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 10,
+    "matched": [
+     "Jayce",
+     "guide",
+     "how to",
+     "build",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-o1kih64CrrE",
+   "sourceId": "yt-mysteriaslol",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=o1kih64CrrE",
+   "title": "How to WIN as a Mage Mid Lane - Fundamental Guide",
+   "author": "Mysteriaslol",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "views": 822,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "mid",
+     "guide",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-jC-v2A_apYI",
+   "sourceId": "yt-raiko-league-of-legends",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=jC-v2A_apYI",
+   "title": "KATARINA GUIDE: HOW TO PLAY THE MID GAME IN SEASON 16",
+   "author": "Raiko - League of Legends",
+   "lang": "es",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "views": 917,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Katarina",
+     "mid",
+     "guide",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-6Mtnol53ivM",
+   "sourceId": "yt-fl7vob_qbs",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=6Mtnol53ivM",
+   "title": "쉽고 센 근본 미드 메이지 챔피언 오리아나 강의 [라인전 이기는 법],[운영하는 방법]",
+   "author": "챌린저 미드김홍주",
+   "lang": "ko",
+   "published": null,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 229,
+   "note": "Lue par gemini-3.8-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 15,
+    "matched": [],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-05",
+    "sha256": "6e6db8433af48d220f0adee9e9811e3893b358d04871da7ae8e9efe49982fb01",
+    "segments": 101,
+    "observations": 29,
+    "duration": "18:12",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 106612
+   },
+   "analyzedAt": "2026-12-05",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 1,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "팔목 보호대 fait référence au Protège-bras du savant (Seeker's Armguard en anglais)."
+    }
+   ],
+   "learn": "Contrôler la position de la sphère d'Orianna vers l'avant et gérer le rythme de push permet de neutraliser l'agression d'un assassin comme Diana tout en sécurisant la priorité de lane.",
+   "quality": {
+    "level": "élevée",
+    "why": "Explications pas-à-pas très précises par un joueur Challenger coréen sur la gestion de lane, les trajectoires de roaming, le positionnement de la sphère et les adaptations de build."
+   }
+  },
+  {
+   "id": "c-yt-X07beO695DM",
+   "sourceId": "yt-pekinwoof",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=X07beO695DM",
+   "title": "FIDDLESTICKS TOP is HIDDEN OP. Just SPAM DRAIN and WIN MOST MATCHUPS.",
+   "author": "PekinWoof",
+   "lang": "en",
+   "published": null,
+   "retrievedAt": "2026-12-05",
+   "patch": null,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 230,
+   "note": "Lue par gemini-3.8-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 13,
+    "matched": [
+     "top",
+     "matchup"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-05",
+    "sha256": "a06f429bb18f69d8370cc8bb7a00ba7bf533721b42b7a20c46958d1b923b556a",
+    "segments": 58,
+    "observations": 39,
+    "duration": "53:01",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 296277
+   },
+   "analyzedAt": "2026-12-05",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 4,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Fiddlesticks en voie solo repose sur la canalisation complète de Moisson fructueuse (Z) pour réinitialiser son temps de recharge, l'enchaînement R > A > E optimisant le doublement des dégâts de Terreur, et la prudence absolue au niveau 1 contre les duellistes à lourd DPS comme Darius.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Commentaire de haut niveau (Challenger) très précis sur les mécaniques du kit de Fiddlesticks et la gestion des matchups en solo lane, mais aucun patch n'est mentionné et il s'agit d'un pick de niche expérimental."
    }
   }
  ],
@@ -142584,6 +142857,925 @@
     {
      "code": "contenu-ancien",
      "why": "c-yt-BKtl9KT6-xI publié le 2022-07-10 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6Mtnol53ivM-2",
+   "claim": "Selon 챌린저 미드김홍주 : en début de partie sur un matchup distant contre corps à corps au mid, accumule une wave importante pour empêcher l'ennemi de riposter lors de ses tentatives de last hit.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Diana"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Niveaux 1 et 2 en laning contre un corps à corps"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[00:20]",
+     "lang": "ko",
+     "passage": "일단 저렙 구간에 미니언 웨이브를 좀 많이 쌓아서 상대 입장에서 좀 딜교환하기 불편한 상황을",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "0-60s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur se concentre spécifiquement sur le gameplay d'Orianna sans généraliser à tous les mages à distance, et il n'explique pas explicitement que la gêne dans les échanges vient des dégâts infligés par les sbires."
+     }
+    },
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[00:26]",
+     "lang": "ko",
+     "passage": "만들기 위해 라인 푸시를 진행을 하고 있고"
+    },
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[00:29]",
+     "lang": "ko",
+     "passage": "상대가 이렇게 막타 먹으려고 할 때마다 거리를 최대한 좁힌 이후에"
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser légèrement les premiers sbires pour créer un surnombre avant de punir les prises de sbires adverses.",
+   "observe": "L'incapacité de l'adversaire au corps à corps à échanger sans subir les attaques des sbires.",
+   "use": {
+    "when": "Aux premiers niveaux au mid, face à un champion de mêlée qui doit s'avancer pour last hit.",
+    "why": "",
+    "who": "Mage à distance (comme Orianna) contre un corps à corps au mid.",
+    "how": [
+     "Attaque la wave dès le niveau 1 pour accumuler un surnombre de sbires alliés.",
+     "Rapproche-toi dès que le corps à corps s'approche pour donner le coup de grâce.",
+     "Frappe-le avec des attaques de base et tes sorts pendant son animation d'attaque."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-6Mtnol53ivM : l'extrait 0-60s ne dit pas exactement cela (L'auteur se concentre spécifiquement sur le gameplay d'Orianna sans généraliser à tous les mages à distance, et il n'explique pas explicitement que la gêne dans les échanges vient des dégâts infligés par les sbires.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-6Mtnol53ivM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([00:26])."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-6Mtnol53ivM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([00:29])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : Ce principe de gestion de vague pour punir les champions de mêlée au mid est intemporel et ne dépend pas spécifiquement d'Orianna, qui doit être retirée du champ champions."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6Mtnol53ivM-3",
+   "claim": "Selon 챌린저 미드김홍주 : contre un champion à fort duel comme Diana sans avantage de wave, ne suis pas son décalage dans le brouillard de guerre : pousse vite la wave sous sa tourelle pour lui faire perdre des ressources.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Diana"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Vague neutre ou défavorable",
+    "Adversaire assassin/duelliste en décalage dans la rivière non éclairée"
+   ],
+   "limits": [
+    "Attention aux escarmouches alliées déjà engagées trop proches"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[02:56]",
+     "lang": "ko",
+     "passage": "딜교환을 걸게 되면은 맞딜교환은 오리아나가 그렇게 썩 좋은 편은 아니에요. 다이애나가 맞딜교환이 굉장히 센 편이기 때문에",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "156-216s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[03:10]",
+     "lang": "ko",
+     "passage": "숨어 있다가 제 위치를 보고 다이애나가 저에게 맞딜교환을 걸 확률이 굉장히 높아요. 그래서 이럴 때는 라인을"
+    },
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[03:15]",
+     "lang": "ko",
+     "passage": "빠르게 밀어서 최대한 웨이브를 손해보게끔 만드는 게 굉장히 중요하거든요."
+    }
+   ],
+   "mentions": [],
+   "action": "Crash immédiatement la vague sous la tourelle ennemie plutôt que de suivre dans la rivière à l'aveugle.",
+   "observe": "La perte de sbires et d'expérience pour le midlaner adverse.",
+   "use": {
+    "when": "L'adversaire a disparu vers une rivière non wardée et ton état de wave ne te permet pas de prendre un duel direct.",
+    "why": "Si tu tentes de le suivre à l'aveugle, il peut t'attendre dans un buisson et te tuer au corps à corps, là où son kit domine le tien.",
+    "who": "Mage de contrôle fragile face à un champion d'skirmish comme Diana.",
+    "how": [
+     "Ne t'engage pas à l'aveugle dans la rivière.",
+     "Utilise tes compétences pour pousser au plus vite la wave sous la tourelle adverse.",
+     "Force l'adversaire à sacrifier son décalage ou à perdre une wave entière sous tour."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-6Mtnol53ivM-4",
+   "claim": "Selon 챌린저 미드김홍주 : face à une composition adverse qui fonce sur toi (dive/engage), acheter un Protège-bras du savant en deuxième item garantit ta survie pour maximiser ton potentiel de dégâts en teamfight.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "survie",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Composition adverse orientée engage physique / plongeon",
+    "Dégâts de base suffisants"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6Mtnol53ivM",
+     "locator": "[13:30]",
+     "lang": "ko",
+     "passage": "일단 딜 자체는 굉장히 충분한 상황이기도 하고 상대가 저를 잡지 않으면은 제가 한타에서 굉장히 캐리할 만한 가능성이 높다라고 생각을 하기 때문에 두 번째 아이템을 팔목 보호대 구매를 진행을 했고요.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "790-850s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne donne pas pour consigne de se positionner en retrait pour forcer l'ennemi à s'engager excessivement, ce geste a été extrapolé."
+     }
+    }
+   ],
+   "mentions": [
+    "Vi (exemple)",
+    "Diana (exemple)"
+   ],
+   "action": "Acheter le Protège-bras du savant en 2e composant majeur face aux menaces physiques directes.",
+   "observe": "La capacité à survivre au focus ennemi en teamfight et infliger des rotations complètes de sorts.",
+   "use": {
+    "when": "En milieu de partie, quand l'équipe adverse possède de gros outils d'initiation physique (ex: Vi, Diana) et que tes dégâts sont déjà adéquats.",
+    "why": "Si les adversaires ne parviennent pas à te neutraliser d'entrée, ton impact en teamfight suffit à faire gagner les combats.",
+    "who": "Mage immobile type Orianna face à des menaces AD/AP physiques ou dives ciblés.",
+    "how": [
+     "Évalue si tes dégâts actuels suffisent pour le milieu de partie.",
+     "Investis dans un Protège-bras du savant (palmok bohodaeg) en 2e achat.",
+     "Positionne-toi en retrait pour forcer l'ennemi à commit excessivement s'il veut t'atteindre."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-6Mtnol53ivM : l'extrait 790-850s ne dit pas exactement cela (L'auteur ne donne pas pour consigne de se positionner en retrait pour forcer l'ennemi à s'engager excessivement, ce geste a été extrapolé.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-X07beO695DM-1",
+   "claim": "Selon PekinWoof : avec Fiddlesticks, l'objectif central lors d'un duel est de laisser la canalisation de Moisson fructueuse (Z) aller jusqu'au bout sans subir de contrôle de foule, afin de réduire drastiquement son cooldown et d'infliger les dégâts d'exécution finaux.",
+   "champions": [
+    "Fiddlesticks"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "lane",
+    "champion",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ne pas subir d'étourdissement ou d'interruption par un contrôle de foule durant la canalisation."
+   ],
+   "limits": [
+    "Si l'adversaire possède un contrôle dur immédiat, le drain est interrompu."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[00:33]",
+     "lang": "en",
+     "passage": "The most important part about Fiddlesticks is one thing, which is you want the drain to finish. That's it. If you can do that, you will normally win.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "13-73s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas d'utiliser le sort Terreur (A) et l'extrait se termine avant qu'il n'explique la seconde raison concernant les dégâts d'exécution."
+     }
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[01:00]",
+     "lang": "en",
+     "passage": "The reason being that you want the drain to finish channeling without it being interrupted by like crowd control is because of two things. The first thing is that it lowers the CD of the drain significantly if it finishes."
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[01:13]",
+     "lang": "en",
+     "passage": "And then the second thing is that... yeah, he didn't stun me there... is that it does bonus damage depending on how low your target is at the end as well."
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer Moisson fructueuse (Z) uniquement quand l'adversaire a déjà consommé ses contrôles ou après l'avoir effrayé pour garantir la canalisation complète.",
+   "observe": "Le temps de recharge résiduel de Moisson fructueuse et l'effet visuel des dégâts d'exécution à la fin du sort.",
+   "use": {
+    "when": "Tu es en duel ou en skirmish et tu lances Moisson fructueuse sur ton vis-à-vis.",
+    "why": "",
+    "who": "Joueurs de Fiddlesticks, notamment en phase de lane solo (top/mid).",
+    "how": [
+     "Attendre que l'ennemi ait utilisé ses contrôles de foule ou lancer Terreur (A) au préalable.",
+     "Canaliser Moisson fructueuse (Z) dans son intégralité sans bouger ni te faire interrompre."
+    ],
+    "notWhen": "Si l'adversaire dispose d'un contrôle de foule immédiat disponible pour annuler ta canalisation."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-X07beO695DM : l'extrait 13-73s ne dit pas exactement cela (L'auteur ne mentionne pas d'utiliser le sort Terreur (A) et l'extrait se termine avant qu'il n'explique la seconde raison concernant les dégâts d'exécution.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([01:00])."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([01:13])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Formulation absolue (« toujours », « uniquement »…) absente des passages cités."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-X07beO695DM-2",
+   "claim": "Selon PekinWoof : pour nettoyer rapidement une wave avec Fiddlesticks, utilise Fauauchage (E) sur les sbires à distance avant de canaliser Moisson fructueuse (Z), afin de maximiser les dégâts d'exécution finaux du Z.",
+   "champions": [
+    "Fiddlesticks"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "vagues",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir son E et son Z disponibles face à une vague de sbires."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[08:19]",
+     "lang": "en",
+     "passage": "I'm using E on back wave before using my W to one-shot the wave. If I use E after the W, you're not going to deal enough because your W has that execute portion of it.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "479-539s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E sur les sbires mages puis canaliser le Z sur toute la vague pour la tuer d'un coup.",
+   "observe": "L'exécution complète des sbires mages par le tick final du drain.",
+   "use": {
+    "when": "Tu veux pousser rapidement une wave adverse.",
+    "why": "Le drain (Z) possède une part de dégâts d'exécution selon les PV manquants ; entamer les sbires mages avec le E permet au dernier tick de Z de les éliminer instantanément.",
+    "who": "Joueurs de Fiddlesticks cherchant à nettoyer rapidement les waves.",
+    "how": [
+     "Lancer Fauauchage (E) sur les sbires arrière.",
+     "Canaliser immédiatement Moisson fructueuse (Z) sur l'ensemble de la wave jusqu'au coup final."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-X07beO695DM-3",
+   "claim": "Selon PekinWoof : lors de l'initiation avec Rafale de corbeaux (R) depuis le brouillard de guerre, la cible subit la peur passive ; enchaîne aussitôt avec Terreur (A) pour doubler ses dégâts sur les PV actuels, puis Fauauchage (E) au centre pour réduire au silence.",
+   "champions": [
+    "Fiddlesticks"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ne pas être vu par l'ennemi (hors de vision / brouillard de guerre) au moment de canaliser l'ultime."
+   ],
+   "limits": [
+    "Si l'ennemi a la vision sur toi avant le saut, l'ultime n'applique pas la peur de zone passive."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[08:51]",
+     "lang": "en",
+     "passage": "Another thing about Fiddlesticks is that whenever you land an ability on somebody that where they don't see you, like you come out of Fog of War and you immediately hit them with something, you will fear them normally.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "511-571s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas de toucher le centre du E pour appliquer un silence et empêcher la fuite, l'extrait se coupant au moment où il évoque simplement de lancer le A avant le E."
+     }
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[09:07]",
+     "lang": "en",
+     "passage": "And that's important because if you don't know, you can't chain your fear. Your Q is just Fear. But if you fear somebody who just got feared, your Q now does not re-fear them, but rather doubles the damage."
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[09:21]",
+     "lang": "en",
+     "passage": "The general combo is just ulti, they get feared, Q, E, land the center of the E because the center of the E is a little circle that gives a silence so they can't run away, and then you just kill them."
+    }
+   ],
+   "mentions": [],
+   "action": "Canaliser l'ultime hors de vue, appliquer la peur passive, lancer le A immédiatement puis centrer le E avant de drainer.",
+   "observe": "Les dégâts amplifiés du A (chiffre critique) sur la cible récemment effrayée et le silence du centre du E.",
+   "use": {
+    "when": "Tu engages un combat ou un gank depuis le brouillard de guerre avec Rafale de corbeaux (R).",
+    "why": "",
+    "who": "Joueurs de Fiddlesticks effectuant une embuscade avec leur ult.",
+    "how": [
+     "Sauter sur l'ennemi depuis le brouillard de guerre avec Rafale de corbeaux (R) pour déclencher la peur passive.",
+     "Lancer immédiatement Terreur (A) pour infliger le double de dégâts sur PV actuels.",
+     "Toucher le centre de Fauauchage (E) pour infliger un silence et empêcher la fuite."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-X07beO695DM : l'extrait 511-571s ne dit pas exactement cela (L'auteur ne mentionne pas de toucher le centre du E pour appliquer un silence et empêcher la fuite, l'extrait se coupant au moment où il évoque simplement de lancer le A avant le E.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([09:07])."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([09:21])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-X07beO695DM-4",
+   "claim": "Selon PekinWoof : face à Darius au top, Fiddlesticks perd impérativement l'affrontement au niveau 1 ; il faut commencer au E pour farmer à distance et éviter les échanges longs avant le niveau 6 pour ne jamais laisser monter les 5 effets d'Hémorragie.",
+   "champions": [
+    "Fiddlesticks"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Darius"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Matchup Fiddlesticks contre Darius sur la voie du haut en début de partie."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[27:38]",
+     "lang": "en",
+     "passage": "Yeah, definitely don't win. It's not even close. My healing is just not even close to being as good as his. Dang. Like not his healing, but his damage is too much.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "1638-1698s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne préconise ni de commencer au E, ni d'éviter les échanges jusqu'au niveau 6, ni les 5 effets d'Hémorragie ; il teste le niveau 1 avec son drain (Z) et estime pouvoir gagner dès les niveaux 2-3."
+     }
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[31:20]",
+     "lang": "en",
+     "passage": "In the future, our match-up guide will be: reach level six, only short trades, never letting get five-stack bleed, you will never win."
+    },
+    {
+     "content": "c-yt-X07beO695DM",
+     "locator": "[51:46]",
+     "lang": "en",
+     "passage": "Firstly, Darius completely destroys Fiddlesticks level one, it's not even close, so never fight him. In that case, you start E and you do the melee minions."
+    }
+   ],
+   "mentions": [],
+   "action": "Prendre le E au niveau 1 pour récolter les sbires au loin et refuser tout combat direct contre Darius avant le niveau 6.",
+   "observe": "Le nombre de charges d'Hémorragie appliquées par Darius et la distance de sécurité maintenue grâce au E.",
+   "use": {
+    "when": "Début de partie (niveaux 1 à 5) en toplane contre Darius.",
+    "why": "",
+    "who": "Fiddlesticks toplane face à Darius.",
+    "how": [
+     "Débloquer Fauauchage (E) au niveau 1 pour farmer les sbires de mêlée à distance.",
+     "Refuser tout duel au niveau 1 et éviter les échanges prolongés jusqu'au niveau 6."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-X07beO695DM : l'extrait 1638-1698s ne dit pas exactement cela (L'auteur ne préconise ni de commencer au E, ni d'éviter les échanges jusqu'au niveau 6, ni les 5 effets d'Hémorragie ; il teste le niveau 1 avec son drain (Z) et estime pouvoir gagner dès les niveaux 2-3.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([31:20])."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-X07beO695DM : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([51:46])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-7L-2Nq8rDTQ-2",
+   "claim": "Selon Coach Kirei : lorsque tes camps sont disponibles, nettoie-les en respectant ton sens de rotation (pathing) et refuse les ganks qui cassent cette trajectoire, sous peine de ruiner ton séquençage et d'offrir tes camps au jungler adverse.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir des camps actifs à nettoyer sur la carte"
+   ],
+   "limits": [
+    "S'applique en début et milieu de partie lors des rotations systématiques de camps"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[04:36]",
+     "lang": "en",
+     "passage": "whenever your camps are up, you want to clear them unless a play is 100% and it's within your pathing.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "256-316s",
+      "said": true,
+      "supported": false,
+      "gap": "L'explication mentionne le vol de camps par l'adversaire et la perte de bénéfice de réapparition, des éléments non abordés par le coach dans la vidéo."
+     }
+    },
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[05:19]",
+     "lang": "en",
+     "passage": "So never ever go take your bot side and gank bot, and then not take topside. Because your sequencing is going to be bad, you might lose your camps, even if you get a kill, not worth it. Because respawning your camps as soon as possible gives you more gold and XP"
+    }
+   ],
+   "mentions": [],
+   "action": "Refuser d'intervenir sur une voie latérale opposée si tes camps de l'autre côté de la carte sont encore disponibles.",
+   "observe": "L'intégrité de son séquençage de jungle et le maintien d'une avance de tempo sur le jungler ennemi.",
+   "use": {
+    "when": "Tu viens de vider une moitié de ta jungle et tes camps de l'autre côté sont apparus.",
+    "why": "",
+    "who": "Tout jungler souhaitant éviter les pertes de tempo et de ressources liées à des déplacements incohérents.",
+    "how": [
+     "Termine les monstres de la zone où tu te trouves.",
+     "Refuse les ganks qui t'entraînent à l'opposé de tes camps restants.",
+     "Dirige-toi vers le côté opposé pour vider tes camps dans l'ordre de leur cheminement."
+    ],
+    "notWhen": "Si une opportunité d'élimination est garantie à 100% et se situe exactement sur ta trajectoire directe."
+   },
+   "published": "2026-10-10",
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-7L-2Nq8rDTQ : l'extrait 256-316s ne dit pas exactement cela (L'explication mentionne le vol de camps par l'adversaire et la perte de bénéfice de réapparition, des éléments non abordés par le coach dans la vidéo.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-7L-2Nq8rDTQ : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([05:19])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-7L-2Nq8rDTQ-3",
+   "claim": "Selon Coach Kirei : après avoir réussi une élimination ou sécurisé un objectif, ne force pas une seconde action d'affilée : laisse un tour d'initiative à l'adversaire et effectue un cycle complet de camps pour accroître ton avantage d'or et d'XP s'il tente une action désespérée.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Venir de réaliser une élimination ou de sécuriser un objectif neutre"
+   ],
+   "limits": [
+    "Moins systématique en fin de partie où les délais de mort plus longs ouvrent d'autres opportunités"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[09:16]",
+     "lang": "en",
+     "passage": "Often what happens is that junglers make two plays in a row. That's bad. So right now, I wouldn't randomly go mid lane, unless I'm literally next to it, it's literally free kill. Usually what happens is that if I make a play, I would then go back to full clear",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "536-596s",
+      "said": true,
+      "supported": false,
+      "gap": "Le résumé ajoute des éléments non mentionnés dans la vidéo, comme le fait de signaler en retrait ses équipiers, la notion d'initiative de l'adversaire ou les timers de mort en mid/late game."
+     }
+    },
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[09:45]",
+     "lang": "en",
+     "passage": "After a kill/objective, guys, remember, like try to do this, okay, please: enemy has one turn, and you literally full clear."
+    },
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[09:45]",
+     "lang": "en",
+     "passage": "If the enemy jungler now has tempo, and he doesn't get anything, guess what? You get an advantage, right? And then once you have an advantage, and enemy jungler doesn't get anything, you get another advantage, you can then start snowballing."
+    }
+   ],
+   "mentions": [],
+   "action": "Après un gank victorieux ou un objectif, repartir directement farmer l'intégralité de sa jungle au lieu de forcer une autre intervention sur une lane.",
+   "observe": "L'échec des actions forcées du jungler adverse pendant que ton capital d'XP et d'or augmente.",
+   "use": {
+    "when": "Tu viens de prendre une élimination ou un objectif et le jungler adverse récupère le tempo d'action sur la carte.",
+    "why": "",
+    "who": "Tout jungler cherchant à consolider une avance sans offrir de retour en partie.",
+    "how": [
+     "Résiste à l'envie d'enchaîner une seconde agression immédiate.",
+     "Repars vider tes camps de jungle dans leur intégralité.",
+     "Signale en retrait tes équipiers vulnérables pendant que le jungler adverse utilise son tempo."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-10",
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-7L-2Nq8rDTQ : l'extrait 536-596s ne dit pas exactement cela (Le résumé ajoute des éléments non mentionnés dans la vidéo, comme le fait de signaler en retrait ses équipiers, la notion d'initiative de l'adversaire ou les timers de mort en mid/late game.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-7L-2Nq8rDTQ : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([09:45])."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-7L-2Nq8rDTQ : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([09:45])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-7L-2Nq8rDTQ-4",
+   "claim": "Selon Coach Kirei : nettoie tes camps de jungle avant de disputer un objectif neutre majeur (Dragon ou Baron) afin de relancer leur délai de réapparition et d'éviter de perdre deux waves d'XP si le combat dure ou si tu meurs.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Un dragon ou un baron va apparaître dans environ une minute",
+    "Avoir des camps actifs"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[13:50]",
+     "lang": "en",
+     "passage": "Especially before dragons, take your camps as soon as possible, because then they're respawning, and then if you go for a dragon fight, worst case, if you die, at least your camps are respawning, okay? And you're not falling behind.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "810-870s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyse ajoute le Baron ainsi que la nécessité de faire un rappel en base pour acheter des objets, des détails qui ne sont pas mentionnés par l'auteur dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-7L-2Nq8rDTQ",
+     "locator": "[13:50]",
+     "lang": "en",
+     "passage": "How you lose games as a jungler is by doing an objective, team fighting, and then dying, and not having taken your camps. And I'm telling you, if you don't take your camps, the drake fight's like 30 seconds, and then you die, respawn timer is 30 seconds, your camps aren't respawning for 1 minute."
+    }
+   ],
+   "mentions": [],
+   "action": "Vider ses camps avant d'aller contester un dragon pour que leur réapparition tourne pendant le combat.",
+   "observe": "L'absence de perte sèche de ressources en cas de mort lors de la prise de l'objectif.",
+   "use": {
+    "when": "Un objectif majeur (Dragon ou Baron) apparaît dans environ une minute et tes camps sont disponibles.",
+    "why": "Si le teamfight dure 30 secondes et que tu meurs avec 30 secondes de délai de réapparition, tes camps ne réapparaîtront pas pendant plus d'une minute, ce qui équivaut à la perte de deux waves complètes de sbires.",
+    "who": "Tout jungler préparant la prise d'un objectif d'équipe.",
+    "how": [
+     "Regarde le chronomètre d'apparition du Dragon ou du Baron.",
+     "Vide rapidement tes camps pour lancer leur chrono de réapparition.",
+     "Prends ton back si nécessaire pour acheter tes items puis rejoins l'objectif dans les temps."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-10",
+   "analyzedAt": "2026-12-05",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-7L-2Nq8rDTQ : l'extrait 810-870s ne dit pas exactement cela (L'analyse ajoute le Baron ainsi que la nécessité de faire un rappel en base pour acheter des objets, des détails qui ne sont pas mentionnés par l'auteur dans cet extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-7L-2Nq8rDTQ : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([13:50])."
     },
     {
      "code": "source-unique",

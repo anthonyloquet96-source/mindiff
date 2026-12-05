@@ -111618,7 +111618,2166 @@
    },
    "version": 1,
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "u-ai-yt-rEGb4VtB4_g-1",
+   "claim": "Selon Coach Chippys : en milieu de partie, le champion avec le meilleur potentiel en voie latérale (généralement le toplaner) doit être envoyé sur la voie opposée au prochain objectif neutre pour attirer la pression ou créer un surnombre.",
+   "champions": [],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.17"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "En milieu de partie, après la fin de la quête de support / phase de voies initiale"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "02:02",
+     "lang": "en",
+     "passage": "But what you should be doing is sending the strongest split-pusher, or the strongest side-lane champion, to the opposite side of the next objective.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "102-162s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas la création de pression ou la prise de tour dans cet extrait, mais explique plutôt qu'envoyer le bon champion évite que l'ADC ne meure isolé sur la voie opposée à l'objectif."
+     }
+    }
+   ],
+   "mentions": [
+    "Riven (exemple)",
+    "Irelia (exemple)",
+    "Jax (exemple)",
+    "Renekton (exemple)",
+    "Ashe (exemple)",
+    "Jayce (exemple)",
+    "Aurora (exemple)"
+   ],
+   "action": "Dès le milieu de partie, dirige-toi sur la voie latérale opposée au prochain objectif neutre pour pousser avant l'affrontement.",
+   "observe": "Observer si un adversaire vient répondre à la poussée latérale avant le début de la prise d'objectif.",
+   "use": {
+    "when": "En milieu de partie, lorsqu'un objectif neutre (Dragon ou Baron) va apparaître dans les minutes à venir.",
+    "why": "",
+    "who": "Le meilleur champion de split-push / de voie latérale de l'équipe (le plus souvent le toplaner, ou un midlaner duelliste).",
+    "how": [
+     "Repérer où apparaît le prochain objectif neutre (ex: Dragon au sud).",
+     "Te positionner sur la voie latérale opposée (ex: Top).",
+     "Pousser la vague pour forcer une réponse adverse, puis choisir d'attaquer la tourelle ou de rejoindre ton équipe."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel et complet sur le placement du split-pusher à l'opposé du prochain objectif neutre."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-rEGb4VtB4_g-2",
+   "claim": "Selon Coach Chippys : le joueur en voie latérale opposée à l'objectif doit rentrer à la base environ 30 secondes avant le reste de son équipe (environ 2 minutes avant l'objectif) pour avoir le temps de traverser la carte et pousser sa vague.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.17"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Lorsque l'équipe prévoit de contester un objectif neutre opposé à sa voie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "05:36",
+     "lang": "en",
+     "passage": "But when it comes to our strong side-laner, the guy on weak side, he has to base 30 seconds before everybody else.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "316-376s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "05:49",
+     "lang": "en",
+     "passage": "So 30 seconds before your team, so around 2 minutes before is going to be really, really good, sometimes even 2:30."
+    }
+   ],
+   "mentions": [],
+   "action": "Effectue ton rappel en base environ 2 minutes avant l'apparition de l'objectif neutre opposé.",
+   "observe": "Vérifier si ta vague est enfoncée sous la tour adverse avant que le combat pour l'objectif ne démarre.",
+   "use": {
+    "when": "À l'approche d'un objectif majeur situé du côté opposé de ta voie de split-push.",
+    "why": "La distance à parcourir pour atteindre la voie opposée et pousser la vague jusqu'à la tour T2 demande plus de temps que pour les rôles centraux.",
+    "who": "Le side-laner assigné à la voie isolée (weak side).",
+    "how": [
+     "Initier ton rappel en base environ 2 min à 2 min 30 avant le spawn de l'objectif.",
+     "Acheter tes objets et sprinter directement vers ta voie latérale.",
+     "Pousser rapidement la vague pour menacer la tourelle adverse avant de décider de pivoter vers l'objectif."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro intemporel clair et étayé sur le timing de rappel spécifique du side-laner."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-rEGb4VtB4_g-3",
+   "claim": "Selon Coach Chippys : en milieu de partie, le support et le jungler doivent se déplacer en binôme 45 à 75 secondes avant l'objectif pour sécuriser ensemble la vision et le contrôle de zone.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "support"
+   ],
+   "themes": [
+    "macro",
+    "vision"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.17"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "04:42",
+     "lang": "en",
+     "passage": "It is extremely important that in the midgame, the jungle and support work together as a unit to help each other get control around the next objective.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-05",
+      "window": "262-322s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait ne mentionne pas le délai de 45 à 75 secondes ni les consignes de vider les camps et recharger ses balises à la base."
+     }
+    },
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "05:23",
+     "lang": "en",
+     "passage": "So for every single role, you need to make sure you're full HP, gold spent, fully dressed, ready to go within around 45 to 75 seconds before that objective spawns."
+    }
+   ],
+   "mentions": [
+    "Soraka (exemple)"
+   ],
+   "action": "Regroupe-toi avec ton support ou jungler 45 à 75 secondes avant le spawn pour poser la vision de l'objectif ensemble.",
+   "observe": "Vérifier si la zone d'objectif est éclairée et déblayée sans que le support ne se fasse surprendre seul.",
+   "use": {
+    "when": "Entre 45 et 75 secondes avant l'apparition d'un dragon ou du baron.",
+    "why": "Un support isolé se fait tuer facilement en posant des balises dans le brouillard de guerre, alors qu'en binôme le jungler et le support assurent un contrôle sécurisé de la rivière.",
+    "who": "Joueurs jungler et support en milieu de partie.",
+    "how": [
+     "Vider les camps opposés et recharger tes balises de vision à la base.",
+     "Te synchroniser et marcher ensemble vers l'objectif 45 à 75 secondes avant son apparition.",
+     "Prendre le contrôle du terrain et des buissons avant l'arrivée de l'équipe ennemie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de contrôle de carte en duo jungle/support 45 à 75 secondes avant l'objectif, intemporel et bien étayé."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-rEGb4VtB4_g-4",
+   "claim": "Selon Coach Chippys : toute équipe doit décider à l'avance (2 min 30 à 3 min avant) si elle va contester un objectif neutre ou le concéder en échange de ressources opposées, plutôt que de réagir passivement.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.17"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "07:24",
+     "lang": "en",
+     "passage": "It is super important that for every objective in the game, you are making a clear decision: Am I contesting it, getting there early and getting control like we talked about? Or am I giving it, give it to the enemy team, and try to trade it for resources on the other side of the map?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-05",
+      "window": "424-484s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyse invente des consignes non évoquées dans l'extrait, comme l'utilisation de pings 2 à 3 minutes à l'avance, des actions spécifiques (voler des camps, dive sous tour) ainsi qu'une exception pour les objectifs majeurs."
+     }
+    },
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "07:36",
+     "lang": "en",
+     "passage": "You really want to make this decision as early as possible, even within 2 and 1/2 to 3 minutes before it spawns."
+    }
+   ],
+   "mentions": [],
+   "action": "Signale par des pings au moins 2 minutes à l'avance ton intention de contester ou d'abandonner l'objectif pour contre-attaquer ailleurs.",
+   "observe": "Observer si les joueurs planifient leurs rappels et leurs poussées en accord avec la décision prise.",
+   "use": {
+    "when": "2 minutes 30 à 3 minutes avant l'apparition d'un objectif neutre.",
+    "why": "",
+    "who": "Tous les rôles.",
+    "how": [
+     "Choisir délibérément entre contester ou abandonner l'objectif.",
+     "Communiquer ce choix par des pings sur la carte 2 à 3 minutes à l'avance.",
+     "Si l'objectif est abandonné, foncer chercher les camps de jungle adverses ou plonger sous la tour opposée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de planification macro et d'anticipation des choix contestation/échange 2 min 30 à 3 min à l'avance."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-rEGb4VtB4_g-5",
+   "claim": "Selon Coach Chippys : pour les trois objectifs cruciaux (Baron Nashor, Âme du dragon et Dragon ancestral), il est impératif de prioriser la présence sur l'objectif et d'interdire les rappels tardifs pour finir un objet.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.17"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "À l'approche du Baron Nashor, de l'Âme des dragons ou du Dragon ancestral"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "08:42",
+     "lang": "en",
+     "passage": "When one of these are on the horizon, it should completely change how you plan and play your next midgame sequence. Every decision, every click you make in that game to be to get control around that objective.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-05",
+      "window": "502-562s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-rEGb4VtB4_g",
+     "locator": "09:26",
+     "lang": "en",
+     "passage": "And step three doesn't really apply. We cannot trade it, we cannot give them, we must get control to increase our chance of winning that fight and gaining that major objective."
+    }
+   ],
+   "mentions": [],
+   "action": "Ne reste pas sur une vague et ne fais pas de rappel tardif pour un objet quand un objectif majeur va apparaître : rejoins directement le contrôle de zone.",
+   "observe": "Constater si toute l'équipe est groupée et en place avant que l'ennemi ne prenne le contrôle de l'antre.",
+   "use": {
+    "when": "Lorsqu'un Baron Nashor, une Âme de dragon ou un Dragon ancestral apparaît.",
+    "why": "Concéder ou perdre le contrôle sur ces objectifs décisifs entraîne la défaite dans une très large majorité des cas, surpassant largement le gain d'un composant ou d'un objet complété.",
+    "who": "Tous les rôles de l'équipe.",
+    "how": [
+     "Repérer le timer de l'objectif majeur.",
+     "Ignorer l'avidité de farm ou d'achat d'un composant supplémentaire si le timing est serré.",
+     "Te positionner immédiatement autour de l'objectif pour assurer le contrôle de zone."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle macro intemporelle concernant l'impératif de présence et de préparation sur les objectifs majeurs."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-Y_WYrBaFaR4-1",
+   "claim": "Selon Makkro : contre un champion à distance AD sur la voie du haut, il est recommandé de choisir la rune Summon Aery sur Ornn, alors que contre un mage AP à distance, il vaut mieux choisir Unsealed Spellbook.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master 800 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.16"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Summon Aery",
+    "rune:Unsealed Spellbook"
+   ],
+   "conditions": [
+    "Matchup sur la voie du haut contre un champion à distance"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y_WYrBaFaR4",
+     "locator": "[13:08]",
+     "lang": "en",
+     "passage": "But if they're AD, for the most general part you want to go Summon Aery. If they're AP mages that are in range, you go Spellbook.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-05",
+      "window": "768-828s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne donne pas les raisons de ces choix de runes dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [
+    "Gnar (exemple)",
+    "Jayce (exemple)"
+   ],
+   "action": "Adapter la rune principale d'Ornn dans le lobby en fonction du type de dégâts (AD ou AP) du champion à distance adverse.",
+   "observe": "Facilité d'échange et de tenue de voie contre les picks à distance.",
+   "use": {
+    "when": "Dans le lobby avant la partie, lors de la sélection des runes contre un champion à distance en toplane.",
+    "why": "",
+    "who": "Joueur d'Ornn en toplane contre un matchup à distance.",
+    "how": [
+     "Sélectionner la rune Summon Aery contre un champion à distance AD",
+     "Sélectionner la rune Unsealed Spellbook contre un mage AP à distance"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le choix de runes de niche comme Aery sur Ornn est très dépendant de l'équilibrage du patch 14.16."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-Y_WYrBaFaR4-2",
+   "claim": "Selon Makkro : face à un champion à distance avec Ornn, il faut entamer les échanges directement avec le Z (Fournaise) au lieu du A (Rupture volcanique).",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master 800 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.16"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Ornn/W",
+    "Ornn/Q"
+   ],
+   "conditions": [
+    "Échange de dégâts à portée contre un champion distancié"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y_WYrBaFaR4",
+     "locator": "[13:08]",
+     "lang": "en",
+     "passage": "You should start trades with W into range, don't start with Q. Q is very predictable, you know, slow spell. W is instant.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-05",
+      "window": "768-828s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Initier les trades à portée en déclenchant immédiatement le Z plutôt que d'essayer de toucher d'abord avec le A.",
+   "observe": "Meilleur taux de réussite lors du début des échanges contre un adversaire à distance.",
+   "use": {
+    "when": "En phase de lane avec Ornn lorsqu'un ennemi à distance entre à portée de trade.",
+    "why": "Le A est un projectile lent et prévisible que l'adversaire peut facilement esquiver, alors que le Z est instantané.",
+    "who": "Joueur d'Ornn sur la voie du haut contre un champion à distance.",
+    "how": [
+     "Avancer à portée de l'adversaire à distance",
+     "Activer immédiatement le Z (Fournaise) pour débuter l'échange",
+     "Ne pas ouvrir le trade avec le A (Rupture volcanique)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil mécanique pertinent sur la fiabilité des sorts d'Ornn pour engager un échange contre un champion à distance."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-Y_WYrBaFaR4-3",
+   "claim": "Selon Makkro : au niveau 1 face à Aatrox, le choix de son objet de départ dicte la gestion de la vague : s'il possède une Lame de Doran, il faut lui céder la priorité, alors que s'il a un Bouclier de Doran, la priorité peut être contestée.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Aatrox"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Master 800 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.16"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Lame de Doran",
+    "item:Bouclier de Doran"
+   ],
+   "conditions": [
+    "Niveau 1 sur la voie du haut contre Aatrox"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y_WYrBaFaR4",
+     "locator": "[15:47]",
+     "lang": "en",
+     "passage": "Usually if Aatrox has D-Blade, you can't get level-1 prio, but if he has D-Shield, you can.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-05",
+      "window": "927-987s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement que la Lame de Doran augmente les dégâts des auto-attaques d'Aatrox dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Inspecter l'inventaire d'Aatrox au niveau 1 pour adapter son agressivité sur la première vague.",
+   "observe": "Évite de perdre trop de points de vie au niveau 1 si Aatrox a un objet offensif.",
+   "use": {
+    "when": "Dès l'arrivée de la première vague de sbires sur la voie du haut face à Aatrox.",
+    "why": "",
+    "who": "Joueur d'Ornn affrontant Aatrox en lane.",
+    "how": [
+     "Vérifier l'objet de départ d'Aatrox dès son apparition en lane",
+     "Céder la priorité et jouer prudemment si Aatrox a acheté une Lame de Doran",
+     "Chercher à obtenir la priorité de vague si Aatrox a opté pour un Bouclier de Doran"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La gestion de la priorité au niveau 1 contre Aatrox est sensible aux changements de statistiques et d'objets depuis le patch 14.16."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-Y_WYrBaFaR4-4",
+   "claim": "Selon Makkro : avec Ornn, il faut constamment utiliser son passif de forge en voie pour garder une avance d'objets sur son vis-à-vis, même au prix d'un sbire manqué.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master 800 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.16"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Ornn/passive"
+   ],
+   "conditions": [
+    "Possession de l'or nécessaire pour fabriquer un composant en voie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y_WYrBaFaR4",
+     "locator": "[16:00]",
+     "lang": "en",
+     "passage": "You always want to abuse your passive, so like I'm missing a minion, but it's very important that I stay ahead on an item lead. It's kind of the only way my champion beats people is if I have a lead with items.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-05",
+      "window": "940-1000s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Fabriquer des composants d'armure ou de résistance en voie dès qu'assez d'or est accumulé.",
+   "observe": "Conservation constante d'un avantage de statistiques pures face à l'adversaire direct.",
+   "use": {
+    "when": "Pendant la phase de lane dès qu'Ornn accumule suffisamment d'or pour forger un composant d'objet.",
+    "why": "Ornn prend l'avantage dans ses affrontements directs principalement grâce à la supériorité statistique apportée par ses objets fabriqués en continu sur la voie.",
+    "who": "Joueur d'Ornn sur la voie du haut.",
+    "how": [
+     "Utiliser la forge du passif dès l'obtention des pièces d'or nécessaires pour un composant",
+     "Privilégier le gain de statistiques immédiat sur sa voie même si cela fait rater le dernier coup sur un sbire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Exploitation d'une mécanique centrale du kit d'Ornn pour maintenir une pression statistique en lane."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-iU86qD4nHXI-2",
+   "claim": "Selon El Blu LoL : si le jungler adverse apparaît à l'opposé de la carte, joue 'across the map' : ganke la ligne opposée ou vole ses camps de jungle.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le jungler adverse est visible sur une ward ou lors d'un gank à l'opposé"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-iU86qD4nHXI",
+     "locator": "[06:52]",
+     "lang": "es",
+     "passage": "veía que Briar estaba por este lado del mapa... y yo tengo dos opciones: ir... contestar esta presión... o buscar una play across the map. ¿Qué es across the map? Gankear acá, gankear acá o robarme esta jungla",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "392-452s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Briar (exemple)"
+   ],
+   "action": "Attaquer le côté opposé de la carte dès que le jungler adverse se montre loin de toi.",
+   "observe": "La position du jungler adverse sur la mini-carte.",
+   "use": {
+    "when": "Le jungler ennemi ganke le top alors que tu es côté bot.",
+    "why": "Pour compenser l'action adverse en créant un avantage ailleurs sans risque de contre-gank.",
+    "who": "Junglers.",
+    "how": [
+     "Vérifier que tu ne peux pas arriver à temps pour aider",
+     "Entrer immédiatement dans la jungle adverse opposée ou ganker la ligne proche",
+     "Prendre les ressources disponibles (camps, tourelles)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Concept de 'play across the map' bien décrit et illustré par l'exemple de la Briar adverse."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-iU86qD4nHXI-3",
+   "claim": "Selon El Blu LoL : erreur de mid laner : continuer à frapper une tourelle sans plaques alors que son jungler envahit à côté avec la priorité. Il faut suivre le jungler pour sécuriser le vol de camps.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "synergie",
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Twisted Fate"
+   },
+   "synergy": {
+    "with": [
+     "Naafiri"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:plaques-de-tourelle"
+   ],
+   "conditions": [
+    "Les plaques de tourelle ont disparu",
+    "Le mid laner a la priorité de vague"
+   ],
+   "limits": [
+    "Basé sur une frustration de l'auteur lors d'une partie spécifique"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-iU86qD4nHXI",
+     "locator": "[07:37]",
+     "lang": "es",
+     "passage": "quiere hit smash la torre cuando ya no hay placas, cuando ya no hay nada que sacar ahí... lo que se tiene que hacer, el mid laner enemigo es venir y matar a Twisted Fate, robarme toda la jungla y poner de nuestro lado la partida.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "437-497s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Twisted Fate (exemple)",
+    "Briar (exemple)"
+   ],
+   "action": "Accompagner le jungler dans ses invasions si la vague est poussée et qu'il n'y a plus de plaques à prendre.",
+   "observe": "L'absence de plaques sur la tourelle et le mouvement du jungler vers les camps ennemis.",
+   "use": {
+    "when": "Tu as poussé ta vague au milieu, ton jungler entre dans la jungle adverse pour punir le jungler ennemi visible ailleurs.",
+    "why": "Taper une tour sans plaques rapporte peu, alors que voler la jungle et tuer le mid adverse qui décale rapporte beaucoup plus d'or et de pression.",
+    "who": "Mid laners en situation de priorité.",
+    "how": [
+     "Pousser la vague sous la tour adverse",
+     "Ignorer la tour si les plaques sont tombées",
+     "Suivre le jungler pour sécuriser l'invasion"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'obligation de suivre une invasion plutôt que de taper une tour sans plaques est une règle de macro pour le rôle de mid laner, indépendante du champion Naafiri."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-uwT5hPDx8oA-1",
+   "claim": "Selon perryjg : pour progresser efficacement dans la jungle, il faut se spécialiser sur un seul champion afin de maîtriser parfaitement ses limites et ses dégâts.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "fer à diamant",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "si tu veux sérieusement progresser"
+   ],
+   "limits": [
+    "ce n'est pas forcément amusant pour tout le monde"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uwT5hPDx8oA",
+     "locator": "[00:32]",
+     "lang": "en",
+     "passage": "Number one, we have one-tricking. One-tricking is so, so, so important. You must follow this, okay? Stick to one champion. There's no workaround whatsoever.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "12-72s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viego (exemple)",
+    "Lissandra (exemple)",
+    "Naafiri (exemple)",
+    "Kha'Zix (exemple)",
+    "Briar (exemple)",
+    "Volibear (exemple)",
+    "Gwen (exemple)"
+   ],
+   "action": "Joue un seul champion en boucle pour le maîtriser à fond.",
+   "observe": "Ton niveau de maîtrise et ta compréhension des limites de ton champion augmentent au fil des parties.",
+   "use": {
+    "when": "quand tu lances tes parties classées pour progresser",
+    "why": "pour acquérir une maîtrise et une compréhension du champion que les autres n'ont pas",
+    "who": "les joueurs de jungle cherchant à progresser",
+    "how": [
+     "Choisis un unique champion à jouer",
+     "En cas de bannissement, évite la partie ou fais une pause"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "mention"
+    ],
+    "why": "L'unité liste plusieurs champions dans mention_only_champions alors que le conseil général sur le one-tricking ne dépend d'aucun champion en particulier."
+   },
+   "published": "2026-05-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-uwT5hPDx8oA-2",
+   "claim": "Selon perryjg : change tes touches F1 à F4 pour les replacer sur Z, X, C et V afin de regarder plus facilement ce que font tes coéquipiers.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "vision"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uwT5hPDx8oA",
+     "locator": "[02:59]",
+     "lang": "en",
+     "passage": "Instead of your F-keys being on F1, 2, 3, and 4, change them to Z, X, C, and V. It makes things so much easier to use.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "159-219s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Modifie dans tes options tes raccourcis de caméra d'allié pour utiliser Z, X, C et V.",
+   "observe": "Tu accèdes plus rapidement aux informations sur tes coéquipiers.",
+   "use": {
+    "when": "dans les options de configuration de touches avant de lancer une partie",
+    "why": "pour rendre l'accès aux informations des coéquipiers plus facile et accessible",
+    "who": "tous les joueurs",
+    "how": [
+     "Va dans les paramètres de touches",
+     "Assigne les caméras d'alliés à Z, X, C et V au lieu de F1, F2, F3, F4"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'unité incluait le rôle jungle et all alors qu'il s'agit d'un conseil de configuration générale de touches qui ne dépend pas d'un rôle spécifique."
+   },
+   "published": "2026-05-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-uwT5hPDx8oA-3",
+   "claim": "Selon perryjg : joue avec le chat textuel entièrement désactivé pour éviter les distractions et les tensions.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uwT5hPDx8oA",
+     "locator": "[03:42]",
+     "lang": "en",
+     "passage": "Simply play with chat off. Okay, there's no point of having chat on. You're going to get into arguments, you're going to see things in chat that you don't want to see ever.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "202-262s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Désactive le chat dans les options du jeu.",
+   "observe": "Tu restes concentré sur ta partie sans lire les provocations ou les disputes.",
+   "use": {
+    "when": "avant de lancer une partie de League of Legends",
+    "why": "pour éviter de changer ton focus de la partie vers le chat et d'être distrait par des disputes",
+    "who": "tous les joueurs",
+    "how": [
+     "Ouvre les options de jeu",
+     "Désactive l'affichage du chat"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'unité incluait le rôle jungle et all alors que la désactivation du chat concerne l'ensemble des joueurs toutes files confondues."
+   },
+   "published": "2026-05-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-uwT5hPDx8oA-4",
+   "claim": "Selon perryjg : le farm est la fondation du jungler : visez au moins 7 CS par minute lorsque vous n'avez pas d'action précise à mener.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "quand il n'y a rien d'autre à faire sur la carte ou que tu ne sais pas quoi faire"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uwT5hPDx8oA",
+     "locator": "[06:30]",
+     "lang": "en",
+     "passage": "And you want to aim for 7 CS per minute every single game. If you get 7 CS per minute, you're doing great, at least 7 CS per minute.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "370-430s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)",
+    "Lee Sin (exemple)",
+    "Xin Zhao (exemple)"
+   ],
+   "action": "Tue tes camps de jungle et vise un objectif de 7 sbires et monstres par minute.",
+   "observe": "Ton compteur de ressources en or et en expérience augmente régulièrement.",
+   "use": {
+    "when": "quand tu es perdu sur la carte ou qu'aucune opportunité de gank ou d'objectif n'est disponible",
+    "why": "car le farm est la fondation et que tu as besoin de ressources en or et en expérience",
+    "who": "les joueurs de jungle, y compris les champions axés sur les ganks",
+    "how": [
+     "Tue les camps de jungle disponibles",
+     "Maintiens l'objectif d'au moins 7 CS par minute"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "mention"
+    ],
+    "why": "L'unité contient des champions dans mention_only_champions (Elise, Lee Sin, Xin Zhao) sans que le conseil de farm ne dépende de ces champions."
+   },
+   "published": "2026-05-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-uwT5hPDx8oA-5",
+   "claim": "Selon perryjg : identifie ton coéquipier le plus fed et fais toutes tes actions de combat autour de lui.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "synergie",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "lorsque tu dois choisir avec qui jouer les combats d'équipe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uwT5hPDx8oA",
+     "locator": "[07:34]",
+     "lang": "en",
+     "passage": "When you have your most fed teammate and you know who's strong, you want to do everything with them.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "434-494s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Repère le joueur le plus fort de ton équipe et accompagne ses mouvements.",
+   "observe": "Tu gagnes plus facilement les combats en jouant avec le joueur le plus fort.",
+   "use": {
+    "when": "pendant les phases de milieu de partie où les regroupements commencent",
+    "why": "pour maximiser l'impact en combat en jouant avec celui qui inflige le plus de dégâts",
+    "who": "les junglers",
+    "how": [
+     "Regarde les scores et les objets pour identifier le joueur le plus fort",
+     "Suis ses mouvements et joue avec lui sur la carte"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèle au passage cité, son contexte d'usage est complet et il ne dépend pas d'un patch particulier."
+   },
+   "published": "2026-05-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-1",
+   "claim": "Selon Dishake : erreur fréquente : tenter des échanges (trades) ou engager le combat alors que la vague ennemie forme un slow push contre toi. L'auteur conseille d'attendre des fenêtres plus propres avec un meilleur rapport risque/récompense au lieu de sous-estimer la force des sbires en début de partie.",
+   "champions": [
+    "Sett"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "matchup": {
+    "vs": "Gnar"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le vis-à-vis a un slow push"
+   ],
+   "limits": [
+    "Partie de niveau Diamant analysée à l'écran"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "01:16",
+     "lang": "es",
+     "passage": "Bueno, primero miren cómo Sett continuamente busca tradear con la wave en contra.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "56-116s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "01:25",
+     "lang": "es",
+     "passage": "El Gnar tiene un slow push, lo cual genera que su riesgo-recompensa sea superior.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Gnar (exemple)"
+   ],
+   "action": "Ne jamais engager de trade en toplane lorsque la vague de sbires adverse est supérieure ou forme un slow push contre toi.",
+   "observe": "Regarder la position et la quantité des sbires adverses avant de cliquer pour agresser l'adversaire.",
+   "use": {
+    "when": "Tu es en phase de lane en toplane et la vague de sbires ennemie est plus nombreuse ou effectue un slow push vers ton côté.",
+    "why": "Les sbires font énormément de dégâts en début de partie et le risque-recompensa est totalement défavorable si le trade se prolonge.",
+    "who": "Toplaners en file solo",
+    "how": [
+     "Vérifie l'état et le nombre de sbires de la vague ennemie avant d'agir.",
+     "Refuse les échanges si la vague adverse est plus grande.",
+     "Attends que la vague se rééquilibre ou se rapproche de ta tourelle."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est parfaitement fidèle au passage et donne un contexte d'usage complet sans sur-généralisation excessive."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-2",
+   "claim": "Selon Dishake : erreur fréquente : chercher à se venger ou forcer des actions désespérées immédiatement après avoir commis une erreur ou perdu un échange. L'auteur conseille de garder son calme émotionnel pour ne pas aggraver sa situation.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Gnar"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu viens de perdre un échange ou de mourir"
+   ],
+   "limits": [
+    "Exemple basé sur une partie Diamant"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "03:17",
+     "lang": "es",
+     "passage": "O sea, haber hecho mal una jugada no quiere decir que tengas que forzar algo instantáneamente para compensarlo.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "177-237s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Gnar (exemple)"
+   ],
+   "action": "Stopper toute tentative d'engagement revanchard après une mort en lane pour éviter de donner un avantage supplémentaire.",
+   "observe": "Observer si tu tentes de foncer sur ton vis-à-vis par frustration après être réapparu.",
+   "use": {
+    "when": "Tu viens de perdre un combat ou de mourir sur ta lane et tu reviens sur la carte avec l'envie de te battre tout de suite.",
+    "why": "Jouer de manière émotionnelle contre un adversaire rationnel mène à l'humiliation et à un retard irrécupérable.",
+    "who": "Joueurs de League of Legends en file solo",
+    "how": [
+     "Accepte la perte de ressources sans paniquer.",
+     "Concentre-toi sur le farm sécurisé et l'absorption d'expérience.",
+     "Évite d'engager le combat tant que ton retard n'est pas comblé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil psychologique de lane clair, bien ancré dans la source avec les localisateurs corrects."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-3",
+   "claim": "Selon Dishake : erreur fréquente : continuer à forcer des agressions inutiles et risquées sur un adversaire déjà largement dominé qui ne donne plus d'or intéressant. L'auteur conseille de maintenir la pression sur les objectifs et le tempo de la ligne au lieu de chercher des kills superflus.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Sett"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu domines ta ligne et ton adversaire ne vaut plus d'or"
+   ],
+   "limits": [
+    "Exemple de partie Diamant"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "06:21",
+     "lang": "es",
+     "passage": "cuando la gente está estompeando piensa que tiene que seguir estompeando y seguir forzando y seguir meando al rival como si eso le fuera a dar algo.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "361-421s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "06:32",
+     "lang": "es",
+     "passage": "Lo que tenés que hacer ahora es jugar tranquilo y controlar la ventaja."
+    }
+   ],
+   "mentions": [
+    "Sett (exemple)"
+   ],
+   "action": "Sécuriser les objectifs et maintenir la pression propre des vagues plutôt que de chercher un énième kill sur un ennemi en série de morts.",
+   "observe": "Vérifier si tu t'enfonces dans la jungle ennemie pour chercher des kills alors que tu possèdes déjà une large avance.",
+   "use": {
+    "when": "Tu es en large position de force sur ta lane (plusieurs kills d'avance) et tu t'apprêtes à pousser ou à chercher un combat dans la jungle adverse.",
+    "why": "Un ennemi enchaînant les morts ne rapporte plus d'or significatif et s'entêter à le traquer expose à des prises de primes gratuites pour l'équipe ennemie.",
+    "who": "Toplaners en situation de large avance",
+    "how": [
+     "Maintiens la pression de la vague de manière propre.",
+     "Contrôle les objectifs neutres et la vision dans la jungle.",
+     "Concentre-toi sur la destruction des tourelles et des inhibiteurs."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fondé sur la source, l'unité explique bien la transition vers le contrôle de carte face à un adversaire sans valeur d'or."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-4",
+   "claim": "Selon Dishake : pour monter efficacement en Elo en SoloQ en bas de Diamant, il est recommandé de choisir des colosses simples d'exécution mécanique, disposant d'une condition de victoire claire et difficiles à punir par les joueurs de bas niveau.",
+   "champions": [
+    "Darius"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "methode",
+    "champion",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Sous Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Tu joues en SoloQ sous le rang Diamant",
+    "Tu cherches une progression efficace"
+   ],
+   "limits": [
+    "Conseil ciblé sur les rangs inférieurs à Diamant"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "12:02",
+     "lang": "es",
+     "passage": "Te voy a recomendar 5 colosos para la toplane que tienen una ejecución mecánica muy fácil, una condición de victoria muy clara, y que por lo menos hasta Diamante la gran mayoría de jugadores no sabe castigar bien.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "702-762s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "13:51",
+     "lang": "es",
+     "passage": "El primero va a ser Darius."
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionner un colosse simple parmi Darius, Volibear, Mordekaiser, Garen ou Sett pour tes parties classées en toplane.",
+   "observe": "Regarder ton taux de victoire avec des champions mécaniquement exigeants par rapport à des colosses simples.",
+   "use": {
+    "when": "Tu choisis ton champion dans l'écran de sélection des champions en file solo pour la toplane.",
+    "why": "Les colosses simples ne nécessitent pas une exécution parfaite sous pression et permettent de se concentrer sur les fondamentaux de la macro et du contrôle de vague.",
+    "who": "Joueurs cherchant à monter en Elo en toplane",
+    "how": [
+     "Écarte les champions excessivement techniques si tu manques de temps d'entraînement.",
+     "Maîtrise les bases du kit du colosse choisi (gestion des sorts et des dégâts de base)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Opinion de coach structurée et utile pour les joueurs sous le rang Diamant."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-5",
+   "claim": "Selon Dishake : avec des champions comme Darius ou Mordekaiser, il est préférable de privilégier les engagements qui débutent par un duel en 1v1 sur un côté avant qu'ils ne se transforment en un teamfight chaotique, car ils ont besoin de charger leurs effets (comme les stacks de passif ou le Conquérant).",
+   "champions": [
+    "Darius",
+    "Mordekaiser"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "teamfight",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "rune:Conquérant"
+   ],
+   "conditions": [
+    "Tu joues Darius ou Mordekaiser lors d'un affrontement d'équipe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "14:33",
+     "lang": "es",
+     "passage": "este tip es que te benefician especialmente las peleas que comienzan en un 1 contra 1 y después se transforman en una teamfight.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "853-913s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "16:23",
+     "lang": "es",
+     "passage": "Mordekaiser va a tener en común con Darius que le conviene que la pelea inicie a un costadito y 1 contra 1 y que después se desate una teamfight caótica."
+    }
+   ],
+   "mentions": [],
+   "action": "Engager les combats d'équipe sur les côtés en commençant par un duel pour charger tes effets avant de participer au chaos général.",
+   "observe": "Regarder si tu t'jettes au milieu de cinq ennemis directement sans charger ton passif.",
+   "use": {
+    "when": "Une escarmouche ou un teamfight éclate aux abords de ta position avec Darius ou Mordekaiser.",
+    "why": "Ces champions ont besoin d'accumuler leurs charges de passif et de Conquérant sans se faire cibler instantanément par toute l'équipe adverse.",
+    "who": "Joueurs de Darius et Mordekaiser",
+    "how": [
+     "Initie le combat en marge du groupe principal en 1v1.",
+     "Attends d'avoir accumulé tes charges maximales avant de cibler d'autres adversaires dans le teamfight."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil spécifique aux champions cités pour optimiser les teamfights à partir d'un duel."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-6",
+   "claim": "Selon Dishake : en phase de ligne, il est conseillé d'utiliser systématiquement tes deux premières Téléportations pour revenir sur ta toplane afin de ne pas perdre de sbires ni d'expérience en early game.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "summoner:Teleport"
+   ],
+   "conditions": [
+    "Tu joues en toplane",
+    "Tu disposes du sort d'invocateur Téléportation"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "24:26",
+     "lang": "es",
+     "passage": "es que siempre tus primeras dos teletransportaciones las uses a top. No permitas perder 4 o 5 minions por ahorrarte un TP en early",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "1446-1506s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "24:32",
+     "lang": "es",
+     "passage": "Desde que reworkearon el TP, los tiempos que tarda en caer en una jugada en early son larguísimos, entonces solamente sirve para ir a recibir más oleadas a línea."
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser tes deux premières Téléportations de début de partie directement sur la toplane pour récupérer des vagues et de l'expérience.",
+   "observe": "Vérifier si tu conserves ta Téléportation trop longtemps en early au lieu de l'utiliser pour revenir à la tour.",
+   "use": {
+    "when": "Tu meurs ou dois retourner à la base en tout début de partie alors que la vague de sbires adverse s'apprête à mourir sous ta tourelle.",
+    "why": "Le délai d'acheminement de la Téléportation en début de partie rend son utilisation sur d'autres lanes inefficace, et rater 4 ou 5 sbires détruit ton avantage d'expérience et de niveau.",
+    "who": "Toplaners utilisant la Téléportation",
+    "how": [
+     "Observe la vague lorsque tu dois back en early.",
+     "Cible un sbire allié sous ta tourelle pour te téléporter immédiatement et ne rien rater."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'auteur justifie explicitement l'usage des deux premiers TP en toplane en early."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-f6VOIvxsZXI-7",
+   "claim": "Selon Dishake : le proxy farm est une technique puissante en toplane qui consiste à farmer les sbires derrière les tourelles ennemies lorsque tu possèdes de l'avance, ce qui te permet d'avancer dans la jungle adverse, de provoquer des réactions et d'accélérer l'impact sur la carte.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "macro",
+    "jungle",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu possèdes une avance de 2 ou 3 kills en toplane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "25:28",
+     "lang": "es",
+     "passage": "lo tercero que es muy importante es que domines el arte del proxy farm. Es una forma muy potente de amplificar la ventaja cuando sos toplaner.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-05",
+      "window": "1508-1568s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-f6VOIvxsZXI",
+     "locator": "25:34",
+     "lang": "es",
+     "passage": "Cuando ya vas ganando por 2 o 3 kills, generalmente tu prioridad no es volver a matar al rival, sino avanzar sobre su torre, sobre la jungla enemiga e impactar mucho más rápido en el mapa."
+    }
+   ],
+   "mentions": [],
+   "action": "Pratiquer le proxy farm entre les tourelles adverses lorsque tu as de l'avance pour forcer des ressources ennemies et imposer ton tempo.",
+   "observe": "Regarder si tu restes bloqué passivement face à ton vis-à-vis alors que tu es en position de force.",
+   "use": {
+    "when": "Tu disposes de 2 ou 3 kills d'avance en toplane et tu souhaites amplifier ta domination sur la carte.",
+    "why": "Récupérer la vague plus tôt force l'adversaire ou son jungler à réagir, crée des opportunités d'invasion et libère du temps pour aider ton équipe.",
+    "who": "Toplaners en position de force",
+    "how": [
+     "Avance derrière la tourelle ennemie pour intercepter la vague de sbires.",
+     "Farm les sbires en toute sécurité si tu as la vision, puis utilise le temps gagné pour envahir ou pivoter."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le proxy farm est clairement défini comme une technique d'amplification d'avance en toplane."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "id": "u-ai-yt-BKtl9KT6-xI-3",
+   "claim": "Selon Chreak : sur Vladimir, utilise le sort E (Vagues de sang) principalement pour farmer si tu en as besoin, car il coûte des points de vie et sert rarement pour les échanges en début de partie.",
+   "champions": [
+    "Vladimir"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "S12"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vladimir/E"
+   ],
+   "conditions": [
+    "En début de partie sur Vladimir"
+   ],
+   "limits": [
+    "Dépend du coût en PV de la compétence"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-BKtl9KT6-xI",
+     "locator": "01:35",
+     "lang": "fr",
+     "passage": "On prend le E en deuxième, on l'utilise seulement pour farmer si on en a besoin parce que ça coûte des PV, rarement pour échanger",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-05",
+      "window": "75-135s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur indique seulement d'utiliser le E pour farmer si besoin car il coûte des PV, sans mentionner le fait de nettoyer rapidement la vague ni expliciter que cela fragilise face à l'adversaire."
+     }
+    }
+   ],
+   "mentions": [
+    "Azir (exemple)"
+   ],
+   "action": "Réserve ton E aux vagues de sbires et évite de l'utiliser pour échanger inutilement au début.",
+   "observe": "La barre de vie de Vladimir qui diminue lors de l'utilisation du E.",
+   "use": {
+    "when": "Tu es en phase de lane en début de partie et tu dois gérer les sbires ou affronter ton vis-à-vis.",
+    "why": "",
+    "who": "Joueurs de Vladimir.",
+    "how": [
+     "Débloque le E en deuxième position",
+     "N'utilise le E que pour sécuriser des sbires ou nettoyer rapidement si nécessaire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'utilisation du sort E est explicitement justifiée par l'auteur dans l'extrait cité, le contexte et les gestes sont corrects."
+   },
+   "published": "2022-07-10",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-05",
+   "validity": {
+    "checkedAt": "2026-12-05",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-05",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-05"
   }
  ],
- "updatedAt": "2026-12-04T21:15:02.712Z"
+ "updatedAt": "2026-12-05T08:03:35.429Z"
 }

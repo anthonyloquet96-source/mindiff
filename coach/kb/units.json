@@ -115649,7 +115649,91 @@
    },
    "version": 1,
    "firstSeen": "2026-12-06"
+  },
+  {
+   "id": "u-ai-yt-11ddVlCblTE-2",
+   "claim": "Selon Coach Leo : si tu utilises le parcours de jungle démarrant aux Corbins, conserve ton Châtiment lors du Carapateur pour pouvoir contester la réapparition de tes Corbins à 4:00 si le jungler adverse tente de les envahir.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Démarrage de jungle aux Corbins"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-11ddVlCblTE",
+     "locator": "[04:52]",
+     "lang": "en",
+     "passage": "what you want to do if you're Hecarim here is you want to be... number one, you want to make sure you're here at 4 minutes. But also another thing you want to do is you want to make sure you have a Smite.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-07",
+      "window": "272-332s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Hecarim (exemple)"
+   ],
+   "action": "Garder son Châtiment sur le Carapateur après un démarrage Corbins et se repositionner à 4:00 sur ses Corbins.",
+   "observe": "Capacité à défendre et sécuriser ses Corbins face à un envahissement.",
+   "use": {
+    "when": "Tu as fait un premier clear démarrant aux Corbins et tu termines ton tour au Carapateur vers 3:40.",
+    "why": "Conserver le Châtiment permet de disputer la réapparition du camp à 4:00 si le jungler ennemi tente de te le voler avec un recall anticipé.",
+    "who": "Jungler jouant un champion à farm/AoE effectuant le start Corbins",
+    "how": [
+     "Ne pas utiliser le Châtiment sur le Carapateur.",
+     "Te déplacer vers tes Corbins pour y être présent dès 4:00.",
+     "Utiliser le Châtiment pour sécuriser le camp en cas de contestation."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil macro pour défendre ses Corbins à 4:00 après un start Corbins est fidèle à la citation et comporte un contexte d'usage complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-07",
+   "validity": {
+    "checkedAt": "2026-12-07",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-07",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-07"
   }
  ],
- "updatedAt": "2026-12-06T21:27:29.701Z"
+ "updatedAt": "2026-12-07T08:55:45.736Z"
 }

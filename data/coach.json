@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:21:29.199Z",
+ "generatedAt": "2026-12-08T19:15:41.985Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -326,7 +326,7 @@
    },
    "Ahri": {
     "role": null,
-    "units": 14,
+    "units": 15,
     "themes": [
      "champion",
      "matchup",
@@ -336,11 +336,12 @@
      "vagues",
      "survie",
      "methode",
-     "build"
+     "build",
+     "synergie"
     ],
     "actions": 6,
     "official": 5,
-    "coaching": 9
+    "coaching": 10
    },
    "Akali": {
     "role": null,
@@ -1957,7 +1958,7 @@
    },
    "Viktor": {
     "role": null,
-    "units": 10,
+    "units": 13,
     "themes": [
      "champion",
      "matchup",
@@ -1965,11 +1966,14 @@
      "lane",
      "vagues",
      "macro",
-     "vision"
+     "vision",
+     "synergie",
+     "build",
+     "survie"
     ],
-    "actions": 5,
+    "actions": 7,
     "official": 4,
-    "coaching": 6
+    "coaching": 9
    },
    "Vladimir": {
     "role": null,
@@ -2460,15 +2464,15 @@
    }
   },
   "themes": {
-   "lane": 285,
-   "survie": 70,
+   "lane": 287,
+   "survie": 71,
    "teamfight": 48,
    "synergie": 14,
    "matchup": 61,
-   "methode": 88,
-   "vagues": 155,
+   "methode": 90,
+   "vagues": 158,
    "vision": 54,
-   "macro": 225,
+   "macro": 226,
    "jungle": 126
   },
   "partial": [
@@ -16406,12 +16410,12 @@
    "lang": "fr",
    "published": "2021-12-29",
    "retrievedAt": "2026-10-21",
-   "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "patch": "non mentionné",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
    "descriptionExcerpt": "Coaching d'un viewer gold très gentil mais qui aime pas le sceptre vampirique :(\n\nEn live tous les jours à 9h30 et + encore : https://www.twitch.tv/chreak\nDiscord pas suspect : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.8-flash : transcription et 23 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -16420,6 +16424,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "68f13890c63beaba9a08d7722faa9c3d06d3fc9c86765df7c7c39af413de3dc9",
+    "segments": 31,
+    "observations": 23,
+    "duration": "11:19",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 68360
    }
   },
   {
@@ -19195,7 +19212,7 @@
    "published": "2026-10-01",
    "retrievedAt": "2026-10-21",
    "patch": "aucun",
-   "views": 37000,
+   "views": 38000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 24 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -20780,7 +20797,7 @@
    "published": "2026-10-12",
    "retrievedAt": "2026-10-21",
    "patch": "14.20",
-   "views": 30000,
+   "views": 31000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 19 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -22016,7 +22033,7 @@
    "published": "2026-09-13",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 133000,
+   "views": 134000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -27470,7 +27487,7 @@
    "published": "2026-10-29",
    "retrievedAt": "2026-10-30",
    "patch": null,
-   "views": 29000,
+   "views": 30000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28470,7 +28487,7 @@
    "ageMonths": 1,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 24000,
+   "views": 25000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -29063,7 +29080,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 423,
+   "views": 425,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -29119,7 +29136,7 @@
    "ageMonths": 3,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 1300,
+   "views": 1400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36173,7 +36190,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 111000,
+   "views": 112000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36392,7 +36409,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 130000,
+   "views": 131000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36784,7 +36801,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-07",
    "patch": null,
-   "views": 6600,
+   "views": 6700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37536,7 +37553,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 5200,
+   "views": 5300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37591,7 +37608,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 402,
+   "views": 403,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39684,7 +39701,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-13",
    "patch": null,
-   "views": 128000,
+   "views": 129000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40337,7 +40354,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": null,
-   "views": 165000,
+   "views": 166000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40419,7 +40436,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40754,7 +40771,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-16",
    "patch": null,
-   "views": 6200,
+   "views": 6300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46900,7 +46917,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 7600,
+   "views": 7700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47132,7 +47149,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-24",
    "patch": null,
-   "views": 53000,
+   "views": 54000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47837,7 +47854,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 8300,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47867,7 +47884,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 5900,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48231,7 +48248,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 70000,
+   "views": 71000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49113,7 +49130,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 7,
+   "views": 8,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49140,7 +49157,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 3400,
+   "views": 3500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49397,7 +49414,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 47000,
+   "views": 49000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49425,7 +49442,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 20000,
+   "views": 21000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49482,7 +49499,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 5500,
+   "views": 5600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49509,7 +49526,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7100,
+   "views": 7200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49564,7 +49581,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7400,
+   "views": 7600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49763,7 +49780,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 33000,
+   "views": 34000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49790,7 +49807,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7800,
+   "views": 8100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49816,7 +49833,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 5200,
+   "views": 5700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50059,7 +50076,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 16000,
+   "views": 17000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50087,7 +50104,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 6000,
+   "views": 6400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50117,7 +50134,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 6100,
+   "views": 6500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50145,7 +50162,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 2500,
+   "views": 2600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50304,7 +50321,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50331,7 +50348,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50457,7 +50474,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 3300,
+   "views": 3500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50593,7 +50610,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-07",
    "patch": null,
-   "views": 18000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50723,7 +50740,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-08",
    "patch": null,
-   "views": 1600,
+   "views": 2600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50787,6 +50804,144 @@
    "quality": {
     "level": "moyenne",
     "why": "Le contenu présente des explications claires et motivées sur une mécanique de matchup et une habitude d'interface, bien que le rang des joueurs et le patch précis ne soient pas indiqués."
+   }
+  },
+  {
+   "id": "c-yt-Ve8Wf4Qj9rM",
+   "sourceId": "yt-mysteriaslol",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=Ve8Wf4Qj9rM",
+   "title": "How to climb with Vex - Educational Gameplay Guide",
+   "author": "Mysteriaslol",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-08",
+   "patch": null,
+   "views": 185,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Vex",
+     "guide",
+     "how to",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-TqWg1AHEi44",
+   "sourceId": "yt-scrubnoob",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=TqWg1AHEi44",
+   "title": "HOW TO DESTROY ASSASSINS IN THE JUNGLE ft. Sheiden & Dun | SCRUBNOOB",
+   "author": "ScrubNoob",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-08",
+   "patch": null,
+   "views": 113,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 3,
+    "matched": [
+     "jungle",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-zNEYwYO1h3k",
+   "sourceId": "yt-o8todsm2gv",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=zNEYwYO1h3k",
+   "title": "Not Improving at LoL No Matter How Much You Play? You NEED to Watch This!【Advanced Mid Guide】",
+   "author": "쭌베 ",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-08",
+   "patch": null,
+   "views": 11000,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 3,
+    "matched": [
+     "mid",
+     "guide"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-3BMVzvQNsl0",
+   "sourceId": "yt-mysteriaslol",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=3BMVzvQNsl0",
+   "title": "How Chovy GAPS Lane With Simple Fundamentals",
+   "author": "Mysteriaslol",
+   "lang": "en",
+   "published": null,
+   "retrievedAt": "2026-12-08",
+   "patch": "non mentionné",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 241,
+   "note": "Lue par gemini-3-flash-preview : transcription et 28 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 14,
+    "matched": [
+     "fundamentals"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3-flash-preview",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "cc78c0be521096c8dc075fdb6ea31b216024e0bd9abc4d60636fca63c7969192",
+    "segments": 40,
+    "observations": 28,
+    "duration": "10:57",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 75027
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 6,
+   "unitsRejected": 1,
+   "alertes": [
+    {
+     "code": "autre",
+     "detail": "L'auteur mentionne 'DFT' (Deathfire Touch), une rune disparue, tout en parlant de 'plaques de tourelle' et de 'nouvelle saison', ce qui suggère un abus de langage pour désigner des dégâts sur la durée ou une analyse d'un clip avec un vocabulaire hybride."
+    }
+   ],
+   "learn": "Un joueur peut apprendre à dominer sa lane au milieu en utilisant des fondamentaux comme la synchronisation des sbires, la gestion agressive de la vague ('l'offensive est une défense') et le timing des rappels pour créer un avantage de tempo.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'analyse est extrêmement précise sur les intentions du joueur (Chovy), s'appuyant sur des mécaniques de jeu concrètes et observables comme la synchronisation des PV des sbires."
    }
   }
  ],
@@ -146114,6 +146269,473 @@
      "code": "contenu-ancien",
      "why": "c-yt-8Gsm5YXEX0U publié le 2022-06-05 : à confirmer sur le kit et la méta actuels."
     },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-1",
+   "claim": "Selon Mysteriaslol : en tant qu'Ahri contre Viktor, l'objectif est de survivre à la phase de duel isolé pour atteindre le niveau 6 et impacter la carte via des skirmishs avec ton jungler.",
+   "champions": [
+    "Ahri"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "synergie"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "competition",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Matchup Ahri vs Viktor"
+   ],
+   "limits": [
+    "Basé sur une partie de Chovy"
+   ],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[00:27]",
+     "lang": "en",
+     "passage": "Ahri is a champion that wants to get the level six and then wants to take over the game with good quality skirmishes around her ult sync up with her jungle and look for these skirmishes.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "7-67s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[00:38]",
+     "lang": "en",
+     "passage": "Viktor is a champion that wants to win the lane in the isolated 1v1 pin the enemy laner down make sure that he always gets first move into neutral objectives"
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu joues Ahri contre Viktor en début de partie",
+    "why": "Viktor est plus fort en duel pur 1v1, tandis qu'Ahri excelle dans les petits teamfights après le niveau 6.",
+    "who": "Joueur d'Ahri mid",
+    "how": [
+     "Évite les duels isolés prolongés contre Viktor",
+     "Patiente jusqu'au niveau 6",
+     "Cherche des opportunités de combat avec ton jungler"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-2",
+   "claim": "Selon Mysteriaslol : contre un champion infligeant des dégâts sur la durée ou des échanges étendus comme Viktor, utilise les runes Second Souffle et Goût du Sang pour augmenter ta durabilité en lane.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "competition",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Adversaire avec des dégâts sur la durée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:03]",
+     "lang": "en",
+     "passage": "Viktor is a DFT champion right Deathfire Touch so the trades in the lane are going to be quite extended and the value of second wind is therefore going to be really high.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-08",
+      "window": "43-103s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil généralise l'analyse à « tout midlaner fragile contre du poke », alors que l'auteur décrit uniquement l'adaptation de Chovy sur Ahri face à Viktor."
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:17]",
+     "lang": "en",
+     "passage": "So he takes second wind and he takes taste of blood and this is going to make it kind of hard for Viktor to now break through Chovy in the lane."
+    }
+   ],
+   "mentions": [],
+   "action": "Équiper Second Souffle et Goût du Sang contre Viktor",
+   "observe": "",
+   "use": {
+    "when": "lors de la phase de sélection des runes contre un champion de poke ou à DoT",
+    "why": "Ces runes compensent les dégâts subis lors des échanges prolongés ou répétés.",
+    "who": "Ahri (ou tout midlaner fragile) contre du poke",
+    "how": [
+     "Sélectionne Second Souffle dans l'arbre Volonté",
+     "Prends Goût du Sang dans l'arbre Domination"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-3BMVzvQNsl0 : l'extrait 43-103s ne dit pas exactement cela (Le conseil généralise l'analyse à « tout midlaner fragile contre du poke », alors que l'auteur décrit uniquement l'adaptation de Chovy sur Ahri face à Viktor.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-3BMVzvQNsl0 : lu par gemini-3-flash-preview (1 image/s) ; passage à vérifier sur la vidéo ([01:17])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-3",
+   "claim": "Selon Mysteriaslol : la stratégie 'l'offensive est une défense' consiste à pousser la wave pour forcer l'adversaire à se concentrer sur le farm, réduisant ainsi sa capacité à te poke.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:25]",
+     "lang": "en",
+     "passage": "this means that we're going to push the wave in and by getting the push we're going to make it hard for Viktor to hit us because he's constantly responding to minions basically dying",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "65-125s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "Pousser la vague pour réduire la pression adverse",
+   "observe": "",
+   "use": {
+    "when": "tu es dans un matchup où l'adversaire a un avantage de pression en duel",
+    "why": "Un adversaire occupé à achever des sbires sous pression a moins de fenêtres pour lancer des sorts sur toi.",
+    "who": "Tout midlaner",
+    "how": [
+     "Utilise tes sorts de zone sur la wave",
+     "Maintiens une pression constante pour que les sbires meurent vite",
+     "Profite de l'espace créé pour reculer ou poke l'adversaire pendant qu'il farm"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-4",
+   "claim": "Selon Mysteriaslol : synchronise les points de vie de tes sbires avec ceux de l'adversaire pour qu'ils meurent simultanément, empêchant ainsi l'adversaire de te punir pendant que tu tentes de les achever.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Début de lane (niveau 1)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[02:00]",
+     "lang": "en",
+     "passage": "you want to actually sync up minion HP values right you want to have these minions die at the same time because if they do it's going to be quite hard for the enemy to actually find a trading opportunity on you",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "100-160s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser les PV des sbires alliés et ennemis",
+   "observe": "",
+   "use": {
+    "when": "tu es sur la première wave et tu veux éviter les échanges au niveau 1",
+    "why": "Si les sbires des deux camps meurent en même temps, l'adversaire doit choisir entre t'attaquer et perdre son propre farm.",
+    "who": "Tout joueur de lane",
+    "how": [
+     "Observe quel sbire l'adversaire attaque",
+     "Donne un coup blanc sur un sbire adverse pour égaliser sa vie avec celle de ton propre sbire",
+     "Assure-toi que les deux meurent au même moment"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-5",
+   "claim": "Selon Mysteriaslol : contre Viktor, privilégie l'achat de statistiques pures (Puissance, Mana) plutôt que des bottes précoces, car son Rayon de la mort est difficile à esquiver même avec de la vitesse de déplacement.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Matchup contre Viktor"
+   ],
+   "limits": [
+    "L'auteur précise que les bottes sont meilleures contre Orianna"
+   ],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[06:21]",
+     "lang": "en",
+     "passage": "Boots versus Viktor aren't particularly good because of the fact that you can maybe dodge his E but if a Viktor is good he's going to land the E anyway.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "361-421s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[06:12]",
+     "lang": "en",
+     "passage": "he goes for Dark Seal he goes for Mana Crystal and he goes for Amp Tome this is really stat heavy items"
+    }
+   ],
+   "mentions": [
+    "Orianna (exemple)"
+   ],
+   "action": "Acheter des composants de stats plutôt que des bottes",
+   "observe": "",
+   "use": {
+    "when": "lors de ton premier back contre Viktor",
+    "why": "La vitesse de déplacement ne garantit pas l'esquive du E de Viktor ; il vaut mieux avoir plus de mana et de dégâts pour gagner via la stratégie 'offense is defense'.",
+    "who": "Ahri contre Viktor",
+    "how": [
+     "Achète un Sceau Noir et un Cristal de Saphir",
+     "Priorise le Tome d'amplification sur les Bottes de vitesse"
+    ],
+    "notWhen": "Si tu joues contre Orianna, les bottes sont recommandées."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-6",
+   "claim": "Selon Mysteriaslol : le 'reset trap' consiste à effectuer un back rapide avant l'adversaire pour revenir avec un avantage d'équipement et de tempo, permettant de forcer des plaques ou de décaler.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Vague de sbires poussée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[07:36]",
+     "lang": "en",
+     "passage": "Chovy actually takes the reset and he traps the enemies with the reset trap either he's going to be stat checking them or he's going to get be in a position where he gets a tempo lead",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "436-496s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[07:36]",
+     "lang": "en",
+     "passage": "resetting before the enemies is actually very powerful thing to do in this new season because of the home guards and it's going to allow you to hit plates"
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un reset trap",
+   "observe": "",
+   "use": {
+    "when": "tu as assez d'or pour un item et la wave est poussée sous la tour adverse",
+    "why": "Grâce aux Doux foyers (homeguards), tu reviens sur la lane avant que l'adversaire ne puisse reset à son tour, te donnant l'initiative.",
+    "who": "Tout midlaner",
+    "how": [
+     "Pousse la wave rapidement (hard nuke)",
+     "Rentre immédiatement à la base",
+     "Reviens sur la lane pour mettre la pression pendant que l'adversaire est affaibli ou doit reset"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."

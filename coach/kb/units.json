@@ -116527,7 +116527,555 @@
    },
    "version": 1,
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-1",
+   "claim": "Selon Mysteriaslol : en tant qu'Ahri contre Viktor, l'objectif est de survivre à la phase de duel isolé pour atteindre le niveau 6 et impacter la carte via des escarmouches avec ton jungler.",
+   "champions": [
+    "Ahri"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "synergie"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "competition",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Ahri/R"
+   ],
+   "conditions": [
+    "Matchup Ahri vs Viktor"
+   ],
+   "limits": [
+    "Basé sur une partie de Chovy"
+   ],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[00:27]",
+     "lang": "en",
+     "passage": "Ahri is a champion that wants to get the level six and then wants to take over the game with good quality skirmishes around her ult sync up with her jungle and look for these skirmishes.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "7-67s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[00:38]",
+     "lang": "en",
+     "passage": "Viktor is a champion that wants to win the lane in the isolated 1v1 pin the enemy laner down make sure that he always gets first move into neutral objectives"
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu joues Ahri contre Viktor en début de partie",
+    "why": "Viktor est plus fort en duel pur 1v1, tandis qu'Ahri excelle dans les petits combats d'équipe après le niveau 6.",
+    "who": "Joueur d'Ahri mid",
+    "how": [
+     "Évite les duels isolés prolongés contre Viktor",
+     "Patiente jusqu'au niveau 6",
+     "Cherche des opportunités de combat avec ton jungler"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Conseil de matchup tiré de l'analyse d'une seule partie de Chovy sous transcription IA sans seconde lecture."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-2",
+   "claim": "Selon Mysteriaslol : contre un champion infligeant des dégâts sur la durée ou des échanges étendus comme Viktor, utilise les runes Second Souffle et Goût du Sang pour augmenter ta durabilité en lane.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "competition",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Second souffle",
+    "rune:Goût du sang"
+   ],
+   "conditions": [
+    "Adversaire avec des dégâts sur la durée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:03]",
+     "lang": "en",
+     "passage": "Viktor is a DFT champion right Deathfire Touch so the trades in the lane are going to be quite extended and the value of second wind is therefore going to be really high.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-08",
+      "window": "43-103s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil généralise l'analyse à « tout midlaner fragile contre du poke », alors que l'auteur décrit uniquement l'adaptation de Chovy sur Ahri face à Viktor."
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:17]",
+     "lang": "en",
+     "passage": "So he takes second wind and he takes taste of blood and this is going to make it kind of hard for Viktor to now break through Chovy in the lane."
+    }
+   ],
+   "mentions": [],
+   "action": "Équiper Second Souffle et Goût du Sang contre Viktor",
+   "observe": "",
+   "use": {
+    "when": "lors de la phase de sélection des runes contre un champion de poke ou à DoT",
+    "why": "Ces runes compensent les dégâts subis lors des échanges prolongés ou répétés.",
+    "who": "Ahri (ou tout midlaner fragile) contre du poke",
+    "how": [
+     "Sélectionne Second Souffle dans l'arbre Volonté",
+     "Prends Goût du Sang dans l'arbre Domination"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Choix de runes situationnel tiré d'une seule partie analysée par IA."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-3",
+   "claim": "Selon Mysteriaslol : la stratégie 'l'offensive est une défense' consiste à pousser la vague pour forcer l'adversaire à se concentrer sur le farm, réduisant ainsi sa capacité à te harceler.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[01:25]",
+     "lang": "en",
+     "passage": "this means that we're going to push the wave in and by getting the push we're going to make it hard for Viktor to hit us because he's constantly responding to minions basically dying",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "65-125s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "Pousser la vague pour réduire la pression adverse",
+   "observe": "",
+   "use": {
+    "when": "tu es dans un matchup où l'adversaire a un avantage de pression en duel",
+    "why": "Un adversaire occupé à achever des sbires sous pression a moins de fenêtres pour lancer des sorts sur toi.",
+    "who": "Tout midlaner",
+    "how": [
+     "Utilise tes sorts de zone sur la vague de sbires",
+     "Maintiens une pression constante pour que les sbires meurent vite",
+     "Profite de l'espace créé pour reculer ou harceler l'adversaire pendant qu'il farm"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de gestion de vague mais extrait via lecture IA nécessitant confirmation du passage."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-4",
+   "claim": "Selon Mysteriaslol : synchronise les points de vie de tes sbires avec ceux de l'adversaire pour qu'ils meurent simultanément, empêchant ainsi l'adversaire de te punir pendant que tu tentes de les achever.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Début de lane (niveau 1)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[02:00]",
+     "lang": "en",
+     "passage": "you want to actually sync up minion HP values right you want to have these minions die at the same time because if they do it's going to be quite hard for the enemy to actually find a trading opportunity on you",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "100-160s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser les PV des sbires alliés et ennemis",
+   "observe": "",
+   "use": {
+    "when": "tu es sur la première vague de sbires et tu veux éviter les échanges au niveau 1",
+    "why": "Si les sbires des deux camps meurent en même temps, l'adversaire doit choisir entre t'attaquer et perdre son propre farm.",
+    "who": "Tout joueur de lane",
+    "how": [
+     "Observe quel sbire l'adversaire attaque",
+     "Donne un coup blanc sur un sbire adverse pour égaliser sa vie avec celle de ton propre sbire",
+     "Assure-toi que les deux meurent au même moment"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fondamental de gestion des vagues au niveau 1, en attente de confirmation du passage vidéo."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-5",
+   "claim": "Selon Mysteriaslol : contre Viktor, privilégie l'achat de statistiques pures (Puissance, Mana) plutôt que des bottes précoces, car son Rayon de la mort est difficile à esquiver même avec de la vitesse de déplacement.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sceau noir",
+    "item:Cristal de saphir",
+    "item:Tome d'amplification",
+    "Viktor/E"
+   ],
+   "conditions": [
+    "Matchup contre Viktor"
+   ],
+   "limits": [
+    "L'auteur précise que les bottes sont meilleures contre Orianna"
+   ],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[06:21]",
+     "lang": "en",
+     "passage": "Boots versus Viktor aren't particularly good because of the fact that you can maybe dodge his E but if a Viktor is good he's going to land the E anyway.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "361-421s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[06:12]",
+     "lang": "en",
+     "passage": "he goes for Dark Seal he goes for Mana Crystal and he goes for Amp Tome this is really stat heavy items"
+    }
+   ],
+   "mentions": [
+    "Orianna (exemple)"
+   ],
+   "action": "Acheter des composants de stats plutôt que des bottes",
+   "observe": "",
+   "use": {
+    "when": "lors de ton premier rappel contre Viktor",
+    "why": "La vitesse de déplacement ne garantit pas l'esquive du E de Viktor ; il vaut mieux avoir plus de mana et de dégâts pour gagner via la stratégie 'offense is defense'.",
+    "who": "Ahri contre Viktor",
+    "how": [
+     "Achète un Sceau Noir et un Cristal de Saphir",
+     "Priorise le Tome d'amplification sur les Bottes de vitesse"
+    ],
+    "notWhen": "Si tu joues contre Orianna, les bottes sont recommandées."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Conseil d'itemisation contre Viktor tiré d'une seule démonstration de Chovy sous lecture IA."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3BMVzvQNsl0-6",
+   "claim": "Selon Mysteriaslol : le 'reset trap' consiste à effectuer un rappel rapide avant l'adversaire pour revenir avec un avantage d'équipement et de tempo, permettant de forcer des plaques ou de décaler.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Vague de sbires poussée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[07:36]",
+     "lang": "en",
+     "passage": "Chovy actually takes the reset and he traps the enemies with the reset trap either he's going to be stat checking them or he's going to get be in a position where he gets a tempo lead",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "436-496s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-3BMVzvQNsl0",
+     "locator": "[07:36]",
+     "lang": "en",
+     "passage": "resetting before the enemies is actually very powerful thing to do in this new season because of the home guards and it's going to allow you to hit plates"
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un reset trap",
+   "observe": "",
+   "use": {
+    "when": "tu as assez d'or pour un objet et la vague est poussée sous la tour adverse",
+    "why": "Grâce aux Doux foyers (homeguards), tu reviens sur la lane avant que l'adversaire ne puisse reset à son tour, te donnant l'initiative.",
+    "who": "Tout midlaner",
+    "how": [
+     "Pousse la vague rapidement (hard nuke)",
+     "Rentre immédiatement à la base",
+     "Reviens sur la lane pour mettre la pression pendant que l'adversaire est affaibli ou doit reset"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Concept macro de tempo au rappel lié au système de jeu moderne, nécessitant confirmation du passage vidéo."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
   }
  ],
- "updatedAt": "2026-12-08T02:21:27.708Z"
+ "updatedAt": "2026-12-08T19:15:39.978Z"
 }

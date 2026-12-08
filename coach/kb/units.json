@@ -115733,7 +115733,801 @@
    },
    "version": 1,
    "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "u-ai-yt-Mq4wczL0DB8-1",
+   "claim": "Selon Raiko - League of Legends : jouer Katarina avec un build orienté dégâts d'attaque (AD) facilite la capacité à porter seul la partie (1v9) en file solo à haut niveau.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "En SoloQueue au niveau Master"
+   ],
+   "limits": [
+    "Avis personnel de l'auteur sur une seule partie"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Mq4wczL0DB8",
+     "locator": "27:03",
+     "lang": "es",
+     "passage": "Parce que c'est plus facile d'un 1v9 avec Kata AD à cet elo, c'est tout.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "1603-1663s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Mq4wczL0DB8",
+     "locator": "27:10",
+     "lang": "es",
+     "passage": "Kata AD pour gagner, c'est tout."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester Katarina AD au mid pour mieux porter les parties indécises.",
+   "observe": "",
+   "use": {
+    "when": "Quand tu joues Katarina au mid et que tu dois porter une partie difficile en SoloQueue.",
+    "why": "Selon l'auteur, le build AD permet plus facilement de 1v9 à cet échelon de jeu.",
+    "who": "Joueurs de Katarina au mid",
+    "how": [
+     "Privilégier une orientation d'objets AD sur Katarina mid"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Le conseil repose sur l'efficacité du build AD de Katarina sur le patch 14.10, ce qui dépend fortement de la méta et nécessite une revalidation sur le patch actuel 26.23."
+   },
+   "published": null,
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-3wjwQrMW1Ms-1",
+   "claim": "Selon RamyAura : consulter rapidement le tableau des scores (Tab) permet de vérifier si un ennemi est actuellement visible sur la carte : son portrait est pleinement éclairé sans point d'interrogation lorsqu'il est visible par l'équipe.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3wjwQrMW1Ms",
+     "locator": "[09:28]-[09:39]",
+     "lang": "en",
+     "passage": "Cuz like if I know whereabouts someone is, let's say I know Kindred's top side, and I press Tab and she shows up, you see how she has the question mark on her now? But if she was like Akali, which is lit up, then I know she's on the map somewhere.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "548-608s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Kindred (exemple)",
+    "Akali (exemple)"
+   ],
+   "action": "Presser brièvement la touche Tab pour vérifier l'état d'éclairage des portraits des ennemis.",
+   "observe": "L'absence de point d'interrogation sur l'icône confirme qu'au moins un coéquipier ou une balise voit le champion.",
+   "use": {
+    "when": "Tu cherches à savoir si le jungler ou un roamer adverse est actuellement révélé sur la carte",
+    "why": "Cela permet de vérifier instantanément sur le tableau des scores la présence en vision d'un ennemi sans avoir à scruter l'ensemble de la mini-carte.",
+    "who": "Tout joueur quel que soit son poste",
+    "how": [
+     "Activer la touche Tab",
+     "Regarder le portrait du jungler ou du champion recherché",
+     "Vérifier si le portrait arbore un point d'interrogation ou s'il est allumé"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Cette astuce concerne une fonctionnalité permanente de l'interface utilisateur de League of Legends."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-1",
+   "claim": "Selon Coach Mysterias : la maîtrise du champion est le socle indispensable pour apprendre les fondamentaux du jeu ; sans elle, l'énergie mentale est consommée par la micro-gestion au détriment de la macro.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Principe pédagogique général"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "00:14",
+     "lang": "en",
+     "passage": "You're either going to be learning your champion and understanding how your champion functions, you could spend all your mental energy on what the champion's doing, or this is already second nature to you, and that's then going to allow you to focus on the fundamentals of the game itself",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "0-54s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "S'entraîner sur un champion jusqu'à ce que ses mécaniques soient automatiques avant de se focaliser sur la macro-stratégie.",
+   "observe": "",
+   "use": {
+    "when": "Tu souhaites améliorer tes fondamentaux de jeu (vagues, vision, objectifs) mais tu hésites encore sur tes combos ou tes dégâts.",
+    "why": "Si le champion n'est pas une seconde nature, tu ne peux pas allouer de ressources mentales à l'analyse de la carte et aux décisions stratégiques.",
+    "who": "Tout joueur cherchant à progresser, quel que soit son rôle.",
+    "how": [
+     "Choisis un champion et joue-le jusqu'à la maîtrise mécanique totale",
+     "Une fois les mécaniques automatiques, déplace ton attention sur la mini-carte et les fondamentaux"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe pédagogique intemporel sur la charge mentale, indépendant de la méta ou du patch."
+   },
+   "published": "2026-09-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-2",
+   "claim": "Selon Coach Mysterias : être un OTP (One Trick Pony) est déconseillé pour 90% des joueurs car cela crée un blocage de progression en limitant la compréhension globale des différents styles de jeu.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "L'auteur admet que c'est un bon conseil dans 1 cas sur 10 seulement"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "01:41",
+     "lang": "en",
+     "passage": "For 9 out of 10 people it's actually really bad advice. [...] they've always played one type of archetypes. So when they need to apply skills that you learned through playing other types of champions [...] then suddenly they can't do it because they've never been forced to learn it.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "81-141s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Yasuo (exemple)",
+    "Zed (exemple)",
+    "Katarina (exemple)"
+   ],
+   "use": {
+    "when": "Tu es bloqué à un palier de rang (hardstuck) en ne jouant qu'un seul champion, souvent un assassin.",
+    "why": "Jouer un seul archétype empêche d'apprendre les compétences spécifiques aux autres (ex: gestion de ligne des mages, vision des supports) nécessaires pour gagner à plus haut niveau.",
+    "who": "Joueurs de bas et moyen élo qui ne jouent qu'un seul champion complexe.",
+    "how": [
+     "Identifie si ta progression stagne malgré une bonne maîtrise mécanique",
+     "Intègre temporairement d'autres archétypes pour élargir ta vision du jeu"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil méthodologique sur l'apprentissage des archétypes, les champions cités ne sont que des exemples d'illustrations."
+   },
+   "published": "2026-09-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-4",
+   "claim": "Selon Coach Mysterias : en Émeraude et Diamant, limite ton pool à 3 champions maximum et privilégie la maîtrise individuelle à la méta du moment.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "émeraude à diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Ne pas cumuler plus d'un champion très complexe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "12:23",
+     "lang": "en",
+     "passage": "Emerald, Diamond, right, you're still not in the super big boy leagues, so you want to still keep your champion pool slightly slimmed down. [...] mastery at this point is still more important than meta.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "723-783s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "LeBlanc (exemple)",
+    "Yone (exemple)"
+   ],
+   "action": "Réduire son pool à 3 champions et s'assurer qu'ils ne sont pas tous difficiles mécaniquement.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en Émeraude ou Diamant et tu essaies de suivre la méta en changeant souvent de champion.",
+    "why": "La maîtrise du champion reste le facteur dominant pour gagner à ce niveau, avant même la puissance théorique du champion dans le patch.",
+    "who": "Joueurs de rang Émeraude et Diamant.",
+    "how": [
+     "Sélectionne tes 3 meilleurs champions",
+     "Si tu joues un champion complexe (ex: Yone), assure-toi que les deux autres sont plus simples",
+     "Ignore les changements de méta mineurs pour rester sur tes acquis"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de pool pour le milieu de classement, s'appuyant sur la stabilité plutôt que sur la méta."
+   },
+   "published": "2026-09-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-5",
+   "claim": "Selon Coach Mysterias : veigar est cité comme un exemple de champion à l'exécution simple permettant de se concentrer sur les fondamentaux du Mid (placement, vagues) en bas élo.",
+   "champions": [
+    "Veigar"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "unranked à platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "10:59",
+     "lang": "en",
+     "passage": "Veigar, mechanical execution very straightforward, macro very, very, very straightforward as well. This champ is the perfect champion, for example, to improve in this elo bracket",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "639-699s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des détails spécifiques comme la gestion des vagues ou l'utilisation de la cage qui ne sont pas explicitement mentionnés dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Jouer Veigar pendant un cycle de 60 parties pour se concentrer sur le placement et la gestion des vagues.",
+   "observe": "",
+   "use": {
+    "when": "Tu débutes au Mid ou tu veux stabiliser tes résultats en bas élo.",
+    "why": "",
+    "who": "Débutants ou joueurs en difficulté au Mid (jusqu'en Platine).",
+    "how": [
+     "Utilise Veigar pour apprendre les bases du mid game",
+     "Focalise-toi sur tes points de référence (quand utiliser la cage, quand farmer)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "sur-generalisation"
+    ],
+    "why": "L'affirmation 'idéal' est une sur-généralisation d'un exemple. De plus, l'efficacité de Veigar est liée à l'équilibrage (patch 14.14 vs 26.23)."
+   },
+   "published": "2026-09-06",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-6",
+   "claim": "Selon Coach Mysterias : leBlanc ne devrait pas être utilisée comme champion secondaire car elle nécessite des centaines de parties et une gestion macro extrêmement complexe pour être efficace.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "19:57",
+     "lang": "en",
+     "passage": "I immediately told him not a smart idea having LeBlanc as your secondary. LeBlanc is a champ that you are only going to get good at if you play hundreds of games, and the mid game macro on this champ is incredibly, incredibly difficult.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "1177-1237s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ahri (exemple)",
+    "Twisted Fate (exemple)"
+   ],
+   "action": "Remplacer LeBlanc par un champion plus simple comme Ahri si elle n'est pas ton choix principal.",
+   "observe": "",
+   "use": {
+    "when": "Tu cherches un second champion pour ton pool Mid Lane et tu penses à LeBlanc pour sa mobilité.",
+    "why": "L'investissement en temps pour maîtriser sa macro est trop élevé pour un champion que tu ne joues pas majoritairement.",
+    "who": "Joueurs cherchant un champion secondaire fiable.",
+    "how": [
+     "Évalue ton temps de jeu disponible",
+     "Si tu ne peux pas lui dédier des centaines de parties, choisis Ahri à la place"
+    ],
+    "notWhen": "Si LeBlanc est ton champion principal (OTP ou main)."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Analyse de la courbe d'apprentissage de LeBlanc qui reste pertinente malgré les patchs en raison de la nature de son kit."
+   },
+   "published": "2026-09-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-pOJ9UGAtGt0-5",
+   "claim": "Selon Chreak : erreur fréquente : tenter de tuer un adversaire qui possède la rune Plaque d'os en un seul combo. Il faut d'abord déclencher la rune avec un petit échange avant de lancer le burst.",
+   "champions": [
+    "Veigar"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "rune:Plaque d'os"
+   ],
+   "conditions": [
+    "L'adversaire possède la rune Plaque d'os"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "or",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-pOJ9UGAtGt0",
+     "locator": "05:04",
+     "lang": "fr",
+     "passage": "C'est plus que je ne peux pas le one-shot quand il joue Bone Plating. Tu dois faire deux trades : le premier pour enlever Bone Plating, et le deuxième pour le one-shot.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "284-344s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste qualifie la situation d'erreur fréquente et détaille le fonctionnement technique de la rune, ce que l'auteur ne fait pas explicitement."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer une auto-attaque ou un Q pour retirer la Plaque d'os avant d'utiliser l'ultime.",
+   "observe": "Efficacité du burst lors du second échange.",
+   "use": {
+    "when": "En phase de lane, avant de tenter un all-in sur un adversaire tanky ou protégé par des runes.",
+    "why": "",
+    "who": "Veigar mid",
+    "how": [
+     "Vérifier si l'adversaire a la rune active (icône verte)",
+     "Le toucher une fois pour la mettre en récupération",
+     "Attendre quelques secondes et lancer le combo complet"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil méthodologique pertinent sur l'interaction entre un burst mage et la rune Plaque d'os, toujours valable dans le jeu actuel."
+   },
+   "published": "2022-04-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-8Gsm5YXEX0U-1",
+   "claim": "Selon Chreak : face à un matchup très défavorable en midlane comme Anivia, prends le Fantôme et des sorts défensifs, et achète une Potion de corruption pour survivre au poke.",
+   "champions": [
+    "Ryze",
+    "Anivia"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "build"
+   ],
+   "matchup": {
+    "vs": "Anivia"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "S12"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Potion de corruption",
+    "summoner:Fantôme"
+   ],
+   "conditions": [
+    "face à un matchup défavorable de type Anivia"
+   ],
+   "limits": [
+    "basé sur une partie de niveau Challenger"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:15]",
+     "lang": "fr",
+     "passage": "Alors Ryze, évidemment, summoners défensifs parce que le matchup est injouable face à Anivia, c'est l'un des pires counter matchups.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-08",
+      "window": "0-55s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:21]",
+     "lang": "fr",
+     "passage": "Moi je prends le Ghost, vous pouvez prendre TP selon le matchup."
+    },
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:50]",
+     "lang": "fr",
+     "passage": "Là je joue face à Anivia donc j'ai pris potion de corruption parce que je vais me faire cyber-bully face à face"
+    }
+   ],
+   "mentions": [],
+   "action": "Prends Fantôme et une Potion de corruption en début de partie face à Anivia.",
+   "observe": "Ta tenue de ligne et ta survie face au poke adverse.",
+   "use": {
+    "when": "tu te trouves en phase de lane mid contre un matchup très défavorable comme Anivia",
+    "why": "parce que le matchup est injouable en 1v1 et que tu vas subir un fort poke",
+    "who": "Ryze mid contre Anivia",
+    "how": [
+     "Sélectionne le sort d'invocateur Fantôme",
+     "Achète une Potion de corruption au démarrage"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèle aux passages cités, le contexte d'usage est complet et décrit un choix de matchup spécifique d'un joueur Challenger."
+   },
+   "published": "2022-06-05",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-08",
+   "validity": {
+    "checkedAt": "2026-12-08",
+    "checkedPatch": "26.23"
+   },
+   "verified": {
+    "at": "2026-12-08",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-08"
   }
  ],
- "updatedAt": "2026-12-07T08:55:45.736Z"
+ "updatedAt": "2026-12-08T02:21:27.708Z"
 }

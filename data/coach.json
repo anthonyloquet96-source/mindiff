@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:55:47.533Z",
+ "generatedAt": "2026-12-08T02:21:29.199Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -384,15 +384,16 @@
    },
    "Anivia": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "champion",
-     "matchup"
+     "matchup",
+     "lane",
+     "build"
     ],
-    "actions": 0,
+    "actions": 1,
     "official": 6,
-    "coaching": 0,
-    "officialOnly": true
+    "coaching": 1
    },
    "Annie": {
     "role": null,
@@ -1089,16 +1090,17 @@
    },
    "LeBlanc": {
     "role": null,
-    "units": 7,
+    "units": 8,
     "themes": [
      "champion",
      "matchup",
      "lane",
-     "build"
+     "build",
+     "methode"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 6,
-    "coaching": 1
+    "coaching": 2
    },
    "Lee Sin": {
     "role": null,
@@ -1537,16 +1539,17 @@
    },
    "Ryze": {
     "role": null,
-    "units": 7,
+    "units": 8,
     "themes": [
      "champion",
      "matchup",
      "lane",
-     "vagues"
+     "vagues",
+     "build"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 6,
-    "coaching": 1
+    "coaching": 2
    },
    "Sejuani": {
     "role": null,
@@ -1915,16 +1918,17 @@
    },
    "Veigar": {
     "role": null,
-    "units": 7,
+    "units": 8,
     "themes": [
      "champion",
      "matchup",
      "macro",
-     "survie"
+     "survie",
+     "methode"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 6,
-    "coaching": 1
+    "coaching": 2
    },
    "Vel'Koz": {
     "role": null,
@@ -2456,15 +2460,15 @@
    }
   },
   "themes": {
-   "lane": 284,
+   "lane": 285,
    "survie": 70,
    "teamfight": 48,
    "synergie": 14,
-   "matchup": 59,
-   "methode": 83,
+   "matchup": 61,
+   "methode": 88,
    "vagues": 155,
-   "vision": 53,
-   "macro": 223,
+   "vision": 54,
+   "macro": 225,
    "jungle": 126
   },
   "partial": [
@@ -3414,7 +3418,11 @@
    "u-ai-yt-X07beO695DM-2",
    "u-ai-yt-X07beO695DM-3",
    "u-ai-yt-U-__0XcT6Q4-4",
-   "u-ai-yt-d75rSe6gVP8-1"
+   "u-ai-yt-d75rSe6gVP8-1",
+   "u-ai-yt-3wjwQrMW1Ms-1",
+   "u-ai-yt-MKbHH0hnQEY-1",
+   "u-ai-yt-MKbHH0hnQEY-2",
+   "u-ai-yt-MKbHH0hnQEY-4"
   ]
  },
  "sources": [
@@ -14676,11 +14684,11 @@
    "published": "2022-04-03",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
    "descriptionExcerpt": "En live tous les jours en aprem : https://www.twitch.tv/chreak\nDiscord à rejoindre : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol\n\n00:00 Résultat du vote\n00:19 Starter item\n00:58 Phase de lane\n03:56 Premier kill\n04:18 Runes \n04:49 Gameplay\n06:02 Items\n07:10 Gameplay\n12:",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.6-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -14693,7 +14701,35 @@
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
-   "queueRank": 1703
+   "queueRank": 1703,
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "f2cfad9625a78d4a345e3ea2b32b2c1d04c975e78643e542e5f5ead37715b2ca",
+    "segments": 57,
+    "observations": 39,
+    "duration": "13:58",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 92460
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 4,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "L'auteur utilise les termes anglais : Tear (Larme de la déesse), Bone Plating (Plaque d'os), Everfrost (Gel éternel), Tabi (Coques en acier)."
+    }
+   ],
+   "learn": "Ce contenu enseigne que la puissance de Veigar repose sur une discipline de farm extrême (9-10 CS/min) et qu'une fois son noyau de dégâts acquis, il doit privilégier des objets défensifs pour maximiser son utilité en combat.",
+   "quality": {
+    "level": "moyenne",
+    "why": "L'auteur donne des principes de haut niveau (Challenger) très clairs sur le farm et le build hybride, mais le gameplay montré est de niveau Silver/Gold et certains objets cités (Gel éternel) n'existent plus."
+   }
   },
   {
    "id": "c-yt-SxZepH5RkfY",
@@ -15825,7 +15861,7 @@
    "retrievedAt": "2026-10-21",
    "patch": null,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "En live sur : https://www.twitch.tv/chreak\nRejoingnez le discord : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol\n\n00:00 Vote\n00:26 Runes et Game plan\n01:02 Phase de lane\n03:19 Kill early\n04:39 Gameplay\n08:51 Side lane\n12:08 Recap\n\nMONTAGE \n\nTwitter : @Kiratu_\nMail pro : ",
    "backfill": true,
    "note": "Lue par gemini-3.6-flash : transcription et 37 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -15853,6 +15889,25 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 84353
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 6,
+   "alertes": [
+    {
+     "code": "autre",
+     "detail": "Le contenu date de la saison 12. L'objet 'Gel éternel' (Everfrost) cité comme coeur de build a été supprimé du jeu."
+    },
+    {
+     "code": "traduction",
+     "detail": "L'auteur mentionne 'faire des Reginald', une référence communautaire désignant le fait de se tromper de carte (tirer une bleue au lieu d'une jaune)."
+    }
+   ],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "Le guide explique très bien les concepts de macro et de gestion de lane spécifiques à TF, mais les recommandations d'objets (Everfrost) et de runes (Désintégrateur) sont obsolètes depuis les changements de saison."
    }
   },
   {
@@ -16269,11 +16324,11 @@
    "published": "2022-01-05",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
    "descriptionExcerpt": "En live tous les jours à 9h30 et + encore : https://www.twitch.tv/chreak\nDiscord pas suspect : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.6-flash : transcription et 20 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 12,
     "matched": [
@@ -16284,6 +16339,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de Chreak ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "d1475e3e0642d9737d987f4df826d6b38fd8501f45b5aa15cd94211851a1c1ca",
+    "segments": 12,
+    "observations": 20,
+    "duration": "16:28",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 94423
    }
   },
   {
@@ -16940,7 +17008,7 @@
    "retrievedAt": "2026-10-21",
    "patch": "S12",
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "En live sur : https://www.twitch.tv/chreak\nRejoingnez le discord : https://discord.gg/4CXfNynYEa\nTwitter - https://www.twitter.com/Chreak_Lol\n\nMONTAGE \n\nTwitter : @Kiratu_\nMail pro : [e-mail]\n\n00:00 Vote\n00:14 Game plan\n01:11 Phase de lane\n02:39 Kill early\n02:59 Phase de lane\n07:31",
    "backfill": true,
    "note": "Lue par gemini-3-flash-preview : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -16967,6 +17035,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 92072
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Comment jouer Ryze en saison 12 en misant sur la mobilité (Fantôme, Célérité, Chasseur acharné) et la supériorité numérique grâce aux décalages avec l'ultime face aux matchups difficiles.",
+   "quality": {
+    "level": "élevée",
+    "why": "Le guide détaille précisément les choix d'objets, de runes, de sorts d'invocateur et de gestion des vagues en expliquant le raisonnement derrière chaque action face à un matchup difficile."
    }
   },
   {
@@ -19228,11 +19306,11 @@
    "lang": "en",
    "published": "2026-09-06",
    "retrievedAt": "2026-10-21",
-   "patch": null,
+   "patch": "14.14",
    "views": 101000,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.6-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "📈If you want to get personalised champion pool advice and coaching: https://wtl.lol/coachmysterias\n✅Use code: TIM10 for $10 off (All Roles)\n\n\n\n0:00 Intro\n0:13 Champion pool fundamentals\n4:40 Unranked to Platinum\n11:53 Emerald to Challenger \nI recommend watching the previous sect",
    "triage": {
     "score": 8,
@@ -19246,7 +19324,35 @@
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
-   "queueRank": 1668
+   "queueRank": 1668,
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "d4e8709a3fa5d34b3ffbca3659f49313a58dce95b0e4fa4eacf3d801bc6af91f",
+    "segments": 36,
+    "observations": 39,
+    "duration": "24:43",
+    "videoKind": "guide",
+    "gameplayShown": false,
+    "tokens": 152405
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 2,
+   "alertes": [
+    {
+     "code": "autre",
+     "detail": "Le contenu date du patch 14.14 (juillet 2024), ce qui rend les tier-lists de champions obsolètes pour le patch courant 26.23. Les principes de structure de pool restent cependant valables."
+    }
+   ],
+   "learn": "Tu peux apprendre à structurer ton pool de champions selon ton rang, en privilégiant la maîtrise mécanique et la diversité des archétypes plutôt que la méta, pour garantir une progression constante.",
+   "quality": {
+    "level": "élevée",
+    "why": "Le contenu est très structuré par rang, propose des méthodologies concrètes (cycling) et s'appuie sur des exemples de coaching réels."
+   }
   },
   {
    "id": "c-yt-IgPYxU_VUkU",
@@ -19730,7 +19836,7 @@
    "published": "2026-08-04",
    "retrievedAt": "2026-10-21",
    "patch": "2026-08-04",
-   "views": 17000,
+   "views": 18000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.5-flash-lite : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -21314,7 +21420,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 794,
+   "views": 795,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -21372,7 +21478,7 @@
    "published": "2026-03-18",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 997,
+   "views": 1000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -22004,6 +22110,31 @@
    "queueRank": 101
   },
   {
+   "id": "c-yt-rjtJF-xUvDI",
+   "sourceId": "yt-2-8sga9qex",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=rjtJF-xUvDI",
+   "title": "[헤카림 정글] 대 엘리스 무조건 이기는 초반  \"일방적 갱킹 운영방법\" 갱킹 원천봉쇄하고 '15분 서렌'",
+   "author": "경희대 챌린저 정글러 [비굿펄]",
+   "lang": "ko",
+   "published": "2026-09-12",
+   "retrievedAt": "2026-10-21",
+   "patch": null,
+   "views": 4400,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "descriptionExcerpt": "⚡ 챌린저를 가게 만들어준 \"비굿펄의 정글학개론\" -\n🔥책, 강의, 후기 : https://bit.ly/3PqxpmS\n🔥문의 : [e-mail] , 디스코드 : haku_99_\n(문의는 메일이나 디코로만 주세요!, 긱스X)\n\n✅ 왜 '굳이' 내 정글 캠프(작골, 칼날부리)를 안 먹고 버리는 걸까?\n✅ 1킬을 딸 수 있는 탑을 무시하고서라도 시야와 바텀을 지켜야 하는 이유\n✅ 초반 불리한 상성(엘리스)을 역으로 15분 만에 끝내버리는 궁극의 시야 장악술\n\n단순히 캠프를 먹고 갱을",
+   "triage": {
+    "score": 0,
+    "matched": [],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "queueRank": 238
+  },
+  {
    "id": "c-yt-WK8B_VPJhqE",
    "sourceId": "yt-2-8sga9qex",
    "type": "video",
@@ -22014,7 +22145,7 @@
    "published": "2026-02-26",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 6500,
+   "views": 6600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -26588,7 +26719,7 @@
    "published": "2026-10-26",
    "retrievedAt": "2026-10-28",
    "patch": null,
-   "views": 50000,
+   "views": 51000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -26736,7 +26867,7 @@
    "published": "2026-10-27",
    "retrievedAt": "2026-10-28",
    "patch": null,
-   "views": 598,
+   "views": 601,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28393,7 +28524,7 @@
    "ageMonths": 1,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28932,7 +29063,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 417,
+   "views": 423,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -29240,7 +29371,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 5400,
+   "views": 5500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -29270,7 +29401,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 8200,
+   "views": 8300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -30272,7 +30403,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-02",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36042,7 +36173,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 110000,
+   "views": 111000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36069,7 +36200,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-06",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -36625,7 +36756,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-07",
    "patch": null,
-   "views": 4,
+   "views": 1000000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37405,7 +37536,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 5100,
+   "views": 5200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -37460,7 +37591,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 400,
+   "views": 402,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39553,7 +39684,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-13",
    "patch": null,
-   "views": 127000,
+   "views": 128000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39683,7 +39814,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-14",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40206,7 +40337,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": null,
-   "views": 163000,
+   "views": 165000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40494,7 +40625,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-16",
    "patch": null,
-   "views": 9400,
+   "views": 9500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46071,7 +46202,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 34000,
+   "views": 35000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46208,7 +46339,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 31000,
+   "views": 32000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46292,7 +46423,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46686,7 +46817,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 9200,
+   "views": 9300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46769,7 +46900,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 7500,
+   "views": 7600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46796,7 +46927,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 2200,
+   "views": 2300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -46823,7 +46954,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 7000,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47234,7 +47365,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 12,
+   "views": 13,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47443,7 +47574,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 8300,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47470,7 +47601,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-25",
    "patch": null,
-   "views": 9200,
+   "views": 9300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47581,7 +47712,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 26000,
+   "views": 27000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47706,7 +47837,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 8100,
+   "views": 8300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47736,7 +47867,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 5700,
+   "views": 5900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47894,7 +48025,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 21000,
+   "views": 22000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47921,7 +48052,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 7400,
+   "views": 7600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48331,7 +48462,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-28",
    "patch": null,
-   "views": 9100,
+   "views": 9200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48357,7 +48488,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-28",
    "patch": null,
-   "views": 7600,
+   "views": 7700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48956,7 +49087,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 26000,
+   "views": 27000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48982,7 +49113,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 6,
+   "views": 7,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49266,7 +49397,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 45000,
+   "views": 47000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49378,7 +49509,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 6900,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49433,7 +49564,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7100,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49460,7 +49591,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 44000,
+   "views": 45000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49632,7 +49763,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 32000,
+   "views": 33000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49659,7 +49790,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7300,
+   "views": 7800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49685,7 +49816,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 4300,
+   "views": 5200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49928,7 +50059,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 14000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49956,7 +50087,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 5000,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49986,7 +50117,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 5400,
+   "views": 6100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50014,7 +50145,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 2200,
+   "views": 2500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50147,7 +50278,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 1,
+   "views": 2,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50173,7 +50304,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 10000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50200,7 +50331,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 12000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50326,7 +50457,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 2900,
+   "views": 3300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50462,7 +50593,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-07",
    "patch": null,
-   "views": 3800,
+   "views": 18000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50541,7 +50672,7 @@
    "retrievedAt": "2026-12-07",
    "patch": "14.10",
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "descriptionExcerpt": "",
    "backfill": true,
    "queueRank": 237,
@@ -50568,6 +50699,94 @@
     "videoKind": "analyse-de-partie",
     "gameplayShown": true,
     "tokens": 210577
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Privilégier le build AD sur Katarina pour carry en SoloQueue et se positionner top side avant l'apparition du Nashor.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Partie commentée en direct au niveau Master apportant des choix de build et des réflexes macro spontanés."
+   }
+  },
+  {
+   "id": "c-yt-NiRprcOwzfA",
+   "sourceId": "yt-mysteriaslol",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=NiRprcOwzfA",
+   "title": "How to Carry in Bad Matchups on Mid Lane - My Full Framework",
+   "author": "Mysteriaslol",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-08",
+   "patch": null,
+   "views": 1600,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "mid",
+     "how to",
+     "matchup"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-3wjwQrMW1Ms",
+   "sourceId": "yt-ramyaura",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=3wjwQrMW1Ms",
+   "title": "SHROOMS ARE OP IN THIS MATCHUP!!",
+   "author": "RamyAura",
+   "lang": "en",
+   "published": null,
+   "retrievedAt": "2026-12-08",
+   "patch": null,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "descriptionExcerpt": "",
+   "backfill": true,
+   "queueRank": 239,
+   "note": "Lue par gemini-3.6-flash : transcription et 22 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 14,
+    "matched": [
+     "matchup"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "file de lecture (inventaire du 21/10/2026) ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-08",
+    "sha256": "b8415def296a97f4e8e261cbc5797520c3b0ae6f8b16a6fb110efa2ea166bc5c",
+    "segments": 172,
+    "observations": 22,
+    "duration": "31:40",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 189892
+   },
+   "analyzedAt": "2026-12-08",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Ce contenu explique le combo rapide de Teemo pour contrer la ruée de Gragas (E) ainsi qu'une astuce d'interface avec la touche Tab pour détecter si un ennemi est visible sur la carte.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Le contenu présente des explications claires et motivées sur une mécanique de matchup et une habitude d'interface, bien que le rang des joueurs et le patch précis ne soient pas indiqués."
    }
   }
  ],
@@ -145179,6 +145398,725 @@
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Mq4wczL0DB8-1",
+   "claim": "Selon Raiko - League of Legends : jouer Katarina avec un build orienté dégâts d'attaque (AD) facilite la capacité à porter seul la partie (1v9) en file solo à haut niveau.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "En SoloQueue au niveau Master"
+   ],
+   "limits": [
+    "Avis personnel de l'auteur sur une seule partie"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Mq4wczL0DB8",
+     "locator": "27:03",
+     "lang": "es",
+     "passage": "Parce que c'est plus facile d'un 1v9 avec Kata AD à cet elo, c'est tout.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-08",
+      "window": "1603-1663s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Mq4wczL0DB8",
+     "locator": "27:10",
+     "lang": "es",
+     "passage": "Kata AD pour gagner, c'est tout."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester Katarina AD au mid pour mieux porter les parties indécises.",
+   "observe": "",
+   "use": {
+    "when": "Quand tu joues Katarina au mid et que tu dois porter une partie difficile en SoloQueue.",
+    "why": "Selon l'auteur, le build AD permet plus facilement de 1v9 à cet échelon de jeu.",
+    "who": "Joueurs de Katarina au mid",
+    "how": [
+     "Privilégier une orientation d'items AD sur Katarina mid"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.10) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.10 : 301 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-3wjwQrMW1Ms-1",
+   "claim": "Selon RamyAura : consulter rapidement le tableau des scores (Tab) permet de vérifier si un ennemi est actuellement visible sur la carte : son portrait est pleinement éclairé sans point d'interrogation lorsqu'il est visible par l'équipe.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "vision",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-3wjwQrMW1Ms",
+     "locator": "[09:28]-[09:39]",
+     "lang": "en",
+     "passage": "Cuz like if I know whereabouts someone is, let's say I know Kindred's top side, and I press Tab and she shows up, you see how she has the question mark on her now? But if she was like Akali, which is lit up, then I know she's on the map somewhere.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "548-608s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Kindred (exemple)",
+    "Akali (exemple)"
+   ],
+   "action": "Presser brièvement la touche Tab pour vérifier l'état d'éclairage des portraits des ennemis.",
+   "observe": "L'absence de point d'interrogation sur l'icône confirme qu'au moins un coéquipier ou une balise voit le champion.",
+   "use": {
+    "when": "Tu cherches à savoir si le jungler ou un roamer adverse est actuellement révélé sur la carte",
+    "why": "Cela permet de vérifier instantanément sur le tableau des scores la présence en vision d'un ennemi sans avoir à scruter l'ensemble de la mini-carte.",
+    "who": "Tout joueur quel que soit son poste",
+    "how": [
+     "Activer la touche Tab",
+     "Regarder le portrait du jungler ou du champion recherché",
+     "Vérifier si le portrait arbore un point d'interrogation ou s'il est allumé"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-08",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-1",
+   "claim": "Selon Coach Mysterias : la maîtrise du champion est le socle indispensable pour apprendre les fondamentaux du jeu ; sans elle, l'énergie mentale est consommée par la micro-gestion au détriment de la macro.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "macro"
+   ],
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "limits": [
+    "Principe pédagogique général"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "00:14",
+     "lang": "en",
+     "passage": "You're either going to be learning your champion and understanding how your champion functions, you could spend all your mental energy on what the champion's doing, or this is already second nature to you, and that's then going to allow you to focus on the fundamentals of the game itself",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "0-54s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "S'entraîner sur un champion jusqu'à ce que ses mécaniques soient automatiques avant de se focaliser sur la macro-stratégie.",
+   "observe": "",
+   "use": {
+    "when": "Tu souhaites améliorer tes fondamentaux de jeu (waves, vision, objectifs) mais tu hésites encore sur tes combos ou tes dégâts.",
+    "why": "Si le champion n'est pas une seconde nature, tu ne peux pas allouer de ressources mentales à l'analyse de la carte et aux décisions stratégiques.",
+    "who": "Tout joueur cherchant à progresser, quel que soit son rôle.",
+    "how": [
+     "Choisis un champion et joue-le jusqu'à la maîtrise mécanique totale",
+     "Une fois les mécaniques automatiques, déplace ton attention sur la mini-carte et les fondamentaux"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-09-06",
+   "analyzedAt": "2026-12-08",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-2",
+   "claim": "Selon Coach Mysterias : être un OTP (One Trick Pony) est déconseillé pour 90% des joueurs car cela crée un blocage de progression en limitant la compréhension globale des différents styles de jeu.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "limits": [
+    "L'auteur admet que c'est un bon conseil dans 1 cas sur 10 seulement"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "01:41",
+     "lang": "en",
+     "passage": "For 9 out of 10 people it's actually really bad advice. [...] they've always played one type of archetypes. So when they need to apply skills that you learned through playing other types of champions [...] then suddenly they can't do it because they've never been forced to learn it.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "81-141s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Yasuo (exemple)",
+    "Zed (exemple)",
+    "Katarina (exemple)"
+   ],
+   "use": {
+    "when": "Tu es bloqué à un palier de rang (hardstuck) en ne jouant qu'un seul champion, souvent un assassin.",
+    "why": "Jouer un seul archétype empêche d'apprendre les compétences spécifiques aux autres (ex: gestion de lane des mages, vision des supports) nécessaires pour gagner à plus haut niveau.",
+    "who": "Joueurs de bas et moyen élo qui ne jouent qu'un seul champion complexe.",
+    "how": [
+     "Identifie si ta progression stagne malgré une bonne maîtrise mécanique",
+     "Intègre temporairement d'autres archétypes pour élargir ta vision du jeu"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-09-06",
+   "analyzedAt": "2026-12-08",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-4",
+   "claim": "Selon Coach Mysterias : en Émeraude et Diamant, limite ton pool à 3 champions maximum et privilégie la maîtrise individuelle à la méta du moment.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "émeraude à diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ne pas cumuler plus d'un champion très complexe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "12:23",
+     "lang": "en",
+     "passage": "Emerald, Diamond, right, you're still not in the super big boy leagues, so you want to still keep your champion pool slightly slimmed down. [...] mastery at this point is still more important than meta.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "723-783s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "LeBlanc (exemple)",
+    "Yone (exemple)"
+   ],
+   "action": "Réduire son pool à 3 champions et s'assurer qu'ils ne sont pas tous difficiles mécaniquement.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en Émeraude ou Diamant et tu essaies de suivre la méta en changeant souvent de champion.",
+    "why": "La maîtrise du champion reste le facteur dominant pour gagner à ce niveau, avant même la puissance théorique du champion dans le patch.",
+    "who": "Joueurs de rang Émeraude et Diamant.",
+    "how": [
+     "Sélectionne tes 3 meilleurs champions",
+     "Si tu joues un champion complexe (ex: Yone), assure-toi que les deux autres sont plus simples",
+     "Ignore les changements de méta mineurs pour rester sur tes acquis"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-09-06",
+   "analyzedAt": "2026-12-08",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-5",
+   "claim": "Selon Coach Mysterias : veigar est cité comme un exemple de champion à l'exécution simple permettant de se concentrer sur les fondamentaux du Mid (placement, waves) en bas élo.",
+   "champions": [
+    "Veigar"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "unranked à platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "10:59",
+     "lang": "en",
+     "passage": "Veigar, mechanical execution very straightforward, macro very, very, very straightforward as well. This champ is the perfect champion, for example, to improve in this elo bracket",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "639-699s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des détails spécifiques comme la gestion des vagues ou l'utilisation de la cage qui ne sont pas explicitement mentionnés dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Jouer Veigar pendant un cycle de 60 parties pour se concentrer sur le placement et la gestion des vagues.",
+   "observe": "",
+   "use": {
+    "when": "Tu débutes au Mid ou tu veux stabiliser tes résultats en bas élo.",
+    "why": "",
+    "who": "Débutants ou joueurs en difficulté au Mid (jusqu'en Platine).",
+    "how": [
+     "Utilise Veigar pour apprendre les bases du mid game",
+     "Focalise-toi sur tes points de référence (quand utiliser la cage, quand farmer)"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-09-06",
+   "analyzedAt": "2026-12-08",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-MKbHH0hnQEY : l'extrait 639-699s ne dit pas exactement cela (Le conseil ajoute des détails spécifiques comme la gestion des vagues ou l'utilisation de la cage qui ne sont pas explicitement mentionnés dans l'extrait.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : L'affirmation 'idéal' est une sur-généralisation d'un exemple. De plus, l'efficacité de Veigar est liée à l'équilibrage (patch 14.14 vs 26.23)."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.14 : 297 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MKbHH0hnQEY-6",
+   "claim": "Selon Coach Mysterias : leBlanc ne devrait pas être utilisée comme champion secondaire car elle nécessite des centaines de parties et une gestion macro extrêmement complexe pour être efficace.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MKbHH0hnQEY",
+     "locator": "19:57",
+     "lang": "en",
+     "passage": "I immediately told him not a smart idea having LeBlanc as your secondary. LeBlanc is a champ that you are only going to get good at if you play hundreds of games, and the mid game macro on this champ is incredibly, incredibly difficult.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "1177-1237s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ahri (exemple)",
+    "Twisted Fate (exemple)"
+   ],
+   "action": "Remplacer LeBlanc par un champion plus simple comme Ahri si elle n'est pas ton choix principal.",
+   "observe": "",
+   "use": {
+    "when": "Tu cherches un second champion pour ton pool Mid Lane et tu penses à LeBlanc pour sa mobilité.",
+    "why": "L'investissement en temps pour maîtriser sa macro est trop élevé pour un champion que tu ne joues pas majoritairement.",
+    "who": "Joueurs cherchant un champion secondaire fiable.",
+    "how": [
+     "Évalue ton temps de jeu disponible",
+     "Si tu ne peux pas lui dédier des centaines de parties, choisis Ahri à la place"
+    ],
+    "notWhen": "Si LeBlanc est ton champion principal (OTP ou main)."
+   },
+   "published": "2026-09-06",
+   "analyzedAt": "2026-12-08",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-pOJ9UGAtGt0-5",
+   "claim": "Selon Chreak : erreur fréquente : tenter de tuer un adversaire qui possède la rune Plaque d'os en un seul combo. Il faut d'abord déclencher la rune avec un petit échange avant de lancer le burst.",
+   "champions": [
+    "Veigar"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "L'adversaire possède la rune Plaque d'os"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "or",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-pOJ9UGAtGt0",
+     "locator": "05:04",
+     "lang": "fr",
+     "passage": "C'est plus que je ne peux pas le one-shot quand il joue Bone Plating. Tu dois faire deux trades : le premier pour enlever Bone Plating, et le deuxième pour le one-shot.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-08",
+      "window": "284-344s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste qualifie la situation d'erreur fréquente et détaille le fonctionnement technique de la rune, ce que l'auteur ne fait pas explicitement."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer une auto-attaque ou un Q pour retirer la Plaque d'os avant d'utiliser l'ultime.",
+   "observe": "Efficacité du burst lors du second échange.",
+   "use": {
+    "when": "En phase de lane, avant de tenter un all-in sur un adversaire tanky ou protégé par des runes.",
+    "why": "",
+    "who": "Veigar mid",
+    "how": [
+     "Vérifier si l'adversaire a la rune active (icône verte)",
+     "Le toucher une fois pour la mettre en récupération",
+     "Attendre quelques secondes et lancer le combo complet"
+    ],
+    "notWhen": ""
+   },
+   "published": "2022-04-03",
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2022 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-pOJ9UGAtGt0 : l'extrait 284-344s ne dit pas exactement cela (L'analyste qualifie la situation d'erreur fréquente et détaille le fonctionnement technique de la rune, ce que l'auteur ne fait pas explicitement.)."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-pOJ9UGAtGt0 publié le 2022-04-03 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-8Gsm5YXEX0U-1",
+   "claim": "Selon Chreak : face à un matchup très défavorable en midlane comme Anivia, prends le Fantôme et des sorts défensifs, et achète une Potion de corruption pour survivre au poke.",
+   "champions": [
+    "Ryze",
+    "Anivia"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "build"
+   ],
+   "matchup": {
+    "vs": "Anivia"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "S12"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "face à un matchup défavorable de type Anivia"
+   ],
+   "limits": [
+    "basé sur une partie de niveau Challenger"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:15]",
+     "lang": "fr",
+     "passage": "Alors Ryze, évidemment, summoners défensifs parce que le matchup est injouable face à Anivia, c'est l'un des pires counter matchups.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-08",
+      "window": "0-55s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:21]",
+     "lang": "fr",
+     "passage": "Moi je prends le Ghost, vous pouvez prendre TP selon le matchup."
+    },
+    {
+     "content": "c-yt-8Gsm5YXEX0U",
+     "locator": "[00:50]",
+     "lang": "fr",
+     "passage": "Là je joue face à Anivia donc j'ai pris potion de corruption parce que je vais me faire cyber-bully face à face"
+    }
+   ],
+   "mentions": [],
+   "action": "Prends Fantôme et une Potion de corruption en début de partie face à Anivia.",
+   "observe": "Ta tenue de ligne et ta survie face au poke adverse.",
+   "use": {
+    "when": "tu te trouves en phase de lane mid contre un matchup très défavorable comme Anivia",
+    "why": "parce que le matchup est injouable en 1v1 et que tu vas subir un fort poke",
+    "who": "Ryze mid contre Anivia",
+    "how": [
+     "Sélectionne le summoner Fantôme",
+     "Achète une Potion de corruption au démarrage"
+    ],
+    "notWhen": ""
+   },
+   "published": "2022-06-05",
+   "analyzedAt": "2026-12-08",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2022 (patch S12) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-8Gsm5YXEX0U : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-8Gsm5YXEX0U publié le 2022-06-05 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-8Gsm5YXEX0U : lu par gemini-3-flash-preview (1 image/s) ; passage à vérifier sur la vidéo ([00:21])."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-8Gsm5YXEX0U publié le 2022-06-05 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-8Gsm5YXEX0U : lu par gemini-3-flash-preview (1 image/s) ; passage à vérifier sur la vidéo ([00:50])."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-8Gsm5YXEX0U publié le 2022-06-05 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
     }
    ]
   }

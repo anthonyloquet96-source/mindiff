@@ -117075,7 +117075,922 @@
    },
    "version": 1,
    "firstSeen": "2026-12-08"
+  },
+  {
+   "id": "u-ai-yt-Ismo17spEg8-1",
+   "claim": "Selon Sinerias : ne cherche à te battre que lorsque ton équipe est en supériorité numérique et replie-toi systématiquement si les adversaires sont plus nombreux. Même avec une large avance individuelle, prendre un combat en infériorité numérique conduit généralement à une défaite et permet à l'ennemi de revenir dans la partie.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "teamfight",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[00:47]",
+     "lang": "en",
+     "passage": "Especially in lower elo, I would say below Platinum elo, numbers advantage is one of the biggest reasons why people throw and also one of the highest chances you can win your games.",
+     "autoChecked": {
+      "by": "gemini-3.7-flash",
+      "at": "2026-12-09",
+      "window": "27-87s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur demande de respecter l'avantage numérique et d'éviter d'engager en infériorité numérique, mais il n'impose pas de ne se battre exclusivement qu'en surnombre ni de fuir systématiquement."
+     }
+    },
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[01:14]",
+     "lang": "en",
+     "passage": "Even if you are, let's say, 8-0 and you fight with your support against four enemies, it's a 2v4, you're most likely going to lose, and then enemies can comeback."
+    },
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[01:23]",
+     "lang": "en",
+     "passage": "So please, respect numbers advantage. So try to fight in numbers, try to kill the enemies when you are outnumbering them, and whenever the enemies outnumbering you, you have respect for that, and you retreat."
+    }
+   ],
+   "mentions": [],
+   "action": "Compter les effectifs présents avant d'engager, attaquer en supériorité numérique et battre en retraite immédiatement en infériorité numérique.",
+   "observe": "Le nombre de champions alliés et ennemis visibles dans la zone d'escarmouche avant d'initier un combat.",
+   "use": {
+    "when": "Lors d'une prise de décision pour engager ou continuer une escarmouche ou un combat d'équipe.",
+    "why": "L'avantage numérique offre des chances de victoire extrêmement élevées, alors que se battre en infériorité numérique est la cause majeure de défaites évitables (throws) et de comebacks adverses.",
+    "who": "Tous les joueurs de solo queue, en particulier à un niveau inférieur à Platine.",
+    "how": [
+     "Vérifier le nombre de joueurs alliés et adverses sur la zone du combat.",
+     "Engager et tenter d'éliminer les adversaires si ton équipe est en supériorité numérique.",
+     "Te replier sans combattre dès que les ennemis sont plus nombreux."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel sur l'avantage numérique fidèlement retranscrit et applicable en jeu."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-Ismo17spEg8-2",
+   "claim": "Selon Sinerias : respecte les pics de puissance des adversaires lorsqu'ils complètent leurs objets, synchronise tes rappels en base pour finaliser tes propres objets majeurs et ne force des combats qu'une fois tes pics de puissance atteints.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "build",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Lame du roi déchu",
+    "item:Éclipse"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[00:26]",
+     "lang": "en",
+     "passage": "One example is respecting power spikes. You respect enemy power spikes when they have items, you reset correctly on your power spikes when you have, let's say, Blade of the Ruined King, when you have Eclipse finished, and then you also try to have fights.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-09",
+      "window": "6-66s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne restreint pas les combats aux seuls pics de puissance, ne parle pas de palier d'or pour le rappel et n'explicite pas la justification apportée."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un rappel en base propre dès que l'or pour finir un objet clé est atteint et provoquer un combat à son retour.",
+   "observe": "Les achats d'objets complétés dans l'inventaire adverse et dans le sien.",
+   "use": {
+    "when": "Quand un joueur ou son adversaire est sur le point d'achever ou vient d'achever un objet clé.",
+    "why": "",
+    "who": "Tout joueur cherchant à rythmer ses combats sur ses avantages d'équipement.",
+    "how": [
+     "Identifier si l'adversaire direct a terminé un objet majeur pour respecter sa menace.",
+     "Prendre un rappel dès que le palier d'or d'un objet clé est atteint.",
+     "Chercher activement des affrontements une fois l'objet en poche."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil général intemporel sur la synchronisation des rappels et le respect des pics d'objets."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-Ismo17spEg8-3",
+   "claim": "Selon Sinerias : l'invasion de Bel'Veth au niveau 1 est particulièrement puissante car elle dispose de quatre charges de son A qui infligent toutes des dégâts dès le niveau 1.",
+   "champions": [
+    "Bel'Veth"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Bel'Veth/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[02:05]",
+     "lang": "en",
+     "passage": "On Bel'Veth, for example, her invade is extraordinarily strong. Her invade because she has four Qs that all deal damage level one.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "105-165s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prendre l'Ailier du Néant (A) au niveau 1 pour contester agressivement la jungle ennemie en début de partie.",
+   "observe": "L'orientation des ruées pour placer les quatre directions de dégâts sur les ennemis pendant l'invasion.",
+   "use": {
+    "when": "Au début de la partie, au niveau 1 lors d'une phase d'invasion dans la jungle adverse.",
+    "why": "Le kit de niveau 1 de Bel'Veth offre quatre compétences directionnelles de dégâts, ce qui surpasse le potentiel de combat de la plupart des adversaires au niveau 1.",
+    "who": "Joueurs de Bel'Veth en jungle.",
+    "how": [
+     "Sélectionner la compétence A au niveau 1.",
+     "Pénétrer dans la jungle adverse pour chercher un combat ou contester un camp.",
+     "Enchaîner les ruées dans les différentes directions pour maximiser les dégâts sur les cibles ennemies."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil tactique fidèle sur la mécanique spécifique du A de Bel'Veth au niveau 1."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-Ismo17spEg8-4",
+   "claim": "Selon Sinerias : master Yi est particulièrement efficace pour le passage à l'échelle (scaling), le split push et les escarmouches en 2c2 ou 3c3, en particulier avec la Lame du roi déchu et la Lame enragée de Guinsoo, car deux ou trois adversaires ne peuvent pas le tuer en un coup alors que son DPS élevé lui permet de les éliminer rapidement.",
+   "champions": [
+    "Master Yi"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "build",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Lame du roi déchu",
+    "item:Lame enragée de Guinsoo"
+   ],
+   "conditions": [
+    "Avoir complété la Lame du roi déchu et la Lame enragée de Guinsoo"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[01:46]",
+     "lang": "en",
+     "passage": "Master Yi, for example, is really good at scaling, split pushing, skirmishes, especially when he has his power spike Blade of the Ruined King and Rageblade, 2v2 situations, 3v3 situations, because three enemies, two enemies cannot one-shot Master Yi, and then because Master Yi has high DPS, he can one-shot the enemies.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "86-146s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Privilégier les escarmouches réduites (2c2, 3c3) et le split pushing avec Master Yi dès que la Lame du roi déchu et la Guinsoo sont acquises.",
+   "observe": "Le nombre d'ennemis et leur capacité de burst pour s'assurer qu'ils ne peuvent pas tuer instantanément Master Yi avant qu'il applique son DPS.",
+   "use": {
+    "when": "En milieu de partie une fois la Lame du roi déchu et la Lame enragée de Guinsoo terminées.",
+    "why": "Deux ou trois champions ennemis ne possèdent généralement pas les dégâts instantanés suffisants pour éliminer Master Yi en un coup, tandis que son DPS lui permet de les faire fondre.",
+    "who": "Joueurs de Master Yi jungle orientés escarmouche et split push.",
+    "how": [
+     "Acheter et compléter la Lame du roi déchu puis la Lame enragée de Guinsoo.",
+     "Se positionner sur des combats en petit comité (2c2 ou 3c3) ou sur une voie latérale en split push.",
+     "Attaquer en continu pour exploiter le DPS élevé sans s'exposer à un contrôle de foule suivi d'un burst mortel."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil dépendant de la méta et de l'équilibrage d'objets précis sans patch d'origine renseigné."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-Ismo17spEg8-5",
+   "claim": "Selon Sinerias : pour progresser durablement, dresse une liste écrite de 10 à 100 forces et faiblesses propres à ton champion afin d'adapter précisément tes décisions de jeu (invasions, duels, escarmouches) à ce que son kit permet réellement.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[02:13]",
+     "lang": "en",
+     "passage": "So basically, what you need to do for your games is you make a list, I say that multiple times, with whatever champions you play, and then you point out all the strengths. You make a list of like 10 to 100 points of all the strengths of your champion.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "113-173s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[02:27]",
+     "lang": "en",
+     "passage": "You need to sit down and actively think about it. And also make a list of all the weaknesses."
+    },
+    {
+     "content": "c-yt-Ismo17spEg8",
+     "locator": "[02:49]",
+     "lang": "en",
+     "passage": "Look at when I invade, why I invade, why do I not invade later on. What should my champion specifically do? And this is how you get massively better, which helped me tremendously."
+    }
+   ],
+   "mentions": [
+    "Bel'Veth (exemple)",
+    "Nocturne (exemple)",
+    "Master Yi (exemple)"
+   ],
+   "action": "Consigner par écrit les forces et faiblesses détaillées de ses champions principaux avant d'entrer en partie.",
+   "observe": "L'adéquation entre l'action tentée en jeu (ex: invade niveau 1) et les points forts répertoriés du kit.",
+   "use": {
+    "when": "En phase de préparation ou d'entraînement hors partie pour fixer son plan de jeu.",
+    "why": "Formaliser par écrit ce que le champion peut ou ne peut pas faire évite de prendre des initiatives vouées à l'échec (comme forcer une invasion avec un champion sans mobilité ni burst) et permet de jouer sur ses réels atouts.",
+    "who": "Tout joueur cherchant à progresser en solo queue sur son pool de champions.",
+    "how": [
+     "Écrire une liste de 10 à 100 points forts du champion joué.",
+     "Écrire la liste détaillée de ses faiblesses (absence de désengagement, manque de burst, etc.).",
+     "Prendre ses décisions de jeu en partie en fonction exclusive de cette grille d'analyse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Méthode d'apprentissage intemporelle directement appuyée par les propos du coach."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-uSDzVUF8nvA-1",
+   "claim": "Selon Chreak : en jouant Yasuo au mid, l'absence de délais de récupération incite à agresser constamment, ce qui expose fortement aux ganks. Il faut s'appuyer sur le tracking du jungler ennemi pour identifier les vrais timings d'agression.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "survie",
+    "lane",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Yasuo"
+   ],
+   "conditions": [
+    "Jouer Yasuo au mid en phase de lane"
+   ],
+   "limits": [
+    "Nécessite un bon tracking du jungler ennemi"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[00:38]",
+     "lang": "fr",
+     "passage": "Pour éviter ça, il y a des timings à respecter, tracking jungler et ainsi de suite pour justement agresser votre adversaire.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "18-78s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier la position probable du jungler ennemi avant d'engager un échange agressif continu sur la mid lane.",
+   "observe": "Réduction nette du nombre de morts sur gank adverse en phase de lane.",
+   "use": {
+    "when": "En phase de lane avec Yasuo au mid lorsque tu souhaites agresser ton vis-à-vis.",
+    "why": "Yasuo a très peu de délais de récupération et s'avance naturellement, le rendant extrêmement vulnérable aux ganks s'il agresse sans contrôle de carte.",
+    "who": "Joueur de Yasuo mid",
+    "how": [
+     "Tracker la position et le pathing du jungler ennemi",
+     "Engager l'agression uniquement pendant les fenêtres où le jungler adverse est hors de portée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2022-05-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-uSDzVUF8nvA-2",
+   "claim": "Selon Chreak : sur Yasuo, si le Mur de vent (Z) n'apporte aucune utilité directe contre le vis-à-vis dans les premiers niveaux, il convient de ne pas le débloquer au niveau 3 et d'attendre le niveau 4.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Yasuo",
+    "spell:Yasuo/W"
+   ],
+   "conditions": [
+    "Matchup en lane où le Z ne pare aucun sort clé ennemi aux niveaux 1 à 3"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[01:57]",
+     "lang": "fr",
+     "passage": "Le Windwall me sert à rien dans ce matchup en early donc je ne le prends pas, évidemment.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "97-157s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[02:20]",
+     "lang": "fr",
+     "passage": "je prends le Windwall niveau 4"
+    }
+   ],
+   "mentions": [
+    "Fizz (exemple)"
+   ],
+   "action": "Retarder la prise du sort Mur de vent au niveau 4 lorsque l'adversaire direct n'a pas d'attaques à projectiles cruciales en tout début de jeu.",
+   "observe": "Maximisation de l'efficacité des points de compétence investis au niveau 3.",
+   "use": {
+    "when": "Au niveau 3 en lane contre un champion sans projectile menaçant en early game.",
+    "why": "Débloquer le Z au niveau 3 n'apporte rien contre certains adversaires directs en tout début de partie.",
+    "who": "Yasuo mid",
+    "how": [
+     "Ne pas investir de point dans le Z au niveau 3",
+     "Prendre le Mur de vent (Z) au niveau 4"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2022-05-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-uSDzVUF8nvA-3",
+   "claim": "Selon Chreak : avec Yasuo en mid lane, il faut éviter de suivre un laner ennemi qui décale pour ne pas perdre de vagues d'expérience. Le choix rentable consiste à pousser la vague et détruire les plaques de tourelle.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Yasuo"
+   ],
+   "conditions": [
+    "Le midlaner ennemi abandonne sa lane pour décaler"
+   ],
+   "limits": [
+    "Sauf si un allié en bot lane dispose d'un contrôle de projection (bumper) et que Yasuo a atteint le niveau 6"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[03:08]",
+     "lang": "fr",
+     "passage": "Quand tu joues Yasuo, ça fait partie des champions avec lesquels tu ne veux pas trop rotate, sauf exception où tu as un bumper en bot lane et que tu joues Yasuo et que tu es niveau 6, ce genre de trucs.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "168-228s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[03:17]",
+     "lang": "fr",
+     "passage": "Mais sinon tu veux être égoïste, prendre des plates et jouer pour ta gueule. Tu ne veux pas suivre un Fizz qui rotate et perdre deux waves entières, d'accord ? Ce n'est pas dans ton intérêt. Tu dois être égoïste.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Fizz (exemple)"
+   ],
+   "action": "Enfoncer immédiatement la vague de sbires jusqu'à la tour adverse dès que le midlaner adverse décale.",
+   "observe": "Gain d'or par les plaques et maintien d'un avantage strict d'expérience.",
+   "use": {
+    "when": "Le midlaner adverse quitte sa ligne pour tenter une rotation (roam).",
+    "why": "Suivre la rotation risque d'échouer tout en concédant une ou deux vagues entières sous la tourelle.",
+    "who": "Yasuo mid",
+    "how": [
+     "Ignorer le décalage de l'adversaire direct",
+     "Pousser la vague de sbires sous la tourelle ennemie",
+     "Frapper la tourelle pour collecter de l'or via les plaques"
+    ],
+    "notWhen": "Si un allié sur la voie ciblée possède un sort de projection en l'air (bumper) et que Yasuo dispose de son ultime au niveau 6."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2022-05-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-uSDzVUF8nvA-4",
+   "claim": "Selon Chreak : en milieu de partie, Yasuo gagne à s'installer en side lane pour récolter l'expérience et l'or sans partage, tout en prenant les camps de jungle accessibles si le jungler allié n'est pas un champion à hard farm.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid",
+    "top",
+    "bottom"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Yasuo"
+   ],
+   "conditions": [
+    "Phase de transition vers le mid game / side lane"
+   ],
+   "limits": [
+    "Ne pas prendre les camps d'un jungler allié qui a besoin de farm intensif (ex. Hecarim)"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[07:37]",
+     "lang": "fr",
+     "passage": "Parce que vous gagnez plus d'XP, vous gagnez plus de gold, vous avez pas besoin de share XP, share gold. C'est très important. Et grâce à ça, vous pouvez aussi prendre les ressources sur la map, par exemple le Scuttle. Bon là je vais lui laisser parce qu'il est juste à côté, mais aussi le Gromp, les Golems adverses",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "437-497s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[07:50]",
+     "lang": "fr",
+     "passage": "que vous pouvez prendre si votre jungler ne joue pas un champion qui veut hard hard farm. Si vous êtes avec un Hecarim généralement vous allez pas vouloir faire ça.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Hecarim (exemple)"
+   ],
+   "action": "S'isoler sur une voie latérale en milieu de jeu pour enchaîner les vagues de sbires et les camps de jungle adjacents.",
+   "observe": "Prise d'avance rapide en niveaux et en équipement sur l'ensemble des joueurs.",
+   "use": {
+    "when": "Après la phase de lane, lors du redéploiement sur les cartes latérales.",
+    "why": "Yasuo l'emporte dans la plupart des duels sur les voies latérales et a besoin de ressources non partagées pour accélérer sa montée en puissance.",
+    "who": "Yasuo",
+    "how": [
+     "Rejoindre la voie latérale appropriée (bot ou top)",
+     "Éliminer les vagues de sbires en poussant la ligne",
+     "Prendre les camps neutres ou ennemis disponibles aux abords de la lane"
+    ],
+    "notWhen": "Ne pas voler les camps de jungle alliés si le jungler joue un personnage dépendant du farm continu comme Hecarim."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2022-05-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-uSDzVUF8nvA-5",
+   "claim": "Selon Chreak : lors des phases de splitpush sur Yasuo, il ne faut pas vendre sa Balise de contrôle pour faire de la place dans l'inventaire, car le contrôle de la vision est indispensable pour s'isoler en sécurité.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid",
+    "top",
+    "bottom"
+   ],
+   "themes": [
+    "vision",
+    "survie",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Yasuo",
+    "item:Balise de contrôle"
+   ],
+   "conditions": [
+    "Pratique du splitpush sur les voies latérales avec Yasuo"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-uSDzVUF8nvA",
+     "locator": "[09:27]",
+     "lang": "fr",
+     "passage": "Hop, on ne vend pas la pink ! C'est un réflexe que vous pouvez avoir mais on ne vend pas la pink, on en a besoin pour split avec Yasuo. Très important. Parce qu'avec Yasuo tu veux être en safe en side lane, tu veux savoir combien de joueurs t'affrontes.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-09",
+      "window": "547-607s",
+      "said": true,
+      "supported": false,
+      "gap": "Le geste précisant de poser la balise dans la jungle adjacente avant de dépasser la ligne du milieu de la carte est ajouté et n'est pas mentionné par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Conserver et positionner sa balise de contrôle dans les accès de jungle voisins avant d'enfoncer une voie latérale.",
+   "observe": "Détection précoce des regroupements ennemis pour éviter de se faire encercler.",
+   "use": {
+    "when": "Sur les voies latérales en phase de splitpush.",
+    "why": "La balise de contrôle donne l'information sur le nombre d'adversaires se dirigeant vers Yasuo sur la side lane.",
+    "who": "Yasuo en side lane",
+    "how": [
+     "Conserver la Balise de contrôle dans son inventaire",
+     "Poser la Balise de contrôle dans la jungle adjacente avant de dépasser la ligne du milieu de carte"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2022-05-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-09",
+   "validity": {
+    "checkedAt": "2026-12-09",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-09",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-09"
   }
  ],
- "updatedAt": "2026-12-08T19:15:39.978Z"
+ "updatedAt": "2026-12-09T11:48:26.306Z"
 }

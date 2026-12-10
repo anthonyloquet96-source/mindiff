@@ -117990,7 +117990,457 @@
    },
    "version": 1,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "u-ai-yt-6jo1etnPGYM-1",
+   "claim": "Selon BARDINETTE : avant de disputer ou de démarrer un dragon, il faut d'abord équilibrer et repousser les vagues sur les voies latérales plutôt que de rester engagé trop profondément.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master 317 LP",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:dragon"
+   ],
+   "conditions": [
+    "Un dragon va être disputé ou joué",
+    "Une vague latérale n'est pas encore fixée et s'enfonce trop profondément"
+   ],
+   "limits": [
+    "Avis exprimé en cours de partie classée par l'auteur"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6jo1etnPGYM",
+     "locator": "[08:04] (parole)",
+     "lang": "fr",
+     "passage": "Just go dragon, though. We need to fix bot waves. Just back, just back. It's way too deep. We need to fix side waves before we go dragon.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "464-524s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Reculer si la position est trop avancée en lane, nettoyer la vague latérale, puis se regrouper sur le dragon.",
+   "observe": "L'état d'avancement des vagues sur les voies latérales avant de lancer l'objectif.",
+   "use": {
+    "when": "Ton équipe s'apprête à faire le dragon mais la vague sur une voie latérale n'a pas été gérée et ta position est trop avancée.",
+    "why": "S'avancer sans avoir fixé les voies latérales expose à un sur-engagement trop profond pendant que la vague n'est pas sous contrôle.",
+    "who": "Tout joueur ou équipe préparant une prise de dragon.",
+    "how": [
+     "Reculer si tu es trop avancé sur la voie.",
+     "Repousser et stabiliser la vague sur la voie latérale.",
+     "Te déplacer ensuite vers l'antre du dragon."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de macro et de gestion des vagues avant un dragon, fidèle à la citation et complet dans ses conditions d'application."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-6jo1etnPGYM-2",
+   "claim": "Selon BARDINETTE : tenter un changement de voie (lane swap) contre un carry adverse équipé de la Téléportation est contre-productif, car le sort compense et annule la manœuvre de rotation.",
+   "champions": [],
+   "roles": [
+    "top",
+    "bottom"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master 317 LP",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "summoner:teleport"
+   ],
+   "conditions": [
+    "Le carry adverse dispose du sort d'invocateur Téléportation"
+   ],
+   "limits": [
+    "Conclusion tirée par l'auteur à partir du déroulement d'une seule partie classée"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6jo1etnPGYM",
+     "locator": "[00:48] (parole)",
+     "lang": "fr",
+     "passage": "Luckily our ADC is playing TP, so it kind of counters the, the lane swap, to be fair.",
+     "autoChecked": {
+      "by": "gemini-3.7-flash",
+      "at": "2026-12-10",
+      "window": "28-88s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur remarque simplement que la Téléportation de son propre carry a contré le changement de voie adverse, sans formuler de conseil stratégique général ni prescrire de vérifier les sorts ou de maintenir les voies."
+     }
+    },
+    {
+     "content": "c-yt-6jo1etnPGYM",
+     "locator": "[09:12] (parole)",
+     "lang": "fr",
+     "passage": "Literally don't lane swap against TP, I guess, is the lesson here."
+    }
+   ],
+   "mentions": [
+    "Hwei (exemple)"
+   ],
+   "action": "Vérifier les sorts d'invocateurs adverses et renoncer au lane swap si le carry adverse possède la Téléportation.",
+   "observe": "La présence du sort Téléportation chez les carrys ennemis au chargement de la partie.",
+   "use": {
+    "when": "En tout début de partie, au moment d'envisager une inversion de voies (lane swap).",
+    "why": "",
+    "who": "Joueurs de botlane ou toplane envisageant une stratégie d'inversion de voies.",
+    "how": [
+     "Vérifier les sorts d'invocateurs de la botlane adverse.",
+     "Maintenir les voies conventionnelles si l'adversaire dispose de la Téléportation."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Déduction informelle formulée à chaud à partir d'une seule partie jouée, dépendante des mécaniques système du lane swap."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-Y1gN5PbNQ-Q-1",
+   "claim": "Selon Chreak : au début de la partie, sors rapidement de la fontaine pour te placer à une intersection couvrant les entrées de ta jungle bot afin de surveiller les invasions.",
+   "champions": [],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "vision",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "haut Elo",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Début de partie (0:00)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y1gN5PbNQ-Q",
+     "locator": "[00:38]",
+     "lang": "fr",
+     "passage": "Moi ce que tout le monde fait à haut Elo, c'est que tu sors du bush en tu sprintes en dehors de ta fontaine très très rapidement, et tu arrives ici précisément. Comme ça, tu vois les gens arriver et par en bas et par en haut, d'accord ?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-10",
+      "window": "18-78s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Se placer à l'entrée de la jungle bot dès la sortie de fontaine.",
+   "observe": "L'arrivée d'ennemis par les deux accès de la rivière.",
+   "use": {
+    "when": "Tu viens de sortir de la fontaine au tout début de la partie.",
+    "why": "Pour avoir l'information sur une éventuelle invasion adverse quel que soit leur chemin d'accès.",
+    "who": "Tout support souhaitant couvrir les entrées de jungle efficacement.",
+    "how": [
+     "Sors de la fontaine le plus vite possible.",
+     "Cours vers l'intersection des chemins de la jungle côté bot lane.",
+     "Reste à découvert pour voir les deux accès (haut et bas)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La refonte de la carte en 2024 a modifié les accès à la jungle, rendant le placement précis de 2022 obsolète bien que le principe de couverture reste valide."
+   },
+   "published": "2022-01-26",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-Y1gN5PbNQ-Q-2",
+   "claim": "Selon Chreak : erreur fréquente : utiliser ses sorts sur un adversaire protégé par un bouclier. L'auteur conseille d'attendre la fin du bouclier pour lancer son combo.",
+   "champions": [
+    "Nami"
+   ],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Lulu"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Gold 1",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Nami/W"
+   ],
+   "conditions": [
+    "L'adversaire possède un bouclier temporaire"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "or",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Y1gN5PbNQ-Q",
+     "locator": "[01:10]",
+     "lang": "fr",
+     "passage": "Le shield va partir d'ici quelques secondes. Tu as juste à attendre, et ensuite tu peux le taper. Tu mets auto-W. Toi tu as mis juste W dans un shield et tu n'as pas mis l'auto derrière ou avant.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-10",
+      "window": "50-110s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement le gaspillage de mana ou de temps de récupération comme raison de son conseil."
+     }
+    }
+   ],
+   "mentions": [
+    "Lulu (exemple)",
+    "Draven (exemple)"
+   ],
+   "action": "Attendre la fin du bouclier adverse avant de lancer le Z.",
+   "observe": "La disparition visuelle du bouclier sur la barre de vie adverse.",
+   "use": {
+    "when": "Tu es en phase de lane et l'adversaire (ex: Lulu) vient de mettre un bouclier sur sa cible.",
+    "why": "",
+    "who": "Joueur de Nami en phase de lane.",
+    "how": [
+     "Observe le déclenchement du bouclier adverse.",
+     "Attends quelques secondes sa disparition.",
+     "Enchaîne avec une auto-attaque et ton Z (Flux et reflux)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de ressources pertinent pour corriger une erreur de débutant en phase de lane."
+   },
+   "published": "2022-01-26",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-Y1gN5PbNQ-Q-7",
+   "claim": "Selon Chreak : pour toucher parfaitement une Prison aqueuse (A) sur une cible qui ressuscite ou se téléporte, utilise l'indicateur visuel de progression au sol : lance le sort juste avant la fin de l'animation pour garantir le contrôle à la réapparition.",
+   "champions": [
+    "Nami"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Nami/Q"
+   ],
+   "conditions": [
+    "Cible sous Ange Gardien, TP ou ultime de Zilean"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Y1gN5PbNQ-Q",
+     "locator": "[14:09]",
+     "lang": "fr",
+     "passage": "Quand l'épée arrive au dernier point, c'est le moment exact où la personne va ressusciter. [...] Moitié du point là... Pouf ! Point complété, ressuscité. Très très facile d'anticiper cette situation pour mettre une bonne bulle.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-10",
+      "window": "829-889s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement l'esquive ou le Flash comme raison, et l'animation de l'Ange Gardien est désignée par erreur comme une 'TP'."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le A de Nami juste avant la complétion visuelle de l'animation de résurrection.",
+   "observe": "Le champion adverse est étourdi dès sa réapparition.",
+   "use": {
+    "when": "Un ennemi va réapparaître après un Ange Gardien ou une Téléportation.",
+    "why": "",
+    "who": "Joueur de Nami.",
+    "how": [
+     "Regarde l'animation circulaire/constellation au sol.",
+     "Attends que le tracé atteigne le dernier point de l'étoile.",
+     "Lance la bulle à cet instant précis."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'animation visuelle des résurrections et TP a été uniformisée depuis 2022, rendant la description spécifique des points de l'étoile obsolète."
+   },
+   "published": "2022-01-26",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
   }
  ],
- "updatedAt": "2026-12-09T11:48:26.306Z"
+ "updatedAt": "2026-12-10T03:24:26.347Z"
 }

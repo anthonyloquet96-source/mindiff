@@ -118440,7 +118440,867 @@
    },
    "version": 1,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-9lhsWWH0UOo-1",
+   "claim": "Selon BIZYZE Coaching | League of Legends : pour réorienter efficacement tes coéquipiers vers un objectif (comme le dragon) après une tourelle, tes pings doivent être accompagnés immédiatement du déplacement physique de ton champion. Si tu continues d'avancer agressivement vers la voie ou la structure ennemie, tes alliés interprètent ton placement comme un signal d'attaque et se font piéger.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Vouloir faire pivoter son équipe vers un objectif neutre après la prise d'une structure ou un push."
+   ],
+   "limits": [
+    "Ne s'applique pas lorsque l'équipe communique de façon coordonnée en vocal."
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[00:09]",
+     "lang": "fr",
+     "passage": "Cause ping, it's stupid cause people won't won't follow you usually if you're not body languaging it as well. As in, if I'm taking the tower and I'm sprinting, closing my eyes towards the Drake and I'm pinging it, trust me Lux is not going to push by herself.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "0-49s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[00:28]",
+     "lang": "fr",
+     "passage": "Because once you ping, it takes 2 seconds to process the pings and everything. And now she realized oh shit we need to go Drake. But she's also like, wait, but maybe I can get the tower cause I hit it, right? It's easy. Of course she can't, but the fact that you try to position yourself aggressively, you give her hope."
+    }
+   ],
+   "mentions": [
+    "Lux (exemple)"
+   ],
+   "action": "Dès que tu pings la rotation vers le dragon après la chute d'une tourelle, tourne immédiatement ton personnage et cours vers l'objectif sans t'avancer d'un pas vers la suite de la lane.",
+   "observe": "Vérifier si les alliés se replient aussitôt vers l'objectif au lieu de s'attarder seuls sous la structure ennemie.",
+   "use": {
+    "when": "Tu viens de détruire une tourelle ou de pousser une vague et tu souhaites diriger ton équipe vers le dragon sans qu'elle sur-engage sur la voie.",
+    "why": "Les coéquipiers mettent du temps à traiter les pings et se fient au positionnement visible : s'avancer vers la tour ennemie leur donne l'illusion qu'il est possible de continuer le siège.",
+    "who": "Tout joueur cherchant à diriger une rotation d'équipe en solo queue.",
+    "how": [
+     "Termine de détruire la structure ou de push la vague.",
+     "Signale immédiatement par pings l'objectif neutre à cibler (le dragon).",
+     "Oriente ton champion sans hésiter directement vers l'objectif pour couper toute tentation chez tes alliés de continuer à pousser."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le principe de communication par le placement ('body language') est fidèle aux propos du coach, s'applique de façon intemporelle et dispose d'un contexte d'usage clair."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-9lhsWWH0UOo-2",
+   "claim": "Selon BIZYZE Coaching | League of Legends : en solo queue, un ADC doit s'adapter aux mouvements de son équipe et l'accompagner dans ses regroupements (« embrasser le chaos »), plutôt que de s'isoler pour prendre des ressources ou forcer un plan en solitaire. Même si le push groupé est imparfait, l'absence de l'ADC prive l'équipe de ses dégâts principaux.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Partie de solo queue en milieu de partie où 3 ou 4 coéquipiers forcent un push groupé sur une voie."
+   ],
+   "limits": [
+    "En compétition ou en équipe organisée avec communication vocale (Clash), où des plans de jeu coordonnés peuvent être exécutés."
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[19:34]",
+     "lang": "fr",
+     "passage": "Plus in solo queue you try to make the calls if it's possible, but you never listen to them if four people push mid and you're like, \"Guys, but we need to do Baron, we need to do bot tower,\" and they still go mid, your opinion doesn't matter really, as an AD carry, because you're the guy that has the damage.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "1154-1214s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas la compétition, le mode Clash ni les communications vocales, et certains gestes (comme rester en retrait à portée d'appui) sont extrapolés."
+     }
+    },
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[19:34]",
+     "lang": "fr",
+     "passage": "You don't put your teammates play around you unless you're playing Clash, in which case you have voice comms. You try to embrace the chaos and stay around them and hover them."
+    }
+   ],
+   "mentions": [],
+   "action": "Lorsque ta majorité d'équipe s'obstine à forcer la voie du milieu, renonce aux camps de jungle ou aux vagues latérales secondaires et reste à portée pour apporter tes dégâts en cas de combat.",
+   "observe": "Observer si ta présence avec le groupe évite que l'équipe se fasse éliminer en 4v5 pendant que tu es isolé.",
+   "use": {
+    "when": "En milieu de partie en solo queue, quand tes coéquipiers s'entêtent à avancer groupés au milieu au lieu d'exécuter une macro théoriquement optimale.",
+    "why": "L'ADC est la principale source de dégâts mais ne peut pas engager les combats seul ; s'il s'absente pour farmer une voie secondaire, son équipe perd le combat en infériorité numérique.",
+    "who": "Les joueurs de la voie du bas (ADC) en solo queue.",
+    "how": [
+     "Identifie sur la mini-carte le regroupement offensif de ton équipe.",
+     "Renonce à t'isoler pour un camp de jungle ou une tourelle latérale si un affrontement est imminent.",
+     "Reste en retrait mais à portée d'appui pour couvrir tes initiateurs et infliger tes dégâts dès que le combat éclate."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro en solo queue pour ADC fidèle à la source, explicitant le contexte ('embrasser le chaos' quand l'équipe force mid) et les conditions d'application."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-9lhsWWH0UOo-3",
+   "claim": "Selon BIZYZE Coaching | League of Legends : en tant qu'ADC, il ne faut pas gaspiller son Saut éclair (Flash) pour tenter d'échapper à une mort certaine lorsqu'aucun objectif neutre (Dragon, Baron Nashor) ni aucune vague de sbires n'est exploitable par l'adversaire. Conserver son Flash est impératif pour survivre aux contrôles du prochain combat d'équipe majeur.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "survie",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "spell:Flash"
+   ],
+   "conditions": [
+    "Menace d'élimination en milieu de partie sans objectif neutre ni menace de prise de structure par l'équipe ennemie."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[20:41]",
+     "lang": "fr",
+     "passage": "And you flash, you should never flash here, cause there is no objective. There is no objective even if he gets the shutdown, there is no objective. You need the flash next fight. We're talking about, we're talking about Nautilus ult on you, talking about Aurelion Sol, Kayle, Kalista.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "1221-1281s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-9lhsWWH0UOo",
+     "locator": "[20:41]",
+     "lang": "fr",
+     "passage": "It doesn't matter if you die there, what are they going to take? There was no Nash, no Drake, nothing. They don't have waves. Look, they don't have waves, what are they going to take if they kill you here?"
+    }
+   ],
+   "mentions": [
+    "Nautilus (exemple)",
+    "Aurelion Sol (exemple)",
+    "Kayle (exemple)",
+    "Kalista (exemple)"
+   ],
+   "action": "Face à une mort imminente sans issue évidente, regarde le timer des objectifs et les vagues : s'il n'y a aucun objectif à concéder, meurs sans brûler ton Flash.",
+   "observe": "Vérifier lors du combat d'équipe suivant pour le Nashor ou le Drake si le Flash conservé permet d'esquiver un contrôle décisif.",
+   "use": {
+    "when": "Tu es pris au piège sur une voie en milieu de partie, alors qu'aucun objectif neutre (Baron, Dragon) n'est actif et que les adversaires n'ont pas de vague pour détruire tes tourelles.",
+    "why": "Même en concédant une élimination ou une prime, les ennemis ne peuvent rien capitaliser sur la carte sans vagues ni objectifs majeurs, tandis qu'arriver sans Flash au combat d'équipe suivant est fatal face aux contrôles adverses.",
+    "who": "Les tireurs (ADC) et carrys vulnérables aux contrôles ciblés.",
+    "how": [
+     "Vérifie la mini-carte : absence de Baron, de Dragon et absence de vagues ennemies sous tes structures.",
+     "Si l'encerclement adverse rend ta survie improbable, garde ton Saut éclair en réserve.",
+     "Accepte la mort et conserve le sort d'invocateur pour esquiver les contrôles clés lors du prochain objectif disputé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle de gestion du Saut éclair pour ADC parfaitement appuyée par les passages cités, avec une situation d'évaluation (absence d'objectifs et de vagues) immédiatement actionnable."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-K2BIMIbYAFc-1",
+   "claim": "Selon Chreak : face à Lux, Yasuo doit laisser pousser la première vague vers lui au niveau 1 pour tenter un all-in au niveau 2 avec son E (Cercle tranchant), Tempo mortel et Embrasement.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Lux"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Yasuo/E",
+    "Yasuo/passive",
+    "item:Lame de Doran",
+    "spell:Embrasement",
+    "rune:Tempo mortel"
+   ],
+   "conditions": [
+    "Avoir pris Lame de Doran, Embrasement et Tempo mortel"
+   ],
+   "limits": [
+    "Partie de niveau Platine 4 commentée par le coach"
+   ],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-K2BIMIbYAFc",
+     "locator": "[00:26]",
+     "lang": "fr",
+     "passage": "Sais que quand tu joues Yasuo face à une Lux, ce que tu veux faire c'est la laisser push niveau 1, et au niveau 2 l'engage et l'all-in niveau 2 avec Lethal Tempo, Ignite, tu vois. Même si elle a Barrière, c'est totalement à ton avantage. Toi tu as du sustain avec ton, ta Lame de Doran, tu as ton shield",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "6-66s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Au niveau 1 contre Lux, ne touche pas aux sbires pour la laisser pousser la vague vers toi, puis au niveau 2 débloque ton E pour foncer sur elle en combat total.",
+   "observe": "Observe si la vague s'approche de ta tour au niveau 1 et si Lux se retrouve avancée sans issue de fuite rapide au niveau 2.",
+   "use": {
+    "when": "Tu joues Yasuo mid contre Lux aux niveaux 1 et 2 en début de partie.",
+    "why": "Yasuo dispose de sustain avec la Lame de Doran et d'un bouclier passif, ce qui lui donne un avantage net au niveau 2 en engage directe même si Lux a pris Barrière.",
+    "who": "Joueurs de Yasuo sur la voie du milieu affrontant Lux.",
+    "how": [
+     "Laisse Lux pousser la vague de sbires au niveau 1 vers ta tour.",
+     "Prends ta compétence E au niveau 2.",
+     "Engage le combat à fond dès le niveau 2 avec Embrasement et tes attaques sous Tempo mortel."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil dépend directement de la rune Tempo mortel et de l'état du kit au patch 12.x de 2022, modifiés depuis."
+   },
+   "published": "2022-01-19",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-K2BIMIbYAFc-3",
+   "claim": "Selon Chreak : face à Lux, dès qu'elle gaspille sa cage (A) ou sa zone (E), Yasuo doit l'agresser à travers les sbires en conservant son Mur de vent (Z) en sécurité contre une riposte.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Lux"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Yasuo/W",
+    "Yasuo/E",
+    "Lux/Q",
+    "Lux/E"
+   ],
+   "conditions": [
+    "Avoir le Mur de vent disponible",
+    "Avoir des sbires disponibles pour dasher"
+   ],
+   "limits": [
+    "Examen d'une phase de lane en Platine 4"
+   ],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-K2BIMIbYAFc",
+     "locator": "[05:52]",
+     "lang": "fr",
+     "passage": "Ton adversaire n'a plus de E, n'a plus de Q, ça veut dire qu'elle n'a plus de sorts. Tu as ton Wall pour bloquer deux de ses spells sur quatre, d'accord ? [...] Tu ne joues pas quand elle a pas de spells, alors que déjà tu as un spell qui counter ses deux spells, et même quand elle a pas ses spells tu n'y vas pas",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "332-392s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne conseille à aucun moment de garder un sbire en retrait pour pouvoir ressortir."
+     }
+    },
+    {
+     "content": "c-yt-K2BIMIbYAFc",
+     "locator": "[04:48]",
+     "lang": "fr",
+     "passage": "Ici tu peux dash in, tu es heureux, tu as trois sbires ! Tu dash in, tu tapes, Vi sort du bush avec toute la famille, même si tu la tu vois ces deux-là en botlane, Vi sort du bush, tu dash out sur un autre creep. Il peut rien se passer, tu as ton Wall dans tous les cas, tu l'as utilisé pour bloquer ses spells",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Vi (exemple)"
+   ],
+   "action": "Dash sur les sbires pour agresser Lux dès qu'elle rate sa cage (A), et prépare un sbire en retrait pour faire demi-tour en cas de gank.",
+   "observe": "Regarde si Lux a lancé sa cage avant d'engager.",
+   "use": {
+    "when": "Sur la voie du milieu, Lux vient d'utiliser sa cage ou son E et n'a plus de sorts disponibles.",
+    "why": "Privée de ses sorts principaux, Lux n'a plus que des attaques de base, tandis que Yasuo la surclasse en dégâts et possède son Mur de vent pour neutraliser ses projectiles restants.",
+    "who": "Joueurs de Yasuo contre des mages de contrôle comme Lux.",
+    "how": [
+     "Surveille l'utilisation de la cage adverse et attends qu'elle soit en recharge.",
+     "Utilise le E sur les sbires ennemis pour arriver au contact et infliger des dégâts.",
+     "Garde un sbire adverse en arrière pour ressortir si nécessaire ou bloque une riposte avec le Z (Mur de vent)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "Le principe d'exploitation des fenêtres de récupération de Lux avec le Mur de vent en sécurité est intemporel et fidèle à la source."
+   },
+   "published": "2022-01-19",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-K2BIMIbYAFc-4",
+   "claim": "Selon Chreak : pour maximiser son DPS en duel rapproché sur Yasuo, il faut intercaler une attaque de base entre le dash du E et le A plutôt que d'enchaîner directement le combo tournoyant E-A.",
+   "champions": [
+    "Yasuo"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Yasuo/E",
+    "Yasuo/Q"
+   ],
+   "conditions": [
+    "Vouloir infliger le maximum de dégâts en duel"
+   ],
+   "limits": [
+    "L'auteur précise qu'il n'est pas un expert de Yasuo mais souligne cette optimisation de DPS"
+   ],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-K2BIMIbYAFc",
+     "locator": "[08:44]",
+     "lang": "fr",
+     "passage": "ici là, E into Q, tu veux jamais faire ça quand tu veux faire le plus de DPS possible parce qu'en faisant ton Q comme ça, tu peux pas mettre d'autos, alors que si tu E auto Q, tu gagnes du temps, tu vois.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-10",
+      "window": "504-564s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Place une attaque de base immédiatement après le dash (E) avant de lancer Tempête d'acier (A).",
+   "observe": "Vérifie si l'animation d'attaque de base part bien avant l'activation du A.",
+   "use": {
+    "when": "En plein duel où tu cherches à maximiser ton DPS sur une cible à portée.",
+    "why": "Lancer instantanément le combo tournoyant E-A empêche de placer une attaque de base et fait perdre des dégâts cumulés.",
+    "who": "Tout joueur de Yasuo cherchant à optimiser ses dégâts en combat rapproché.",
+    "how": [
+     "Dash sur ta cible avec le E.",
+     "Assène immédiatement une attaque de base.",
+     "Enchaîne directement avec le A (Tempête d'acier)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'optimisation d'animation intercalant une attaque automatique entre le dash et le A est une mécanique générale intemporelle de Yasuo."
+   },
+   "published": "2022-01-19",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-D07g5Qu3aLg-1",
+   "claim": "Selon Chreak : en jouant un mage de contrôle contre Irelia au niveau 1, prendre puis relâcher l'aggro des trois sbires de mêlée ennemis les force à attaquer le même sbire allié, ce qui le fait mourir vite et empêche Irelia d'enchaîner ses A pour charger son passif.",
+   "champions": [
+    "Irelia"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "vagues"
+   ],
+   "matchup": {
+    "vs": "Irelia"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "diamant 4",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "12.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Irelia/Q",
+    "Irelia/passive"
+   ],
+   "conditions": [
+    "Au niveau 1 lors de l'arrivée de la première vague de sbires"
+   ],
+   "limits": [
+    "Nécessite d'être présent sur la voie dès l'arrivée des sbires sans s'attarder dans la jungle"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[01:40] (parole)",
+     "lang": "fr",
+     "passage": "Ils prennent la wave ici, ils prennent l'aggro des trois mêlées et ensuite ils lâchent la wave et les trois mêlées vont aggro le même sbire.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-10",
+      "window": "80-140s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[01:40] (parole)",
+     "lang": "fr",
+     "passage": "Toi tu veux faire pareil contre Irelia. Pourquoi ? Tout simplement parce que si Irelia commence à slow push contre toi, tu veux pas qu'elle te slow push la gueule, tu veux juste qu'elle ne puisse pas stacker son A au level 1."
+    },
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[01:54] (parole)",
+     "lang": "fr",
+     "passage": "Là si tu fais ça, le premier sbire mêlé va mourir tout seul. Donc même si elle A le sbire mêlé, les autres seront mid life ou full life. Ce qui fait qu'elle ne pourra pas stacker ses A."
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "À l'arrivée de la vague 1, avance pour prendre l'aggro des trois sbires de mêlée puis recule pour qu'ils se focalisent sur un seul sbire allié.",
+   "observe": "Le premier sbire de mêlée allié meurt rapidement pendant que les autres conservent leur vie, empêchant Irelia d'enchaîner ses réinitialisations de A.",
+   "use": {
+    "when": "Sur la midlane, au niveau 1, au moment précis où la toute première vague de sbires arrive en ligne droite.",
+    "why": "Focaliser les trois sbires ennemis sur une seule cible fait tomber ce sbire très vite tandis que les autres restent à mi-vie ou pleine vie, empêchant Irelia de les exécuter à la suite pour monter ses 4 effets de passif.",
+    "who": "Midlaner jouant un mage de contrôle contre Irelia.",
+    "how": [
+     "Sois positionné sur ta voie dès l'arrivée de la première vague au lieu d'aider le jungler.",
+     "Prends l'aggro des trois sbires de mêlée ennemis dès qu'ils arrivent.",
+     "Lâche immédiatement l'aggro pour qu'ils ciblent tous le même sbire de mêlée allié."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil technique précis sur le niveau 1 contre Irelia, parfaitement étayé par les citations et actionnable."
+   },
+   "published": "2022-01-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-D07g5Qu3aLg-2",
+   "claim": "D'après la « règle des 15 secondes », lorsqu'un jungler adverse vient de se montrer sur ta voie, tu dois attendre 15 secondes complètes avant de relancer une action agressive ou de créer du jeu.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "survie",
+    "vision",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant 4",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "12.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le jungler adverse est apparu sur ta voie et quitte ta vision"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[08:16] (parole)",
+     "lang": "fr",
+     "passage": "La 15 secondes c'est la vraie règle. La 15 secondes c'est quand le jungler est sur votre lane vous attendez bien 15 secondes avant de créer du jeu. Parce que là le jungler il a pas encore commencé un camp, il voit une opportunité de te tuer. Donc tu attends cette règle des 15 secondes.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-10",
+      "window": "476-536s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Zac (exemple)",
+    "Irelia (exemple)"
+   ],
+   "action": "Attends 15 secondes sans agression ni avancée risquée dès que le jungler adverse quitte la vision sur ta voie.",
+   "observe": "Le jungler adverse repart entamer ses camps au lieu de te punir sur un retour immédiat en embuscade.",
+   "use": {
+    "when": "Le jungler adverse vient de traverser ta voie ou de tenter un gank, puis disparaît dans le brouillard de guerre.",
+    "why": "Pendant ces 15 secondes, le jungler n'a pas encore réattaqué de camp de monstres et guette la moindre prise de risque pour revenir punir.",
+    "who": "Tout laner (en particulier midlaner) surveillant la réapparition d'un gank.",
+    "how": [
+     "Repère le départ du jungler adverse de ta voie.",
+     "Maintiens une position de repli sans tenter de trade ni de push agressif pendant 15 secondes.",
+     "Ne reprends tes initiatives de jeu qu'une fois ce délai écoulé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle macro intemporelle de gestion de tempo face au jungler adverse, sans champion attribué et soutenue par la source."
+   },
+   "published": "2022-01-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "u-ai-yt-D07g5Qu3aLg-3",
+   "claim": "Selon Chreak : sur la voie du milieu, face à un ganker capable de surprendre à longue distance ou depuis des angles inhabituels, colle-toi au côté de la voie où tu disposes de la vision pour esquiver les initiations venant du brouillard.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "survie",
+    "vision"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant 4",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "12.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Une balise de vision est posée d'un côté de la rivière ou de la jungle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[09:34] (parole)",
+     "lang": "fr",
+     "passage": "T'as hug le bon side de la map. Le Zac a voulu te gank, il peut pas parce que t'es où ? T'es là. Regarde, c'est exactement comme ça que tu survis à un gank.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-10",
+      "window": "554-614s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-D07g5Qu3aLg",
+     "locator": "[09:34] (parole)",
+     "lang": "fr",
+     "passage": "Si tu avais été au milieu de la lane tu serais mort ici."
+    }
+   ],
+   "mentions": [
+    "Zac (exemple)"
+   ],
+   "action": "Reste collé au bord de voie contrôlé par ta vision plutôt que de farmer au centre de la voie.",
+   "observe": "L'initiateur adverse venant du côté aveugle ne peut pas t'atteindre directement avec ses sorts d'engagement.",
+   "use": {
+    "when": "Pendant la phase de lane sur la voie du milieu, face à un jungler adverse mobile ou à longue portée.",
+    "why": "Être collé au côté éclairé met hors de portée d'un saut ou d'une arrivée soudaine issue du côté opposé plongé dans le noir.",
+    "who": "Midlaner vulnérable aux ganks (notamment les mages sans mobilité).",
+    "how": [
+     "Pose une balise de vision dans la rivière ou les buissons d'un côté précis de la midlane.",
+     "Positionne ton champion collé à ce même côté (hug the side).",
+     "Ne reste jamais au centre de la voie face à des initiations à longue portée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de positionnement en voie lié à la vision intemporel, bien expliqué et directement applicable."
+   },
+   "published": "2022-01-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-10",
+   "validity": {
+    "checkedAt": "2026-12-10",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-10",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-10"
   }
  ],
- "updatedAt": "2026-12-10T03:24:26.347Z"
+ "updatedAt": "2026-12-10T22:59:43.638Z"
 }

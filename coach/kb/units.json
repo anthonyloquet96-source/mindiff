@@ -119658,7 +119658,508 @@
    },
    "version": 1,
    "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "u-ai-yt-0m38YCtrGDM-1",
+   "claim": "Selon Chreak : erreur fréquente : déclencher un rappel sans raison alors que tu es en pleine santé et hors de danger, avant d'avoir les PO de ton composant clé. L'auteur conseille de rester au moins deux vagues de plus pour valider l'achat de ton objet de survie.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "or",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Sceptre vampirique"
+   ],
+   "conditions": [
+    "Être full life en début de lane",
+    "Avoir encore des potions dans l'inventaire",
+    "Savoir que le jungler adverse est parti sur le côté opposé de la carte"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "or",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-0m38YCtrGDM",
+     "locator": "[02:39]",
+     "lang": "fr",
+     "passage": "Pourquoi tu back là ? Pourquoi ? Qu'est-ce qui... Pourquoi tu as besoin de back ? Là ton goal, vu que tu joues face à double poke, c'est Sceptre vampirique, on est d'accord.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-12",
+      "window": "139-199s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'énonce pas la contre-indication (à éviter en cas de low life, absence de vision ou menace de dive), qui est déduite par l'analyste."
+     }
+    },
+    {
+     "content": "c-yt-0m38YCtrGDM",
+     "locator": "[03:04]",
+     "lang": "fr",
+     "passage": "Tu n'es absolument pas en danger, tu es full life. Tu peux rester deux waves de plus au grand minimum pour avoir Sceptre vampirique."
+    }
+   ],
+   "mentions": [
+    "Vayne (exemple)",
+    "Ziggs (exemple)",
+    "Zyra (exemple)"
+   ],
+   "action": "Retarder ton premier rappel de deux vagues si tu es en pleine santé et sans menace de gank, afin de valider ton composant essentiel.",
+   "observe": "Ton total de PO et ta barre de vie avant de canaliser ton rappel.",
+   "use": {
+    "when": "En phase de lane précoce, tu es full points de vie, tu possèdes encore des consommables et la position du jungler adverse ne représente aucun danger immédiat.",
+    "why": "Si tu rappelles trop tôt sans ton composant clé, tu reviendras sur la vague au moment où les adversaires gagnent en puissance de poke (niveau 3+), tu seras contraint de sur-séjourner pour compenser ton mauvais tempo et tu finiras par mourir.",
+    "who": "Joueur botlane (ADC).",
+    "how": [
+     "Identifier la trajectoire du jungler adverse au niveau 1 pour évaluer ton niveau de sécurité",
+     "Surveiller tes PO pour ne pas rappeler à vide si tu as la santé et les ressources nécessaires pour rester",
+     "Pousser ou sécuriser au moins deux vagues supplémentaires pour atteindre le seuil de ton composant majeur avant de rentrer"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de tempo de rappel précoce pertinent, formulé comme une erreur à éviter pour le niveau Or et fidèlement appuyé par les passages cités."
+   },
+   "published": "2021-12-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-12",
+   "validity": {
+    "checkedAt": "2026-12-12",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-12",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "u-ai-yt-0m38YCtrGDM-2",
+   "claim": "Selon Chreak : erreur fréquente : quitter la sidelane pour tenter de défendre la base seul contre quatre adversaires et un Héraut de la Faille alors que la majorité de ton équipe est morte. L'auteur conseille de rester pousser la sidelane pour sécuriser des tours et des ressources.",
+   "champions": [],
+   "roles": [
+    "bottom",
+    "mid",
+    "top"
+   ],
+   "themes": [
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "or",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:heraut-de-la-faille"
+   ],
+   "conditions": [
+    "Au moins trois coéquipiers sont morts",
+    "Quatre ennemis attaquent la base avec un Héraut de la Faille sans possibilité de terminer la partie directement"
+   ],
+   "limits": [
+    "Ne s'applique pas si le Nexus est en danger de destruction immédiate"
+   ],
+   "nature": "opinion",
+   "levelContext": "or",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-0m38YCtrGDM",
+     "locator": "[09:40]",
+     "lang": "fr",
+     "passage": "Et là tu vois c'est la game où tu aurais dû push tu vois. Après il y a un Hérald qui pop, mais est-ce que tu peux le defend cet Hérald ? Ils vont pas finir là-dessus. Non ils vont pas defend. Mais tu vois tu peux pas defend, on est d'accord, tu as trois mecs morts dans ta team.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-12",
+      "window": "560-620s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur commente le cas particulier de sa partie et de son champion (Vayne avec un item) sans en faire une règle générale ni formaliser ces étapes de vérification et contre-indications."
+     }
+    },
+    {
+     "content": "c-yt-0m38YCtrGDM",
+     "locator": "[10:46]",
+     "lang": "fr",
+     "passage": "Le fait que tu te dises : tiens je vais défendre la base alors que tu as quatre mecs contre toi tout seul avec un Hérald tu vois."
+    }
+   ],
+   "mentions": [
+    "Vayne (exemple)",
+    "Qiyana (exemple)"
+   ],
+   "action": "Continuer à pousser la sidelane opposée pour détruire une tourelle plutôt que de revenir défendre la base en 1v4 sous un Héraut.",
+   "observe": "Le nombre d'alliés vivants et le nombre d'adversaires visibles sur le push de l'Héraut.",
+   "use": {
+    "when": "Tu es en sidelane, quatre adversaires attaquent ta base avec le Héraut de la Faille et trois de tes alliés sont morts.",
+    "why": "Tu ne peux pas arrêter à toi seul quatre adversaires accompagnés d'un Héraut : revenir en base ne fera que t'exposer à une mort certaine sans sauver la structure, alors que pousser la sidelane permet de récupérer des PO de tour et de l'expérience.",
+    "who": "Tout joueur en retard de ressources positionné en sidelane.",
+    "how": [
+     "Vérifier sur la minicarte que l'adversaire engage un push groupé avec l'Héraut hors de portée de contestation par ton équipe réduite",
+     "S'assurer que le push adverse ne détruira pas le Nexus pour clore la partie",
+     "Rester en sidelane et pousser agressivement pour prendre une tourelle et compenser le retard en or"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel de cross-map en infériorité numérique face à un siège impossible à contester seul."
+   },
+   "published": "2021-12-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-12",
+   "validity": {
+    "checkedAt": "2026-12-12",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-12",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "u-ai-yt-Hum4aWPLtPE-1",
+   "claim": "Selon Chreak : erreur fréquente sur Séraphine mid : démarrer la partie avec la Larme de la déesse, ce qui laisse le champion sans puissance ni points de vie et retire toute capacité d'agression. L'auteur recommande de commencer avec l'Anneau de Doran et d'acheter la Larme au premier rappel.",
+   "champions": [
+    "Séraphine"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver 2",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "11.4"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Larme de la déesse",
+    "item:Anneau de Doran"
+   ],
+   "conditions": [
+    "Séraphine jouée sur la voie du milieu"
+   ],
+   "limits": [
+    "Partie d'un joueur Silver 2 analysée"
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[03:51]",
+     "lang": "fr",
+     "passage": "Tu vas avoir de la mana, t'auras zéro AP, t'auras zéro HP. Donc faut vraiment, mais alors vraiment pas que tu joues agressif quoi. Si tu joues Tear, tu joues juste pour stacker ta Tear, back, prendre un Chapitre, revenir sur la lane, AFK jusqu'à ce que tu sois fort.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-12",
+      "window": "211-271s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur précise au contraire que très peu de joueurs commencent à la Larme (« erreur fréquente » est inexact) et ne dit pas qu'il n'est pas nécessaire de l'empiler dès les premières minutes."
+     }
+    },
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[04:14]",
+     "lang": "fr",
+     "passage": "Pourquoi Anneau de Doran ? Parce que t'as de l'AP, t'as de l'HP, et la Tear tu peux la prendre au premier back."
+    },
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[04:26]",
+     "lang": "fr",
+     "passage": "Mais en fait le truc qui est notable on va dire c'est que la Tear t'as vraiment pas besoin de la stacker en early avec Séraphine."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter un Anneau de Doran au niveau 1 sur Séraphine mid au lieu d'une Larme de la déesse, et temporiser l'achat de la Larme au premier rappel.",
+   "observe": "Ta présence et tes statistiques de combat en début de voie avec les points de vie et la puissance de l'Anneau de Doran.",
+   "use": {
+    "when": "Au début de la partie dans la boutique d'objets, en jouant Séraphine sur la voie du milieu.",
+    "why": "",
+    "who": "Joueurs de Séraphine sur la voie du milieu.",
+    "how": [
+     "Acheter l'Anneau de Doran au spawn au niveau 1.",
+     "Jouer les premières vagues avec la puissance et les PV conférés.",
+     "Acheter la Larme de la déesse lors du premier retour en base."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'évaluation du choix d'objet de départ sur Séraphine repose sur l'équilibrage et le système d'objets du patch 11.4."
+   },
+   "published": "2021-03-05",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-12",
+   "validity": {
+    "checkedAt": "2026-12-12",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-12",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "u-ai-yt-Hum4aWPLtPE-3",
+   "claim": "Selon Chreak : sur la voie du milieu, il faut pousser la vague pour avoir la priorité et être en position d'assister son jungler à l'apparition du carapateur, plutôt que d'arriver après la fin du combat.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro",
+    "jungle",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "tous rangs",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "11.4"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:carapateur"
+   ],
+   "conditions": [
+    "Le carapateur va apparaître et ton jungler conteste la rivière"
+   ],
+   "limits": [
+    "Le timing cité de 3:15 dépend des règles du patch 11.4 sur l'apparition du premier carapateur"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[06:14]",
+     "lang": "fr",
+     "passage": "La règle d'or quand tu joues mid mec, que ce soit en Silver ou en Challenger, la règle d'or : à 3 minutes 15, tu veux la prio.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-12",
+      "window": "354-414s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas de sécuriser la zone au lieu de taper le monstre, ni l'argument d'une supériorité numérique à 2 contre 1 ou 2 contre 2."
+     }
+    },
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[06:40]",
+     "lang": "fr",
+     "passage": "Le scuttle va spawn, tu veux assister ton jungle dessus. Donc là tu vas push cette wave, le turbo fumer à l'auto-attaque s'il faut, tu vas push cette wave avant que celle-là arrive, parce que sinon tu vas te retrouver dans une situation inconfortable."
+    },
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[08:18]",
+     "lang": "fr",
+     "passage": "Toi t'étais le premier à décaler, mais le problème c'est que t'as décalé trop tard. C'est à 3:15 que tu veux être là, c'est pas à 3:34 quand le scuttle tu vois il est déjà fait."
+    }
+   ],
+   "mentions": [
+    "Shyvana (exemple)",
+    "Kayn (exemple)"
+   ],
+   "action": "Pousser rapidement la vague au mid avant le timing d'apparition du carapateur pour décaler dès son apparition auprès de ton jungler.",
+   "observe": "La position de ton jungler dans la rivière et la capacité à intervenir avant le midlaner adverse.",
+   "use": {
+    "when": "Sur la voie du milieu, juste avant l'apparition du premier carapateur de la rivière.",
+    "why": "",
+    "who": "Joueurs de la voie du milieu (midlaners).",
+    "how": [
+     "Pousser rapidement la vague de sbires qui précède l'apparition du carapateur.",
+     "Décaler directement vers la rivière au moment de l'apparition pour assister ton jungler.",
+     "Ne pas taper inutilement le monstre à la place du jungler s'il s'en charge, mais sécuriser la zone contre le jungler ou le mid adverse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le timing de priorité pour assister le jungler repose sur l'apparition du premier carapateur à 3:15 au patch 11.4, décalée à 3:30 lors des saisons suivantes."
+   },
+   "published": "2021-03-05",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-12",
+   "validity": {
+    "checkedAt": "2026-12-12",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-12",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "u-ai-yt-Hum4aWPLtPE-4",
+   "claim": "Selon Chreak : erreur fréquente au mid : quitter sa voie pour un rappel ou un décalage juste avant l'arrivée d'une vague normale au lieu d'une vague canon. L'auteur explique que baser ou décaler avant une vague canon permet de sécuriser son mouvement sans perdre de sbires.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver 2",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "11.4"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:vagues-de-sbires"
+   ],
+   "conditions": [
+    "Planification d'un rappel en base ou d'un décalage sur une autre voie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[15:36]",
+     "lang": "fr",
+     "passage": "quand tu veux back au mid tu veux, sauf si t'as vraiment pas le choix, back avant une wave canon.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-12",
+      "window": "916-976s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait n'aborde pas les décalages (roams) et n'explique pas la mécanique de temporisation du sbire canon sous la tour."
+     }
+    },
+    {
+     "content": "c-yt-Hum4aWPLtPE",
+     "locator": "[22:45]",
+     "lang": "fr",
+     "passage": "De toute façon c'est la loi les gars au mid : la loi en midlane, c'est toujours en rapport avec la wave canon. Back avant une wave canon, ça sécurise le back sans perdre de CS. Décaler avant une wave canon, ça te permet de décaler et de revenir sur ta lane sans perdre de CS."
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser ses rappels en base et ses décalages juste avant l'arrivée d'une vague contenant un sbire canon.",
+   "observe": "Le nombre de sbires perdus sous tourelle pendant le temps d'aller-retour.",
+   "use": {
+    "when": "Sur la voie du milieu, au moment de décider d'un retour à la base ou d'un décalage vers une rivière/lane.",
+    "why": "",
+    "who": "Joueurs de la voie du milieu.",
+    "how": [
+     "Pousser la vague qui précède la vague canon.",
+     "Lancer immédiatement son rappel en base ou son décalage.",
+     "Revenir sur la lane pendant que la vague canon adverse est ralentie par le canon allié ou la tourelle."
+    ],
+    "notWhen": "Si tu n'as vraiment pas le choix (danger de mort immédiat obligeant à back)."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2021-03-05",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-12",
+   "validity": {
+    "checkedAt": "2026-12-12",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-12",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-12"
   }
  ],
- "updatedAt": "2026-12-11T15:28:31.651Z"
+ "updatedAt": "2026-12-12T09:48:31.708Z"
 }

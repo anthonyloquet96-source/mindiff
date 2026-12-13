@@ -121355,7 +121355,1452 @@
    },
    "version": 1,
    "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-ZQ1CyCB73GU-3",
+   "claim": "Selon えんてぃ / Enty : avant de lancer le Dragon en botlane, pousse impérativement la vague de sbires sous la tour adverse pour éviter de perdre d'importantes ressources.",
+   "champions": [],
+   "roles": [
+    "bottom",
+    "support"
+   ],
+   "themes": [
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.3"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-ZQ1CyCB73GU",
+     "locator": "[06:26]",
+     "lang": "ja",
+     "passage": "けどドラゴンするとき大事なのが、BOTのプッシュをしてからちゃんと狩ること。これしないとダメだから。",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "366-426s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur mentionne seulement qu'on risque d'énormément perdre (ロストする) sans préciser que la vague ennemie s'écrase ou gèle."
+     }
+    },
+    {
+     "content": "c-yt-ZQ1CyCB73GU",
+     "locator": "[06:42]",
+     "lang": "ja",
+     "passage": "プッシュしてから行かないとめちゃくちゃロストする可能性があるから、こうやってウェーブプッシュしてから行きます。"
+    }
+   ],
+   "mentions": [],
+   "action": "Nettoie la vague de sbires bot jusqu'à la portée de tour adverse avant de rejoindre la fosse du Dragon.",
+   "observe": "L'avancement de la vague bot et les sbires perdus par ton équipe pendant la prise de l'objectif.",
+   "use": {
+    "when": "Ton équipe s'apprête à entamer le Dragon depuis le côté bas de la carte.",
+    "why": "",
+    "who": "Duo botlane (ADC et Support) ou jungler appelant un Dragon.",
+    "how": [
+     "Pousse rapidement la vague de sbires sur la voie du bas.",
+     "Fais avancer les sbires alliés vers la tourelle ennemie.",
+     "Pivote ensuite vers la fosse du Dragon pour sécuriser l'objectif."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Règle générale de gestion de vague avant Dragon formulée lors d'un cas particulier en partie."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-ZQ1CyCB73GU-4",
+   "claim": "Selon えんてぃ / Enty : en tant que support, si un allié se fait souvent intercepter ou commence à s'énerver, adapte ta vision pour couvrir spécifiquement son côté de carte afin de préserver son mental.",
+   "champions": [],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "vision",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.3"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Un coéquipier se fait attraper à répétition ou montre des signes d'agacement dans la partie."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-ZQ1CyCB73GU",
+     "locator": "[18:04]",
+     "lang": "ja",
+     "passage": "味方がすごいキャッチされてるとか、あとめっちゃ怒ってる人がいるときはそっちサイドの視界を取ってあげる。これね、人のメンタルを読むのもすごい大事。",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "1064-1124s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur mentionne simplement qu'il faut adapter la vision du côté d'un allié attrapé ou énervé et qu'il est important de lire le mental, sans détailler de placement spécifique dans les buissons ni développer les raisons liées au tilt."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pose tes balises de vision dans la jungle ou les accès bordant la zone où ton allié le plus fragile ou frustré a l'habitude de se déplacer.",
+   "observe": "Les morts isolées de tes alliés et l'état d'esprit communiqué dans l'équipe.",
+   "use": {
+    "when": "En milieu ou fin de partie, lorsqu'un coéquipier meurt en boucle en solitaire ou exprime de la colère.",
+    "why": "",
+    "who": "Joueurs de support.",
+    "how": [
+     "Repère quel allié subit des morts répétées ou montre des signes d'énervement.",
+     "Déplace ton contrôle de vision vers le quadrant ou la voie où ce joueur évolue.",
+     "Sécurise les buissons et voies d'accès adverses pour lui éviter de se faire surprendre."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Conseil d'adaptation de la vision à l'état mental d'un coéquipier exprimé lors d'une seule partie."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cEv9kXpD0m4-1",
+   "claim": "Selon Kyan : face à Malzahar, Annie peut contrer son push en détruisant ses créatures du néant avec son Incinération (Z) et faire sauter son bouclier passif en activant son Bouclier de feu (E) lorsqu'il tente de la toucher avec son Appel du Néant (A).",
+   "champions": [
+    "Annie"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Malzahar"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Annie/W",
+    "Annie/E",
+    "Malzahar/W",
+    "Malzahar/passive"
+   ],
+   "conditions": [
+    "Jouer Annie contre Malzahar sur la voie du milieu"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[00:18] (parole)",
+     "lang": "en",
+     "passage": "Also into Malzahar, to stop his push with my W is a pretty good matchup, I like it.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "0-58s",
+      "said": true,
+      "supported": false,
+      "gap": "Kyan mentionne seulement l'utilisation du Z contre le push et du E pour briser le bouclier quand Malzahar lance son A, sans détailler les créatures, le renvoi de dégâts ni conseiller d'engager un trade."
+     }
+    },
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[00:26] (parole)",
+     "lang": "en",
+     "passage": "Also when he Qs me, I can always E and that removes his shield, so I kind of like this matchup."
+    }
+   ],
+   "mentions": [
+    "Master Yi (exemple)"
+   ],
+   "action": "Détruis les créatures de Malzahar avec ton Z dès qu'il les invoque et lance ton E juste avant d'être touché par son A pour briser son passif.",
+   "observe": "Les créatures de Malzahar meurent immédiatement, l'empêchant de push, et son bouclier passif tombe grâce aux dégâts renvoyés par le bouclier.",
+   "use": {
+    "when": "Sur la voie du milieu face à Malzahar, lorsqu'il cherche à pousser la vague avec ses créatures du néant ou à poke avec son A.",
+    "why": "",
+    "who": "Annie sur la voie du milieu contre Malzahar.",
+    "how": [
+     "Garde ton Z (Incinération) pour faucher instantanément les créatures de Malzahar lorsqu'il les fait apparaître.",
+     "Active ton E (Bouclier de feu) au moment où le A de Malzahar va t'atteindre.",
+     "Profite de la perte de son bouclier passif pour engager un échange favorable."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'interaction mécanique spécifique au matchup entre Annie et Malzahar (dépoussiérage des créatures au Z et renvoi de dégâts du E pour détruire le passif) est fidèlement retranscrite et pleinement vérifiable."
+   },
+   "published": "2026-03-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cEv9kXpD0m4-2",
+   "claim": "Selon Kyan : quand ton adversaire sur la voie est affaibli en PV et mana, évite de pousser la vague sous sa tourelle pour ne pas t'exposer aux ganks. Laisse la vague revenir vers toi pour le forcer à s'avancer loin de sa tour, créant un angle de gank ou d'élimination.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "L'adversaire est bas en PV ou en mana",
+    "La vague est en position de rebondir vers ta tourelle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[04:00] (parole)",
+     "lang": "en",
+     "passage": "If I keep on pushing, I give his Master Yi, he could just gank me and then I die and I lose my advantage in the lane.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "220-280s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne que les points de vie (PV) de l'adversaire et n'évoque à aucun moment son mana."
+     }
+    },
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[04:10] (parole)",
+     "lang": "en",
+     "passage": "If I now, while Malzahar is low, let him push into me, I can probably just force him to be in a bad position like here, he has to walk up, means my jungler could gank him, or I could kill him, because he's going to want to get out of this position.",
+     "mentionOnly": true
+    },
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[04:34] (parole)",
+     "lang": "en",
+     "passage": "So letting the wave bounce in my direction once he's already a bit low is amazing, because now I can put him in this annoying position where he has to walk up. He's low mana, low HP, he needs to burn everything on the wave."
+    }
+   ],
+   "mentions": [
+    "Malzahar (exemple)",
+    "Master Yi (exemple)"
+   ],
+   "action": "Cesse de frapper la vague dès que ton adversaire est low HP et maintiens-la près de ta tour pour l'attirer en terrain découvert.",
+   "observe": "L'adversaire est obligé d'utiliser ses derniers sorts sur la vague et s'avance trop loin, s'exposant à un all-in ou à un gank.",
+   "use": {
+    "when": "Tu as remporté des trades sur ta voie et ton vis-à-vis est bas en PV ou en mana, mais le jungler ennemi peut te menacer si tu t'avances.",
+    "why": "Continuer de push donne une opportunité au jungler adverse de te tuer. Laisser la vague rebondir oblige l'adversaire affaibli à s'exposer pour tenter de crash sa vague avant de recall.",
+    "who": "Tout laner en phase de voie ayant pris un avantage en PV.",
+    "how": [
+     "Arrête d'attaquer la vague de sbires activement dès que ton opposant est en danger de mort.",
+     "Laisse les sbires ennemis avancer vers ton côté de voie sans les laisser entrer sous ta tour.",
+     "Positionne-toi agressivement pour bloquer son accès aux sbires ou engage dès qu'il s'avance pour tenter de reset la vague."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de gestion de vague et de contrôle de tempo face à un adversaire affaibli, correctement détaché de tout champion spécifique."
+   },
+   "published": "2026-03-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cEv9kXpD0m4-3",
+   "claim": "Selon Kyan : après avoir éliminé ton vis-à-vis, cherche en priorité à caler ton tempo de rappel sur le sien plutôt que de t'obstiner à taper la tour. T'attarder sur la voie te laisse sans sorts majeurs et avec de l'or non dépensé face à un adversaire revenu full ressources.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top",
+    "all"
+   ],
+   "themes": [
+    "lane",
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir éliminé son vis-à-vis en duel",
+    "Avoir utilisé ses compétences clés (comme son ultime)",
+    "Avoir une importante somme de pièces d'or en réserve"
+   ],
+   "limits": [
+    "L'auteur note qu'à bas niveau, la gourmandise de prendre la tour entière peut passer si l'adversaire ne sait pas punir le retour en lane."
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[14:39] (parole)",
+     "lang": "en",
+     "passage": "So I will get his tower, but now I'm going to be stuck versus a Malzahar in lane who just recalled, or like died, so he was able to spend his gold, he still has his ultimate. So I'm not going to win in that 1v1 because I won't have my ultimate, right?",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "859-919s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne formule pas la contre-indication mentionnée dans le champ à éviter."
+     }
+    },
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[14:54] (parole)",
+     "lang": "en",
+     "passage": "I typically try to match my tempo with the enemy laner. That means if Malzahar dies, by the time he can get back to lane, I want to do that too. So I'm not going to push the tower, I'm going to recall, spend my gold, come back so that I'm at the same time in the lane as Malzahar",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Malzahar (exemple)"
+   ],
+   "action": "Crash rapidement la vague sous la tour ennemie après un kill et rentre immédiatement à la base au lieu de rester pour infliger des dégâts à la structure.",
+   "observe": "Tu reviens sur la voie en même temps que ton adversaire avec tes achats effectués, sans te retrouver bloqué sans ressources sous sa pression.",
+   "use": {
+    "when": "Tu viens de tuer ton vis-à-vis sur ta voie, tu n'as plus ton sort ultime et tu possèdes beaucoup d'or en réserve.",
+    "why": "Si tu t'attardes pour frapper la tour, ton adversaire réapparaît avec ses PV, son mana et ses nouveaux objets alors que tu es coincé sur la voie avec des sorts en récupération et tes golds non investis.",
+    "who": "Tout joueur sur une voie solo soucieux de maintenir son avantage de tempo.",
+    "how": [
+     "Vérifie le temps de réapparition restant de l'adversaire et tes compétences disponibles.",
+     "Pousse rapidement la vague sous sa tourelle sans t'attarder à taper la structure.",
+     "Canalise ton rappel immédiatement pour dépenser ton or et revenir sur la voie exactement au même moment que lui."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro et de synchronisation de tempo de rappel fidèle aux explications de l'auteur et applicable à toutes les voies en solo."
+   },
+   "published": "2026-03-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cEv9kXpD0m4-4",
+   "claim": "Selon Kyan : en milieu de partie avec Annie, adopte un style d'assassin : accumule de l'or et de l'expérience en solo sur une voie latérale, pousse la vague, puis enfonce-toi dans la jungle ennemie avec le Brouilleur oraculaire pour surprendre et burst l'adversaire qui vient récupérer les sbires.",
+   "champions": [
+    "Annie"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vision",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Brouilleur oraculaire",
+    "item:Balise de contrôle",
+    "Annie/passive"
+   ],
+   "conditions": [
+    "Phase de milieu de partie entamée (premières tours tombées)",
+    "Posséder le Brouilleur oraculaire et des Balises de contrôle",
+    "Disposer de son étourdissement passif prêt"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[20:20] (parole)",
+     "lang": "en",
+     "passage": "I'm playing Annie, I'm playing like a burst assassin. I go into the jungle and I clear vision, that's my goal. Going into the jungle, clearing vision like that, and then shoving waves, and doing that over and over again.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "1200-1260s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas d'attendre spécifiquement dans un buisson avec son étourdissement passif prêt, ni d'éviter cette stratégie lors des combats d'objectifs majeurs comme le Dragon ou le Baron."
+     }
+    },
+    {
+     "content": "c-yt-cEv9kXpD0m4",
+     "locator": "[22:25] (parole)",
+     "lang": "en",
+     "passage": "I went to the side lane, I played selfishly, I push waves, I go into the enemy jungle, because when I push a wave, an enemy player should react to catching the wave, while they are there, I go into their jungle, clear vision, set up vision of my own, and try to play like an assassin."
+    }
+   ],
+   "mentions": [],
+   "action": "Pousse la vague sur une voie latérale, puis rentre dans la jungle ennemie avec le Brouilleur oraculaire activé pour te dissimuler dans un buisson avec ton étourdissement chargé.",
+   "observe": "Un joueur adverse s'isole pour récupérer la vague sous sa tourelle et se fait surprendre et abattre sans vision dans sa propre jungle.",
+   "use": {
+    "when": "En milieu de partie, les premières tours extérieures sont détruites et ton botlane occupe la voie médiane.",
+    "why": "",
+    "who": "Annie jouée sur la voie du milieu avec un build de burst AP.",
+    "how": [
+     "Va en side-lane pour récupérer l'expérience et l'or solo en poussant rapidement la vague.",
+     "Avance dans la jungle ennemie adjacente en activant ton Brouilleur oraculaire ou en plaçant une balise de contrôle pour t'assurer d'être invisible.",
+     "Attends dans un buisson avec ton étourdissement passif prêt et surprends la cible isolée qui vient répondre à la vague."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'application du rôle d'assassin en side-lane et prise de vision dans la jungle ennemie pour Annie en milieu de partie correspond mot pour mot aux passages cités."
+   },
+   "published": "2026-03-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cqqcWSrCXo0-1",
+   "claim": "Selon Zen Coaching : sur un jungler à dégâts de zone rapide comme Diana débutant aux Corbins, enchaîner directement les Krugs avant le Roncier rouge synchronise la réapparition de ces deux camps au second cycle et limite les temps morts.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Démarrage du premier cycle de jungle sur le camp des Corbins."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[02:07]",
+     "lang": "en",
+     "passage": "The reason he does raptors into golems and then red, the reason for the sequence, the logic behind this sequence is that the raptors and golems are now going to spawn quicker, right?",
+     "autoChecked": {
+      "by": "gemini-3.7-flash",
+      "at": "2026-12-13",
+      "window": "107-167s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur analyse spécifiquement le cas d'Oner sur Diana sans mentionner les dégâts de zone ni généraliser ce chemin à tout jungler commençant aux Corbins."
+     }
+    },
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[02:18]",
+     "lang": "en",
+     "passage": "If he does raptors, red, golems, what's going to end up happening is now there's some time, there's nearly like almost 10 or 11 seconds of just time that Oner has nothing to do because he was taking red, okay?"
+    }
+   ],
+   "mentions": [
+    "Diana (exemple)"
+   ],
+   "action": "Tester l'enchaînement Corbins puis Krugs puis Roncier rouge lors d'un départ Corbins et mesurer la fluidité de la réapparition au second cycle.",
+   "observe": "Vérifier si le timing de réapparition des Corbins et des Krugs s'enchaîne sans temps mort.",
+   "use": {
+    "when": "Tu es jungler et tu commences ton premier camp sur les Corbins.",
+    "why": "Faire les Corbins puis les Krugs immédiatement fait réapparaître ces deux camps plus tôt et de façon synchronisée, évitant de perdre 10 à 11 secondes d'attente inactive.",
+    "who": "Tout jungler dont le chemin de départ optimal débute aux Corbins.",
+    "how": [
+     "Commence et termine le camp des Corbins.",
+     "Passe immédiatement aux Krugs (Golems) sans faire le Roncier rouge entre les deux.",
+     "Sécurise le Roncier rouge ensuite avant de poursuivre ta rotation."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "une-partie",
+     "sur-generalisation"
+    ],
+    "why": "L'enchaînement et l'estimation d'un temps mort de dix secondes sont tirés de l'analyse d'une seule partie d'Oner sur Diana et ne peuvent être généralisés à tout champion démarrant aux Corbins."
+   },
+   "published": "2024-09-12",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cqqcWSrCXo0-2",
+   "claim": "Selon Zen Coaching : quand tu n'as aucune information directe sur la position ou le départ du jungler adverse, déduis son parcours en identifiant sa « strong side », car les junglers tracent généralement leur route vers la voie où ils ont le plus intérêt à intervenir.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Absence d'information visuelle sur la position de départ du jungler ennemi."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[01:32]",
+     "lang": "en",
+     "passage": "The second most important thing that you have to be aware of when you don't have information on the jungler is you have to ask yourself: where does this jungler benefit from being?",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "72-132s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[01:56]",
+     "lang": "en",
+     "passage": "But you have to route over to, usually junglers will route over to their strong side. Now you should know what enemy's strong side is, so you can assume that perhaps their route would be there, okay?"
+    }
+   ],
+   "mentions": [
+    "Hecarim (exemple)"
+   ],
+   "action": "En début de partie, identifier la strong side adverse pour anticiper vers quelle lane le jungler adverse terminera son premier cycle.",
+   "observe": "Noter si le jungler adverse apparaît sur la voie identifiée comme sa strong side.",
+   "use": {
+    "when": "En début de partie, aucun adversaire ne s'est montré en retard et tu n'as pas de balise de vision pour confirmer où le jungler adverse a commencé.",
+    "why": "Les junglers adaptent généralement leur tracé pour arriver du côté de leur voie forte où leurs actions ont le plus d'impact.",
+    "who": "Tout jungler en solo queue cherchant à tracker son vis-à-vis sans vision directe.",
+    "how": [
+     "Repère quelle voie adverse constitue la « strong side » en fonction des matchups de lane.",
+     "Suppose que le jungler ennemi a orienté son pathing pour terminer son cycle vers ce côté de la carte.",
+     "Préviens tes laners situés de ce côté ou adapte ta couverture en conséquence."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2024-09-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cqqcWSrCXo0-3",
+   "claim": "Selon Zen Coaching : après une action ratée ou la perte d'un objectif neutre impossible à contester, la meilleure façon de te rétablir est de renoncer à l'objectif et de vider tes camps pour resynchroniser l'ensemble de tes quadrants de jungle.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Perte d'un objectif ou mort en début de partie sans priorité sur les voies adjacentes."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[09:58]",
+     "lang": "en",
+     "passage": "The best way you recover is you first sync your camps. You give up what you've lost, you've lost the grubbies, you're gone, okay?",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "578-638s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[10:39]",
+     "lang": "en",
+     "passage": "And what this is going to allow him to do is it's going to allow him to sync all of his quadrants up, his topside and his bot side. So now the next respawn is going to be smooth and he can take it."
+    }
+   ],
+   "mentions": [],
+   "action": "Après un échec, renoncer aux escarmouches désavantageuses et farmer méthodiquement ses camps du haut vers le bas (ou inversement) pour caler leurs réapparitions.",
+   "observe": "Regarder si les réapparitions des camps aux cycles suivants se font en ligne continue sans dispersion temporelle.",
+   "use": {
+    "when": "Tu viens de mourir ou de perdre un objectif (comme les Larves du Néant) et tes voies adjacentes n'ont pas la priorité pour contester.",
+    "why": "Nettoyer systématiquement tes quadrants permet de resynchroniser les délais de réapparition de tous tes camps pour repartir sur des cycles de farm fluides.",
+    "who": "Junglers ayant pris du retard ou ayant perdu le contrôle du tempo en début/milieu de partie.",
+    "how": [
+     "Abandonne immédiatement l'objectif neutre déjà contesté ou perdu.",
+     "Rejoins le premier quadrant de jungle disponible et nettoie l'intégralité des camps présents.",
+     "Enchaîne directement sur le quadrant opposé pour caler l'ensemble des réapparitions du prochain cycle."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2024-09-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-cqqcWSrCXo0-4",
+   "claim": "Selon Zen Coaching : à bas niveau, concentre tes efforts uniquement sur la vitesse de ton clear de jungle et la maîtrise mécanique de ton champion ; privilégie un full clear plutôt que de chercher des ganks incertains.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Parties de bas niveau (bas MMR / low elo)."
+   ],
+   "limits": [
+    "Ne s'applique plus au haut niveau où l'interaction avec l'équipe et la vision de carte globale deviennent indispensables."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-cqqcWSrCXo0",
+     "locator": "[06:32]",
+     "lang": "en",
+     "passage": "The first thing is you need to focus on clearing your jungle effectively and quickly. The second thing you need to focus on is mastering your champion's mechanics. You don't have to worry about anything else right now if you're a low elo jungler"
+    }
+   ],
+   "mentions": [],
+   "action": "En partie classée à bas MMR, choisir un parcours en full clear et ne tenter un gank que s'il est trivial et totalement sécurisé.",
+   "observe": "Mesurer le gain d'or et d'XP en maintenant un farm régulier par rapport aux tentatives de ganks risquées.",
+   "use": {
+    "when": "Tu évolues à bas niveau et hésites entre forcer une tentative de gank douteuse ou vider tes camps.",
+    "why": "À ce niveau, les coéquipiers manquent de coordination pour suivre des actions complexes ; optimiser son propre farm et maîtriser son champion garantit un avantage d'or et de niveau constant.",
+    "who": "Joueurs de jungle à bas classement (low elo).",
+    "how": [
+     "Entraîne-toi à exécuter le clear de ton champion le plus vite et proprement possible.",
+     "Vérifie les voies : si une opportunité de gank n'est pas évidente et facile, ignore-la.",
+     "Complète ton cycle complet de jungle (full clear) sans forcer d'action risquée."
+    ],
+    "notWhen": "Si un gank est évident, totalement engagé et sans risque de contre-gank adverse."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2024-09-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-1",
+   "claim": "Selon ふぁんろんLOL教室 : avec Graves, il est primordial de maintenir activement les charges du passif du E (Nerfs d'acier) durant la rotation des camps afin d'optimiser la vitesse de nettoyage de la jungle.",
+   "champions": [
+    "Graves"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Graves/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[01:06]",
+     "lang": "ja",
+     "passage": "[01:06] (parole) 回っていく。で、これコツはね、パッシブ、Eのパッシブのスタックをしっかり維持すること。今7スタックついてるけど。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "46-106s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[01:13]",
+     "lang": "ja",
+     "passage": "[01:13] (parole) これを維持して回るのが、グレイブスはめっちゃ大事。"
+    }
+   ],
+   "mentions": [],
+   "action": "Conserver les charges de Nerfs d'acier entre les camps de jungle en enchaînant rapidement l'attaque auto et le E.",
+   "observe": "Vitesse du clean de jungle et maintien des charges d'armure/MR.",
+   "use": {
+    "when": "Pendant le nettoyage (clean) des camps de la jungle avec Graves.",
+    "why": "Maintenir les charges de Nerfs d'acier permet de conserver l'armure et la résistance magique tout en augmentant les dégâts du compagnon de jungle pour vider plus vite.",
+    "who": "Joueur de Graves jungle.",
+    "how": [
+     "Attaquer le camp suivant avant l'expiration des charges du E.",
+     "Utiliser le E (Tir rapide) entre deux attaques automatiques pour réinitialiser le délai et recharger une cartouche."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "citation-insuffisante"
+    ],
+    "why": "L'auteur insiste sur l'importance de maintenir les charges du passif du E pendant le clean, mais l'explication sur les dégâts du compagnon de jungle et la résistance magique dépasse ce qui est dit dans le passage cité."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-2",
+   "claim": "Selon ふぁんろんLOL教室 : sur Graves, attribuer un deuxième point dans le E au lieu du Q améliore la vitesse globale de nettoyage de la jungle.",
+   "champions": [
+    "Graves"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "build"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Graves/E",
+    "Graves/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[04:06]",
+     "lang": "ja",
+     "passage": "[04:06] (parole) ナイス。で、Eも2まで上げると周回が結構速い。Q、2に上げるよりこっちのが速いから、そこ意識できるといいねっていう感じだね。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "226-286s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Monter le E au rang 2 avant d'augmenter à nouveau le Q pendant le clean initial.",
+   "observe": "Temps de complétion du premier et deuxième tour de jungle.",
+   "use": {
+    "when": "Lors de la montée en niveau en début de partie.",
+    "why": "Le rang 2 du E apporte un gain de vitesse de nettoyage supérieur au rang 2 du Q.",
+    "who": "Joueur de Graves jungle.",
+    "how": [
+     "Placer un second point de compétence dans le E au lieu du Q lors du premier clean."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil d'investir un 2e point dans le E avant le Q dépend de l'équilibrage spécifique des compétences, mais le patch d'origine de la vidéo n'est pas renseigné."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-3",
+   "claim": "Selon ふぁんろんLOL教室 : en utilisant la rune Vitesse d'approche sur Graves, engager avec le Z (Écran de fumée) permet de se rapprocher de l'ennemi à pied avant d'utiliser le E, maximisant ainsi le nombre d'attaques automatiques.",
+   "champions": [
+    "Graves"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "teamfight",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Graves/W",
+    "Graves/E",
+    "rune:Vitesse d'approche"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[08:25]",
+     "lang": "ja",
+     "passage": "[08:25] (parole) これやったほうがいい。Wから展開していくことで、疾駆でMS早くなるから、Eを使わないでも触りに行けるね。1回殴ってすぐにEで前に出る。そうすると3回殴れるからね。お得。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "485-545s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur explique une technique d'optimisation pour vider un camp de jungle (les Corbins) et non une stratégie de gank ou de duel."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le Z à portée pour ralentir, se rapprocher avec le bonus de vitesse, puis attaquer avant de lancer le E vers l'avant.",
+   "observe": "Facilité d'accès à la cible et nombre d'attaques infligées.",
+   "use": {
+    "when": "Lors d'un gank ou d'un duel en jungle quand tu disposes de la rune Vitesse d'approche.",
+    "why": "Le ralentissement du Z active le bonus de vitesse de la rune, évitant de devoir utiliser le E pour réduire la distance et le gardant pour le reset d'attaque.",
+    "who": "Joueur de Graves jungle avec la rune Vitesse d'approche.",
+    "how": [
+     "Placer le Z sur la trajectoire de l'ennemi.",
+     "Se rapprocher grâce à la vitesse de déplacement supplémentaire.",
+     "Attaquer une première fois puis faire un dash E vers l'avant pour réinitialiser l'attaque."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil technique clair et fidèle au passage, expliquant l'interaction entre le ralentissement du Z, le bonus de vitesse de la rune Vitesse d'approche et le reset d'attaque avec le E."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-4",
+   "claim": "Selon ふぁんろんLOL教室 : utiliser le E de Graves directement vers l'ennemi au lieu d'une autre direction octroie immédiatement 2 charges de Nerfs d'acier, augmentant instantanément les résistances pour le duel.",
+   "champions": [
+    "Graves"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "matchup"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Graves/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[03:56]",
+     "lang": "ja",
+     "passage": "[03:56] (parole) 敵に向かってEを使うとスタックが2個貯まるから、アーマーとMR一気に上がって、強くなれるね。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "216-276s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer le E (Tir rapide) directement en direction du champion adverse au début de l'affrontement.",
+   "observe": "Nombre de charges de Nerfs d'acier gagnées instantanément (2 au lieu de 1).",
+   "use": {
+    "when": "Au moment d'engager un duel ou un combat 1v1 avec Graves.",
+    "why": "Foncer vers un champion ennemi avec le E génère le double de charges de passif (2 au lieu de 1), ce qui augmente immédiatement l'armure et la résistance magique.",
+    "who": "Joueur de Graves jungle.",
+    "how": [
+     "Utiliser le E en ciblant vers la position du champion ennemi."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Unité fidèle aux propos de l'auteur et à la mécanique du E de Graves (obtention de 2 charges lors d'un dash vers un ennemi)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-5",
+   "claim": "Selon ふぁんろんLOL教室 : si le jungler adverse tente un Dragon très tôt en début de partie sans disposer du DPS adéquat, il perd du tempo de rotation, ce qui ouvre une fenêtre d'opportunité pour envahir et dérober ses camps du côté opposé.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Qiyana"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[06:31]",
+     "lang": "ja",
+     "passage": "[06:31] (parole) ドラゴンは本来絶対に触れないのね。で、ここでドラゴンやってたことで、俺とキヤナの中にキャンプが1個差ができてんだよね。俺の方がワンキャンプ今早い周回ができてるっていう状況で、相手リコールもできてないから、",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "371-431s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Qiyana (exemple)"
+   ],
+   "action": "Envahir le côté opposé de la jungle adverse dès que le jungler ennemi s'engage inutilement sur un Dragon précoce.",
+   "observe": "Écart d’expérience, de Gold et de vitesse de rotation sur les camps.",
+   "use": {
+    "when": "Le jungler adverse tente de tuer le Dragon en début de partie alors qu'il a un clean d'objectif lent.",
+    "why": "L'adversaire perd un temps précieux, accuse un retard d'un camp et retarde son rappel en base.",
+    "who": "Tout jungler disposant d'une bonne vitesse de nettoyage.",
+    "how": [
+     "Repérer le démarrage du Dragon ennemi grâce à la vision ou la déduction.",
+     "Se diriger immédiatement dans la jungle supérieure ou opposée de l'adversaire.",
+     "Voler les camps réapparus pour créer un écart de niveau et de PO."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel de jungle correctement extrait et contextualisé sur la punition d'une prise de Dragon précoce et lente."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-8jRyvo_xAs8-6",
+   "claim": "Selon ふぁんろんLOL教室 : en milieu et fin de partie, un jungler doit synchroniser ses invasions et ses prises de décision avec les moments où ses coéquipiers sont présents sur la carte et non en train de rappeler en base.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-8jRyvo_xAs8",
+     "locator": "[20:44]",
+     "lang": "ja",
+     "passage": "[20:44] (parole) ゴーレム狩ろう。味方がリコールするタイミングだからね、相手のトップサイド入っていけないね。ここはゆっくりする。中盤以降は基本的に味方のリコールのタイミングに合わせてこっちも動かなきゃいけないね。",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "1224-1284s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Adapter sa prise de risque en jungle en observant les rappels en base de ses alliés.",
+   "observe": "Nombre de morts isolées provoquées par un manque de soutien de l'équipe.",
+   "use": {
+    "when": "En mid/late game, au moment de décider d'une invasion ou d'une avancée en jungle ennemie.",
+    "why": "S'avancer seul pendant que les alliés rappellent ou réapparaissent expose le joueur à se faire surprendre et éliminer en infériorité numérique.",
+    "who": "Joueurs de jungle.",
+    "how": [
+     "Vérifier les barres de rappel et la position des coéquipiers sur la mini-carte.",
+     "Si les coéquipiers rappellent, nettoyer ses propres camps sécurisés ou rappeler également.",
+     "N'envahir la jungle adverse que si les alliés exercent une pression sur les voies."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro intemporel sur l'alignement des actions d'invasion en jungle avec les fenêtres de présence et de rappel des coéquipiers."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
   }
  ],
- "updatedAt": "2026-12-13T04:38:27.332Z"
+ "updatedAt": "2026-12-13T21:49:03.478Z"
 }

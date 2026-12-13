@@ -120159,7 +120159,1203 @@
    },
    "version": 1,
    "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "u-ai-yt-86fhM3viujY-1",
+   "claim": "Selon Gaëthan - League Of Legends : erreur fréquente en elo Émeraude en jouant un champion à distance contre un champion de mêlée : s'impatienter et vouloir forcer l'élimination au lieu de continuer à harceler patiemment de loin.",
+   "champions": [],
+   "roles": [
+    "top",
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Émeraude",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Jouer un champion à distance contre un mêlée en phase de lane"
+   ],
+   "limits": [
+    "Comportement observé en soloQ niveau Émeraude"
+   ],
+   "nature": "opinion",
+   "levelContext": "emeraude",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-86fhM3viujY",
+     "locator": "[06:06]",
+     "lang": "en",
+     "passage": "on voit que la Cassiopeia est pas mauvaise mécaniquement, mais stratégiquement il est impatient. Il veut trop forcer stratégiquement, il veut aller plus vite que la lumière, il veut à tout prix jouer le kill alors qu'il a des dégâts. Il a juste à jouer tranquille etc sa game, à poke",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-13",
+      "window": "346-406s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur souligne simplement que l'adversaire force trop le kill au lieu de poke tranquillement, sans prescrire de consignes détaillées telles que le zonage ou le placement sous tourelle."
+     }
+    }
+   ],
+   "mentions": [
+    "Cassiopeia (exemple)"
+   ],
+   "action": "En tant que champion à distance, ne force pas de dive ou d'agression risquée : maintiens le harcèlement à distance tant que la cible est sous sa tourelle.",
+   "observe": "L'adversaire de mêlée concède des sbires ou perd ses points de vie sans pouvoir riposter.",
+   "use": {
+    "when": "Tu joues un champion à distance et tu as l'ascendant en début de partie contre un champion de mêlée sous sa tourelle.",
+    "why": "Se précipiter pour tenter un kill offre une opportunité de retournement gratuit au joueur de mêlée alors qu'un poke régulier suffit à maintenir l'avantage.",
+    "who": "Joueur sur une voie solo jouant un champion à distance contre un mêlée.",
+    "how": [
+     "Garde une distance de sécurité sans t'exposer sous la tourelle ennemie.",
+     "Maintiens un poke régulier sans chercher à accélérer le kill.",
+     "Laisse l'adversaire de mêlée subir le zonage et perdre des sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "La mention d'un plongeon sous tourelle ne figure pas dans les passages cités, l'auteur pointant uniquement l'impatience de vouloir forcer le kill plutôt que de poke."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-SxZepH5RkfY-1",
+   "claim": "Selon Chreak : pour aborder efficacement les parties classées, il est recommandé de limiter son champion pool à deux ou trois champions maîtrisés au lieu d'en jouer une grande variété.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": true,
+    "value": "11.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "S'applique à la préparation de sa saison classée et à la SoloQ en général."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SxZepH5RkfY",
+     "locator": "[00:16]",
+     "lang": "fr",
+     "passage": "[00:16] (parole) Le tip numéro 1, la base, enfin en français, jouez peu de champions, mais jouez-les bien. C'est très important que vous compreniez qu'en fait, dans League of Legends, on a tous ce qu'on appelle un champion pool. C'est le nombre de champions que vous pouvez jouer de qualité.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "0-56s",
+      "said": true,
+      "supported": false,
+      "gap": "L'intervenant conseille de jouer peu de champions mais ne mentionne pas le chiffre exact de deux ou trois, ni les consignes de repli en cas de bannissement."
+     }
+    }
+   ],
+   "mentions": [
+    "Zed (exemple)",
+    "Syndra (exemple)",
+    "Galio (exemple)",
+    "Seraphine (exemple)",
+    "Teemo (exemple)",
+    "Camille (exemple)"
+   ],
+   "action": "Définir un champion pool de 2 à 3 champions principaux avant de lancer ses parties classées.",
+   "observe": "",
+   "use": {
+    "when": "Lors de la préparation de ses parties classées ou du choix de son champion en sélection.",
+    "why": "Un joueur diversifiant trop ses choix n'atteint pas la même maîtrise d'exécution qu'un joueur concentré sur très peu de champions, ce qui le désavantage directement lors des affrontements.",
+    "who": "Tout joueur cherchant à progresser en partie classée (SoloQ).",
+    "how": [
+     "Sélectionne 2 à 3 champions que tu maîtrises le mieux.",
+     "Joue ton champion principal dans la plupart des parties.",
+     "Prends ton deuxième champion si le premier est indisponible ou ton troisième si les deux premiers sont bannis ou indisponibles."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil méthodologique intemporel sur la restriction du champion pool, parfaitement appuyé par les passages cités."
+   },
+   "published": "2021-01-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-SxZepH5RkfY-2",
+   "claim": "Selon Chreak : réaliser une partie d'échauffement (en partie normale, ARAM ou sur un compte secondaire) avant de lancer des parties classées permet de réveiller sa concentration et son niveau mécanique.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": true,
+    "value": "11.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SxZepH5RkfY",
+     "locator": "[03:23]",
+     "lang": "fr",
+     "passage": "[03:23] (parole) Troisième point : faites une game de warm up. Quand je dis une game de warm up, c'est pas forcément une ranked. Soit vous allez sur un smurf et vous commencez vos placements sur un smurf, ou soit vous faites juste une normal game, ou une ARAM, n'importe quoi.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "183-243s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Akali (exemple)",
+    "Ekko (exemple)",
+    "Syndra (exemple)"
+   ],
+   "action": "Jouer une partie non classée ou sur un compte secondaire avec un champion exigeant mécaniquement avant sa première partie classée.",
+   "observe": "",
+   "use": {
+    "when": "Au début d'une session de jeu, avant de lancer des parties classées sur son compte principal.",
+    "why": "Lancer une partie classée sans être chaud expose à des erreurs de réaction ou des trades perdus prématurément en début de partie.",
+    "who": "Tout joueur s'apprêtant à jouer en SoloQ.",
+    "how": [
+     "Lance une partie d'échauffement (Normal Game, ARAM ou compte secondaire).",
+     "Joue un champion nécessitant de la réactivité mécanique pour échauffer tes réflexes.",
+     "Enchaîne ensuite sur tes parties classées sur ton compte principal."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Recommandation d'échauffement avant de lancer ses parties classées sur son compte principal, fidèle au passage cité."
+   },
+   "published": "2021-01-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-oH06KS_HsRY-1",
+   "claim": "Selon Coach Leo : pour maximiser la qualité de son entraînement et éviter les défaites liées au tilt, il est conseillé d'enchaîner des sessions de trois parties maximum en se concentrant uniquement sur ses meilleurs champions.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[04:13]",
+     "lang": "en",
+     "passage": "So what is high quality reps? It means not playing tilted and playing your best champion.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "233-293s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[06:01]",
+     "lang": "en",
+     "passage": "If you simply just go through the idea of high quality reps, three blocking, with your best champions, this will be easy to get back."
+    }
+   ],
+   "mentions": [],
+   "action": "Limiter ses sessions de jeu à des blocs de 3 parties d'affilée en restreignant son champion pool à ses meilleurs picks.",
+   "observe": "",
+   "use": {
+    "when": "Pendant une session de parties classées en SoloQueue",
+    "why": "Jouer de trop nombreuses parties à la suite ou varier constamment de champion dégrade la concentration, pousse au tilt et nuit à la progression.",
+    "who": "Tout joueur souhaitant monter en classement de façon constante",
+    "how": [
+     "Fixer des sessions de 3 parties maximum (three-block).",
+     "Ne jouer que ses champions les plus maîtrisés.",
+     "Prendre une pause après chaque bloc de 3 parties pour réévaluer son état mental."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de méthode d'entraînement et de gestion du mental intemporel et parfaitement étayé par les passages cités."
+   },
+   "published": "2026-09-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-oH06KS_HsRY-2",
+   "claim": "Selon Coach Leo : en jungle, lorsque tu cumules deux charges de Châtiment, tu dois en utiliser une immédiatement sur ton camp pour relancer le délai de récupération du sort.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "spell:Smite"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[11:56]",
+     "lang": "en",
+     "passage": "when you are having two charges of Smite, you always just blast, you always just use it. Always just Smite here. Like you shouldn't be like, this is so slow. Because if you have two charges of Smite, like you want it to be on cooldown, right?",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "696-756s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser une charge de Châtiment dès que la seconde est disponible lors du nettoyage des camps.",
+   "observe": "",
+   "use": {
+    "when": "Pendant le vide de tes camps de jungle avec deux charges de Châtiment disponibles",
+    "why": "Conserver deux charges actives bloque la recharge du sort et ralentit la vitesse globale d'élimination des camps.",
+    "who": "Joueurs de jungle, particulièrement sur Graves",
+    "how": [
+     "Vérifier le nombre de charges de Châtiment au début du camp.",
+     "Châtier immédiatement le camp pour relancer le chronomètre de recharge."
+    ],
+    "notWhen": "Ne s'applique pas lorsque tu ne possèdes qu'une seule charge de Châtiment."
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "Le principe de gestion des charges de Châtiment s'applique à tous les junglers et ne dépend pas spécifiquement de Graves, qui n'est que le champion joué dans la vidéo d'exemple."
+   },
+   "published": "2026-09-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-oH06KS_HsRY-3",
+   "claim": "Selon Coach Leo : lorsque ton équipe exerce de la pression sur une ligne, tu dois maintenir ton tempo actif (« uptime ») en poussant une voie ou en envahissant la jungle adverse plutôt que de rentrer en base ou de vider tes propres camps.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "We don't want to be in base or on our camps here. We do not want either of these options, because your team is pressuring something.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil et les gestes extrapolent en mentionnant d'envahir la jungle adverse ou de pousser une voie, des actions non précisées dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[00:21]",
+     "lang": "en",
+     "passage": "If I have 2k gold? Doesn't matter. It doesn't matter. You missed the boat, you missed the train. If you wanted to base, you base now."
+    }
+   ],
+   "mentions": [],
+   "action": "Rejoindre la pression d'équipe en poussant une ligne ou en volant des ressources au lieu d'effectuer un rappel avec des pièces d'or.",
+   "observe": "",
+   "use": {
+    "when": "En milieu de partie, lorsque tes coéquipiers s'avancent et mettent de la pression sur une zone de la carte alors que tu as des PO ou des camps disponibles",
+    "why": "",
+    "who": "Joueurs de jungle en milieu de partie",
+    "how": [
+     "Observer la ligne de pression avancée de tes coéquipiers.",
+     "Repousser une vague de sbires ou envahir la jungle adverse proche de cette pression.",
+     "Attendre que l'équipe se replie ou termine son action avant de faire tes propres camps ou ton rappel."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de maintien du tempo et d'accompagnement de la pression d'équipe fidèle à la source."
+   },
+   "published": "2026-09-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-oH06KS_HsRY-4",
+   "claim": "Selon Coach Leo : en jungle, il faut privilégier les ressources immédiatement disponibles devant soi (objectifs neutres ou camps sûrs) plutôt que de traverser la carte pour tenter des envahissements risqués.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[16:02]",
+     "lang": "en",
+     "passage": "So what I mean by 'take what's in front of you' is take what's in front of you, right? And I don't want to see like this kind of game, running here, chase him here, run here, chase him here. Like that eventually, eventually you have to just take what's in front of you.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "942-1002s",
+      "said": true,
+      "supported": false,
+      "gap": "Le geste concernant la demande de soutien ou de décalage de son équipe n'est pas mentionné dans l'extrait par le coach."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prendre un objectif ou un camp sécurisé présent devant soi au lieu d'effectuer des déplacements incertains à l'autre bout de la carte.",
+   "observe": "",
+   "use": {
+    "when": "Lorsqu'un objectif (Chenilles du Néant, Dragon) ou un camp est libre à ta portée mais que la jungle ennemie semble tentante sans garantie",
+    "why": "Courir après des ressources incertaines fait perdre un tempo précieux, alors que prendre ce qui est devant soi garantit un avantage net sans prise de risque inutile.",
+    "who": "Joueurs de jungle",
+    "how": [
+     "Évaluer les ressources immédiatement sécurisables autour de ton emplacement.",
+     "S'engager sur l'objectif ou le camp le plus direct sans perdre de temps en déplacements hésitants.",
+     "Demander le soutien ou le décalage de son équipe si nécessaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil général de prise de ressources directes conforme aux propos de l'auteur."
+   },
+   "published": "2026-09-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-oH06KS_HsRY-5",
+   "claim": "Selon Coach Leo : après une mort ou une erreur tactique, il faut immédiatement se demander « quelle est la suite ? » et signaler les sorts d'invocateurs utilisés afin de se recentrer sur le plan de jeu au lieu de ruminer.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-oH06KS_HsRY",
+     "locator": "[18:27]",
+     "lang": "en",
+     "passage": "So what I want you to start doing when you make, you know, you die, you make a mistake, just ask yourself what's next. And if there are any summoners to ping here, ping the summoners here, if you don't already.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "1087-1147s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Poser oralement ou mentalement la question 'Quelle est la suite ?' et signaler les sorts d'invocateurs adverses consommés dès l'écran de mort.",
+   "observe": "",
+   "use": {
+    "when": "Immédiatement après être mort ou avoir manqué une action en jeu",
+    "why": "Ruminer sur les erreurs passées détourne l'attention de la partie en cours et engendre un comportement impulsif ou anxieux.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Se poser la question 'Quelle est la suite ?' dès le déclenchement du délai de réapparition.",
+     "Signaler sur le chat/tableau des scores les sorts d'invocateurs et ultimes adverses utilisés pendant le combat.",
+     "Définir le prochain objectif ou l'itinéraire de vidage des camps avant de ressusciter."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Routine mentale et prise d'information après une erreur ou une mort appuyée par la citation."
+   },
+   "published": "2026-09-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KHioKQPZxIg-1",
+   "claim": "Selon Curtis Morgan : il est recommandé d'attendre d'avoir au moins atteint le palier Argent avant de jouer Xerath en classée, car le champion exige une grande rigueur dans le placement et la précision des skillshots.",
+   "champions": [
+    "Xerath"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "argent",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Jouer en solo queue ou classée"
+   ],
+   "limits": [
+    "Recommandation empirique de l'auteur basée sur la difficulté d'exécution du champion"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KHioKQPZxIg",
+     "locator": "[02:20]",
+     "lang": "en",
+     "passage": "hold out until Silver ideally before playing Xerath. I really wouldn't want you to play Xerath below this Elo bracket.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "120-180s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne justifie pas explicitement le conseil d'attendre le rang Argent par le manque de fondamentaux sous ce niveau, et il ne recommande pas spécifiquement de jouer des champions plus accessibles dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ne pas choisir Xerath en partie classée sous le rang Argent afin de privilégier des champions plus simples d'exécution.",
+   "observe": "Ta régularité sur les skillshots et ta gestion de positionnement.",
+   "use": {
+    "when": "Lorsque tu constitues ton pool de champions pour progresser en partie classée à bas niveau.",
+    "why": "",
+    "who": "Joueurs de niveau Bronze ou inférieur souhaitant jouer Xerath.",
+    "how": [
+     "Développer tes fondamentaux de gestion de voie et de skillshots sur des champions plus accessibles.",
+     "Attendre d'atteindre le rang Argent avant d'intégrer Xerath à ton pool principal."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-06-24",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KHioKQPZxIg-2",
+   "claim": "Selon Curtis Morgan : pour optimiser l'efficacité de la rune Comète arcanique sur Xerath, débuter un échange par le Z (Œil de la destruction) permet de ralentir la cible et de favoriser la touche de la Comète.",
+   "champions": [
+    "Xerath"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Comète arcanique",
+    "Xerath/W"
+   ],
+   "conditions": [
+    "Rune Comète arcanique équipée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KHioKQPZxIg",
+     "locator": "[03:22]",
+     "lang": "en",
+     "passage": "The good old Comet. Comet is great, scaling, synergizes beautifully with Xerath's kit given that, again, you're going to start trades with W, get the slow, which is also going to incentivize the Comet to land.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "182-242s",
+      "said": true,
+      "supported": false,
+      "gap": "Le geste recommandant d'attendre que l'adversaire s'immobilise pour donner un dernier coup sur un sbire est ajouté et n'est pas mentionné par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "En amorce d'échange sur la voie, lancer systématiquement le Z en premier pour appliquer le ralentissement avant de déclencher la Comète.",
+   "observe": "Le taux d'impact de ta rune Comète arcanique lors des échanges.",
+   "use": {
+    "when": "Pendant la phase de voie, lorsque tu cherches à échanger des dégâts à distance avec ton vis-à-vis.",
+    "why": "Le ralentissement appliqué par le Z réduit la vitesse de déplacement de l'adversaire et garantit le coup de la Comète arcanique.",
+    "who": "Joueur de Xerath mid utilisant l'arbre de runes Sorcellerie avec Comète arcanique.",
+    "how": [
+     "Attendre un moment où l'adversaire s'immobilise pour donner un dernier coup sur un sbire.",
+     "Lancer le Z (Œil de la destruction) directement sur l'adversaire.",
+     "Enchaîner tes autres compétences pendant que l'adversaire est ralenti."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "traduction"
+    ],
+    "why": "Le passage dit 'incentivize the Comet to land', ce qui signifie que le ralentissement augmente fortement les chances d'impact, et non qu'il le garantit absolument."
+   },
+   "published": "2026-06-24",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KHioKQPZxIg-3",
+   "claim": "Selon Curtis Morgan : le combo d'échange fondamental de Xerath consiste à utiliser le Z pour ralentir la cible avant d'enchaîner avec le A (Rayon arcanique), garantissant ainsi une meilleure précision.",
+   "champions": [
+    "Xerath"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Xerath/W",
+    "Xerath/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KHioKQPZxIg",
+     "locator": "[09:58]",
+     "lang": "en",
+     "passage": "W first, then into the Q, right? This way I'm able to guarantee that Q or increase the likelihood of landing it because of the slow.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "578-638s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le Z en premier pour ralentir la cible puis charger et envoyer le A.",
+   "observe": "Le pourcentage de A réussis après avoir touché le Z.",
+   "use": {
+    "when": "Sur la voie du milieu, quand tu souhaites placer tes dégâts de zone sur le champion adverse.",
+    "why": "Le ralentissement causé par le Z entrave la mobilité adverse, ce qui rend le ciblage du A beaucoup plus facile et fiable.",
+    "who": "Joueur de Xerath mid.",
+    "how": [
+     "Aligner ton sort Z (Œil de la destruction) sur le champion ennemi.",
+     "Dès que le ralentissement s'applique, canaliser le A (Rayon arcanique).",
+     "Relâcher le A dans la direction de la cible ralentie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-06-24",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KHioKQPZxIg-4",
+   "claim": "Selon Curtis Morgan : en milieu de partie sur Xerath, la routine de macro consiste à récupérer les vagues de sbires faciles d'accès (shallow waves), puis à s'avancer vers la voie centrale pour rester à portée d'ultime sans s'exposer.",
+   "champions": [
+    "Xerath"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "lane",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Xerath/R"
+   ],
+   "conditions": [
+    "Milieu de partie (Mid game)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KHioKQPZxIg",
+     "locator": "[32:16]",
+     "lang": "en",
+     "passage": "catch the shallow waves, when the waves are too deep, just hover mid. When the waves come back out, catch them and then hover again",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-13",
+      "window": "1916-1976s",
+      "said": true,
+      "supported": false,
+      "gap": "La raison expliquée dans le « pourquoi » (le manque de mobilité et le risque d'assassinat) n'est pas mentionnée par l'auteur dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Alterner entre nettoyer rapidement les vagues sûres sur une voie latérale et te positionner au milieu pour être prêt à ulti.",
+   "observe": "Le nombre de morts subies en voie latérale et ta présence d'ultime dans les regroupements.",
+   "use": {
+    "when": "En milieu de partie lorsque les vagues se poussent de part et d'autre et que ton ultime est disponible.",
+    "why": "",
+    "who": "Joueur de Xerath mid en milieu de partie.",
+    "how": [
+     "Récupérer la vague de sbires uniquement du côté sécurisé de ta carte.",
+     "Si la vague s'enfonce trop loin chez l'ennemi, ne pas la suivre et te replier vers la voie centrale.",
+     "Rester en retrait près de ton équipe à portée de ton sort ultime (Rite des arcanes)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-06-24",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KtUuTclOBe4-1",
+   "claim": "Selon Kyan : sur Vladimir au mid, le sort d'invocateur Fantôme (Ghost) est supérieur à la Téléportation, car il offre une grande mobilité dans les combats d'équipe en fin de partie et peut être utilisé de façon créative pour gagner la ligne.",
+   "champions": [
+    "Vladimir"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "build",
+    "lane",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "spell:Ghost",
+    "spell:Teleport"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KtUuTclOBe4",
+     "locator": "[00:56]",
+     "lang": "en",
+     "passage": "And then what's better? Having that TP or having Ghost that will make you so much more mobile in late game teamfights? And in lane, you can use it to win your lane too.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-13",
+      "window": "36-96s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Choisir le sort d'invocateur Fantôme (Ghost) à la place de Téléportation sur Vladimir mid.",
+   "observe": "",
+   "use": {
+    "when": "Pendant la sélection des sorts d'invocateur en préparation d'une partie avec Vladimir midlane",
+    "why": "Fantôme donne la mobilité nécessaire pour faire la différence en teamfight en mid/late game, tout en offrant de l'agressivité sur la ligne.",
+    "who": "Joueur de Vladimir en midlane",
+    "how": [
+     "Prendre le sort Fantôme (Ghost) en sort d'invocateur principal",
+     "Utiliser Fantôme pour se repositionner efficacement dans les combats d'équipe"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité reflète fidèlement l'opinion argumentée de l'auteur pour le rang Master."
+   },
+   "published": "2026-04-18",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-KtUuTclOBe4-3",
+   "claim": "Selon Kyan : sur Vladimir, si vos sorts d'invocateur sont en récupération, privilégiez un placement en 'front to back' avec votre équipe en combat plutôt que de chercher à atteindre la ligne arrière adverse.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "teamfight",
+    "survie",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KtUuTclOBe4",
+     "locator": "[30:43]",
+     "lang": "en",
+     "passage": "I don't have summs, so I need to play front to back with my team."
+    }
+   ],
+   "mentions": [],
+   "action": "Rester groupé avec sa ligne avant et attaquer la cible disponible la plus proche en teamfight sans sorts d'invocateur.",
+   "observe": "",
+   "use": {
+    "when": "Sur le point d'engager un combat d'équipe alors que vos sorts d'invocateur (Flash, Fantôme) sont en délai de récupération",
+    "why": "Sans sorts d'invocateur, tenter de contourner la ligne ennemie ou d'attaquer la ligne arrière est trop dangereux et risque de vous faire éliminer.",
+    "who": "Tout joueur s'apprêtant à disputer un teamfight sans sorts d'invocateur",
+    "how": [
+     "Se positionner aux côtés de son équipe",
+     "Traiter les cibles de l'avant vers l'arrière sans trop s'avancer"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "contexte-manquant"
+    ],
+    "why": "L'affirmation généralise à tous les champions une contrainte de placement qui est spécifique aux carrys à courte portée ou dépendants de leurs sorts d'invocateur comme Vladimir."
+   },
+   "published": "2026-04-18",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-13",
+   "validity": {
+    "checkedAt": "2026-12-13",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-13",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-13"
   }
  ],
- "updatedAt": "2026-12-12T09:48:31.708Z"
+ "updatedAt": "2026-12-13T04:38:27.332Z"
 }

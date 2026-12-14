@@ -122800,7 +122800,195 @@
    },
    "version": 1,
    "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "u-ai-yt-w3AawzPYxCM-1",
+   "claim": "Selon hybradge : en tant que jungler, ne saute un camp de jungle (comme le Gromp ou les Krugs) que si l'action visée offre une élimination garantie à 100 %.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "La cible sur la voie est condamnée ou obligée d'avancer pour push sa vague"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-w3AawzPYxCM",
+     "locator": "[06:22]",
+     "lang": "en",
+     "passage": "Remember, you can always skip your Gromp or your Krugs if you need to help a lane.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-14",
+      "window": "362-422s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-w3AawzPYxCM",
+     "locator": "[06:55]",
+     "lang": "en",
+     "passage": "Remember, you can skip camps if it's a guaranteed kill."
+    },
+    {
+     "content": "c-yt-w3AawzPYxCM",
+     "locator": "[07:18]",
+     "lang": "en",
+     "passage": "So remember, you only skip camps when it's guaranteed kills, and boy was that a guaranteed kill!"
+    }
+   ],
+   "mentions": [
+    "Ezreal (exemple)"
+   ],
+   "action": "Vérifie si la cible sur la voie doit absolument pousser sa vague ou a peu de PV avant d'abandonner un camp pour ganker.",
+   "observe": "Si l'élimination est sécurisée sans perdre le contrôle économique de ta jungle.",
+   "use": {
+    "when": "Tu es en train de vider ta jungle et une opportunité d'élimination certaine se présente sur une voie adjacente.",
+    "why": "Sauter un camp coûte du farm et du tempo de réapparition ; cela n'en vaut la peine que si la récompense de kill est certaine.",
+    "who": "Tout jungler.",
+    "how": [
+     "Évalue si la position et les points de vie de l'adversaire garantissent sa mort.",
+     "Saute le camp restant (Gromp ou Krugs) et va directement chercher le kill.",
+     "Reviens ensuite à tes rotations de camps."
+    ],
+    "notWhen": "Si le kill n'est pas garanti ou si l'action est incertaine."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La consigne sur le saut de camp conditionné à un kill garanti est explicitement répétée par l'auteur dans les extraits cités."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-14",
+   "validity": {
+    "checkedAt": "2026-12-14",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-14",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "u-ai-yt-w3AawzPYxCM-2",
+   "claim": "Selon hybradge : avant de lancer un objectif neutre comme les Larves du Néant, aide ton laner adjacent à enfoncer sa vague sous la tour ennemie pour bloquer son vis-à-vis.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Un laner à côté de l'objectif a une vague à push"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-w3AawzPYxCM",
+     "locator": "[09:15]-[09:25]",
+     "lang": "en",
+     "passage": "So I can probably kind of just make sure we shove this wave in. Now, why do you want to make sure I shove this wave in? The reason why I make sure I shove this wave in is so we have priority top lane. So now Jax can't move, right? Because he has to go receive the wave.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-14",
+      "window": "535-595s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-w3AawzPYxCM",
+     "locator": "[09:28]-[09:40]",
+     "lang": "en",
+     "passage": "So I'm free to start it, right? Because Jax right now, what does he have to do guys? He has to catch that wave. So this means this Voidgrub is going to be a 4v3 here, or momentarily at least, until Jax finishes clearing the wave, right? Then he can move.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Jax (exemple)"
+   ],
+   "action": "Aide ton toplaner à push sa vague sous tour avant d'engager les Larves du Néant.",
+   "observe": "L'absence de contestation du toplaner adverse sur l'objectif.",
+   "use": {
+    "when": "Tu t'apprêtes à contester ou entamer un objectif neutre (comme les Larves du Néant) avec la voie adjacente disponible.",
+    "why": "En poussant la vague sous la tourelle ennemie, le vis-à-vis est obligé de la réceptionner, créant un surnombre temporaire pour sécuriser l'objectif sans contestation.",
+    "who": "Tout jungler s'apprêtant à faire un objectif sur le bord de carte.",
+    "how": [
+     "Va sur la lane adjacente et aide ton coéquipier à push rapidement la vague sous tour.",
+     "Commence immédiatement l'objectif neutre pendant que l'adversaire est bloqué à récupérer les sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'explication tactique sur la fixation du laner adverse sous tour avant un objectif neutre est conforme aux passages."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-14",
+   "validity": {
+    "checkedAt": "2026-12-14",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-14",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-14"
   }
  ],
- "updatedAt": "2026-12-13T21:49:03.478Z"
+ "updatedAt": "2026-12-14T14:57:24.437Z"
 }

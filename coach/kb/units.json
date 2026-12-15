@@ -122988,7 +122988,216 @@
    },
    "version": 1,
    "firstSeen": "2026-12-14"
+  },
+  {
+   "id": "u-ai-yt-2_7XnE6iJ78-2",
+   "claim": "Selon Misanthiel - Coach Toplane : niveau 1 contre Gwen, Sion peut exploiter le différentiel de régénération de son Bouclier de Doran et Second souffle face à son Anneau de Doran pour forcer des échanges d'auto-attaques neutres qui lui seront favorables.",
+   "champions": [
+    "Sion"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Gwen"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "high elo",
+    "region": "Corée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "champion:Sion",
+    "champion:Gwen",
+    "item:Bouclier de Doran",
+    "item:Anneau de Doran",
+    "rune:Second souffle"
+   ],
+   "conditions": [
+    "Sion équipé du Bouclier de Doran et de la rune Second souffle",
+    "Gwen équipée d'un Anneau de Doran sans objet de régénération"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2_7XnE6iJ78",
+     "locator": "[01:51]",
+     "lang": "en",
+     "passage": "D'une part il joue Doran's Shield, Second souffle, alors que Gwen joue Doran's Ring donc déjà elle n'a pas de Doran's Shield et on ne sait pas si elle a Second souffle mais ce n'est pas sûr.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-15",
+      "window": "91-151s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-2_7XnE6iJ78",
+     "locator": "[01:51]",
+     "lang": "en",
+     "passage": "Ce qui fait que forcément pour Sion c'est intéressant dans l'idée de se prendre par exemple 50 dégâts pour en remettre 50 puisque lui sur les 50 il va régénérer 15 par exemple, vous voyez ?"
+    }
+   ],
+   "mentions": [],
+   "action": "Aller au corps-à-corps niveau 1 pour échanger des auto-attaques contre une Gwen sans Bouclier de Doran",
+   "observe": "La régénération de tes PV par Second souffle et le Bouclier de Doran par rapport à la perte sèche de Gwen",
+   "use": {
+    "when": "Au niveau 1 sur la toplane dès l'arrivée sur la vague, lorsque Gwen a débuté à l'Anneau de Doran et que tu as Bouclier de Doran et Second souffle.",
+    "why": "À dégâts égaux subis lors d'un échange d'auto-attaques, tes effets cumulés régénèrent tes PV tandis que Gwen ne dispose d'aucune régénération équivalente.",
+    "who": "Sion toplane avec Bouclier de Doran et Second souffle contre Gwen.",
+    "how": [
+     "Avancer au contact de Gwen dès les premiers sbires",
+     "Échanger une ou deux auto-attaques avec elle",
+     "Reculer légèrement pour laisser le Bouclier de Doran et Second souffle régénérer tes PV"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "L'opportunité du trade au niveau 1 est tirée de l'analyse d'une seule partie de Zeus."
+   },
+   "published": "2025-12-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-15",
+   "validity": {
+    "checkedAt": "2026-12-15",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-15",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "u-ai-yt-2_7XnE6iJ78-3",
+   "claim": "Selon Misanthiel - Coach Toplane : en phase de lane contre Gwen, Sion gagne ses échanges en encaissant son A sans activer son Z pour ne pas perdre le bouclier sur son auto-attaque de suivi, puis en activant le Z juste après pour tanker son attaque et le faire exploser.",
+   "champions": [
+    "Sion"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Gwen"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "high elo",
+    "region": "Corée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "champion:Sion",
+    "champion:Gwen",
+    "Sion/W",
+    "Gwen/Q"
+   ],
+   "conditions": [
+    "Avoir le sort Z disponible sur Sion",
+    "Éviter le centre du A de Gwen pour limiter les dégâts bruts"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2_7XnE6iJ78",
+     "locator": "[05:56]",
+     "lang": "en",
+     "passage": "Il accepte en fait de prendre le Q-spell sans shield. Pourquoi ? Parce que si jamais il le shield, même s'il shield vers la fin, il sait très bien qu'en fait derrière Gwen va lui mettre une auto-attaque et elle pétera le shield puisqu'elle est en range de l'auto actuellement.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-15",
+      "window": "336-396s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-2_7XnE6iJ78",
+     "locator": "[05:56]",
+     "lang": "en",
+     "passage": "Donc ce qu'il fait c'est que du coup il attend que le Q-spell passe, il se le prend. Ensuite il shield, donc au cas où Gwen essaie l'auto-attaque maintenant ça ne fait pas de dégâts, et là il lui court dessus."
+    },
+    {
+     "content": "c-yt-2_7XnE6iJ78",
+     "locator": "[07:32]",
+     "lang": "en",
+     "passage": "là il sait que ici il peut tanker une attaque avec son Z donc il attend de se prendre l'auto-attaque et là maintenant il va mettre son Z, vous voyez ? Il va réactiver son Z, hop voilà juste avant de se prendre l'attaque suivante."
+    }
+   ],
+   "mentions": [],
+   "action": "Prendre le A de Gwen sans bouclier, puis activer le Z pour encaisser son auto-attaque et faire exploser le Z après le délai de 3 secondes",
+   "observe": "La survie du bouclier du Z face à l'auto-attaque adverse jusqu'à sa réactivation",
+   "use": {
+    "when": "Sur la toplane contre Gwen lorsqu'elle initie son A (Q-spell) chargé à portée d'auto-attaque.",
+    "why": "Si tu actives ton Z pendant son A, la combinaison du sort et de son auto-attaque détruira instantanément ton bouclier. En attendant la fin du sort pour shielder, ton bouclier survit à son auto-attaque et tu peux le faire exploser sur elle après 3 secondes.",
+    "who": "Sion toplane affrontant Gwen.",
+    "how": [
+     "Laisser passer le A de Gwen sans utiliser le Z, en tentant d'éviter le centre",
+     "Activer le Z immédiatement après la fin du sort pour absorber son auto-attaque",
+     "Maintenir la distance pour rester à portée tout en attendant le délai de 3 secondes, puis réactiver le Z pour exploser"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Ce timing de gestion du bouclier provient de l'observation d'une séquence isolée dans une seule partie."
+   },
+   "published": "2025-12-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-15",
+   "validity": {
+    "checkedAt": "2026-12-15",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-15",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-15"
   }
  ],
- "updatedAt": "2026-12-14T14:57:24.437Z"
+ "updatedAt": "2026-12-15T14:57:46.013Z"
 }

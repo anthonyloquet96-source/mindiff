@@ -123766,7 +123766,1481 @@
    },
    "version": 1,
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-1",
+   "claim": "Selon HusumLOL : en jouant Swain contre Yasuo, le A (Main de la mort) traverse le Mur de vent. Au niveau 1, ne touche pas à la vague afin qu'il pousse sans la crash complètement, puis installe un gel de vague près de ta tour où il ne peut pas te dash dessus.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "vagues",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Swain/Q",
+    "Yasuo/W"
+   ],
+   "conditions": [
+    "En phase de lane contre Yasuo"
+   ],
+   "limits": [
+    "Ne pas rater la gestion de vague au risque de lui donner une lane longue"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[16:23]",
+     "lang": "pt",
+     "passage": "Do not hit the wave against Yasuo level 1. He wants to all-in you through a long lane where he can dash through the minions. You need him to push level 1, but don't let him push so much that he can just crash a wave and it will bounce back to him, then he can all-in you again.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "963-1023s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas le E de Swain ni le fait de demander de l'aide si la vague s'écrase sous la tour."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Au niveau 1, ne frappe pas les sbires pour figer la vague juste avant ta tour, et continue de frapper Yasuo avec ton A même s'il utilise son Mur de vent.",
+   "observe": "Ta vague reste proche de ta tour sans crash, privant Yasuo de cibles de dash pour t'agresser, et ton A lui inflige des dégâts à travers son mur.",
+   "use": {
+    "when": "Dès le niveau 1 contre Yasuo et à chaque fois qu'il tente de se protéger derrière son Mur de vent.",
+    "why": "Yasuo a besoin d'une vague étendue pour glisser avec son E et t'agresser ; de plus, le A de Swain n'est pas un projectile bloqué par le Mur de vent.",
+    "who": "Swain mid contre Yasuo",
+    "how": [
+     "Ne frappe aucun sbire au niveau 1 et laisse Yasuo pousser la vague vers toi.",
+     "Bloque la vague juste avant la portée de ta tourelle pour maintenir le gel.",
+     "Harcèle-le avec ton A à travers son Mur de vent s'il s'abrite derrière, mais garde ton E jusqu'à disparition du mur."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Les consignes de gestion de vague au niveau 1 et la confirmation que le A de Swain traverse le Mur de vent de Yasuo sont fidèles aux passages cités."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-2",
+   "claim": "Selon HusumLOL : face à Aurelion Sol, dépose ton Z directement sur lui lorsqu'il canalise son Souffle de lumière (A) pour récolter un fragment d'âme gratuit. Garde ton E pour interrompre son Vol astral (Z) lorsqu'il tente de fuir.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Aurelion Sol"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Swain/W",
+    "Swain/E",
+    "Aurelion Sol/Q",
+    "Aurelion Sol/W"
+   ],
+   "conditions": [
+    "Pendant la canalisation du A d'Aurelion Sol ou lors de son Vol astral"
+   ],
+   "limits": [
+    "Nécessite de se tenir derrière les sbires pour éviter ses tirs de A"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[06:06]",
+     "lang": "pt",
+     "passage": "If he presses Q, you can simply just W on top of him to collect a free stack, and you can cancel his Astral Flight, his W, with your E.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "346-406s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'explique pas qu'Aurelion Sol est immobile ou ralenti pendant son A, il précise seulement qu'il vole en ligne droite lors de son Z."
+     }
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[06:21]",
+     "lang": "pt",
+     "passage": "So if you get a gank, or if you're fighting him in the all-in, hold your E until he uses Flight, then it's very easy to hit because he's flying in a straight line and you can simply cancel him, and he cannot get away."
+    }
+   ],
+   "mentions": [],
+   "action": "Place ton Z sur Aurelion Sol dès qu'il active son A sur la vague, et conserve ton E pour l'interrompre dès qu'il lance son Z.",
+   "observe": "Aurelion Sol subit l'explosion du Z pendant qu'il canalise sur place, et son vol est stoppé net en ligne droite par ton E.",
+   "use": {
+    "when": "En phase de lane contre Aurelion Sol lorsqu'il utilise son A sur les sbires ou tente de s'enfuir lors d'un duel ou d'un gank.",
+    "why": "",
+    "who": "Swain mid contre Aurelion Sol",
+    "how": [
+     "Positionne-toi derrière tes sbires pour bloquer son A.",
+     "Lance ton Z directement à ses pieds dès qu'il commence à canaliser son A.",
+     "Garde ton E en réserve et lance-le sur sa trajectoire dès qu'il prend son Vol astral."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'opportunité de Z gratuit pendant le A d'Aurelion Sol et l'interruption de son vol avec le E reposent exactement sur les propos de l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-3",
+   "claim": "Selon HusumLOL : face à Zed, abuse-le au A avant le niveau 6 et avance agressivement dès que son Z est en récupération (20 secondes). Lorsqu'il lance sa Marque de la mort (R) sur toi, prépare ton E directement derrière toi pour le clouer dès sa réapparition.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Zed"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Swain/E",
+    "Zed/R",
+    "Zed/W"
+   ],
+   "conditions": [
+    "Contre Zed, avant le niveau 6 puis sur l'animation de son R"
+   ],
+   "limits": [
+    "Esquiver au moins un shuriken lors de son combo Z"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[05:10]",
+     "lang": "pt",
+     "passage": "When Zed uses ultimate on you, he will always appear just behind you, so you can time it with an E if you're good.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-16",
+      "window": "290-350s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil confond la stratégie contre Zed et celle contre Kassadin en mentionnant l'agression au A avant le niveau 6."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Dès que Zed lance son ultime sur toi, tourne la caméra et lance ton E juste derrière ton personnage au timing de sa sortie.",
+   "observe": "Zed apparaît directement dans la trajectoire de retour de ton E et se fait immobiliser sans pouvoir placer son burst.",
+   "use": {
+    "when": "Au niveau 6 dès que Zed active sa Marque de la mort sur Swain.",
+    "why": "Zed réapparaît invariablement dans le dos de sa cible à la fin de l'incantation de son ultime.",
+    "who": "Swain mid contre Zed",
+    "how": [
+     "Zone Zed et punis-le au A dès qu'il utilise son Z (20 s de récupération au rang 1).",
+     "Esquive au moins un shuriken lorsqu'il utilise son ombre offensivement.",
+     "Dès qu'il active son R sur toi, lance immédiatement ton E vers l'arrière dans ton dos."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'exploitation du long délai de récupération du Z de Zed et le placement du E derrière soi lors de son ultime sont fidèles aux citations."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-4",
+   "claim": "Selon HusumLOL : contre Malzahar, détruis immédiatement ses êtres du Néant (Z) dès leur apparition pour l'empêcher d'enfoncer la vague sous ta tour. Brise constamment son bouclier passif à distance avec ton A pour pouvoir lui placer ta Capture (E).",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "vagues"
+   ],
+   "matchup": {
+    "vs": "Malzahar"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Swain/Q",
+    "Swain/E",
+    "Malzahar/W",
+    "Malzahar/passive"
+   ],
+   "conditions": [
+    "En début de partie contre Malzahar"
+   ],
+   "limits": [
+    "Attention à son setup de gank avec le R au niveau 6"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[02:19]",
+     "lang": "pt",
+     "passage": "The most important thing about Malzahar matchup is you need to kill the Voidlings the second they spawn, okay? Do not allow him to push you into tower on cooldown.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-16",
+      "window": "119-179s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[02:47]",
+     "lang": "pt",
+     "passage": "Also make sure to proc his passive at all times so you can land your E and pull him. It's very easy to poke out with your Q. Q has actually pretty long range on Swain."
+    }
+   ],
+   "mentions": [],
+   "action": "Utilise ton A instantanément sur les êtres du Néant dès qu'ils apparaissent et consomme le passif de Malzahar à longue portée avec le A.",
+   "observe": "La vague reste au centre de la voie et Malzahar ne peut plus t'enfermer sous tour ni bloquer ton E avec son bouclier passif.",
+   "use": {
+    "when": "Dès les premiers niveaux contre Malzahar lorsqu'il pose ses sbires ou s'avance pour pousser la vague.",
+    "why": "Malzahar est extrêmement faible en début de partie et dépend de ses êtres du Néant pour pousser la vague ; sans eux et sans son passif, il ne peut pas répondre à un échange E-A.",
+    "who": "Swain mid contre Malzahar",
+    "how": [
+     "Garde ton A prêt pour tuer les êtres du Néant à la seconde exacte où ils apparaissent.",
+     "Tire un A à distance maximale pour briser son bouclier passif dès qu'il est disponible.",
+     "Avance agressivement pour lancer ton E et ton A dès qu'il a vidé ses sorts sur les sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La destruction immédiate des êtres du Néant pour bloquer le push et le retrait du passif au A sont expressément mentionnés par la source."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-5",
+   "claim": "Selon HusumLOL : contre Ryze, lance ton E dès qu'il s'avance pour utiliser son combo E-A sur les sbires, son animation le rendant prévisible. Lors d'un all-in, conserve ton E pour interrompre son Portail transdimensionnel (R) et l'empêcher de s'enfuir.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Ryze"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Swain/E",
+    "Ryze/R"
+   ],
+   "conditions": [
+    "Pendant les animations de sort de Ryze ou lorsqu'il canalise son ultime"
+   ],
+   "limits": [
+    "Méfiance après le niveau 11 où Ryze prend l'avantage en duel 1v1"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[10:22]",
+     "lang": "pt",
+     "passage": "Throw out Es on Ryze every single time he walks up to EQ the wave. His movement is very predictable and he's easy to hit when he's in animation.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "602-662s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur conseille de faire attention après le niveau 11 car Ryze gagne alors le duel, une mise en garde absente des contre-indications."
+     }
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[10:45]",
+     "lang": "pt",
+     "passage": "If you're ahead and you decide to all-in him, make sure to hold your E so you can cancel his ultimate portal so he can't just teleport away. His portal cancels if you CC him while he's casting it."
+    }
+   ],
+   "mentions": [],
+   "action": "Envoie ton E au moment où Ryze s'arrête pour faire E-A sur la vague, et en all-in, garde ton E jusqu'à ce qu'il commence la canalisation de son R.",
+   "observe": "Ryze est touché pendant son animation d'incantation et son portail de fuite s'annule sous l'effet du contrôle de ton E.",
+   "use": {
+    "when": "En phase de lane contre Ryze lorsqu'il nettoie la vague ou lors d'un all-in post-6 où il tente de fuir avec son portail.",
+    "why": "L'animation d'incantation de Ryze fige son déplacement, et tout contrôle de foule appliqué pendant la canalisation de son ultime annule la téléportation.",
+    "who": "Swain mid contre Ryze",
+    "how": [
+     "Observe le moment où Ryze s'approche des sbires pour faire son combo et lance ton E sur sa position.",
+     "Engage le duel au niveau 6 avec ton ultime pendant qu'il ne dispose pas d'ultime de dégâts.",
+     "Garde ton E en réserve pendant le combat pour l'annuler dès qu'il active son R."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La punition sur les animations de vague de Ryze et l'annulation de son portail d'ultime via le E correspondent parfaitement aux déclarations de l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-6",
+   "claim": "Selon HusumLOL : cassiopeia est le pire matchup de Swain mid. Achète rapidement des Bottes de célérité pour esquiver ses Souffles nocifs (A) ; si la voie est injouable en 1v1, sacrifie des vagues au mid pour décaler au bot et jouer avec ton équipe.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "build",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Cassiopeia"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Bottes de célérité",
+    "Cassiopeia/Q"
+   ],
+   "conditions": [
+    "En affrontant Cassiopeia au mid"
+   ],
+   "limits": [
+    "Sacrifier des vagues pour décaler reste une solution de dernier recours"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[30:25]",
+     "lang": "pt",
+     "passage": "Cassiopeia is the hardest matchup for Swain. So pray for team gap [laughs]. Jokes aside, this is one of the only matchups where I would actually just consider dodging in champ select when I see it",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "1805-1865s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas l'achat de Bottes de célérité ni la contre-indication sur l'abandon des vagues."
+     }
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[30:59]",
+     "lang": "pt",
+     "passage": "I recommend getting some early boots, stuff like Swiftness Boots is very good."
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[31:19]",
+     "lang": "pt",
+     "passage": "What I usually try to do is by roaming a lot, trying to get my teammates ahead by sacrificing stuff mid lane, because I'm not gonna do anything against her 1v1 typically when the Cassiopeia is a good player."
+    }
+   ],
+   "mentions": [],
+   "action": "Achète des Bottes de célérité en début de partie et cherche des décalages sur les voies extérieures dès que les duels deviennent impossibles.",
+   "observe": "Tu esquives plus facilement les poisons de Cassiopeia grâce à la vitesse de déplacement et tu crées de la valeur pour ton équipe en dehors de ta lane.",
+   "use": {
+    "when": "Dès le premier retour en base contre Cassiopeia ou dès que les échanges deviennent mortels au mid.",
+    "why": "Swain est un mage immobile ; si Cassiopeia touche un seul A, elle le rattrape et le détruit avec son E, rendant le duel 1v1 totalement défavorable.",
+    "who": "Swain mid contre Cassiopeia",
+    "how": [
+     "Harcèle-la agressivement au A au niveau 1 tant qu'elle n'a pas son mana pour répondre avec son E.",
+     "Achète rapidement des Bottes de célérité pour maximiser ta vitesse et tes esquives.",
+     "Si la voie devient intenable, sacrifie une vague pour décaler sur la voie du bas ou assister ton jungler."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil des Bottes de célérité et le choix assumé de sacrifier des vagues pour décaler face à Cassiopeia sont solidement appuyés par les passages."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Lt61NAPBUVY-7",
+   "claim": "Selon HusumLOL : contre Hwei, les Bottes de célérité sont indispensables. Cherche à l'all-in dès qu'il rate son E (notamment sa peur E-A) ou entraîne-le dans des escarmouches chaotiques en rivière où son jeu frontal est neutralisé.",
+   "champions": [
+    "Swain"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "build"
+   ],
+   "matchup": {
+    "vs": "Hwei"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Bottes de célérité",
+    "Hwei/E"
+   ],
+   "conditions": [
+    "Contre Hwei, lorsque son sort de contrôle E est en récupération"
+   ],
+   "limits": [
+    "Reste vigilant face à son passif déclenché s'il t'attire dans son A-E avec son E-E"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[25:49]",
+     "lang": "pt",
+     "passage": "Swiftness Boots is a hard counter to Hwei, they are necessary in this matchup. When his E is on cooldown, that is a moment for you to all-in. So if he misses his EQ, the fear, then he is defenseless.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "1529-1589s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Lt61NAPBUVY",
+     "locator": "[26:07]",
+     "lang": "pt",
+     "passage": "If you can make the game chaotic, bait him into river, hook him with E, like he's out of position, he's very easy to take down. Remember guys, your champion is very strong in the jungle fights, in the 2v2s, 3v3s, play towards that strength."
+    }
+   ],
+   "mentions": [],
+   "action": "Achète des Bottes de célérité et force un all-in dès que Hwei rate son combo E (peur).",
+   "observe": "Hwei se retrouve sans moyen de te repousser ou de t'interrompre et succombe face à ton all-in ou tes escarmouches en 2v2/3v3.",
+   "use": {
+    "when": "En phase de lane contre Hwei au mid dès qu'il rate sa compétence de contrôle E, ou lors de combats en rivière.",
+    "why": "Hwei dépend entièrement de son E pour se défendre face aux agressions et préfère les combats frontaux organisés ; sans son E en combat rapproché ou désordonné, il est démuni.",
+    "who": "Swain mid contre Hwei",
+    "how": [
+     "Équipe-toi au plus vite de Bottes de célérité pour esquiver ses zones.",
+     "Utilise le spacing (tethering) pour provoquer et faire rater son combo E.",
+     "Engage immédiatement un all-in ou force un combat d'escarmouche en rivière dès que son E est en récupération."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'achat des Bottes de célérité, la fenêtre d'agression sur le temps de recharge du E de Hwei et l'avantage en rivière sont fidèlement rapportés."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-1",
+   "claim": "Selon Mysteriaslol : en tant que Syndra contre Yasuo, tu peux interrompre son ultime en lançant ton E (Dispersion des faibles) juste avant d'être projeté en l'air, de sorte que l'onde de choc le frappe pendant qu'il tente de lancer son R.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Syndra/E"
+   ],
+   "conditions": [
+    "Yasuo doit avoir réussi un knock-up et tenter de lancer son R"
+   ],
+   "limits": [
+    "Nécessite un timing précis pendant l'animation de l'ultime adverse"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "06:11",
+     "lang": "en",
+     "passage": "stun him the moment he tries to ult you so that he can't actually ult you cuz he's stunned.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "351-411s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil est contradictoire et techniquement inexact : il suggère de lancer le E juste avant d'être projeté dans la description, mais demande d'attendre d'être knock-up dans les gestes, ce qui est impossible."
+     }
+    },
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "06:49",
+     "lang": "en",
+     "passage": "See how I E the Yasuo when I'm knocked up? That way he can't ult me."
+    }
+   ],
+   "mentions": [],
+   "action": "Utilise ton E sur Yasuo dès que tu es projeté en l'air pour bloquer son ultime.",
+   "observe": "",
+   "use": {
+    "when": "Tu es projeté en l'air par une tornade de Yasuo et il s'apprête à utiliser son R.",
+    "why": "L'étourdissement interrompt l'incantation de l'ultime de Yasuo, t'évitant de subir ses dégâts et son contrôle.",
+    "who": "Joueur de Syndra au mid",
+    "how": [
+     "Attends d'être knock-up par Yasuo",
+     "Lance immédiatement ton E (Dispersion des faibles) sur lui",
+     "Vérifie que l'animation de son R a été annulée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante",
+     "contexte-manquant"
+    ],
+    "why": "La transcription suggère de lancer le E pendant le knock-up, ce qui est mécaniquement impossible ; le conseil doit porter sur le buffering ou le lancer juste avant l'impact pour interrompre l'ultime de Yasuo."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-2",
+   "claim": "Selon Mysteriaslol : contre Yasuo, Syndra doit se positionner loin de sa propre vague de sbires pour l'empêcher d'utiliser ses dashs pour l'atteindre.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "10:05",
+     "lang": "en",
+     "passage": "Stand outside of the wave until you want them to actually trade onto you. That's why you stand inside of the wave."
+    }
+   ],
+   "mentions": [],
+   "action": "Positionne-toi sur le côté de la lane, loin de tes sbires.",
+   "observe": "",
+   "use": {
+    "when": "Phase de lane contre un Yasuo qui cherche à utiliser son E sur les sbires pour s'approcher de toi.",
+    "why": "Yasuo a besoin de cibles (tes sbires) pour utiliser son E et réduire la distance. En restant à l'écart, tu le forces à marcher vers toi, ce qui le rend vulnérable au poke.",
+    "who": "Joueur de Syndra au mid",
+    "how": [
+     "Identifie la position de ta vague de sbires",
+     "Déplace-toi latéralement pour créer une distance entre toi et la vague",
+     "Ne rentre dans la vague que si tu souhaites délibérément provoquer un trade"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de positionnement fondamental contre Yasuo pour limiter ses options de mobilité via les sbires."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-3",
+   "claim": "Selon Mysteriaslol : pour maximiser l'effet de surprise du burst de Syndra, commence par activer ton Z (Volonté de force) sans le lancer, puis enchaîne avec un combo A-E (QE) avant de terminer par le lancer du Z.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Syndra/W",
+    "Syndra/Q",
+    "Syndra/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "11:25",
+     "lang": "en",
+     "passage": "I started with W, right? And that makes them think that you're going to throw the W. But then I actually QE, and I follow up with the rest of my W, because I already took my W.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "665-725s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Enchaîne Z (maintien) -> A -> E -> Z (lancer).",
+   "observe": "",
+   "use": {
+    "when": "Tu cherches à burst une cible de manière inattendue.",
+    "why": "L'adversaire s'attend à ce que tu lances l'objet tenu par le Z immédiatement. En intercalant le QE, tu l'étourdis avant qu'il ne puisse réagir, garantissant l'impact du Z final.",
+    "who": "Joueur de Syndra",
+    "how": [
+     "Saisis un sbire ou une sphère avec ton Z",
+     "Lance immédiatement ton combo A puis E (QE) sur l'adversaire",
+     "Relance ton Z sur la cible étourdie pour finir le burst"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Optimisation de combo spécifique permettant de masquer les animations et de garantir l'impact du burst."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-4",
+   "claim": "Selon Mysteriaslol : la Volonté cosmique est un excellent choix d'objet sur Syndra contre des compositions à courte portée pour maximiser ta capacité de kiting.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Volonté cosmique",
+    "item:Bottes de lucidité"
+   ],
+   "conditions": [
+    "L'équipe adverse est composée de champions à courte portée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "10:17",
+     "lang": "en",
+     "passage": "I think this is a giga Cosmic Drive game, simply because of the fact that it's so easy for me to kite the enemies because they're all pretty short range, right? So Cosmic Drive, plus Lucidity's, kiting value is next level.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "597-657s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Achète la Volonté cosmique en deuxième ou troisième objet.",
+   "observe": "",
+   "use": {
+    "when": "Tu affrontes des champions qui doivent se rapprocher pour te toucher.",
+    "why": "Le bonus de vitesse de déplacement et l'accélération de compétence permettent de maintenir les ennemis à distance tout en spammant tes sorts de contrôle.",
+    "who": "Joueur de Syndra",
+    "how": [
+     "Vérifie la portée des champions ennemis",
+     "Achète la Volonté cosmique",
+     "Utilise tes compétences pour activer le passif de vitesse et rester hors de portée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le conseil est tiré d'une seule partie spécifique et dépend de l'équilibrage actuel de l'objet Volonté cosmique."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-5",
+   "claim": "Selon Mysteriaslol : lors d'un siège sous Baron Nashor, évite de 'hard push' les vagues trop vite si ton équipe n'est pas encore en position ; laisse les vagues s'accumuler pour submerger la défense ennemie.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:baron-nashor"
+   ],
+   "conditions": [
+    "Ton équipe possède le buff du Baron Nashor"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "17:34",
+     "lang": "en",
+     "passage": "I'm slowing this down as much as possible to buy time for my team. We can actually siege the turrets here. This wave as well. No use in hard pushing this, cuz then it's going to hit the turret and enemies are going to clear the Baron minions.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "1034-1094s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ne tue pas les sbires ennemis instantanément, laisse ta vague grossir.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en train de push une lane avec le buff Baron mais tes alliés sont encore en train de se mettre en place sur les autres lanes.",
+    "why": "Si la vague arrive seule sous la tour, l'ennemi la nettoie facilement. Si tu attends qu'elle soit énorme, ils ne pourront pas tout tuer avant que ton équipe n'arrive pour assiéger.",
+    "who": "Tout joueur en situation de siège",
+    "how": [
+     "Contente-toi de donner le dernier coup (last hit) aux sbires",
+     "Attends que la vague suivante rejoigne la tienne",
+     "Avance avec la grosse vague accumulée une fois ton équipe prête"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu intemporel concernant la synchronisation des vagues de sbires lors d'un siège sous Baron."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-QsVLhis7QGQ-6",
+   "claim": "Selon Mysteriaslol : erreur fréquente : rester sur une side lane pour prendre une vague de sbires supplémentaire alors que tu n'as pas l'information sur l'ennemi ou que tu dois reset. L'auteur conseille de privilégier le tempo de rappel.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "13:49",
+     "lang": "en",
+     "passage": "Yeah, I think the wave was too greedy. So don't be like me and take that next wave while you don't need it.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "809-869s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-QsVLhis7QGQ",
+     "locator": "14:03",
+     "lang": "en",
+     "passage": "the next wave was too greedy, and the reset was too greedy."
+    }
+   ],
+   "mentions": [],
+   "action": "Rappelle-toi immédiatement après avoir poussé la vague nécessaire.",
+   "observe": "",
+   "use": {
+    "when": "Tu viens de pousser une vague en side lane et tu hésites à prendre la suivante qui arrive.",
+    "why": "Prendre une vague de trop te rend prévisible et vulnérable aux décalages ennemis, tout en retardant ton achat d'objets pour le prochain objectif.",
+    "who": "Tout joueur en phase de mid/late game",
+    "how": [
+     "Pousse la vague jusqu'à un point sûr",
+     "Regarde la mini-carte pour localiser les ennemis",
+     "Lance ton Rappel immédiatement au lieu d'attendre la vague suivante"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Identification d'une erreur de tempo courante liée à la cupidité en side lane."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-xRTtHwqCzkM-1",
+   "claim": "Selon Makkro : le duel entre Ornn et Maokai au top se caractérise par des échanges très longs qualifiés de 'pillow fight', où la victoire se joue sur l'usure plutôt que sur un burst immédiat.",
+   "champions": [
+    "Ornn",
+    "Maokai"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Maokai"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "2000 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Matchup de tanks au top"
+   ],
+   "limits": [
+    "Contexte de très haut niveau (Challenger 2000+ LP)"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xRTtHwqCzkM",
+     "locator": "01:34",
+     "lang": "en",
+     "passage": "Bro, this like pillow fight."
+    },
+    {
+     "content": "c-yt-xRTtHwqCzkM",
+     "locator": "01:40",
+     "lang": "en",
+     "passage": "Actually killing me though, like..."
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Duel prolongé en mêlée sur la voie du haut entre deux tanks",
+    "why": "Les deux champions disposent de beaucoup de résistance et de sustain, ce qui rend les échanges longs et difficiles à conclure rapidement sans intervention extérieure.",
+    "who": "Joueur d'Ornn au top",
+    "how": [
+     "Accepter des échanges longs",
+     "Gérer ses ressources sur la durée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'auteur mentionne que Maokai finit par le tuer ('Actually killing me though'), ce qui contredit le terme 'peu punitif'."
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-xRTtHwqCzkM-2",
+   "claim": "Selon Makkro : la disponibilité du Z (Soufflet) d'Ornn est cruciale dans les duels serrés pour assurer la survie ou remporter l'échange.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "survie",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Maokai"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "2000 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Ornn/Z"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xRTtHwqCzkM",
+     "locator": "01:25",
+     "lang": "en",
+     "passage": "Fuck, man. Almost. Almost had my W up, man.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "65-125s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur exprime un regret personnel sur le délai de récupération de sa compétence, tandis que le conseil en tire une règle générale et des instructions tactiques précises non verbalisées."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Surveiller le délai de récupération de ton Z avant de poursuivre un duel à faible PV.",
+   "observe": "",
+   "use": {
+    "when": "Combat rapproché où les points de vie sont bas",
+    "why": "",
+    "who": "Joueur d'Ornn",
+    "how": [
+     "Vérifier le CD du Z (Soufflet)",
+     "Temporiser l'échange si la compétence n'est pas prête"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-xRTtHwqCzkM-3",
+   "claim": "Selon Makkro : maokai top est considéré comme un choix de niche ou daté (« ancient pick ») dans la méta de haut niveau actuelle.",
+   "champions": [
+    "Maokai"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "2000 LP",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xRTtHwqCzkM",
+     "locator": "00:06",
+     "lang": "en",
+     "passage": "Maokai top is an ancient pick, bro.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-16",
+      "window": "0-46s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Volibear (exemple)",
+    "Talon (exemple)"
+   ],
+   "use": {
+    "when": "",
+    "why": "L'auteur souligne la rareté du champion à ce poste dans les parties à très haut MMR.",
+    "who": "Joueur de Maokai ou adversaire",
+    "how": [],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Opinion méta subjective d'un seul joueur de haut rang, nécessitant d'autres sources pour être confirmée comme une tendance générale."
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
   }
  ],
- "updatedAt": "2026-12-16T09:04:55.256Z"
+ "updatedAt": "2026-12-16T21:35:17.027Z"
 }

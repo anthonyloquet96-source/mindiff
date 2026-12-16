@@ -123197,7 +123197,576 @@
    },
    "version": 1,
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "u-ai-yt-26wdFk-CVRE-1",
+   "claim": "Selon Potent : avec Fiora contre Shen, lorsque le reste de l'équipe adverse est fragile, privilégie Attaque soutenue (PTA) plutôt que Poigne de l'immortel, ainsi que des PV fixes en runes pour sécuriser le début de partie.",
+   "champions": [
+    "Fiora"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Shen"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Attaque soutenue",
+    "rune:Poigne de l'immortel"
+   ],
+   "conditions": [
+    "L'équipe ennemie compte principalement des champions fragiles en dehors de Shen"
+   ],
+   "limits": [
+    "Avis de joueur de très haut niveau fondé sur ses préférences de laning agressif"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[00:14]",
+     "lang": "fr",
+     "passage": "Shen, I don't want to go Grasp, can use PTA cause they're all squishy besides Shen. Matchup is really annoying, not a big fan of it. Very, very cringe, let's go this.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "0-54s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[00:23]",
+     "lang": "fr",
+     "passage": "Against Shen ding hell, I prefer flat HP rather than scaling HP. Fiora early game is important. I'm against another like streamer, hi Shending."
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionner la rune Attaque soutenue et les fragments de PV plats lors de la sélection des champions contre un Shen entouré de cibles fragiles.",
+   "observe": "Ta capacité à infliger des dégâts d'entrée de jeu et à dominer les escarmouches précoces.",
+   "use": {
+    "when": "Dans le salon de sélection des runes au poste de voie du haut face à Shen, face à une composition ennemie composée en majorité de cibles fragiles.",
+    "why": "Shen est le seul tank adverse et Fiora a besoin de statistiques immédiates en tout début de partie plutôt que de PV croissants.",
+    "who": "Joueur de Fiora sur la voie du haut cherchant à imposer un avantage dès les premiers niveaux.",
+    "how": [
+     "Remplacer Poigne de l'immortel par Attaque soutenue dans la branche Précision.",
+     "Choisir le fragment de runes de PV fixes (flat HP) plutôt que celui de PV par niveau."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le choix de runes est expliqué lors de la sélection des champions d'une seule partie contre un joueur précis (Shending LP), et le contenu est issu d'une lecture IA en attente de confirmation humaine."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-26wdFk-CVRE-2",
+   "claim": "Selon Potent : face au Rush des ombres (E) de Shen, Fiora peut lancer sa Fente (Q) vers l'arrière au temps de réaction pour esquiver la provocation et éviter de subir l'échange défavorable.",
+   "champions": [
+    "Fiora"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "champion",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Shen"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Fiora/Q",
+    "Shen/E"
+   ],
+   "conditions": [
+    "Avoir la Fente (Q) de Fiora disponible et surveiller le délai de récupération du Rush des ombres de Shen"
+   ],
+   "limits": [
+    "Exige un temps de réaction rapide pour dasher avant l'impact du E adverse"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[02:11]",
+     "lang": "fr",
+     "passage": "Shen E is 20, meaning he's gonna get his taunt right now. If he taunts me, I can Q backwards. He's gonna taunt me soon.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "111-171s",
+      "said": true,
+      "supported": true,
+      "gap": "Le pourquoi mentionne l'empêchement d'un échange complet avec le bouclier et le A de Shen, ce que le streamer n'explique pas dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[02:26]",
+     "lang": "fr",
+     "passage": "There you go, told you I could Q backwards. I got that reaction time."
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser Fente (Q) de Fiora en reculant immédiatement lorsque Shen déclenche son E.",
+   "observe": "L'échec de la provocation de Shen et ta conservation de PV pour contre-attaquer.",
+   "use": {
+    "when": "Sur la voie du haut contre Shen lorsque sa compétence de provocation redevient disponible et qu'il avance agressivement.",
+    "why": "",
+    "who": "Joueur de Fiora sur la voie du haut en duel contre Shen.",
+    "how": [
+     "Suivre le délai du E de Shen pour anticiper son agression.",
+     "Dès l'animation de Rush des ombres, lancer Fente (Q) vers l'arrière pour sortir de la trajectoire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "L'esquive au temps de réaction vers l'arrière illustre une action isolée dans une seule partie sans aborder l'usage prioritaire de la Riposte (Z), et provient d'une lecture IA de vidéo."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-26wdFk-CVRE-3",
+   "claim": "Selon Potent : en milieu de partie avec Fiora, évite de chercher des duels ou des escarmouches prolongées : pousse les vagues latérales, récupère les camps pour maximiser tes PO, et ne rejoins les combats d'équipe qu'en contournant les flancs plutôt qu'en attaquant de front.",
+   "champions": [
+    "Fiora"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "macro",
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Milieu de partie, hors cas exceptionnel où le champion possède une avance gigantesque"
+   ],
+   "limits": [
+    "Repose sur l'état moderne du jeu où Fiora a moins d'accélération de compétence et subit de lourds dégâts en cas d'erreur"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[19:48]",
+     "lang": "fr",
+     "passage": "Do not play for fights too much in mid game. Just push waves, get camps, pressure the side, then join fights.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "1168-1228s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur explique que Fiora a moins de CDR et de dégâts qu'avant, mais il ne mentionne pas que charger de face mène à une mort rapide en raison de sa fragilité."
+     }
+    },
+    {
+     "content": "c-yt-26wdFk-CVRE",
+     "locator": "[19:48]",
+     "lang": "fr",
+     "passage": "You fight turrets and you play teamfights. But you flank in teamfights. Make sure to flank, always. Don't fight front to back, see, you're gonna lose."
+    }
+   ],
+   "mentions": [],
+   "action": "En milieu de partie, nettoyer la vague latérale et la jungle pour faire pression sur les tours, puis contourner l'équipe adverse par les côtés ou l'arrière pour initier le combat d'équipe.",
+   "observe": "Ton avance en or et en sbires ainsi que ton impact lors des regroupements sans te faire neutraliser de face.",
+   "use": {
+    "when": "En milieu de partie après la phase de voies lors des rotations sur les voies latérales et de la préparation des objectifs.",
+    "why": "",
+    "who": "Joueur de Fiora sur la voie du haut en milieu de partie.",
+    "how": [
+     "Pousser les vagues sur la voie latérale et récolter les camps de jungle proches pour maintenir une pression continue.",
+     "Rejoindre le combat d'équipe en empruntant un chemin de flanc (flank) pour surprendre les cibles vulnérables.",
+     "Éviter d'attaquer directement la première ligne ennemie de front."
+    ],
+    "notWhen": "Si tu disposes d'une avance écrasante (« omega mega ahead ») permettant de forcer tous les duels."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "contradiction"
+    ],
+    "why": "Contredit le conseil officiel u-dd-fiora-a2 qui préconise d'attaquer la première ligne ennemie, Potent expliquant que le profil moderne de Fiora impose de flanquer sous peine de mourir instantanément de face."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Hil_-CZ3Ygs-1",
+   "claim": "Selon Mysteriaslol : en début de partie avec Viktor, ne prends des combats que si tu décales en premier ou si ton équipe possède un avantage numérique, car le potentiel de combat du champion est très faible à ce stade.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "teamfight",
+    "macro",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Viktor"
+   ],
+   "conditions": [
+    "En début de partie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Hil_-CZ3Ygs",
+     "locator": "[07:49]",
+     "lang": "en",
+     "passage": "So the way that we're playing these fights is kind of in line with how Viktor wants to play, right? You kind of want to pick favorable fights, either where you're moving first or where you have a number advantage.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "449-509s",
+      "said": true,
+      "supported": true,
+      "gap": "La section « à éviter » indique à tort d'éviter le combat lorsque l'on décale en premier ou qu'on a l'avantage numérique, alors que l'auteur préconise l'inverse."
+     }
+    },
+    {
+     "content": "c-yt-Hil_-CZ3Ygs",
+     "locator": "[08:10]",
+     "lang": "en",
+     "passage": "If you don't meet those conditions, you should not take fights at this champ because your fighting is actually extremely weak in the early game."
+    }
+   ],
+   "mentions": [],
+   "action": "En early game avec Viktor, refuse les combats si tu n'as ni l'initiative du décalage ni le surnombre.",
+   "observe": "",
+   "use": {
+    "when": "En début de partie, lorsqu'une escarmouche ou un combat se prépare sur la carte.",
+    "why": "Le potentiel de combat de Viktor est extrêmement faible en début de partie.",
+    "who": "Joueur de Viktor mid.",
+    "how": [
+     "Évalue si tu peux arriver le premier sur la zone de combat ou si ton équipe est en avantage numérique.",
+     "Si aucune de ces deux conditions n'est remplie, refuse le combat et reste farmer sur ta voie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro sur la prise d'escarmouches en début de partie parfaitement étayé par la source."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Hil_-CZ3Ygs-2",
+   "claim": "Selon Mysteriaslol : viktor se joue en front-to-back en laissant les ennemis avancer vers lui ; poser le Z (Champ gravitationnel) permet de forcer l'adversaire dans une trajectoire prévisible et de garantir la touche du E (Rayon de la mort).",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "teamfight",
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Viktor",
+    "Viktor/W",
+    "Viktor/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Hil_-CZ3Ygs",
+     "locator": "[09:39]",
+     "lang": "en",
+     "passage": "Because Viktor, you want to play front-to-back, force enemies to run towards you. You see how I use the W to basically force him into a direction? And then I used the the the fact that he's forced to be in a specific spot to land my E.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "559-619s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "En combat avec Viktor, pose ton Z sur le chemin de l'ennemi qui fonce vers toi pour guider la trajectoire de ton E.",
+   "observe": "",
+   "use": {
+    "when": "Lors d'un combat d'équipe ou d'une escarmouche quand les ennemis s'avancent vers toi.",
+    "why": "Viktor excelle à combattre en reculant (front-to-back) ; le Z contraint le déplacement de l'adversaire et sécurise l'impact du E.",
+    "who": "Joueur de Viktor mid.",
+    "how": [
+     "Laisse l'ennemi s'avancer vers toi.",
+     "Place ton Z (Champ gravitationnel) pour lui interdire un passage et le forcer à se décaler.",
+     "Tire ton E (Rayon de la mort) à l'emplacement où l'ennemi est contraint de passer."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Utilisation combo Z et E en combat de zone conforme aux propos et au passage cité."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-Hil_-CZ3Ygs-3",
+   "claim": "Selon Mysteriaslol : sur la voie du milieu avec Viktor, il faut être prêt à imposer des échanges d'attaques et de sorts agressifs dès le niveau 1 et sur les montées de niveau pour prendre le contrôle de la lane.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Viktor"
+   ],
+   "conditions": [
+    "Niveau 1 et franchissements de niveau"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Hil_-CZ3Ygs",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "Today, I'm going to be teaching you guys how to win and climb on Viktor. First thing that we want to do is we want to win the lane by playing the trading game. Yes, Viktor's still a really strong trader.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-16",
+      "window": "0-40s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Hil_-CZ3Ygs",
+     "locator": "[00:51]",
+     "lang": "en",
+     "passage": "We're going to challenge him on the minions and on the level ups here as well. Perfect trades. You can see that this heavy trading is really panning out in my favor. You got to be willing to stand your ground as Viktor."
+    }
+   ],
+   "mentions": [],
+   "action": "Agresse le vis-à-vis au niveau 1 et lors de chaque montée de niveau avec Viktor pour imposer un rythme d'échanges agressifs.",
+   "observe": "",
+   "use": {
+    "when": "Sur la voie du milieu au niveau 1 et lors des montées de niveau.",
+    "why": "Viktor est un combattant puissant en échanges directs sur la phase de laning.",
+    "who": "Joueur de Viktor mid.",
+    "how": [
+     "Tiens ta position sans céder de terrain face à ton adversaire.",
+     "Échange des attaques de base et des sorts dès le niveau 1.",
+     "Conteste la vague et agresse dès que tu obtiens un niveau supplémentaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de trading game dès le niveau 1 et sur les spikes de niveau appuyé par la citation."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-16",
+   "validity": {
+    "checkedAt": "2026-12-16",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-16",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-16"
   }
  ],
- "updatedAt": "2026-12-15T14:57:46.013Z"
+ "updatedAt": "2026-12-16T09:04:55.256Z"
 }

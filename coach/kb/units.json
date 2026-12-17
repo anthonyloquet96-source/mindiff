@@ -125747,7 +125747,362 @@
    },
    "version": 1,
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-UCl07ftMAjM-1",
+   "claim": "Selon Mysteriaslol : si l'adversaire direct sur la lane s'apprête à rappeler, il faut calquer son rappel afin d'éviter de se retrouver en retard de tempo et d'équipement au retour en lane.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top",
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-UCl07ftMAjM",
+     "locator": "04:23",
+     "lang": "en",
+     "passage": "Because I don't want to let him base for free, that I don't reset, because then I'm going to be down in tempo in the lane, and that's what I'd like to prevent.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-17",
+      "window": "243-303s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Rappeler en même temps que son vis-à-vis dès que la vague est repoussée.",
+   "observe": "Conservation du même tempo et de la même avancée d'objets que le vis-à-vis.",
+   "use": {
+    "when": "Lorsque le vis-à-vis s'apprête à faire son rappel à la base et que la vague le permet.",
+    "why": "Éviter que l'adversaire revienne avec un avantage de stats/objets et impose son tempo sur la lane.",
+    "who": "Tout laner (Mid, Top, Bot)",
+    "how": [
+     "Pousser rapidement la vague sous la tourelle adverse.",
+     "Lancer immédiatement son rappel pour calquer le timing de l'adversaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de gestion de lane et de tempo de rappel, non rattaché à un champion spécifique et soutenu par la citation."
+   },
+   "published": "2026-10-20",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-UCl07ftMAjM-2",
+   "claim": "Selon Mysteriaslol : avant la réapparition d'un objectif majeur comme le troisième dragon, il vaut mieux abandonner la poussée d'une voie secondaire pour rejoindre son équipe en avance autour de l'objectif, même si cela concède une tourelle T2.",
+   "champions": [],
+   "roles": [
+    "top",
+    "mid",
+    "bottom"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Objectif d'équipe majeur (ex: 3ème dragon) imminent"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-UCl07ftMAjM",
+     "locator": "23:34",
+     "lang": "en",
+     "passage": "I think what I could do is just drop top, and even if they get top T2 and we get Drake for it, it's worth because it's third Drake. So what I could personally do better: play this earlier.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-17",
+      "window": "1394-1454s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas la notion de combat dans un goulot d'étranglement pour justifier son conseil."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Quitter la voie secondaire en avance pour être présent avec son équipe avant le spawn du dragon.",
+   "observe": "L'équipe contrôle les accès au dragon et peut initier le combat en 5v5 ou sécuriser l'objectif.",
+   "use": {
+    "when": "À l'approche du spawn d'un 3ème dragon alors qu'on pousse sur une side lane.",
+    "why": "",
+    "who": "Joueur sur une voie secondaire (Mid ou Top)",
+    "how": [
+     "Abandonner la pression sur la tourelle de la voie secondaire.",
+     "Se déplacer vers le dragon suffisamment tôt pour préparer le regroupement avec son équipe."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro valide concernant le regroupement anticipé pour un objectif majeur au détriment d'une tour T2 en side lane, fidèle aux propos du créateur."
+   },
+   "published": "2026-10-20",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-WUTNuc-zlH8-1",
+   "claim": "Selon Makkro : sion profite particulièrement de la branche de runes Inspiration et d'un build accumulant les PV max, ce qui renforce l'efficacité globale de son Z (Joug furieux).",
+   "champions": [
+    "Sion"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.08"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Sion/W",
+    "item:Égide de la solaire",
+    "item:Cœur d'acier",
+    "item:Hydre titanique"
+   ],
+   "conditions": [
+    "Sion joué en voie du haut"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-WUTNuc-zlH8",
+     "locator": "[02:30]",
+     "lang": "en",
+     "passage": "Yeah, I go Inspiration on Sion because the HP actually helps his W a lot, and he HP stacks. So I just go HP scaling, HP here, HP here, HP here... and then you go Sunfire, Heartsteel, Titanic, Overlord's, and you're just like HP scaling everything.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-17",
+      "window": "130-190s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionner la rune Inspiration avec des fragments de PV et orienter le build sur l'Égide de la solaire et le Cœur d'acier.",
+   "observe": "Augmentation notable des PV max et de la valeur du bouclier du Z.",
+   "use": {
+    "when": "Lors de la préparation de la page de runes et des achats en boutique pour Sion top.",
+    "why": "Les PV accumulés renforcent le bouclier et les dégâts dépendant des PV maximaux du champion.",
+    "who": "Sion top",
+    "how": [
+     "Choisir l'arbre Inspiration avec les runes de PV scaling.",
+     "Acheter l'Égide de la solaire, le Cœur d'acier puis l'Hydre titanique."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil dépend d'un build d'objets et d'équilibrages du patch 14.08, très antérieur au patch courant 26.24."
+   },
+   "published": "2026-10-19",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-WUTNuc-zlH8-3",
+   "claim": "Selon Makkro : appliquer l'Embrasement ou un effet visuel comme celui de la Veste d'épines permet d'identifier le vrai Shaco lorsqu'il utilise son ultime.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Shaco"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.08"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Veste d'épines",
+    "summoner:Embrasement"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-WUTNuc-zlH8",
+     "locator": "[08:25]",
+     "lang": "en",
+     "passage": "I should have instant ignited as soon as Shaco showed, actually, so I would know who the fuck the clone was.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-17",
+      "window": "485-545s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas la Veste d'épines et n'explique pas explicitement la raison technique pour laquelle l'Embrasement permet de distinguer le clone."
+     }
+    },
+    {
+     "content": "c-yt-WUTNuc-zlH8",
+     "locator": "[09:56]",
+     "lang": "en",
+     "passage": "Wait, the Bramble stays on him so I can know who the fuck's the clone."
+    }
+   ],
+   "mentions": [
+    "Shaco (exemple)"
+   ],
+   "action": "Lancer immédiatement l'Embrasement dès l'apparition de Shaco pour conserver le marqueur sur le vrai champion.",
+   "observe": "Le marqueur visuel de débuff reste visible uniquement sur l'original et non sur le clone.",
+   "use": {
+    "when": "Lors d'un duel ou gank impliquant Shaco avant l'activation de son clone.",
+    "why": "",
+    "who": "Tout joueur affrontant Shaco",
+    "how": [
+     "Appliquer l'Embrasement immédiatement quand Shaco apparaît.",
+     "Repérer quel Shaco conserve l'effet visuel de l'Embrasement ou de la Veste d'épines."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil s'appuie sur une mécanique d'interaction intemporelle entre les débuffs visuels et l'ultime de Shaco, avec une situation d'usage bien définie."
+   },
+   "published": "2026-10-19",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
   }
  ],
- "updatedAt": "2026-12-17T13:41:08.605Z"
+ "updatedAt": "2026-12-17T22:22:05.756Z"
 }

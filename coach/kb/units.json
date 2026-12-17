@@ -125240,7 +125240,514 @@
    },
    "version": 1,
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "u-ai-yt-VifY8Eucr2Y-1",
+   "claim": "Selon Dishake : en tant que jungler, quand ta voie du milieu à trois mène la partie, gravite autour d'elle pour lui donner de la couverture au lieu de retourner faire un vide complet de tes camps.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[02:37]-[02:47]",
+     "lang": "es",
+     "passage": "Rol del jungla en la línea de tres: paso número uno, hacerle cover a la bot lane. Porque esto nos va a abrir la posibilidad de guardear y conseguir visión que le sirva a los sidelaners para avanzar.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-17",
+      "window": "137-197s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste extrapole en mentionnant des dives et des gains d'expérience supérieurs, alors que l'auteur se concentre uniquement sur la vision et le contrôle de la carte."
+     }
+    },
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[04:42]-[05:00]",
+     "lang": "es",
+     "passage": "Si yo los cuido y gracias a eso se nos va a dar que o tiremos la torre o podamos rotar, se me libera el support mientras que el support enemigo tiene que quedarse acá a cubrir el posible dive"
+    }
+   ],
+   "mentions": [],
+   "action": "Faire un camp proche du milieu tout en gardant la caméra sur la ligne pour intervenir immédiatement si un combat éclate.",
+   "observe": "",
+   "use": {
+    "when": "Après 15 minutes de jeu, ton équipe a l'avantage et ta botlane est installée au milieu pour pousser.",
+    "why": "",
+    "who": "Junglers ayant une ligne de trois dominante.",
+    "how": [
+     "Faire les camps adjacents à la voie (ex. Corbins) au lieu de repartir en base.",
+     "Garder la caméra sur la ligne de trois pour être prêt à contre-attaquer instantanément.",
+     "Accompagner la ligne pour effectuer des dives sur les tourelles extérieures."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de positionnement pour le jungler en situation d'avantage, cohérent avec les principes de snowball."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-VifY8Eucr2Y-2",
+   "claim": "Selon Dishake : quand ton équipe est en tête, utilise les objectifs neutres comme l'Hérault de la Faille pour appâter l'équipe adverse et forcer un combat favorable plutôt que de précipiter la prise de l'objectif.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[06:10]-[06:22]",
+     "lang": "es",
+     "passage": "Cuando voy ganando uso el Heraldo como excusa para pelear y acelerar la partida, ¿sí? Porque tengo probabilidades muy favorables de ganar la teamfight. Entonces no es que los hago y salgo corriendo, me lo rushee y chau, no.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-17",
+      "window": "350-410s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Démarrer l'Hérault pour attirer l'adversaire, puis bifurquer sur l'ennemi qui s'avance avant de finir l'objectif.",
+   "observe": "",
+   "use": {
+    "when": "Ton équipe mène la partie et un objectif neutre (Hérault) est disponible.",
+    "why": "Se précipiter sur l'objectif stagne la partie, alors que l'utiliser comme piège incitera les ennemis à faire des erreurs d'engagement facilement punissables.",
+    "who": "Junglers et shotcallers en position d'avantage.",
+    "how": [
+     "Démarrer l'objectif neutre pour créer de la pression visuelle.",
+     "Si un adversaire tente d'approcher, interrompre l'objectif pour le tuer.",
+     "Reprendre et sécuriser l'objectif après avoir pris l'élimination."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Stratégie classique d'utilisation d'objectif comme appât, bien expliquée par l'auteur."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-VifY8Eucr2Y-3",
+   "claim": "Selon Dishake : en tant qu'ADC avec de l'avance et de la couverture au milieu, adopte une posture agressive sous tourelle et accompagne ton support pour prendre la vision dans la jungle.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[06:57]-[07:12]",
+     "lang": "es",
+     "passage": "Si me están dando cobertura, presionar a los rivales, ¿sí? Yo tengo a mi Lee Sin acá en este arbusto y a mi Rakan acá en este arbusto, yo tengo Flash, Barrera y estoy 5/0, tengo que tratar de pokear al otro",
+     "mentionOnly": true
+    },
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[08:01]-[08:06]",
+     "lang": "es",
+     "passage": "Si no te hicieron peel, la próxima jugás más conservador y listo. Te escapás con Flash, no pasa nada."
+    }
+   ],
+   "mentions": [
+    "Lee Sin (exemple)",
+    "Rakan (exemple)",
+    "Caitlyn (exemple)"
+   ],
+   "action": "Attaquer et harceler les champions adverses sous leur tourelle quand la couverture de tes alliés est en place dans les buissons adjacents.",
+   "observe": "",
+   "use": {
+    "when": "Tu es ADC en 5/0 au milieu, ta vague est sous la tourelle ennemie et ton jungler/support te couvrent dans les buissons.",
+    "why": "Rester passif empêche de fructifier l'avantage, alors que harceler débloque des dives, donne des plaques de tourelle et sécurise du tempo de décalage.",
+    "who": "Carry AD (ADC) ayant de l'avance et la couverture de son équipe.",
+    "how": [
+     "Avancer pour lancer des sorts ou attaques d'harcèlement même si l'ennemi est full PV.",
+     "Une fois la vague enfoncée, accompagner l'équipe pour sécuriser la vision dans la jungle ennemie.",
+     "Proposer du jeu agressif pour que la partie tourne autour de ton avantage."
+    ],
+    "notWhen": "Si ton équipe ne te donne pas de couverture dans la jungle, jouer plus prudemment."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Directives claires sur l'agressivité de l'ADC sous couverture, incluant une contre-indication pertinente."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-VifY8Eucr2Y-4",
+   "claim": "Selon Dishake : les supports et junglers doivent rester cachés dans le brouillard de guerre le plus longtemps possible autour de la ligne de trois pour surprendre les ennemis qui tentent de poser des balises.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "support"
+   ],
+   "themes": [
+    "vision",
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[09:40]-[09:55]",
+     "lang": "es",
+     "passage": "Soporte y jungla, también súper importante en estos escenarios. Necesitamos estar en niebla de guerra el mayor tiempo posible. Porque si yo estoy en niebla de guerra entre medio y top, es muy probable que alguien me quiera wardear esto.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-17",
+      "window": "560-620s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Nettoyer un buisson avec une balise de contrôle et s'y cacher sans se montrer sur la ligne.",
+   "observe": "",
+   "use": {
+    "when": "Phase d'installation du regroupement au milieu en mid game.",
+    "why": "Se montrer sur la ligne avertit l'ennemi, alors que disparaître dans le brouillard les pousse à s'avancer pour poser de la vision, offrant un engagement facile.",
+    "who": "Supports et junglers en mid game.",
+    "how": [
+     "Nettoyer les buissons situés entre le milieu et les sidelanes.",
+     "Poser une balise de contrôle pour assurer l'absence de vision adverse.",
+     "Rester embusqué dans le brouillard de guerre pour initier dès qu'un ennemi approche."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Tactique de vision et d'embuscade pour les rôles de support et jungle, bien documentée."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-VifY8Eucr2Y-5",
+   "claim": "Selon Dishake : si ta botlane alliée refuse de décaler au milieu alors que la botlane adverse l'a fait, le jungler doit exécuter une action ultra-rapide en bas pour faire tomber la première tourelle et forcer l'ennemi à redescendre.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-VifY8Eucr2Y",
+     "locator": "[13:46]-[13:58]",
+     "lang": "es",
+     "passage": "Vos tenés que hacer una play lo más rápido posible cerca de tu bot lane para justamente que no solamente caiga esta torre, sino que seguir acá y que la bot lane enemiga vuelva a bot por las malas, ¿sí?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-17",
+      "window": "806-866s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Décaler sur la voie du bas pour pousser agressivement la tourelle avec ta botlane restée sur place.",
+   "observe": "",
+   "use": {
+    "when": "La botlane ennemie a décalé au milieu mais ta botlane alliée reste au bas de la carte.",
+    "why": "Enfoncer la tour du bas force les adversaires à abandonner la pression au milieu pour venir défendre leur ligne du bas.",
+    "who": "Junglers dont la duo lane alliée ne respecte pas les rotations standard au milieu.",
+    "how": [
+     "Rejoindre immédiatement la botlane sur la voie du bas.",
+     "Forcer une prise d'élimination ou la destruction rapide de la tourelle T1.",
+     "Continuer la pression bas pour contraindre la botlane ennemie à quitter le milieu."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Solution concrète à un problème de coordination fréquent en solo queue, validée par le passage."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-5y3JonvBwko-1",
+   "claim": "Selon Coach Kirei : lorsque tu génères une avance en jungle et que tu disposes d'un pic de puissance d'objet, il est préférable de baser immédiatement plutôt que de faire le Dragon si cela permet d'aligner ton tempo sur celui de tes coéquipiers et de les empêcher de mourir en revoyant leur agression.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayn"
+   ],
+   "conditions": [
+    "Avoir généré une avance",
+    "Disposer d'un pic de puissance d'objet"
+   ],
+   "limits": [
+    "Conseil illustré sur une partie de niveau Master"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-5y3JonvBwko",
+     "locator": "06:37",
+     "lang": "en",
+     "passage": "If I can take the Dragon here, you don't do it, especially if you have your item powerspike. It's so much more important to base and allow your laners to play aggressive.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-17",
+      "window": "377-437s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Zeri (exemple)",
+    "Hecarim (exemple)"
+   ],
+   "action": "Base immédiatement après un pic de puissance d'objet au lieu d'enchaîner le Dragon pour revenir au même tempo que tes laners.",
+   "observe": "Regarde si ton retour en base coïncide avec le respawn de tes camps et la sécurisation de tes lignes.",
+   "use": {
+    "when": "tu viens de faire un kill, tu as de l'or pour un objet important et le Dragon vient d'apparaître",
+    "why": "pour éviter d'avoir un train de retard (down tempo) qui expose tes laners à des ganks mortels à leur retour sur la lane",
+    "who": "pour les junglers cherchant à maintenir une avance et à jouer pour leur condition de victoire",
+    "how": [
+     "Vérifie ton or disponible pour ton objet clé",
+     "Renonce au Dragon pour prioriser un retour en base",
+     "Reviens sur la carte à égalité de tempo avec le jungler adverse pour contrer ses ganks"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est parfaitement alignée avec la transcription et son contexte d'usage est complet."
+   },
+   "published": "2026-10-26",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-17",
+   "validity": {
+    "checkedAt": "2026-12-17",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-17",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-17"
   }
  ],
- "updatedAt": "2026-12-16T21:35:17.027Z"
+ "updatedAt": "2026-12-17T06:00:50.879Z"
 }

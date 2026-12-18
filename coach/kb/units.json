@@ -127746,7 +127746,372 @@
    },
    "version": 1,
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-OlDXkbs7vlo-1",
+   "claim": "Selon Coach Leo : pour pister le premier cycle du jungler adverse, balise ses corbins au niveau 1 : lors d'un clear où tu descends, sa présence aux corbins à ton 3e camp indique qu'il monte en miroir, tandis que son absence indique qu'il descend également.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vision",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Balise camouflée"
+   ],
+   "conditions": [
+    "Avoir posé une balise de vision sur les corbins ennemis au niveau 1"
+   ],
+   "limits": [
+    "Suppose un premier tour de jungle standard de l'adversaire"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[04:15]",
+     "lang": "en",
+     "passage": "Number one: having a trinket on the enemy raptors, as we see in this clip here. This basically tells us when we're on our third camp here, if they are not on their third camp, it means they're pathing to the bot side. If they are on their third camp, it means that we are mirrored. He's pathing up, I am pathing down.",
+     "autoChecked": {
+      "by": "gemini-3.7-flash",
+      "at": "2026-12-18",
+      "window": "235-295s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'explicite pas que ce pistage sert spécifiquement à anticiper les ganks ou les prises d'objectifs."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Poser une balise sur les corbins adverses au niveau 1 et vérifier la présence ennemie à ton troisième camp",
+   "observe": "La position du jungler ennemi confirmée sans avoir à pénétrer dans sa jungle",
+   "use": {
+    "when": "Au début de partie, pendant ton premier cycle de camps, au moment où tu tues ton troisième camp",
+    "why": "",
+    "who": "Tout jungler",
+    "how": [
+     "Poser une balise de vision sur le camp des corbins ennemis au niveau 1 avant de commencer ton clear",
+     "Regarder la mini-carte précisément quand tu attaques ton troisième camp",
+     "En déduire son trajet : s'il est vu aux corbins, il monte vers le haut ; s'il n'y est pas, il descend vers le bas"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant",
+     "sur-generalisation"
+    ],
+    "why": "La conclusion sur la direction (haut/bas) dépend du côté de la carte et du clear descendant de l'auteur dans l'exemple, ce qui rend l'énoncé trompeur si les positions de départ sont inversées."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-OlDXkbs7vlo-2",
+   "claim": "Selon Coach Leo : face à une action ennemie, applique le principe match/trade/minimize : conteste si tu es plus fort à tempo égal, échange un objectif opposé si tu manques de force ou de tempo, et sinon limite-toi à sécuriser ton farm sans rien forcer.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le jungler ennemi initie un objectif ou une action connue sur la carte"
+   ],
+   "limits": [
+    "Nécessite de connaître la position adverse grâce au tracking"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[05:43]",
+     "lang": "en",
+     "passage": "Essentially, if you are stronger and have even tempo, you should match, meaning fight the enemy. When thinking about matching, it's not just about your individual strength. You have to consider your team and the enemy team's strengths as well.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-18",
+      "window": "323-383s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[05:59]",
+     "lang": "en",
+     "passage": "We don't have the tempo or the strength to match Shyvana on Voidgrubs. So we default to trading, which is diving bot. And we can do this safely because of our jungle tracking. We know that Shyvana is pathing from bot to top.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Shyvana (exemple)",
+    "Graves (exemple)"
+   ],
+   "action": "Choisir explicitement entre match, trade ou minimize dès que l'adversaire prend une initiative",
+   "observe": "Aucun combat pris en infériorité de tempo et une compensation systématique de ressource ou d'objectif",
+   "use": {
+    "when": "Le jungler adverse engage un objectif neutre ou ganke une voie à l'opposé de toi",
+    "why": "Éviter les combats perdants tout en récupérant une contrepartie sur la carte, ou réduire les pertes au minimum si aucun échange n'est possible",
+    "who": "Tout jungler",
+    "how": [
+     "Évaluer si ton équipe et toi avez l'avantage de force et le tempo pour disputer le combat (match)",
+     "Si ce n'est pas le cas, déclencher immédiatement une action à l'opposé comme un dive ou un objectif neutre (trade)",
+     "Si aucun trade n'est envisageable, te replier sur ton farm sans tenter d'action forcée (minimize)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le principe décisionnel match/trade/minimize est fidèlement extrait des propos de l'auteur et son contexte d'usage est clair et complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-OlDXkbs7vlo-3",
+   "claim": "Selon Coach Leo : profite des quelques secondes d'attente avant la réapparition d'un camp pour exercer une présence (hover) sur une voie adjacente sans forcer d'action.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir tous ses camps locaux nettoyés et un délai de quelques secondes avant le repop"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[08:31]",
+     "lang": "en",
+     "passage": "So, currently, even if it's just 5 seconds of free time on my wolves here, I'm going to use that free 5 seconds to just hover mid. And see, this is where you can't be too robotic and fundamental, right? Like, I don't really want to wait here.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-18",
+      "window": "491-551s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[08:50]",
+     "lang": "en",
+     "passage": "So we hover mid here, we end up getting the Fizz Flash just from a little hover.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Fizz (exemple)",
+    "Katarina (exemple)"
+   ],
+   "action": "Se déplacer vers la voie voisine pendant les 5 à 8 secondes précédant la réapparition d'un camp",
+   "observe": "Un sort d'invocateur ou une pression mise sur la voie sans retarder ton cycle de jungle",
+   "use": {
+    "when": "Tu viens de nettoyer tes camps de jungle et il te reste 5 à 8 secondes avant l'apparition du camp suivant",
+    "why": "Ne pas attendre passivement dans la jungle et créer une menace gratuite ou forcer un sort d'invocateur",
+    "who": "Tout jungler",
+    "how": [
+     "Constater qu'un camp va réapparaître dans moins de 10 secondes",
+     "Te diriger vers la lane la plus proche pour te montrer ou couvrir ton allié",
+     "Repartir farm ton camp dès qu'il apparaît sans chercher à forcer un kill improbable"
+    ],
+    "notWhen": "Ne pas forcer d'action risquée ou surcompenser si le kill n'est pas réalisable de manière objective"
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur l'utilisation du temps mort avant repop pour hover une voie sans s'engager est rigoureusement appuyé par les passages cités."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-OlDXkbs7vlo-5",
+   "claim": "Selon Coach Leo : lorsque tu joues un jungler orienté carry, ne t'expose pas en premier en début d'escarmouche : laisse la situation se décanter pour éviter de concentrer l'attention ennemie.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "teamfight",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Engagement d'un combat d'équipe ou escarmouche en phase d'uptime"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OlDXkbs7vlo",
+     "locator": "[13:56]",
+     "lang": "en",
+     "passage": "in the uptime that's about to happen, if you play carries like Graves, you need to let the map unfold first and make sure not to be the focus of the enemy. Otherwise, something like this will happen, and this is a mistake that I will call my learning objective.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-18",
+      "window": "816-876s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Graves (exemple)"
+   ],
+   "action": "Attendre l'utilisation des premiers sorts adverses avant d'entrer à portée d'attaque en teamfight",
+   "observe": "Ne pas être ciblé en premier et pouvoir infliger ses dégâts en continu",
+   "use": {
+    "when": "Au début d'une phase de combat ou de prise d'objectif en mid game",
+    "why": "Éviter de mourir immédiatement sous le focus ennemi avant d'avoir pu faire valoir ses dégâts",
+    "who": "Joueurs de junglers carrys (comme Graves)",
+    "how": [
+     "Rester en retrait pendant que tes coéquipiers initient ou absorbent la première vague",
+     "Observer la trajectoire des contrôles et compétences clés ennemies",
+     "T'engager dans le combat une fois les menaces principales orientées ailleurs"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil de temporisation pour les junglers carrys en début de combat d'équipe reflète exactement l'enseignement formulé par l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T13:18:44.314Z"
+ "updatedAt": "2026-12-18T22:19:58.623Z"
 }

@@ -127470,7 +127470,283 @@
    },
    "version": 1,
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-5W9ky9lHOAg-1",
+   "claim": "Selon Shok : en début de partie avec Orianna, place ta sphère au centre de la voie. Les trajectoires latérales de la balle sont beaucoup plus difficiles à esquiver pour l'adversaire qu'un lancer direct à portée maximale.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/Q"
+   ],
+   "conditions": [
+    "En début de partie pendant la phase de tenue de voie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[00:23]",
+     "lang": "en",
+     "passage": "[00:23] (parole) So see how I got the ball into the middle of the lane? That's really important because it's much harder to dodge Ori ball when it's like side-to-side than max range.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-18",
+      "window": "3-63s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste extrapole en précisant d'ajuster la sphère latéralement dès que l'adversaire approche d'un sbire, et transforme le contre-jeu adverse décrit par Shok en consigne « à éviter »."
+     }
+    },
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[00:30]",
+     "lang": "en",
+     "passage": "[00:30] (parole) So whenever you can get your Ori ball in the center like this, it's so much harder to play against."
+    }
+   ],
+   "mentions": [
+    "Vladimir (exemple)"
+   ],
+   "action": "Avancer la sphère d'Orianna au milieu de la vague et chercher des trajectoires transversales pour punir les déplacements du vis-à-vis.",
+   "observe": "L'adversaire est contraint de reculer ou peine à esquiver les mouvements latéraux de la sphère.",
+   "use": {
+    "when": "Durant les premières vagues au mid quand tu cherches à établir le contrôle de la ligne et à zoner ton vis-à-vis.",
+    "why": "Il est beaucoup plus difficile d'esquiver les déplacements d'une sphère qui bouge d'un côté à l'autre que lorsqu'elle arrive d'une longue distance en ligne droite.",
+    "who": "Joueurs d'Orianna au mid.",
+    "how": [
+     "Lancer la sphère avec A (Ordre : Attaque) au milieu de la voie entre les deux vagues.",
+     "Ajuster la position de la sphère latéralement dès que l'adversaire tente d'approcher un sbire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil géométrique propre au kit d'Orianna, fidèle aux propos de Shok et doté d'un contexte d'usage complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-5W9ky9lHOAg-2",
+   "claim": "Selon Shok : au mid, pousser la vague permet de générer un avantage (niveaux, opportunités de harcèlement, priorité), tandis que geler la vague permet de prolonger et capitaliser sur un avantage déjà acquis.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[01:19]",
+     "lang": "en",
+     "passage": "[01:19] (parole) One, I guess like, good rule to use in mid lane is that pushing creates an advantage, but freezing extends it.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-18",
+      "window": "59-119s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyse ajoute des éléments absents de l'extrait, comme le retour en base victorieux, l'avance en objets et le manque de sorts d'invocateur (Saut éclair)."
+     }
+    },
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[01:26]",
+     "lang": "en",
+     "passage": "[01:26] (parole) And currently, we don't have enough of a lead to really move to the extending it phase. So for now, we're just going to keep pushing. This means that we're going to get levels first."
+    }
+   ],
+   "mentions": [],
+   "action": "Maintenir la pression en poussant les vagues tant que l'écart n'est pas suffisant, puis bloquer la vague devant sa tourelle dès qu'un avantage substantiel (or, objet, niveau) est validé.",
+   "observe": "Gain de niveau prioritaire et prise d'initiative en phase de push ; déni de sbires et sécurité face aux ganks en phase de freeze.",
+   "use": {
+    "when": "Gestion des vagues sur la voie du milieu, au tout début de partie ou après un retour en base victorieux.",
+    "why": "",
+    "who": "Tout joueur de la voie du milieu.",
+    "how": [
+     "Pousser rapidement les premières vagues pour monter de niveau en premier et imposer une pression sous tourelle.",
+     "Continuer de pousser tant que l'avance n'est pas suffisante pour punir en gelant.",
+     "Passer au gel de vague dès qu'une avance en objets/or permet de zoner l'adversaire ou lorsqu'on manque de sorts d'invocateur pour pousser sans risque."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle macro intemporelle sur la gestion des vagues au milieu, sans dépendance de champion ni de patch."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-5W9ky9lHOAg-3",
+   "claim": "Selon Shok : avec Orianna face à un adversaire doté de soins ou de sustain, évite d'utiliser ton Z pour harceler tant que tu n'y as mis qu'un seul point : attends d'avoir deux rangs dans la compétence pour que le coût en mana devienne rentable.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/W"
+   ],
+   "conditions": [
+    "Contre des champions possédant de la régénération importante ou du sustain en phase de voie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[01:52]",
+     "lang": "en",
+     "passage": "[01:52] (parole) Now, you might be wondering, why am I not using my W? So against sustain champs, you want to be careful using W when you only have one point in it.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-18",
+      "window": "92-152s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-5W9ky9lHOAg",
+     "locator": "[02:07]",
+     "lang": "en",
+     "passage": "[02:07] (parole) But we just want to wait till we have that two points W, cuz at that point it gets a lot more efficient. So, yeah, now we'll start to look for a Q W harass."
+    }
+   ],
+   "mentions": [
+    "Vladimir (exemple)"
+   ],
+   "action": "Conserver son mana en utilisant uniquement le A et les attaques de base jusqu'au niveau 4 (deuxième point dans le Z).",
+   "observe": "Gestion du mana préservée face à un vis-à-vis qui régénère ses points de vie.",
+   "use": {
+    "when": "Phase de voie au mid contre un champion ayant du sustain (comme Vladimir) aux niveaux 1 à 3.",
+    "why": "Au rang 1, le Z consomme trop de mana pour des dégâts facilement compensés par la régénération adverse ; il devient bien plus rentable à partir du rang 2.",
+    "who": "Joueurs d'Orianna au mid face à des cibles à forte régénération.",
+    "how": [
+     "Harceler principalement à l'auto-attaque et avec A au début.",
+     "Attendre d'investir un deuxième point dans le Z.",
+     "Commencer les agressions avec le combo A-Z uniquement à partir de ce second point."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Recommandation précise de gestion du mana et de pic d'efficacité du Z face au sustain, fidèle aux explications de l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-18T05:38:31.912Z"
+ "updatedAt": "2026-12-18T13:18:44.314Z"
 }

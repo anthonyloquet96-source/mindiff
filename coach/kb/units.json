@@ -126102,7 +126102,1375 @@
    },
    "version": 1,
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-1",
+   "claim": "Selon Shok : taliyah doit être jouée comme un mage de contrôle à scaling \"front-to-back\" plutôt que comme un simple champion de décalage (roaming).",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/Q",
+    "Taliyah/E"
+   ],
+   "conditions": [
+    "Composition avec une frontline solide"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[00:32]",
+     "lang": "en",
+     "passage": "primarily, Taliyah should be thought of as a scaling front-to-back control mage. She's got great DPS, she's really, really good into short range and tankier compositions.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "12-72s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "lors de la phase de préparation des combats d'équipe",
+    "why": "Maximiser le DPS constant sur la durée plutôt que de chercher des assassinats risqués",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Identifier tes tanks",
+     "Se positionner derrière eux",
+     "Cibler l'ennemi le plus proche"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fidèle à la philosophie de l'auteur sur l'identité du champion."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-2",
+   "claim": "Selon Shok : l'erreur la plus fréquente sur Taliyah est de trop décaler au détriment du farm ; privilégiez un farm soutenu (visant 10 CS/min) et assurez-vous de traiter la vague avant de chercher un décalage.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[13:20]",
+     "lang": "en",
+     "passage": "the most common one by far is actually just roaming too often. So remember, primarily you are a farming, scaling champ. You want to make sure that you can have 10 CS per minute.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "780-840s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser systématiquement la vague avant de décaler",
+   "observe": "Ton score de sbires par minute",
+   "use": {
+    "when": "tu envisages de décaler sur une autre voie",
+    "why": "Assurer le scaling nécessaire pour le milieu et la fin de partie",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Vider la vague de sbires avec tes sorts",
+     "Vérifier la position de ton jungler",
+     "Décaler si la vague est sous la tour adverse"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'utilisation du mot 'toujours' est une sur-généralisation par rapport au conseil de l'auteur qui met l'accent sur la priorité au farm."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-3",
+   "claim": "Selon Shok : le Sol ouvragé transforme ton A en un projectile unique plus puissant, moins coûteux en mana et qui ralentit l'ennemi.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[16:12]",
+     "lang": "en",
+     "passage": "While you're on Worked Ground, your Q icon actually changes... which costs far less mana and actually does way, way more damage. It also slows the enemy hit",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "952-1012s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu as déjà lancé un A et un cercle est apparu au sol",
+    "why": "Optimiser les dégâts et économiser du mana lors du harcèlement",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Se placer sur le Sol ouvragé",
+     "Lancer le A sur l'adversaire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Description mécanique exacte et fidèle au passage cité."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-4",
+   "claim": "Selon Shok : l'enchaînement Z-E est une option plus rapide pour placer un trade efficace avant que l'adversaire ne réagisse.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/W",
+    "Taliyah/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[18:20]",
+     "lang": "en",
+     "passage": "what a lot of people will do just because it's a little faster is you can just actually go for W E. It comes out in time in order to get the trade off.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "1080-1140s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu cherches à placer un trade rapide sur ton vis-à-vis",
+    "why": "Surprendre l'adversaire avec un combo difficile à esquiver",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Lancer le Z (Poussée sismique)",
+     "Lancer immédiatement le E (Défilage tellurique)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "La mention du ralentissement du E-Z n'est pas présente dans le passage cité."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-5",
+   "claim": "Selon Shok : utilise ton ultime pour murer les accès étroits (chokes) lors de la prise d'objectifs comme le Baron Nashor afin de bloquer l'adversaire.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/R"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[21:04]",
+     "lang": "en",
+     "passage": "When your team's actually doing Baron, it can be a good idea to look to wall off one of these chokes.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "1244-1304s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "ton équipe est en train de faire le Baron Nashor",
+    "why": "Sécuriser l'objectif en empêchant une intervention ou un vol adverse",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Identifier le couloir d'accès principal de l'ennemi",
+     "Lancer l'ultime pour condamner ce passage"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro spécifique et bien sourcé."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-6",
+   "claim": "Selon Shok : utilise ton ultime pour optimiser ton tempo et ton gain d'or, par exemple en rejoignant rapidement une autre voie après avoir récupéré une vague latérale.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/R"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[23:30]",
+     "lang": "en",
+     "passage": "Another way you can use it is just to get more gold: farm as much stuff as possible, clear the bot wave and ult mid.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "1390-1450s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser l'ultime pour revenir de la fontaine",
+   "observe": "Ton gain de temps par rapport à un trajet normal",
+   "use": {
+    "when": "tu viens de finir tes achats à la fontaine ou tu as fini de push une lane latérale",
+    "why": "Maximiser ton gain d'or et d'expérience en ne perdant aucun sbire",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Activer l'ultime vers la voie souhaitée",
+     "Sauter du mur au bon moment pour farm"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "Le passage mentionne le déplacement entre les voies pour le farm, pas spécifiquement le retour de la fontaine."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-7",
+   "claim": "Selon Shok : au niveau 1, cherchez à prendre le contrôle d'un buisson et à attaquer la vague de sbires tôt pour établir une pression immédiate.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Taliyah/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[27:30]",
+     "lang": "en",
+     "passage": "Taliyah level 1 is really, really good. I like to try and take one of the bushes. What you can do in a lot of matchups is actually just walk up to the wave early and hit it.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "1630-1690s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ahri (exemple)"
+   ],
+   "action": "Prendre le buisson au niveau 1",
+   "observe": "La pression exercée sur l'adversaire dès les premières secondes",
+   "use": {
+    "when": "la partie commence et tu arrives sur la mid lane",
+    "why": "Prendre l'ascendant tôt et faciliter le harcèlement au A",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Entrer dans un buisson latéral",
+     "Attaquer les sbires dès leur arrivée",
+     "Harceler l'adversaire s'il s'approche"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "L'explication sur la protection derrière les sbires est une interprétation qui n'est pas dans le passage cité."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-8",
+   "claim": "Selon Shok : contre les champions de mêlée, privilégiez l'Invocation d'Aery et l'arbre Volonté (Plaque d'os et Inébranlable) pour renforcer votre tenue de route.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Plaque d'os"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[09:43]",
+     "lang": "en",
+     "passage": "I'd recommend going Aery into these champs instead of Comet. And the big change here is you need to go for Resolve second. So Bone Plating and Unflinching is really, really good",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "563-623s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Zed (exemple)"
+   ],
+   "use": {
+    "when": "phase de sélection des champions contre un assassin ou un combattant",
+    "why": "Réduire l'impact du burst adverse et augmenter ton harcèlement constant",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Sélectionner Invocation d'Aery",
+     "Prendre Plaque d'os en runes secondaires"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "Le passage ne mentionne pas explicitement la résistance au burst, seulement que ces runes sont recommandées. Statut provisoire car dépendant de la méta."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-9",
+   "claim": "Selon Shok : arbitrez entre la Torche de feu noir et l'Étreinte du séraphin en premier objet, en privilégiant le Séraphin si vous avez besoin de plus de défense.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Torche de feu noir",
+    "item:Étreinte du séraphin"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[02:07]",
+     "lang": "en",
+     "passage": "You're going to be choosing between Blackfire or Seraph's. And the way to basically decide is if you feel like you need more defensiveness, then you can go for Seraph's.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "107-167s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "premier retour en base pour ton premier objet majeur",
+    "why": "Adapter ton build à la menace adverse (survie vs dégâts)",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Évaluer la menace de mort immédiate",
+     "Acheter l'objet correspondant"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "Le passage ne qualifie pas la Torche de 'DPS pur', il présente le Séraphin comme l'option défensive. Statut provisoire car dépendant de la méta."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-10",
+   "claim": "Selon Shok : si tu hésites sur le choix des bottes, prends les Bottes de célérité par défaut car elles sont efficaces dans la plupart des situations.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Bottes de célérité"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[07:39]",
+     "lang": "en",
+     "passage": "if you're not sure, just default to Swifties. It'll be good most of the time.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "439-499s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu dois choisir tes bottes",
+    "why": "Améliorer la mobilité pour le kiting et les rotations",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Acheter les Bottes de célérité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fidèle à la recommandation par défaut de l'auteur. Statut provisoire car dépendant de la méta."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-pKCn5SUxAOk-11",
+   "claim": "Selon Shok : achète un Sceau noir à chaque partie, idéalement après ton Chapitre perdu ou ton premier objet terminé.",
+   "champions": [
+    "Taliyah"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sceau noir"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-pKCn5SUxAOk",
+     "locator": "[06:01]",
+     "lang": "en",
+     "passage": "You should be buying Dark Seal every single game, normally after Chapter, but it can be after first item as well.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "341-401s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "tu as de l'or en trop lors d'un retour en base",
+    "why": "Maximiser le potentiel de snowball à faible coût",
+    "who": "Joueur de Taliyah Mid",
+    "how": [
+     "Acheter un Sceau noir"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fidèle à l'affirmation forte de l'auteur. Statut provisoire car dépendant de la méta."
+   },
+   "published": "2026-10-08",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-6bFQXzGfYzg-1",
+   "claim": "Selon Mysteriaslol : pour obtenir un avantage de vision dès le niveau 1 au mid contre une Syndra, déplace-toi rapidement dans le buisson de la rivière pour l'empêcher d'y placer sa balise.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vision"
+   ],
+   "matchup": {
+    "vs": "Syndra"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir un champion fort au niveau 1 comme Viktor face à Syndra"
+   ],
+   "limits": [
+    "Dépend de la position initiale de l'adversaire"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6bFQXzGfYzg",
+     "locator": "00:20",
+     "lang": "en",
+     "passage": "I'm going to just run like this, defend this bush, make it hard for her to get a level 1 ward out. And that way, we are already going to get a ward advantage over the enemy laner.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "0-60s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Syndra (exemple)",
+    "Jarvan (exemple)"
+   ],
+   "action": "Courir dans le buisson de la rivière au niveau 1 pour bloquer la pose de balise ennemie.",
+   "observe": "L'adversaire ne peut pas poser sa balise de niveau 1 dans le buisson.",
+   "use": {
+    "when": "Au début de la partie, juste avant l'arrivée des vagues de sbires au mid.",
+    "why": "Pour obtenir un avantage de vision et priver l'adversaire de sa balise.",
+    "who": "Viktor au mid contre Syndra.",
+    "how": [
+     "Se déplacer rapidement vers le buisson de la rivière côté supérieur mid.",
+     "Défendre l'accès pour empêcher l'ennemi de placer son ward."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la transcription, donne un contexte d'usage complet et un objectif précis de contrôle du buisson au niveau 1."
+   },
+   "published": "2026-10-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-6bFQXzGfYzg-2",
+   "claim": "Selon Mysteriaslol : pour mettre la pression sur une Syndra au mid avec Viktor, utilise le Rayon de la mort (E) au moment où elle doit s'avancer pour effectuer son dernier coup (last hit).",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Syndra"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viktor/E"
+   ],
+   "conditions": [
+    "Jouer Viktor contre Syndra en phase de laning"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6bFQXzGfYzg",
+     "locator": "01:18",
+     "lang": "en",
+     "passage": "She's very focused on baiting out my E, so I'm going to use it at a time whenever she's forced to step up and lost hit, just like that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "58-118s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Syndra (exemple)"
+   ],
+   "action": "Lancer le Rayon de la mort (E) de Viktor sur l'adversaire lorsqu'il s'avance pour tuer un sbire.",
+   "observe": "L'adversaire prend des dégâts de poke au moment de last-hiter.",
+   "use": {
+    "when": "Pendant la phase de laning au milieu, lorsque l'adversaire cherche à bait ton sort.",
+    "why": "Pour toucher l'adversaire de manière fiable lorsqu'il est immobile ou contraint de s'avancer.",
+    "who": "Viktor mid.",
+    "how": [
+     "Observer l'adversaire tenter d'aspirer ton sort.",
+     "Attendre qu'il s'avance pour last-hiter un sbire.",
+     "Lancer le Rayon de la mort (E)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil correspond exactement aux propos tenus sur le timing du sort E de Viktor face à une Syndra qui s'avance."
+   },
+   "published": "2026-10-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-6bFQXzGfYzg-3",
+   "claim": "Selon Mysteriaslol : conserver son Téléportation permet de punir les tentatives de pose de balise de l'adversaire après un rappel ou de gérer l'état des vagues sans perdre le contrôle.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Syndra"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "summoner:Teleport"
+   ],
+   "conditions": [
+    "L'adversaire cherche à pousser pour poser une balise de contrôle ou un ward"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-6bFQXzGfYzg",
+     "locator": "03:45",
+     "lang": "en",
+     "passage": "We're not going to TP here. We actually want to keep TP, because this is a wave state that she probably is going to push to get a vision ward out, because otherwise she can't place a single ward.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "205-265s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Syndra (exemple)"
+   ],
+   "action": "Garder son sort d'invocateur Téléportation au lieu de l'utiliser immédiatement pour revenir sur une vague neutre.",
+   "observe": "L'adversaire est pénalisé dans sa pose de vision.",
+   "use": {
+    "when": "Quand la vague se trouve dans une position où l'adversaire va devoir forcer pour placer un ward.",
+    "why": "Pour lui denier l'opportunité de poser des balises et garder l'avantage sur la carte.",
+    "who": "Joueur mid avec Téléportation.",
+    "how": [
+     "Ne pas utiliser Téléportation pour revenir instantanément si la vague est gérable.",
+     "Laisser l'adversaire pousser pour placer sa vision puis le contrer."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La situation macroéconomique liée à la gestion de la Téléportation pour contrer la pose de vision adverse est solidement appuyée par le passage."
+   },
+   "published": "2026-10-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-he0QW-OYRVQ-1",
+   "claim": "Selon ふぁんろんLOL教室 : face à un champion à distance comme Viktor au niveau 1, privilégie le sort E (Balancé sur câble) plutôt que le Q (boomerang) pour pouvoir engager un échange favorable.",
+   "champions": [
+    "Akshan"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Viktor"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Akshan/E"
+   ],
+   "conditions": [
+    "Le visuel montre un matchup contre Viktor au niveau 1"
+   ],
+   "limits": [
+    "Contexte spécifique au matchup d'Akshan contre un mage distant"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-he0QW-OYRVQ",
+     "locator": "00:24",
+     "lang": "ja",
+     "passage": "ビクターに対しては、まあ相手がメレーの時とかはQ取りしてQオートでいいんだけど、ビクターにQオートしに行くということは、相手のQオートを受けるってことで、まあ基本的にビクターのQオートの方が強いから、あんま良くないね。",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "4-64s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "Prendre E au niveau 1 contre un adversaire distant comme Viktor pour l'engager au lieu de lancer des attaques Q.",
+   "observe": "Le choix de la compétence de niveau 1 selon le vis-à-vis.",
+   "use": {
+    "when": "Tu es niveau 1 sur la voie du milieu face à un champion à distance comme Viktor.",
+    "why": "Faire un échange d'attaques basées sur le Q avec Viktor est perdant car son attaque renforcée est plus forte.",
+    "who": "Akshan mid",
+    "how": [
+     "Apprendre le sort E au niveau 1",
+     "Attendre que l'adversaire s'avance",
+     "Utiliser le câble pour engager l'échange"
+    ],
+    "notWhen": "Ne pas faire cela face à un champion corps à corps où le Q est préférable."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèlement tiré de la source, donne une situation claire, un pour qui précis et des gestes d'application concrets."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "u-ai-yt-he0QW-OYRVQ-2",
+   "claim": "Selon ふぁんろんLOL教室 : pour maximiser les dégâts de l'auto-attaque passive d'Akshan, laisse l'animation de recul se terminer complètement pour garantir que le second tir parte, au lieu d'annuler l'animation par le mouvement.",
+   "champions": [
+    "Akshan"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Akshan/Passive"
+   ],
+   "conditions": [
+    "Akshan utilise sa double attaque passive"
+   ],
+   "limits": [
+    "Dépend de la maîtrise du timing des attaques d'Akshan"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-he0QW-OYRVQ",
+     "locator": "02:16",
+     "lang": "ja",
+     "passage": "これオートオートは、硬直さえしてれば1発目が出れば2発目はほぼ確実に出てくれるから、最後射程ギリギリの時殴る時、今みたいにちゃんと硬直して2回目出しとくといい。",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-18",
+      "window": "116-176s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisser l'animation du premier tir aller à son terme sans la cancel pour être sûr de placer le deuxième.",
+   "observe": "L'exécution correcte du passif à deux coups sans annulation prématurée.",
+   "use": {
+    "when": "Tu es en train de placer des attaques automatiques avec Akshan pour infliger un maximum de dégâts à ta cible.",
+    "why": "Annuler l'animation trop tôt empêche le second tir de partir, réduisant les dégâts infligés.",
+    "who": "Akshan",
+    "how": [
+     "Lancer ton attaque automatique",
+     "Attendre la fin de la petite rigidité/animation du premier tir",
+     "Laisser partir le second tir avant de bouger"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur l'animation de la double attaque passive d'Akshan est parfaitement aligné avec l'extrait et fournit les détails pratiques nécessaires."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-18",
+   "validity": {
+    "checkedAt": "2026-12-18",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-18",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-18"
   }
  ],
- "updatedAt": "2026-12-17T22:22:05.756Z"
+ "updatedAt": "2026-12-18T05:38:31.912Z"
 }

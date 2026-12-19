@@ -129024,7 +129024,563 @@
    },
    "version": 1,
    "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-CG-DUTCpttw-1",
+   "claim": "Selon RamyAura : au niveau 1 face à une Fiora jouant Déluge de lames et Embrasement, Teemo doit temporiser et attendre que les sbires soient bas en points de vie pour s'avancer sans se faire zoner, tout en restant à portée pour empêcher Fiora de réinitialiser un point faible mal orienté pour elle.",
+   "champions": [
+    "Teemo"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Fiora"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "grand-maitre",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Teemo",
+    "champion:Fiora",
+    "rune:Déluge de lames",
+    "spell:Embrasement"
+   ],
+   "conditions": [
+    "Niveau 1 sur la voie du haut",
+    "Fiora adverse équipée de la rune Déluge de lames et du sort d'invocateur Embrasement"
+   ],
+   "limits": [
+    "Valable spécifiquement au premier niveau de la phase de voie face à une configuration agressive"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CG-DUTCpttw",
+     "locator": "[00:34]",
+     "lang": "en",
+     "passage": "I might chill a bit because she does have Hail of Blades, Ignite, and level one is very scary against Fiora.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "14-74s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-CG-DUTCpttw",
+     "locator": "[00:40]",
+     "lang": "en",
+     "passage": "So I'll wait until the minions are low, then I'll go."
+    },
+    {
+     "content": "c-yt-CG-DUTCpttw",
+     "locator": "[00:43]",
+     "lang": "en",
+     "passage": "That way I guarantee that she doesn't zone me. Got lucky with the vital, as well. Vital's really good for me. She's trying to reset it, I'm not letting her, nice."
+    }
+   ],
+   "mentions": [],
+   "action": "Au niveau 1 contre Fiora Déluge de lames/Embrasement, recule jusqu'à ce que les premiers sbires soient presque morts pour t'avancer, et maintiens la vision pour l'empêcher de réinitialiser l'orientation de son point faible s'il est mal placé pour elle.",
+   "observe": "L'orientation du point faible passif de Fiora et les points de vie des sbires au niveau 1.",
+   "use": {
+    "when": "Au niveau 1 en toplane, lorsque la première vague de sbires arrive et que Fiora possède Déluge de lames et Embrasement.",
+    "why": "Le all-in de Fiora au niveau 1 avec ces sorts et runes est extrêmement menaçant ; avancer trop tôt risque de t'exposer à un all-in fatal ou de te faire zoner complètement de l'expérience.",
+    "who": "Joueur de Teemo toplane contre une Fiora agressive.",
+    "how": [
+     "Garder ses distances sans disputer les premiers coups tant que les sbires adverses ne sont pas bas en PV.",
+     "S'avancer uniquement pour sécuriser les coups de grâce et l'expérience sans se faire attraper.",
+     "Empêcher Fiora de sortir du champ de vision pour réinitialiser son passif si le point faible affiché lui est défavorable."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Conseil fidèle aux propos de l'auteur dans l'extrait, mais issu d'une seule partie vidéo traitée par IA."
+   },
+   "published": "2026-10-14",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-1",
+   "claim": "Selon hybradge : sur Wukong, lancer immédiatement le A ou le E après une attaque automatique annule l'animation de retour du bâton, ce qui augmente la vitesse et l'efficacité du vide de la jungle.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master / Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Wukong/Q",
+    "Wukong/E"
+   ],
+   "conditions": [
+    "en situation d'attaque au corps à corps"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-a5CdDf9Nwuw",
+     "locator": "[00:50]",
+     "lang": "en",
+     "passage": "The reason why you want to go auto and then Q or auto and then E is because your abilities cancel the wind-back animation of your auto attacks.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "30-90s",
+      "said": true,
+      "supported": true,
+      "gap": "La contre-indication à éviter n'est pas mentionnée dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Enchaîner systématiquement une attaque automatique par un A ou un E pour couper l'animation d'attaque.",
+   "observe": "Le temps nécessaire pour vider un camp de jungle est réduit.",
+   "use": {
+    "when": "Pendant le vide des camps de jungle ou un affrontement au corps-à-corps.",
+    "why": "Les compétences annulent l'animation de retour (wind-back) du bâton de Wukong après une attaque automatique.",
+    "who": "Joueur de Wukong jungle",
+    "how": [
+     "Placer une attaque automatique sur la cible",
+     "Lancer immédiatement le A ou le E pour annuler l'animation"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique intemporelle d'annulation d'animation d'attaque automatique sur Wukong, parfaitement fidèle au passage et contexte complet."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-4",
+   "claim": "Selon hybradge : en solo queue, maxer le E en deuxième sur Wukong (après le A) est préférable au Z max car le gain de vitesse d'attaque améliore le tempo de vide de la jungle.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master / Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Wukong/E"
+   ],
+   "conditions": [
+    "en solo queue"
+   ],
+   "limits": [
+    "en jeu pro ou compétitif, le Z max second peut être préféré"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-a5CdDf9Nwuw",
+     "locator": "[11:12]",
+     "lang": "en",
+     "passage": "do you go W max second or E max second on Wukong? Always E max second, because I think, I mean in comp, in pro play, you should go W max, like Inspired said. But in solo queue, why is E max so OP? It's just because of the, it's just because of the tempo difference",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "652-712s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas de monter le A en premier ni le fait que les combats d'équipe priment en compétition."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Investir les points de compétence dans le E en priorité après avoir maximisé le A.",
+   "observe": "Vitesse de nettoyage des camps sensiblement accélérée en milieu de partie.",
+   "use": {
+    "when": "Montée en niveau du champion au cours de la partie en solo queue.",
+    "why": "Wukong manque de vitesse de nettoyage ; le bonus de vitesse d'attaque du E compense cette faiblesse de tempo.",
+    "who": "Joueur de Wukong jungle en solo queue",
+    "how": [
+     "Monter le A au niveau maximum",
+     "Augmenter le E en deuxième priorité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'ordre de maximisation des compétences (E max en second) dépend de la méta et du patch 14.19, ce qui nécessite une revalidation sur le patch actuel 26.24."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-5",
+   "claim": "Selon hybradge : lors de la construction de la Force de la trinité sur Wukong, prioriser l'achat du Phage par rapport à tous les autres composants de cet objet.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master / Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Phage",
+    "item:Force de la trinité",
+    "item:Couperet noir"
+   ],
+   "conditions": [
+    "lors de la construction de la Force de la trinité ou du Couperet noir"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-a5CdDf9Nwuw",
+     "locator": "[09:03]",
+     "lang": "en",
+     "passage": "Always go Phage first, please. It is so much better than every other component in Triforce, it's not even close, by the way. It is not even close.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "523-583s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur affirme que le Phage est bien meilleur que les autres composants, mais n'explique pas explicitement la raison de cette supériorité."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter le Phage et les Cristaux de rubis en premier lors des rappels en base.",
+   "observe": "Gain de survivabilité et de puissance immédiatement supérieur aux autres composants.",
+   "use": {
+    "when": "Lors des achats en boutique pour construire la Force de la trinité ou le Couperet noir.",
+    "why": "",
+    "who": "Joueur de Wukong jungle",
+    "how": [
+     "Choisir le Phage comme premier composant de la Force de la trinité",
+     "Prioriser le Cristal de rubis sur les autres composants basiques lors des retours en base"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "sur-generalisation"
+    ],
+    "why": "Le passage cité mentionne uniquement la priorité du Phage sur les autres composants de la Force de la trinité sans évoquer les Cristaux de rubis isolés ; de plus le choix d'objet dépend du patch 14.19."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-6",
+   "claim": "Selon hybradge : la rune Triple Tonique offre une grande valeur sur Wukong car elle permet d'augmenter plus rapidement le niveau d'une compétence.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master / Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Triple Tonique"
+   ],
+   "conditions": [
+    "arbre secondaire Inspiration"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-a5CdDf9Nwuw",
+     "locator": "[00:16]",
+     "lang": "en",
+     "passage": "Why is Triple Tonic so good on Wukong? Because it gives you a lot of value both in leveling an ability faster, right? If you look at Wukong's abilities, leveling them up does a lot.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "0-56s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Consommer le deuxième élixir de la rune Triple Tonique juste avant d'aborder le combat du niveau 6.",
+   "observe": "Avantage de dégâts (force adaptative) lors des escarmouches pour le dragon ou les larves du Néant.",
+   "use": {
+    "when": "Au franchissement du niveau 6 avant de disputer un objectif neutre.",
+    "why": "L'élixir confère de la force adaptative supplémentaire et le point de compétence accéléré maximise les dégâts au niveau 6.",
+    "who": "Joueur de Wukong jungle",
+    "how": [
+     "Sélectionner la rune Triple Tonique dans l'arbre d'Inspiration",
+     "Boire l'élixir au niveau 6 pour obtenir la force adaptative avant le combat d'objectif"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "citation-insuffisante"
+    ],
+    "why": "Le passage cité parle du gain apporté par l'augmentation plus rapide du niveau d'une compétence et ne prouve pas l'effet de force adaptative au niveau 6 ; l'unité dépend de plus du patch 14.19."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-7",
+   "claim": "Selon hybradge : quand un jungler prend l'avantage, le moyen le plus efficace d'écraser la partie est d'envahir la jungle adverse exactement sur les délais de réapparition des camps ennemis.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master / Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "avoir l'avantage en jungle (kills ou tempo)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-a5CdDf9Nwuw",
+     "locator": "[12:08]",
+     "lang": "en",
+     "passage": "The easiest way to do that as a jungler is by taking invades on respawn timers, okay? So I know enemy bot side is spawning in 22 seconds, so what am I going to do? I'm going to insta-base, and I'm going to run down there and try to make it at the respawn.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "708-768s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas le détail du calcul de 8 CS (4 perdus/4 gagnés) dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Rappeler en base à l'avance pour être présent sur le camp ennemi dès qu'il réapparaît.",
+   "observe": "Le jungler adverse est privé de ses camps et accuse un retard croissant en CS et XP.",
+   "use": {
+    "when": "Vous possédez une avance en jungle et les camps adverses vont réapparaître d'ici 20 à 30 secondes.",
+    "why": "",
+    "who": "Tout jungler disposant de l'avantage",
+    "how": [
+     "Suivre le délai de réapparition des camps ennemis",
+     "Effectuer un rappel immédiat 20-30 secondes avant le respawn",
+     "Se diriger directement vers le camp adverse réapparu"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro intemporel de jungle sur la prise d'invades basées sur les timers de respawn des camps ennemis, parfaitement étayé et sans champion rattaché."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T12:18:05.679Z"
+ "updatedAt": "2026-12-19T17:28:25.666Z"
 }

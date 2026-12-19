@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:24:35.985Z",
+ "generatedAt": "2026-12-19T17:28:26.894Z",
  "rulesLock": {
   "ok": true,
   "changed": [],
@@ -554,7 +554,7 @@
    "lastCount": 15
   }
  },
- "lastDiscovery": "2026-12-19T11:59:44.295Z",
+ "lastDiscovery": "2026-12-19T17:00:07.641Z",
  "failures": [],
  "quarantine": [
   {
@@ -573,39 +573,6 @@
   }
  ],
  "rejected": [
-  {
-   "id": "u-ai-yt-KwbrTusEwrE-5",
-   "reasons": [
-    {
-     "code": "rang-sous-reference",
-     "why": "Contenu tiré de parties de niveau fer : utilisable seulement comme erreur à corriger, pas comme référence."
-    }
-   ],
-   "at": "2026-11-14",
-   "origin": "analyse-automatique"
-  },
-  {
-   "id": "u-ai-yt-iz6elzGKAtw-3",
-   "reasons": [
-    {
-     "code": "citation-insuffisante",
-     "why": "Aucun passage ne porte sur Rengar."
-    }
-   ],
-   "at": "2026-11-14",
-   "origin": "analyse-automatique"
-  },
-  {
-   "id": "u-ai-yt-w0I6RgsNiT0-6",
-   "reasons": [
-    {
-     "code": "citation-trop-longue",
-     "why": "Passage de plus de 320 caractères : résumer plutôt que republier."
-    }
-   ],
-   "at": "2026-11-15",
-   "origin": "analyse-automatique"
-  },
   {
    "id": "u-ai-yt-w0I6RgsNiT0-9",
    "reasons": [
@@ -2896,9 +2863,48 @@
    ],
    "at": "2026-12-19",
    "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-CG-DUTCpttw-2",
+   "reasons": [
+    {
+     "code": "citation-insuffisante",
+     "why": "Aucun passage ne porte sur Teemo."
+    },
+    {
+     "code": "mention",
+     "why": "K'Sante n'est cité qu'en exemple : ce n'est pas un conseil sur K'Sante."
+    }
+   ],
+   "at": "2026-12-19",
+   "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-2",
+   "reasons": [
+    {
+     "code": "citation-non-entendue",
+     "why": "c-yt-a5CdDf9Nwuw : passage absent de l'extrait 30-90s relu par gemini-3.6-flash."
+    }
+   ],
+   "at": "2026-12-19",
+   "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-a5CdDf9Nwuw-3",
+   "reasons": [
+    {
+     "code": "citation-non-entendue",
+     "why": "c-yt-a5CdDf9Nwuw : passage absent de l'extrait 123-183s relu par gemini-3.6-flash."
+    }
+   ],
+   "at": "2026-12-19",
+   "origin": "analyse-automatique"
   }
  ],
- "pending": [],
+ "pending": [
+  "c-yt--zf1q616s20"
+ ],
  "review": [
   "u-lucian-2620-ad",
   "u-lucian-2619-vigilance",
@@ -4649,7 +4655,13 @@
   "u-ai-yt-brMijJom840-2",
   "u-ai-wtl-3921-1",
   "u-ai-wtl-3921-2",
-  "u-ai-wtl-3921-3"
+  "u-ai-wtl-3921-3",
+  "u-ai-yt-CG-DUTCpttw-1",
+  "u-ai-yt-a5CdDf9Nwuw-1",
+  "u-ai-yt-a5CdDf9Nwuw-4",
+  "u-ai-yt-a5CdDf9Nwuw-5",
+  "u-ai-yt-a5CdDf9Nwuw-6",
+  "u-ai-yt-a5CdDf9Nwuw-7"
  ],
  "contested": [],
  "retired": [
@@ -7576,117 +7588,6 @@
   "month": 0,
   "calls": [
    {
-    "at": "2026-12-18T05:35:39.264Z",
-    "content": "c-yt-6bFQXzGfYzg",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5856,
-    "output": 33,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:35:49.480Z",
-    "content": "c-yt-hvIiyA7kpoc",
-    "model": "gemini-3.5-flash-lite",
-    "input": 10209,
-    "output": 1135,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:35:56.424Z",
-    "content": "c-yt-hvIiyA7kpoc",
-    "model": "gemini-3.5-flash-lite",
-    "input": 6024,
-    "output": 198,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:36:06.891Z",
-    "content": "c-yt-hvIiyA7kpoc",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5467,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:36:17.495Z",
-    "content": "c-yt-hvIiyA7kpoc",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5467,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:36:33.705Z",
-    "content": "c-yt-Sdwz0kVAQ-Y",
-    "model": "gemini-3.5-flash-lite",
-    "input": 9669,
-    "output": 1271,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:36:41.679Z",
-    "content": "c-yt-Sdwz0kVAQ-Y",
-    "model": "gemini-3.5-flash-lite",
-    "input": 6359,
-    "output": 187,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:36:51.978Z",
-    "content": "c-yt-Sdwz0kVAQ-Y",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5511,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:37:02.030Z",
-    "content": "c-yt-Sdwz0kVAQ-Y",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5489,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:37:15.500Z",
-    "content": "c-yt-Mz8QdEKrPfw",
-    "model": "gemini-3.5-flash-lite",
-    "input": 11455,
-    "output": 1209,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:37:22.778Z",
-    "content": "c-yt-Mz8QdEKrPfw",
-    "model": "gemini-3.5-flash-lite",
-    "input": 6131,
-    "output": 213,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-18T05:37:31.696Z",
-    "content": "c-yt-Mz8QdEKrPfw",
-    "model": "gemini-3.5-flash-lite",
-    "input": 4975,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-18T05:37:41.389Z",
-    "content": "c-yt-Mz8QdEKrPfw",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5502,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
     "at": "2026-12-18T05:38:00.090Z",
     "content": "c-yt-he0QW-OYRVQ",
     "model": "gemini-3.5-flash-lite",
@@ -7997,6 +7898,119 @@
     "model": "gemini-3.6-flash",
     "input": 5905,
     "output": 67,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:12:04.529Z",
+    "content": "c-yt-CG-DUTCpttw",
+    "model": "gemini-3.7-flash",
+    "input": 10417,
+    "output": 7615,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-19T17:13:32.509Z",
+    "content": "c-yt-CG-DUTCpttw",
+    "model": "gemini-3.6-flash",
+    "input": 7193,
+    "output": 1826,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-19T17:14:22.374Z",
+    "content": "c-yt-CG-DUTCpttw",
+    "model": "gemini-3.6-flash",
+    "input": 5953,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:15:13.629Z",
+    "content": "c-yt-CG-DUTCpttw",
+    "model": "gemini-3.6-flash",
+    "input": 6014,
+    "output": 79,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:17:31.230Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 21043,
+    "output": 8308,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-19T17:18:52.998Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 9297,
+    "output": 3997,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-19T17:20:32.895Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5852,
+    "output": 63,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:21:22.259Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5829,
+    "output": 95,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:22:20.047Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5881,
+    "output": 79,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:23:51.201Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5891,
+    "output": 73,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:25:10.287Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5854,
+    "output": 78,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:27:02.437Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5485,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-19T17:28:19.319Z",
+    "content": "c-yt-a5CdDf9Nwuw",
+    "model": "gemini-3.6-flash",
+    "input": 5921,
+    "output": 74,
     "usd": 0,
     "kind": "verification-extrait"
    }

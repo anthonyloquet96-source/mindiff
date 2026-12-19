@@ -129580,7 +129580,813 @@
    },
    "version": 1,
    "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt--zf1q616s20-1",
+   "claim": "Selon Mysteriaslol : avec Kassadin contre Anivia, tu peux interrompre la canalisation de son ultime (Tempête glaciale) en utilisant ton sort A (Orbe du Néant).",
+   "champions": [
+    "Kassadin"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Anivia"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kassadin/Q",
+    "Anivia/R"
+   ],
+   "conditions": [
+    "Disposer de la compétence A (Orbe du Néant)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[05:58]",
+     "lang": "en",
+     "passage": "We got to make sure that every time she ults me, you walk into her to then cancel out on her R because your R is, your Q is a suppression, right? So see what happens? Her R gets cancelled like that.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "338-398s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer ton A sur Anivia lorsqu'elle active son R pour annuler la canalisation.",
+   "observe": "L'ultime d'Anivia s'interrompt immédiatement après l'impact du A.",
+   "use": {
+    "when": "Lorsque Anivia active sa Tempête glaciale (R) pendant une phase d'échange sur la voie.",
+    "why": "Le sort A de Kassadin permet d'interrompre la canalisation de l'ultime d'Anivia et de remporter l'échange de dégâts.",
+    "who": "Kassadin au mid contre Anivia",
+    "how": [
+     "Avancer vers Anivia quand elle pose son R",
+     "Lancer ton A (Orbe du Néant) directement sur elle pour annuler l'ultime"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'interaction est mécaniquement exacte (le A de Kassadin interrompt les canalisations), bien que l'auteur utilise le terme erroné de 'suppression' dans la transcription."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt--zf1q616s20-2",
+   "claim": "Selon Mysteriaslol : sur Kassadin, face à un matchup à distance, tu peux mettre 3 points dans le A pour faciliter la tenue de ligne en début de partie, puis maxer le E pour accélérer la gestion des vagues de sbires.",
+   "champions": [
+    "Kassadin"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Kassadin/Q",
+    "Kassadin/E"
+   ],
+   "conditions": [
+    "Avoir atteint le niveau 6"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[05:21]",
+     "lang": "en",
+     "passage": "Are we going to keep it on three points Q? Yeah, I am. I'm now going to start maxing E for wave clear.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "301-361s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des précisions sur le type de matchup et l'utilité du sort A qui ne sont pas explicitement mentionnées dans le passage cité."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Arrêter d'augmenter le A à 3 points et investir les niveaux suivants dans le E.",
+   "observe": "Capacité accrue à éliminer rapidement les vagues de sbires à partir du niveau 6.",
+   "use": {
+    "when": "Au niveau 6 après l'obtention du premier point dans l'ultime.",
+    "why": "Le E maxé apporte le waveclear nécessaire pour pousser les vagues et se déplacer sur la carte.",
+    "who": "Joueur de Kassadin mid",
+    "how": [
+     "Monter le sort A jusqu'au niveau 3",
+     "Commencer à maxer le sort E à partir du niveau 6"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant",
+     "sur-generalisation",
+     "une-partie"
+    ],
+    "why": "L'auteur prend cette décision spécifiquement dans cette partie contre Anivia. L'unité généralise ce choix de build (3 points en Q) sans préciser qu'il est lié à un matchup à distance où le bouclier et le poke sont nécessaires."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt--zf1q616s20-3",
+   "claim": "Selon Mysteriaslol : en combat d'équipe avec Kassadin, reste sur les flancs de l'affrontement et ne plonge au centre que lorsque les opportunités d'élimination ou d'engagement sont totalement garanties.",
+   "champions": [
+    "Kassadin"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "teamfight",
+    "survie",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kassadin/R"
+   ],
+   "conditions": [
+    "Pendant les combats d'équipe"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[15:30]",
+     "lang": "en",
+     "passage": "So we just, see how I'm dancing around the edges? I'm never catapulting myself actually into the enemies unless I know it's guaranteed, right? Dance around the edges here.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "910-970s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[17:56]",
+     "lang": "en",
+     "passage": "This is what a lot of Kassadin players make the mistake of, where they go too deep. And now I see the angle, that's when I dive in. Go towards the edges here again."
+    }
+   ],
+   "mentions": [],
+   "action": "Tourner autour du combat d'équipe sans utiliser l'ultime vers le centre tant que l'opportunité n'est pas sûre.",
+   "observe": "Survie améliorée pendant le combat tout en maintenant la pression sur les lignes arrières.",
+   "use": {
+    "when": "Au début et pendant la phase d'observation d'un combat d'équipe.",
+    "why": "Plonger trop profondément dans l'équipe adverse expose à des contrôles instantanés et à une mort rapide.",
+    "who": "Joueur de Kassadin mid en teamfight",
+    "how": [
+     "Rester en périphérie du combat de groupe",
+     "Attendre de voir un angle ou une cible vulnérable garantie",
+     "Utiliser le R pour entrer, infliger les dégâts puis repartir sur les bords"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de positionnement fondamental et intemporel pour Kassadin en combat d'équipe, parfaitement appuyé par les passages cités."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt--zf1q616s20-4",
+   "claim": "Selon Mysteriaslol : construire un Sablier de Zoé sur Kassadin permet de sauter dans la mêlée avec la Fissure (R) tout en utilisant la stase pour attendre le rechargement de tes compétences.",
+   "champions": [
+    "Kassadin"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "teamfight",
+    "survie",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sablier de Zoé",
+    "Kassadin/R"
+   ],
+   "conditions": [
+    "Posséder le Sablier de Zoé"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[16:16]",
+     "lang": "en",
+     "passage": "I think Zhonya's is a really good next item. It's going to allow me to survive a bit versus this guy and the Kled as well. It's just really good cuz you can then jump in actually as Kassadin and wait for your next rotation of spells.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "956-1016s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil et les gestes mentionnent par erreur le 'Sablier de Zoé' au lieu du 'Sablier de Zhonya' cité par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Engager avec le R au cœur de l'action puis activer l'actif du Sablier de Zoé.",
+   "observe": "Temporisation réussie au milieu de l'équipe adverse jusqu'à la disponibilité de la prochaine rotation de sorts.",
+   "use": {
+    "when": "En milieu ou fin de partie lors d'engagements complexes ou face à d'importants dégâts physiques.",
+    "why": "La stase protège Kassadin après son saut initial et lui donne le temps de récupérer le délai de récupération de son ultime et de ses compétences.",
+    "who": "Joueur de Kassadin mid",
+    "how": [
+     "Acheter le Sablier de Zoé",
+     "Utiliser le R pour sauter au combat",
+     "Activer la stase du Sablier de Zoé pour attendre la recharge des sorts"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Synergie classique entre le kit de Kassadin et l'actif du Sablier de Zoé pour temporiser les délais de récupération en plein combat."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt--zf1q616s20-5",
+   "claim": "Selon Mysteriaslol : avec Kassadin en début/milieu de partie, priorise la prise d'or et de plaques de tourelle sur ta voie plutôt que de décaler vers des escarmouches non garanties.",
+   "champions": [
+    "Kassadin"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--zf1q616s20",
+     "locator": "[11:22]",
+     "lang": "en",
+     "passage": "I'm going to be a little bit of a selfish prick here, but I'm not going to follow. I'm going to trust my team that they're fine in the 3v3 and I'm going to get money. And this is kind of what you have to do as Kassadin. You need to be a selfish bastard, all right?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "662-722s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur explique qu'il faut être « égoïste » et prendre l'argent, mais ne mentionne pas explicitement les « pics de puissance » dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Rester sur sa voie pour détruire les plaques de tourelle au lieu de suivre un décalage adverse.",
+   "observe": "Gain substantiel d'or et accélération de la progression des objets de puissance.",
+   "use": {
+    "when": "Lorsque l'adversaire de voie décale pour un combat d'équipe et que des plaques de tourelle sont récupérables.",
+    "why": "",
+    "who": "Joueur de Kassadin mid",
+    "how": [
+     "Ne pas suivre le décalage de l'adversaire de voie",
+     "Attaquer la tourelle adverse pour empocher les plaques et l'or de la vague"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité traduit fidèlement la philosophie de jeu 'égoïste' nécessaire sur Kassadin pour garantir son scaling, telle que décrite par l'auteur."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-lN8wasQCuTg-1",
+   "claim": "Selon Mysteriaslol : contre les champions de mêlée, utilise l'enchaînement E (Dispersion des faibles) suivi immédiatement de Q (Sphère noire) pour garantir un gain de fragment de passif.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "matchup",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non-precise",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Syndra/E",
+    "Syndra/Q",
+    "Syndra/passive"
+   ],
+   "conditions": [
+    "Cible à portée de mêlée ou proche"
+   ],
+   "limits": [
+    "Le stun n'est pas garanti normalement avec cet ordre, sauf bug"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-lN8wasQCuTg",
+     "locator": "[01:13]",
+     "lang": "en",
+     "passage": "One of the key things you can do versus melee champs is you can actually E into Q, instead of Q into E. [...] E into Q is a guaranteed passive stack regardless.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "53-113s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Tester l'enchaînement E > Q en combat rapproché pour stacker le passif plus facilement.",
+   "observe": "",
+   "use": {
+    "when": "Tu affrontes un champion de mêlée qui tente de s'approcher de toi en phase de lane.",
+    "why": "Cela permet de garantir un fragment de passif (Éclat de courroux) même si l'adversaire est très proche.",
+    "who": "Joueur de Syndra mid",
+    "how": [
+     "Attends que l'adversaire soit à portée de ton E",
+     "Lance Dispersion des faibles (E)",
+     "Place immédiatement une Sphère noire (Q) sur lui"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil technique précis sur une mécanique de stacking du passif spécifique aux matchups de mêlée."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-lN8wasQCuTg-2",
+   "claim": "Selon Mysteriaslol : dès le niveau 4, avec deux fragments de force adaptative, Syndra peut vider très rapidement une vague de sbires en utilisant ses sorts pour forcer un rappel (Recall) et revenir avec la Téléportation.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non-precise",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Force adaptative"
+   ],
+   "conditions": [
+    "Posséder les deux fragments de force adaptative dans les runes"
+   ],
+   "limits": [
+    "Consomme beaucoup de mana"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-lN8wasQCuTg",
+     "locator": "[05:06]",
+     "lang": "en",
+     "passage": "Starting from level 4, if you take double Adaptive, you can just one-shot the wave like that. And even if he holds it, it doesn't matter, I'll just TP back anyway, right?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "286-346s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser le combo Z > Q > E pour clean une vague entière au niveau 4.",
+   "observe": "",
+   "use": {
+    "when": "Tu as besoin de pousser rapidement ta vague pour effectuer un rappel (Recall) ou décaler.",
+    "why": "Cela permet de ne perdre aucun sbire et de revenir avec ses ressources pleines grâce à la Téléportation.",
+    "who": "Syndra mid avec runes offensives",
+    "how": [
+     "Saisis un sbire avec Force de la volonté (Z)",
+     "Lance tes sorts (Q, W, E) sur l'ensemble de la vague",
+     "Utilise ta Téléportation pour revenir en lane si nécessaire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le terme 'one-shot' est une hyperbole de l'auteur pour désigner un push rapide ; au niveau 4, Syndra ne possède pas les dégâts pour supprimer une vague entière instantanément."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-lN8wasQCuTg-3",
+   "claim": "Selon Mysteriaslol : dans le matchup contre Yasuo, reste en dehors de ta propre vague de sbires et utilise le brouillard de guerre pour le harceler sans qu'il puisse utiliser son Mur de vent ou ses dashs.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non-precise",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Yasuo/W",
+    "Yasuo/E"
+   ],
+   "conditions": [
+    "Yasuo a son Mur de vent (W) disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-lN8wasQCuTg",
+     "locator": "[08:12]",
+     "lang": "en",
+     "passage": "I used the fog of war to make it hard for him to get close towards me, and I just chunked him from a distance, so he could never use his Wind Wall or E onto me.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "472-532s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Yasuo (exemple)"
+   ],
+   "action": "Se positionner sur les côtés de la lane, loin de ses propres sbires.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en phase de lane contre un Yasuo agressif.",
+    "why": "S'éloigner des sbires empêche Yasuo d'utiliser sa compétence E pour s'approcher de toi, et jouer avec la distance rend son Mur de vent moins efficace.",
+    "who": "Syndra mid",
+    "how": [
+     "Tiens-toi à distance maximale de tes sbires alliés",
+     "Utilise les buissons ou les angles morts (fog) pour lancer tes sorts",
+     "Harcèle-le dès qu'il s'approche pour farmer"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de positionnement et de gestion de vision cohérent avec le kit de Syndra face à la mobilité de Yasuo."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "u-ai-yt-lN8wasQCuTg-5",
+   "claim": "Selon Mysteriaslol : avant un combat d'équipe, place préventivement des sphères au sol pour maximiser le nombre de projectiles disponibles pour tes sorts et ton ultime.",
+   "champions": [
+    "Syndra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non-precise",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Syndra/Q",
+    "Syndra/R"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-lN8wasQCuTg",
+     "locator": "[14:56]",
+     "lang": "en",
+     "passage": "And you generally want to pre-place your Q balls so you get as many balls as possible. More balls, the merrier, guys, whenever you play Syndra.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "876-936s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas explicitement l'augmentation des dégâts de l'ultime ni l'utilisation du Z pour maintenir les sphères."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer des Q au sol avant que le combat ne commence réellement.",
+   "observe": "",
+   "use": {
+    "when": "Un combat d'équipe se prépare autour d'un objectif ou d'une tour.",
+    "why": "",
+    "who": "Joueur de Syndra",
+    "how": [
+     "Utilise Sphère noire (Q) dès que le délai de récupération est disponible",
+     "Maintiens les sphères en vie avec ton Z si nécessaire",
+     "Lance ton combo une fois que plusieurs sphères sont au sol"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique fondamentale du champion pour maximiser l'efficacité du E et du R en combat d'équipe."
+   },
+   "published": "2026-10-03",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-19",
+   "validity": {
+    "checkedAt": "2026-12-19",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-19",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-19"
   }
  ],
- "updatedAt": "2026-12-19T17:28:25.666Z"
+ "updatedAt": "2026-12-19T21:32:36.281Z"
 }

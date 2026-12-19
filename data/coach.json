@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T22:20:00.596Z",
+ "generatedAt": "2026-12-19T05:27:10.240Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -2549,11 +2549,11 @@
    "teamfight": 61,
    "synergie": 14,
    "matchup": 80,
-   "methode": 111,
-   "vagues": 173,
-   "vision": 63,
-   "macro": 273,
-   "jungle": 148
+   "methode": 112,
+   "vagues": 175,
+   "vision": 65,
+   "macro": 281,
+   "jungle": 158
   },
   "partial": [
    "Ashe"
@@ -3403,10 +3403,6 @@
    "u-ai-yt-mS9pvlvJvco-2",
    "u-ai-yt-3tNboBEv4qI-2",
    "u-ai-yt-dhkAnHQgrn0-4",
-   "u-ai-wtl-4072-1",
-   "u-ai-wtl-4072-2",
-   "u-ai-wtl-4072-3",
-   "u-ai-wtl-4072-4",
    "u-ai-wtl-3921-1",
    "u-ai-wtl-3921-2",
    "u-ai-wtl-3921-3",
@@ -3514,7 +3510,9 @@
    "u-ai-yt-QsVLhis7QGQ-6",
    "u-ai-yt-VifY8Eucr2Y-2",
    "u-ai-yt-WUTNuc-zlH8-3",
-   "u-ai-yt-he0QW-OYRVQ-2"
+   "u-ai-yt-he0QW-OYRVQ-2",
+   "u-ai-wtl-4072-4",
+   "u-ai-wtl-4072-5"
   ]
  },
  "sources": [
@@ -22838,7 +22836,7 @@
    "published": "2026-09-13",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 139000,
+   "views": 140000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -25001,6 +24999,39 @@
    "rejectedForQuality": true
   },
   {
+   "id": "c-yt-J7h1FKMBG7A",
+   "sourceId": "yt-coach-kirei",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=J7h1FKMBG7A",
+   "title": "NA SOLOQ DAY 5 (IN ELO HELL NOW) - BOOTCAMP IN 2 WEEKS",
+   "author": "Coach Kirei",
+   "lang": "en",
+   "published": "2026-10-24",
+   "retrievedAt": "2026-10-25",
+   "patch": null,
+   "views": 6970,
+   "access": "inaccessible",
+   "analysis": "inaccessible",
+   "note": "Google refuse la lecture de cette vidéo par Gemini (HTTP 403 : réglage de la vidéo ou de son auteur). Aucun contournement : pas de transcription, pas de conseil tiré de cette vidéo.",
+   "descriptionExcerpt": "DM me on discord with; BOOTCAMP To access to 2 hours on how to 1v9 individually and play midgame fights & macro \n\nyou'll learn \n\n1. How to win skirmishes consistently (Numbers, Vision, Ultimates, Target selection)\n\n2. What skirmishes are good & bad (Drafting breakdown, Items,  Wi",
+   "triage": {
+    "score": 9,
+    "matched": [
+     "Vi",
+     "mid",
+     "how to",
+     "breakdown",
+     "macro"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "videoAttempts": 3,
+   "videoError": "gemini-3.6-flash HTTP 403 : The caller does not have permission (2026-10-25)",
+   "videoSkipped": "environ 111 min : au-delà de 40 min (direct ou vidéo longue)"
+  },
+  {
    "id": "c-yt-e9SSpRzFwo4",
    "sourceId": "yt-coach-leo",
    "type": "video",
@@ -25116,7 +25147,7 @@
    "retrievedAt": "2026-10-25",
    "patch": null,
    "access": "texte-integral",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "triage": {
     "score": 3,
     "matched": [
@@ -25127,15 +25158,15 @@
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
    "reanalyse": true,
-   "analyzedAt": "2026-11-03",
+   "analyzedAt": "2026-12-19",
    "analyst": "gemini-3.8-flash",
-   "unitsAccepted": 4,
-   "unitsRejected": 0,
+   "unitsAccepted": 2,
+   "unitsRejected": 3,
    "alertes": [],
-   "learn": "L'article explique comment structurer et optimiser son temps de jeu restreint à League of Legends en se concentrant sur un objectif unique par session, en effectuant des revues courtes de VOD et en privilégiant la file classée.",
+   "learn": "Tu peux progresser efficacement avec peu de temps en structurant tes sessions autour d'un objectif unique, en privilégiant la file classée et en consacrant 10 minutes à la revue ciblée de tes actions.",
    "quality": {
     "level": "élevée",
-    "why": "Le contenu propose une méthode claire, structurée et réaliste pour les joueurs ayant un emploi du temps chargé, avec des exemples concrets et des conseils d'organisation solides."
+    "why": "Le contenu propose une méthodologie complète et réaliste pour les joueurs actifs, avec des chiffres précis (15-21 parties/semaine) et des exemples concrets de mise en pratique."
    }
   },
   {
@@ -25833,6 +25864,49 @@
    },
    "learn": null,
    "rejectedForQuality": true
+  },
+  {
+   "id": "c-yt-12My3k2jYfM",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/12My3k2jYfM",
+   "title": "ORNN JUNGLE IS STILL BROKEN RIOOOT",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-24",
+   "retrievedAt": "2026-10-26",
+   "patch": null,
+   "views": 9830,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.6-flash : transcription et 14 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 9,
+    "matched": [
+     "Ornn",
+     "Twitch",
+     "jungle",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-19",
+    "sha256": "78cb4487db8a110f37659420397b0c4a7fe612e8bdb2832e329c499c1eb5cdfa",
+    "segments": 19,
+    "observations": 14,
+    "duration": "02:48",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 18793
+   }
   },
   {
    "id": "c-yt-9y4_W8JDhTo",
@@ -27647,7 +27721,7 @@
    "published": "2026-10-26",
    "retrievedAt": "2026-10-28",
    "patch": null,
-   "views": 17000,
+   "views": 18000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -38582,7 +38656,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 7600,
+   "views": 7700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -47270,7 +47344,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 140000,
+   "views": 141000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48954,7 +49028,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-26",
    "patch": null,
-   "views": 9900,
+   "views": 10000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49171,7 +49245,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 8300,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49350,7 +49424,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 77000,
+   "views": 78000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -49891,7 +49965,7 @@
    "patch": null,
    "views": 20000,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 9,
@@ -49918,6 +49992,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 169511
+   },
+   "analyzedAt": "2026-12-19",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 4,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Ce contenu enseigne la règle des 25 secondes pour optimiser le rappel et le farm en jungle, l'observation des balises ennemies après la deuxième vague, ainsi que l'harmonisation du tempo entre camps de jungle, objectifs neutres et vagues de sbires.",
+   "quality": {
+    "level": "élevée",
+    "why": "Guide pédagogique très structuré d'un coach Challenger illustrant l'application directe des principes de tempo, de jungle tracking et d'optimisation de farm sur une partie complète."
    }
   },
   {
@@ -51438,7 +51522,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57379,7 +57463,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 21000,
+   "views": 22000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57405,7 +57489,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 35000,
+   "views": 36000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57619,7 +57703,7 @@
    "retrievedAt": "2026-12-12",
    "patch": null,
    "access": "texte-integral",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "triage": {
     "score": 6,
     "matched": [
@@ -57630,6 +57714,16 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "analyzedAt": "2026-12-19",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 8,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Pour progresser en jungle, tu dois privilégier l'efficacité de tes propres ressources (camps) et ne dévier pour des actions (ganks, objectifs) que si les conditions de vagues et de priorité sont réunies.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'article détaille des principes fondamentaux concrets (checklist de gank, gestion de l'attention, choix de win condition) avec une approche méthodologique claire."
    }
   },
   {
@@ -57644,7 +57738,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-12",
    "patch": null,
-   "views": 5600,
+   "views": 5700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57823,7 +57917,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 4900,
+   "views": 5000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57851,7 +57945,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57878,7 +57972,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 7200,
+   "views": 7300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58008,7 +58102,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 7300,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58167,7 +58261,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58195,7 +58289,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 8000,
+   "views": 8200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58224,7 +58318,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58390,7 +58484,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58419,7 +58513,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58447,7 +58541,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 7800,
+   "views": 7900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58476,7 +58570,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58657,7 +58751,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 1,
+   "views": 2,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58710,7 +58804,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 20000,
+   "views": 21000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58784,7 +58878,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 7500,
+   "views": 8100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58811,7 +58905,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58886,7 +58980,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 12000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58967,7 +59061,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 6700,
+   "views": 8700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58993,7 +59087,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 580,
+   "views": 1300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59020,7 +59114,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 317,
+   "views": 2600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59029,6 +59123,60 @@
     "matched": [
      "Rengar",
      "coaching"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-7ubq6lzoOnU",
+   "sourceId": "yt-dishake",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=7ubq6lzoOnU",
+   "title": "How to Comeback in a Losing LoL Game | SoloQ Guide",
+   "author": "Dishake",
+   "lang": "es",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-19",
+   "patch": null,
+   "views": 3,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 4,
+    "matched": [
+     "guide",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-c4w6C9uqGio",
+   "sourceId": "yt-o8todsm2gv",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=c4w6C9uqGio",
+   "title": "The AP Mage Concepts That Got Me to 2000 LP Challenger – Everything You Need in One Video【Mid Guide】",
+   "author": "쭌베 ",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-19",
+   "patch": null,
+   "views": 366,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 4,
+    "matched": [
+     "Vi",
+     "guide"
     ],
     "entertainment": [],
     "patchMentioned": null,
@@ -117658,259 +117806,6 @@
    ]
   },
   {
-   "id": "u-ai-wtl-4072-1",
-   "claim": "Selon We Teach League : pour progresser efficacement avec un temps de jeu limité, planifie des sessions de 2 à 5 parties par jour et isole une seule compétence à travailler à la fois.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode"
-   ],
-   "context": {
-    "queue": "tous",
-    "rank": "non précisé",
-    "region": "non précisé"
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Temps de jeu restreint au quotidien"
-   ],
-   "limits": [
-    "Conseil méthodologique général sans données chiffrées"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-4072",
-     "locator": "A practical schedule for playing League of Legends with limited time",
-     "lang": "en",
-     "passage": "Play around two to five games during that time (depending on how much time you have). \nPlay with a specific skill in mind that you want to improve. \nReview that skill after your gaming session or before your next one."
-    }
-   ],
-   "mentions": [],
-   "action": "Définis un créneau régulier, joue 2 à 5 parties selon ton temps et choisis une seule compétence à travailler par session.",
-   "observe": "Ton focus et ta capacité à analyser la même erreur répétée au fil des parties.",
-   "use": {
-    "when": "Tu lances ton jeu avec un emploi du temps chargé et tu souhaites rentabiliser ton temps de session.",
-    "why": "Pour éviter de te disperser et de te laisser submerger par la complexité du jeu, ce qui permet de repérer et corriger les erreurs plus facilement.",
-    "who": "Joueurs disposant de peu de temps libre pour jouer.",
-    "how": [
-     "Joue 2 à 5 parties sur ton créneau, selon le temps que tu as.",
-     "Joue avec une compétence précise à améliorer en tête.",
-     "Revois cette compétence après ta session, ou avant la suivante."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-25",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-4072-2",
-   "claim": "Selon We Teach League : consacre 5 à 10 minutes par partie à revoir tes erreurs en lien avec ton objectif d'apprentissage actuel plutôt que de visionner des heures de vidéos.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode"
-   ],
-   "context": {
-    "queue": "tous",
-    "rank": "non précisé",
-    "region": "non précisé"
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Avoir un objectif d'apprentissage précis"
-   ],
-   "limits": [
-    "Demandeur de rigueur personnelle"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-4072",
-     "locator": "The review is the medicine, not winning",
-     "lang": "en",
-     "passage": "To make sure you learn something from every game, it makes sense to set aside around five to ten minutes per game to review key moments related to your current learning objective."
-    }
-   ],
-   "mentions": [],
-   "action": "Lance le replay ou ton enregistrement immédiatement après ta partie et focalise ton analyse sur ton point de travail.",
-   "observe": "Les moments précis où tu reproduis l'erreur que tu tentes d'éliminer.",
-   "use": {
-    "when": "Tu viens de terminer une partie classée et tu t'apprêtes à couper ou à en lancer une autre.",
-    "why": "Pour aider ton cerveau à reconnaître plus rapidement les schémas d'erreurs et les patterns associés à ta compétence du moment.",
-    "who": "Tout joueur cherchant à structurer ses retours de parties de manière efficace.",
-    "how": [
-     "Ouvre le replay ou ton outil d'enregistrement après la session.",
-     "isole 2 ou 3 actions clés en rapport direct avec ta compétence du jour.",
-     "Note mentalement ou par écrit la correction à appliquer."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-25",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-4072-3",
-   "claim": "Selon We Teach League : pour progresser rapidement sur un champion, restreins ton pool à un ou trois champions au maximum afin de réduire les variables à gérer.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "champion",
-    "methode"
-   ],
-   "context": {
-    "queue": "tous",
-    "rank": "non précisé",
-    "region": "non précisé"
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Volonté de progresser rapidement"
-   ],
-   "limits": [],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-4072",
-     "locator": "What to cut, and what to do with some extra time",
-     "lang": "en",
-     "passage": "To make your climb even more efficient, you can stick to one champion (or a small pool of two or three) within your chosen role as well. In general, the fewer variables you have to juggle, the easier and faster your climb will be."
-    }
-   ],
-   "mentions": [],
-   "action": "Sélectionne un champion principal et un ou deux picks de secours pour ton rôle et évite de changer à chaque partie.",
-   "observe": "Ta maîtrise globale du champion et ta capacité à te concentrer sur la macro plutôt que sur les mécaniques de base.",
-   "use": {
-    "when": "Tu choisis les champions que tu vas spammer pour lancer tes sessions de match.",
-    "why": "Moins tu as de variables à jongler avec les mécaniques de différents champions, plus ton ascension est facilitée.",
-    "who": "Joueurs cherchant à optimiser leur temps de jeu restreint.",
-    "how": [
-     "Choisis un champion principal que tu apprécies.",
-     "Ajoute un ou deux champions de secours pour les cas de ban ou de matchup intenable.",
-     "Joue exclusivement ces champions en file classée."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-25",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "meta",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-4072-4",
-   "claim": "Selon We Teach League : privilégie les files classées (ranked) aux parties normales (norms) pour t'entraîner sérieusement, car la qualité de jeu y est supérieure.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode"
-   ],
-   "context": {
-    "queue": "solo",
-    "rank": "non précisé",
-    "region": "non précisé"
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Disposer de bases minimales sur le champion joué"
-   ],
-   "limits": [],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-4072",
-     "locator": "Frequently asked questions",
-     "lang": "en",
-     "passage": "Always prioritize ranked if you’re able to. Sometimes, for example when learning a new champ, it makes sense to get the hang of it in a few normal games first. But usually, it’s best to switch to ranked as soon as possible because the game quality is higher."
-    }
-   ],
-   "mentions": [],
-   "action": "Lance directement en partie classée dès que tu maîtrises les bases d'un champion pour bénéficier d'adversaires de ton niveau.",
-   "observe": "L'investissement des joueurs adverses et l'équilibrage des compositions.",
-   "use": {
-    "when": "Tu hésites entre lancer une partie normale ou une partie classée pour ta session quotidienne.",
-    "why": "Les joueurs y cherchent la victoire et tentent de donner le meilleur d'eux-mêmes, face à des adversaires de niveau proche.",
-    "who": "Joueurs souhaitant progresser de manière compétitive.",
-    "how": [
-     "Réserve les parties normales aux tests initiaux d'un nouveau champion.",
-     "Bascule immédiatement en classée pour appliquer ton plan de progression.",
-     "Considère la file classée comme ton dojo d'entraînement."
-    ],
-    "notWhen": "S'il s'agit de découvrir un champion pour la toute première fois."
-   },
-   "published": "2026-10-25",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
    "id": "u-ai-wtl-3921-1",
    "claim": "Selon We Teach League : « vise d'être un joueur du rang, pas le rang ». Plutôt que de viser le résultat (« je veux être Émeraude »), vise les compétences à développer pour y arriver (« je veux avoir les compétences d'un joueur Émeraude »).",
    "champions": [],
@@ -164905,6 +164800,882 @@
    "analyzedAt": "2026-12-18",
    "status": "exploitable",
    "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-GnyS4rS29PI-1",
+   "claim": "Selon Coach Kirei : en jungle, la règle des 25 secondes stipule qu'il faut effectuer son back 25 secondes avant la réapparition de ses camps pour s'y rendre dès qu'ils apparaissent, sauf s'il existe une opportunité d'action garantie à 100 %.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Pas de play garanti à 100 % à proximité"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-GnyS4rS29PI",
+     "locator": "[02:57]",
+     "lang": "en",
+     "passage": "And as a jungler, a general rule is that 25 seconds before it spawns, you need to base and be there and take it if there is no 100% play, because you want to be respawning your camps as soon as possible.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "157-217s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'établit pas de comparaison chiffrée avec une vague de sbires toutes les 30 secondes pour justifier l'importance de la règle."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Planifier son rappel en base 25 secondes avant la réapparition de son premier camp de jungle.",
+   "observe": "Nombre de CS par minute et vitesse d'enchaînement des cycles de camps.",
+   "use": {
+    "when": "Tes camps principaux de jungle vont réapparaître dans environ 25 secondes et il n'y a pas d'action garantie à 100 % sur la carte.",
+    "why": "",
+    "who": "Tout jungler souhaitant optimiser ses gains d'or et d'expérience.",
+    "how": [
+     "Vérifier les chronomètres de réapparition de tes camps.",
+     "Démarrer un back en base environ 25 secondes avant qu'ils ne réapparaissent.",
+     "Te déplacer immédiatement vers les camps dès la sortie du spawn."
+    ],
+    "notWhen": "S'il existe une action ou une élimination garantie à 100 % sur la carte."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-GnyS4rS29PI : le vérificateur note un écart sur l'extrait 157-217s (L'auteur n'établit pas de comparaison chiffrée avec une vague de sbires toutes les 30 secondes pour justifier l'importance de la règle.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-GnyS4rS29PI-2",
+   "claim": "Selon Coach Kirei : lorsque tu effectues ton parcours initial vers une lane, observe cette lane au moment de commencer ton troisième camp pour vérifier si les laners adverses posent une ward de vision après avoir poussé la deuxième wave.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vision",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-GnyS4rS29PI",
+     "locator": "[01:00]",
+     "lang": "en",
+     "passage": "So, as a jungler, okay, when are laners warding? After the second wave.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "40-100s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur indique que les laners posent une balise après la deuxième vague, mais n'explique pas qu'ils le font en profitant du push de cette vague."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Déplacer la caméra sur la voie ciblée au début du troisième camp pour voir si une balise y est posée.",
+   "observe": "Présence ou absence de vision adverse sur ton chemin de gank.",
+   "use": {
+    "when": "Tu attaques ton troisième camp de jungle et tu prévois de ganker ou d'avancer vers une lane.",
+    "why": "",
+    "who": "Tout jungler durant son premier parcours de jungle.",
+    "how": [
+     "Démarrer le troisième camp de ta route.",
+     "Basculer la caméra sur la lane vers laquelle tu te diriges.",
+     "Observer si les laners adverses s'avancent dans la rivière pour poser une ward."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-GnyS4rS29PI : le vérificateur note un écart sur l'extrait 40-100s (L'auteur indique que les laners posent une balise après la deuxième vague, mais n'explique pas qu'ils le font en profitant du push de cette vague.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-GnyS4rS29PI-3",
+   "claim": "Selon Coach Kirei : avant de lancer un objectif neutre comme le Héraut de la Faille, nettoie tes camps de jungle disponibles afin de relancer leur réapparition et éviter de perdre du farm.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-GnyS4rS29PI",
+     "locator": "[16:49]-[17:03]",
+     "lang": "en",
+     "passage": "Do you see how the Rift Herald is up, and my bot side camps are up, and the dragon? You don't go for Rift Herald here. And you might be wondering why. Why would I go for Rift if Rift is 100% and my camps are not respawning? I don't want to lose one wave by doing Rift at all.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
+      "window": "989-1049s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Nettoyer les camps proches avant d'engager le Héraut ou le Dragon.",
+   "observe": "Nombre de camps nettoyés et préservation du tempo de réapparition.",
+   "use": {
+    "when": "Un objectif neutre est disponible mais tes camps de jungle du même côté sont déjà apparus.",
+    "why": "Faire l'objectif avant tes camps décale inutilement leur réapparition et te fait perdre de l'expérience et de l'or équivalant à des waves.",
+    "who": "Tout jungler qui veut maintenir son tempo.",
+    "how": [
+     "Vider tes camps de jungle disponibles.",
+     "Te diriger immédiatement vers l'objectif neutre après avoir vidé tes camps."
+    ],
+    "notWhen": "Si l'adversaire menace de prendre l'objectif immédiatement et nécessite une contestation urgente."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-GnyS4rS29PI-4",
+   "claim": "Selon Coach Kirei : en milieu de partie, adapte ton tempo à celui des waves de tes laners et renonce temporairement à tes camps secondaires si une wave permet d'exercer une pression ou un siège sur une tour.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-GnyS4rS29PI",
+     "locator": "[24:09]-[24:39]",
+     "lang": "en",
+     "passage": "You see this mid lane wave here and this bot lane wave there? I can take three camps, but I cannot take my Raptors, because you see this wave right here on the bot lane? That's the wave I need to use to pressure.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-19",
+      "window": "1429-1489s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sauter un camp secondaire pour accompagner immédiatement la vague alliée qui pousse vers une tour.",
+   "observe": "Prise de tours et pression exercée sur l'équipe adverse.",
+   "use": {
+    "when": "Une wave alliée avance vers une tour ennemie et tes laners sont en position d'attaquer.",
+    "why": "Passer du temps sur des camps secondaires au lieu de rejoindre la wave fait manquer la fenêtre de tir pour assiéger, forcer un combat ou prendre une tour.",
+    "who": "Tout jungler en milieu ou fin de partie.",
+    "how": [
+     "Identifier la wave alliée qui s'avance vers une structure adverse.",
+     "Ignorer le camp de jungle secondaire en cours d'apparition.",
+     "Rejoindre tes laners sur la wave pour pousser la tour ou punir les défenseurs."
+    ],
+    "notWhen": "Si tes laners se replient ou s'il n'y a pas de wave avec laquelle exercer une pression."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-1",
+   "claim": "Selon We Teach League : limite ton pool de champions et utilise des builds simplifiés pour progresser plus rapidement en jungle.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode",
+    "champion",
+    "build"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Certains champions demandent plus de variété dans leur build, mais la simplicité reste préférable pour apprendre."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "Pick a small champion pool and keep your setup simple",
+     "lang": "en",
+     "passage": "The fewer variables you have to deal with and the more proficient you are with your champion(s), the faster you will see results."
+    }
+   ],
+   "mentions": [],
+   "action": "Réduis ton pool à 1 ou 2 champions et utilise un build standardisé pendant plusieurs parties.",
+   "observe": "",
+   "use": {
+    "when": "Tu commences à apprendre le rôle de jungle ou tu stagnes dans ta progression.",
+    "why": "Moins il y a de variables à gérer, plus tu peux te concentrer sur l'apprentissage des fondamentaux du rôle.",
+    "who": "Joueurs débutants ou reprenant le rôle de jungle.",
+    "how": [
+     "Choisis un ou deux champions que tu apprécies.",
+     "Identifie un build d'items et de runes standard.",
+     "Engage-toi à ne jouer que ces options pour gagner en maîtrise."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-2",
+   "claim": "Selon We Teach League : désactive le chat et les pings pour prendre tes propres décisions et développer ton sens du jeu sans influence extérieure.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Le mutage des pings dépend de ta sensibilité aux demandes de tes alliés (compensation plays)."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "Mute chat and pings so you make your own decisions",
+     "lang": "en",
+     "passage": "To really focus on developing your own game sense, type “/mute all” in chat at the start of the game to mute everyone’s messages, or “/fullmute all” to mute their pings as well."
+    }
+   ],
+   "mentions": [],
+   "action": "Tape /mute all ou /fullmute all dès le début de la partie.",
+   "observe": "",
+   "use": {
+    "when": "Au début de chaque partie en file solo.",
+    "why": "Le chat est souvent utilisé pour évacuer de la frustration. Prendre tes propres décisions, même mauvaises, est nécessaire pour apprendre de tes erreurs.",
+    "who": "Junglers qui se sentent influencés ou stressés par les demandes de leurs alliés.",
+    "how": [
+     "Tape /mute all dans le chat au spawn.",
+     "Si les pings te distraient, utilise /fullmute all.",
+     "Concentre-toi sur ton propre plan de jeu."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-3",
+   "claim": "Selon We Teach League : priorise l'efficacité en début de partie en privilégiant tes camps de jungle, qui sont une source d'or et d'expérience garantie.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "S'applique principalement durant les 10 à 15 premières minutes."
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "Your early game job as a jungler: be efficient, stay flexible",
+     "lang": "en",
+     "passage": "Jungling is about one thing at its core: being efficient. Simply put, that means you should choose the most efficient action as in “giving you the most amount of XP and gold in the fastest and most reliable way”."
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifie si tes camps sont disponibles avant de chercher une action risquée.",
+   "observe": "",
+   "use": {
+    "when": "Durant l'early game (0-15 min), quand tu hésites entre farmer et agir sur une lane.",
+    "why": "Les camps fournissent des ressources sûres sans le risque lié à l'affrontement avec d'autres joueurs.",
+    "who": "Tout jungler cherchant à maintenir un revenu stable.",
+    "how": [
+     "Identifie l'action qui donne le plus d'or et d'XP de façon fiable.",
+     "Priorise le vidage de tes camps (clear).",
+     "Ne dévie de ton chemin que pour des opportunités très sûres et lucratives."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-4",
+   "claim": "Selon We Teach League : utilise le temps de tes clears pour observer l'état des lanes et les ressources des joueurs afin d'identifier les opportunités.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vision"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Nécessite d'avoir déjà automatisé la mécanique de clear de son champion."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "What to think about while you clear your camps",
+     "lang": "en",
+     "passage": "So you ideally don’t have to think about how to clear the jungle and can focus on gathering information about what’s currently happening in the game. You can pan your camera over the different lanes and check out their states"
+    }
+   ],
+   "mentions": [
+    "Pyke (exemple)",
+    "Thresh (exemple)"
+   ],
+   "action": "Déplace ta caméra sur les lanes pendant que tu attaques un camp de jungle.",
+   "observe": "",
+   "use": {
+    "when": "Pendant que tu es en train de vider un camp de jungle.",
+    "why": "Le jungler n'a pas d'adversaire direct en 1v1, ce qui libère de la charge mentale pour collecter des informations stratégiques.",
+    "who": "Junglers ayant une bonne maîtrise technique de leur champion.",
+    "how": [
+     "Automatise ton enchaînement de sorts sur les monstres.",
+     "Déplace ta caméra sur les lanes adjacentes.",
+     "Vérifie la position de la wave, les PV/Mana des laners et les CC disponibles."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-5",
+   "claim": "Selon We Teach League : évalue la viabilité d'un gank selon la position de la wave : privilégie les waves proches de ta tour et évite celles sous la tour adverse.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "vagues",
+    "jungle"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "How to figure out if a gank works or doesn’t work",
+     "lang": "en",
+     "passage": "Wave near your tower: a gank can work. Wave near the enemy tower: hold off."
+    }
+   ],
+   "mentions": [],
+   "action": "Regarde la position de la vague avant de t'engager vers une lane.",
+   "observe": "",
+   "use": {
+    "when": "Tu envisages de ganker une lane après ou pendant ton clear.",
+    "why": "Une wave proche de ta tour force l'adversaire à s'avancer, le rendant vulnérable, tandis qu'une wave sous sa tour lui permet de s'échapper facilement.",
+    "who": "Tout jungler.",
+    "how": [
+     "Observe la mini-carte ou la lane.",
+     "Si l'ennemi est avancé (wave vers ta tour), prépare le gank.",
+     "Si l'ennemi est en sécurité (wave vers sa tour), continue de farmer ou change de cible."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-6",
+   "claim": "Selon We Teach League : avant de tenter un gank ou un invade, évalue systématiquement le gain potentiel face à la perte possible (camps volés, dive adverse).",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "How to figure out if a gank works or doesn’t work",
+     "lang": "en",
+     "passage": "Where is the enemy jungler, and what do I lose if it fails? While you gank, they can dive another lane or take your camps."
+    }
+   ],
+   "mentions": [],
+   "action": "Pose-toi la question : 'Que peut faire le jungler adverse pendant que je suis ici ?'",
+   "observe": "",
+   "use": {
+    "when": "Juste avant de t'engager dans une action offensive (gank, invade, objectif).",
+    "why": "Une action ratée peut te mettre très en retard si l'adversaire en profite pour voler tes ressources ou punir une autre lane.",
+    "who": "Tout jungler.",
+    "how": [
+     "Vérifie si tes camps sont faits.",
+     "Localise ou estime la position du jungler adverse.",
+     "Évalue si le risque de perdre des camps ou de voir un allié mourir vaut la tentative de gank."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Formulation absolue (« toujours », « uniquement »…) absente des passages cités."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-7",
+   "claim": "Selon We Teach League : ne cherche pas à aider toutes les lanes ; identifie et favorise une seule condition de victoire pour maximiser tes chances de gagner.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Il est possible de changer de focus si la condition de victoire initiale est neutralisée."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "Why trying to help everyone means nobody is winning",
+     "lang": "en",
+     "passage": "By helping everyone, in the end you will help nobody. It’s important to focus on the one person who is the most likely to be strong"
+    }
+   ],
+   "mentions": [
+    "Samira (exemple)",
+    "Fiora (exemple)",
+    "Jinx (exemple)"
+   ],
+   "action": "Choisis un allié à privilégier dès le début de la partie.",
+   "observe": "",
+   "use": {
+    "when": "Pendant la phase de préparation et l'early game.",
+    "why": "Créer un avantage massif sur un seul carry est plus efficace pour gagner que de créer de minuscules avantages partout.",
+    "who": "Tout jungler.",
+    "how": [
+     "Identifie le champion allié ayant le plus fort potentiel de carry.",
+     "Oriente tes chemins de jungle (pathing) vers sa lane.",
+     "Investis tes ressources (ganks, protection) prioritairement sur lui."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4723-8",
+   "claim": "Selon We Teach League : n'engage un objectif (Dragon, Larves) que si tes laners ont la priorité ou si le jungler adverse est hors de position.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4723",
+     "locator": "Why obsessing over objectives loses you the game",
+     "lang": "en",
+     "passage": "If you see the enemy jungler ganking your top laner, you know they cannot be at drake right now. But you can still be in danger trying to take it, when your bot laners and mid laner are either low or unable to push out their waves and gain priority"
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifie l'état des vagues de tes alliés proches avant de lancer un objectif.",
+   "observe": "",
+   "use": {
+    "when": "Quand tu envisages de démarrer un objectif neutre.",
+    "why": "Sans priorité de lane, les adversaires peuvent arriver plus vite que tes alliés et te punir.",
+    "who": "Tout jungler.",
+    "how": [
+     "Localise le jungler adverse.",
+     "Vérifie que tes laners poussent leur wave (priorité).",
+     "Assure-toi que tes alliés ont assez de PV/Mana pour intervenir."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-12-11",
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "systeme",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4072-4",
+   "claim": "Selon We Teach League : consacre 5 à 10 minutes après tes parties pour revoir tes VODs, en te concentrant exclusivement sur ton objectif d'apprentissage du moment.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Ne pas essayer de tout analyser en une seule fois"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4072",
+     "locator": "The review is the medicine, not winning",
+     "lang": "en",
+     "passage": "To make sure you learn something from every game, it makes sense to set aside around five to ten minutes per game to review key moments related to your current learning objective."
+    }
+   ],
+   "mentions": [],
+   "action": "Ouvrir le replay après la partie et regarder uniquement les séquences liées à l'objectif fixé.",
+   "observe": "",
+   "use": {
+    "when": "Juste après une partie ou avant de commencer la session suivante.",
+    "why": "La revue courte et ciblée est plus efficace que de regarder des heures de gameplay, car elle évite la fatigue mentale et renforce la reconnaissance des erreurs spécifiques.",
+    "who": "Joueurs cherchant à maximiser l'apprentissage par minute investie.",
+    "how": [
+     "Enregistre tes parties (OBS, Insights, Ascent)",
+     "Repère les moments où tu as utilisé (ou non) la compétence travaillée",
+     "Analyse pourquoi l'action a réussi ou échoué"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-25",
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Formulation absolue (« toujours », « uniquement »…) absente des passages cités."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-4072-5",
+   "claim": "Selon We Teach League : privilégie toujours la file classée (Ranked) par rapport aux parties normales pour garantir une meilleure qualité de jeu et des adversaires de ton niveau.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [
+    "Sauf pour les toutes premières parties de découverte d'un nouveau champion"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-4072",
+     "locator": "Should I play norms or ranked when time is limited?",
+     "lang": "en",
+     "passage": "Always prioritize ranked if you’re able to... the game quality is higher. Everyone wants to win and earn LP, so people tend to try harder. On top of that, you’ll generally face opponents closer to your own skill level"
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer une Ranked dès que les bases d'un champion sont acquises.",
+   "observe": "",
+   "use": {
+    "when": "Au moment de choisir la file de jeu.",
+    "why": "En Ranked, les joueurs sont plus investis et le matchmaking est plus précis, ce qui offre un environnement d'entraînement plus fiable.",
+    "who": "Joueurs sérieux dans leur progression.",
+    "how": [
+     "Considère la Ranked comme ton 'dojo' d'entraînement",
+     "Ne joue en Normal que pour le fun ou tester un champion inconnu",
+     "Ignore les variations de LP à court terme pour te concentrer sur ton niveau de jeu"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-25",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
    "review": {
     "human": "en attente"
    },

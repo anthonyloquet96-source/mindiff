@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T05:27:10.240Z",
+ "generatedAt": "2026-12-19T12:24:35.985Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -1360,18 +1360,19 @@
    },
    "Nidalee": {
     "role": null,
-    "units": 12,
+    "units": 14,
     "themes": [
      "champion",
      "matchup",
      "build",
      "macro",
      "jungle",
-     "survie"
+     "survie",
+     "methode"
     ],
-    "actions": 6,
+    "actions": 8,
     "official": 6,
-    "coaching": 6
+    "coaching": 8
    },
    "Nocturne": {
     "role": null,
@@ -2545,15 +2546,15 @@
   },
   "themes": {
    "lane": 334,
-   "survie": 92,
+   "survie": 91,
    "teamfight": 61,
    "synergie": 14,
    "matchup": 80,
    "methode": 112,
    "vagues": 175,
    "vision": 65,
-   "macro": 281,
-   "jungle": 158
+   "macro": 280,
+   "jungle": 160
   },
   "partial": [
    "Ashe"
@@ -3403,10 +3404,6 @@
    "u-ai-yt-mS9pvlvJvco-2",
    "u-ai-yt-3tNboBEv4qI-2",
    "u-ai-yt-dhkAnHQgrn0-4",
-   "u-ai-wtl-3921-1",
-   "u-ai-wtl-3921-2",
-   "u-ai-wtl-3921-3",
-   "u-ai-wtl-3921-4",
    "u-ai-yt-tlLBXLnoxV4-3",
    "u-ai-yt-AcCpGeCewDM-4",
    "u-ai-yt-AcCpGeCewDM-7",
@@ -3512,7 +3509,10 @@
    "u-ai-yt-WUTNuc-zlH8-3",
    "u-ai-yt-he0QW-OYRVQ-2",
    "u-ai-wtl-4072-4",
-   "u-ai-wtl-4072-5"
+   "u-ai-wtl-4072-5",
+   "u-ai-wtl-3921-1",
+   "u-ai-wtl-3921-2",
+   "u-ai-wtl-3921-3"
   ]
  },
  "sources": [
@@ -7323,17 +7323,17 @@
    "retrievedAt": "2026-10-20",
    "patch": null,
    "access": "texte-integral",
-   "analysis": "en-attente",
-   "analyzedAt": "2026-11-03",
+   "analysis": "analysee",
+   "analyzedAt": "2026-12-19",
    "analyst": "gemini-3.8-flash",
    "scope": "Article entier lu (API WordPress publique).",
    "quality": {
-    "level": "élevée",
-    "why": "L'article propose une méthode structurée, logique et axée sur la psychologie de l'apprentissage et la gestion du temps, avec des exemples clairs."
+    "level": "moyenne",
+    "why": "L'article est un retour d'expérience personnel bien articulé et propose un cadre méthodologique clair (revues de 5 minutes, réduction des champions, hygiène mentale), mais reste une opinion sans données chiffrées ni gameplay en jeu directement analysé."
    },
-   "learn": "L'auteur explique comment structurer sa progression en réduisant les variables (rôle et champions restreints), en fixant des objectifs d'apprentissage précis via des revues courtes et en gérant le tilt par des pauses adaptées.",
+   "learn": "Pour monter en rang, applique un plan d'entraînement méthodique : limite ton rôle et tes champions pour stabiliser les variables, mène des revues ciblées de 5 minutes sur un seul objectif, et préserve ton mental en arrêtant de jouer après deux défaites consécutives.",
    "reanalyse": true,
-   "unitsAccepted": 4,
+   "unitsAccepted": 3,
    "unitsRejected": 0,
    "alertes": []
   },
@@ -18806,7 +18806,7 @@
    "published": "2026-07-29",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 70000,
+   "views": 71000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -21246,6 +21246,58 @@
    "rejectedForQuality": true
   },
   {
+   "id": "c-yt-GHfLOZVjGHo",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/GHfLOZVjGHo",
+   "title": "TOP 3 CHAMPIONS TO CLIMB IN TOP LANE",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-15",
+   "retrievedAt": "2026-10-21",
+   "patch": null,
+   "views": 34674,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Écarté : contenu jugé de faible qualité (Format ultra-court de 26 secondes en phase de draft sans gameplay, sans patch précisé, et constitué d'affirmations rapides d'un streamer sans argumentation approfondie.).",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 9,
+    "matched": [
+     "Twitch",
+     "top",
+     "coaching",
+     "climb",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-19",
+    "sha256": "2c055ffd2118b5f4256e14a4da045e1a9f83fdb59a13814a248fb9f571043d31",
+    "segments": 8,
+    "observations": 8,
+    "duration": "00:26",
+    "videoKind": "court",
+    "gameplayShown": false,
+    "tokens": 4118
+   },
+   "analyzedAt": "2026-12-19",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "quality": {
+    "level": "faible",
+    "why": "Format ultra-court de 26 secondes en phase de draft sans gameplay, sans patch précisé, et constitué d'affirmations rapides d'un streamer sans argumentation approfondie."
+   },
+   "learn": null,
+   "rejectedForQuality": true
+  },
+  {
    "id": "c-yt-ucrac-82KSg",
    "sourceId": "yt-coach-k",
    "type": "video",
@@ -22940,7 +22992,7 @@
    "published": "2026-09-12",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 4500,
+   "views": 4600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -25878,8 +25930,8 @@
    "patch": null,
    "views": 9830,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
-   "note": "Lue par gemini-3.6-flash : transcription et 14 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "analysis": "analysee",
+   "note": "Écarté : contenu jugé de faible qualité (Format court (Short) constitué d'un montage d'extraits de gameplay et d'exclamations en direct, sans visée pédagogique, sans explication méthodologique ni conseil structuré réutilisable.).",
    "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
    "triage": {
     "score": 9,
@@ -25906,7 +25958,16 @@
     "videoKind": "court",
     "gameplayShown": true,
     "tokens": 18793
-   }
+   },
+   "analyzedAt": "2026-12-19",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "quality": {
+    "level": "faible",
+    "why": "Format court (Short) constitué d'un montage d'extraits de gameplay et d'exclamations en direct, sans visée pédagogique, sans explication méthodologique ni conseil structuré réutilisable."
+   },
+   "learn": null,
+   "rejectedForQuality": true
   },
   {
    "id": "c-yt-9y4_W8JDhTo",
@@ -30105,7 +30166,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 487,
+   "views": 488,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -30441,7 +30502,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": "non mentionné",
-   "views": 5500,
+   "views": 5600,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -38711,7 +38772,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 433,
+   "views": 435,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -41482,7 +41543,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": "none",
-   "views": 190000,
+   "views": 191000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -47754,7 +47815,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 50000,
+   "views": 51000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50725,7 +50786,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 9200,
+   "views": 9300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51006,7 +51067,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 9600,
+   "views": 9700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51032,7 +51093,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 7900,
+   "views": 8000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51675,7 +51736,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 4500,
+   "views": 4600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51811,7 +51872,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-07",
    "patch": null,
-   "views": 43000,
+   "views": 44000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57518,7 +57579,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57972,7 +58033,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 7300,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58000,7 +58061,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 29000,
+   "views": 30000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58075,7 +58136,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 4400,
+   "views": 4500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58102,7 +58163,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 7400,
+   "views": 7500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58289,7 +58350,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 8200,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58318,7 +58379,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 8600,
+   "views": 8700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58345,7 +58406,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 3700,
+   "views": 3800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58541,7 +58602,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 7900,
+   "views": 8000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58646,7 +58707,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 4400,
+   "views": 4500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58673,7 +58734,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 1900,
+   "views": 2000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58804,7 +58865,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 21000,
+   "views": 22000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58878,7 +58939,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 8100,
+   "views": 8500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58980,7 +59041,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59061,7 +59122,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 8700,
+   "views": 10000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59087,7 +59148,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 1300,
+   "views": 2200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59114,7 +59175,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 2600,
+   "views": 3800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59141,7 +59202,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 3,
+   "views": 10,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59168,7 +59229,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 366,
+   "views": 5400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59181,6 +59242,59 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-brMijJom840",
+   "sourceId": "yt-fmmwh9er3z",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=brMijJom840",
+   "title": "World's #1 Nidalee Jungle Clear in 2:32?? Learn this jungle pathing guide now! / nidalee full clear",
+   "author": "유한 U Han",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-19",
+   "patch": "aucun",
+   "views": 963,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 33 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 9,
+    "matched": [
+     "Nidalee",
+     "jungle",
+     "guide",
+     "jungle path",
+     "clear"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-19",
+    "sha256": "90867a913eee1cbc7aecea0dd48d2122d0a717c40dbedb67f9d0637a17c3f39e",
+    "segments": 34,
+    "observations": 33,
+    "duration": "20:05",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 114116
+   },
+   "analyzedAt": "2026-12-19",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 2,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Optimiser le premier tour de jungle de Nidalee en 2:32 grâce à la double prise d'aggro Krugs/Rouge et au réglage du javelot en portée maximale.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Démonstration très détaillée et gestes techniques précis exécutés à haut niveau (Grand Maître), mais aucun patch n'est mentionné et le texte provient d'une transcription IA de seconde main."
    }
   }
  ],
@@ -96665,12 +96779,14 @@
      "lang": "en",
      "passage": "Note: when it comes to jungle 1v1s and invades, the rule is whoever starts the buff loses. The reason for this is because they are the ones tanking the buff, using their spells, and the other jungler gets the first hit.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-19",
       "window": "358-418s",
       "said": true,
-      "supported": true
-     }
+      "supported": false,
+      "gap": "Les gestes techniques recommandés ne sont pas explicitement mentionnés dans cet extrait par l'auteur."
+     },
+     "reverifiedAt": "2026-12-19"
     }
    ],
    "mentions": [],
@@ -96696,8 +96812,8 @@
    },
    "flags": [
     {
-     "code": "verification-legere",
-     "why": "c-yt-zziK5rQefTc : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+     "code": "sur-generalisation",
+     "why": "c-yt-zziK5rQefTc : l'extrait 358-418s ne dit pas exactement cela (Les gestes techniques recommandés ne sont pas explicitement mentionnés dans cet extrait par l'auteur.)."
     },
     {
      "code": "source-unique",
@@ -117802,263 +117918,6 @@
     {
      "code": "verification-legere",
      "why": "c-yt-X33JxUfXd2k : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-3921-1",
-   "claim": "Selon We Teach League : « vise d'être un joueur du rang, pas le rang ». Plutôt que de viser le résultat (« je veux être Émeraude »), vise les compétences à développer pour y arriver (« je veux avoir les compétences d'un joueur Émeraude »).",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode",
-    "macro"
-   ],
-   "context": {
-    "queue": "solo",
-    "rank": "non précisé",
-    "region": ""
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Avoir un objectif de rang"
-   ],
-   "limits": [
-    "Conseil général applicable à tous les rangs"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-3921",
-     "locator": "Don’t chase the rank, play at that rank’s level",
-     "lang": "en",
-     "passage": "Aim to be a player of the rank, not the rank."
-    }
-   ],
-   "mentions": [],
-   "action": "Choisis une compétence d'un joueur du rang visé à travailler, plutôt que de te fixer sur le rang lui-même.",
-   "observe": "Suivre l'amélioration de la compétence ciblée plutôt que le gain de LP.",
-   "use": {
-    "when": "Quand tu planifies ta session de progression et que tu fixes tes objectifs de la semaine.",
-    "why": "Transformer un objectif abstrait en compétences mesurables et décomposables.",
-    "who": "Tous les joueurs cherchant à progresser en ranked",
-    "how": [
-     "Demande-toi quelles compétences a un joueur du rang que tu vises.",
-     "Choisis-en une et fais-en ton objectif de travail."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-15",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-3921-2",
-   "claim": "Selon We Teach League : pour progresser durablement, il est recommandé de réduire les variables en se concentrant sur un rôle principal et un petit pool de champions fixe afin d'assimiler les matchups et les mécaniques.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode",
-    "champion"
-   ],
-   "context": {
-    "queue": "solo",
-    "rank": "non précisé",
-    "region": ""
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Vouloir s'investir dans l'amélioration à long terme"
-   ],
-   "limits": [
-    "Peut rendre l'approche de la draft rigide si l'on ne joue qu'un seul champion (OTP)"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-3921",
-     "locator": "How chasing short-term LP stops your long-term climb",
-     "lang": "en",
-     "passage": "In order to gain LP in the long term, we need to create an environment for ourselves where we have a constant edge over our opponents, not an immediate but volatile advantage like a counter pick that will work for one or two games. For that, it’s key to reduce the variables involved."
-    }
-   ],
-   "mentions": [],
-   "action": "Sélectionner un rôle unique et restreindre son pool à un ou deux champions.",
-   "observe": "La constance de la maîtrise du champion et la diminution des erreurs liées à la méconnaissance du kit.",
-   "use": {
-    "when": "Quand tu choisis tes champions pour lancer ta session de classement.",
-    "why": "Réduire la quantité de variables à assimiler pour libérer de l'énergie mentale pour le jeu global.",
-    "who": "Joueurs cherchant à stabiliser leur progression",
-    "how": [
-     "Fixer un poste principal.",
-     "Choisir 1 à 3 champions maximum à jouer régulièrement.",
-     "Conserver ce choix sur le long terme pour développer des réflexes."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-15",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "meta",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-3921-3",
-   "claim": "Selon We Teach League : mettre en place une routine d'entraînement structurée comprenant un nombre limité de parties quotidiennes, un visionnage court des rediffusions centré sur un objectif précis et l'étude de joueurs de plus haut rang.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "methode"
-   ],
-   "context": {
-    "queue": "solo",
-    "rank": "non précisé",
-    "region": ""
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Avoir du temps planifié pour jouer"
-   ],
-   "limits": [
-    "Demande de la rigueur hors de la file d'attente"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-3921",
-     "locator": "A step-by-step practice plan for ranking up in League of Legends",
-     "lang": "en",
-     "passage": "I play 3-5 games daily. I record my games and review each game for roughly 5 minutes. During those 5 minutes, I look at one learning objective that I identified as a problem beforehand"
-    }
-   ],
-   "mentions": [],
-   "action": "Jouer 3 à 5 parties par jour et passer 5 minutes par partie à analyser un point précis.",
-   "observe": "L'évolution de la résolution d'une erreur ciblée au fil des parties.",
-   "use": {
-    "when": "Après la fin de tes parties de la journée.",
-    "why": "Approcher League of Legends avec intention et éviter de jouer de manière machinale.",
-    "who": "Joueurs voulant optimiser leur temps de jeu limité",
-    "how": [
-     "Jouer entre 3 et 5 parties par jour.",
-     "Enregistrer les parties et en revoir une rapidement pendant environ 5 minutes.",
-     "Se concentrer sur un seul objectif d'apprentissage identifié au préalable."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-15",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
-    }
-   ]
-  },
-  {
-   "id": "u-ai-wtl-3921-4",
-   "claim": "Selon We Teach League : pour limiter le tilt et le sabotage lors d'une série de défaites, il est conseillé de s'arrêter après un certain nombre de défaites consécutives ou de faire une pause pour s'aérer l'esprit.",
-   "champions": [],
-   "roles": [
-    "all"
-   ],
-   "themes": [
-    "survie",
-    "methode"
-   ],
-   "context": {
-    "queue": "solo",
-    "rank": "non précisé",
-    "region": ""
-   },
-   "patch": {
-    "known": false
-   },
-   "metaDependent": false,
-   "conditions": [
-    "Être sur une série de défaites ou ressentir de la frustration"
-   ],
-   "limits": [
-    "Demande de l'autodiscipline pour couper le jeu"
-   ],
-   "nature": "opinion",
-   "levelContext": "non-precise",
-   "usage": "reference",
-   "evidence": [
-    {
-     "content": "c-wtl-3921",
-     "locator": "Practical advice to survive loss streaks",
-     "lang": "en",
-     "passage": "The best thing you can do is develop strategies for yourself that will prevent you from self-sabotaging, such as tilt-queuing, since that can easily set you back days or weeks"
-    }
-   ],
-   "mentions": [],
-   "action": "Fermer le jeu ou faire une pause de plusieurs heures après deux défaites si le sentiment de frustration apparaît.",
-   "observe": "L'absence de relance impulsive de partie (tilt-queuing).",
-   "use": {
-    "when": "Après avoir enchaîné deux défaites ou en sentant la frustration monter.",
-    "why": "Éviter le tilt-queue qui aggrave la perte de LP et dégrade la santé mentale.",
-    "who": "Joueurs sujets à la frustration en série de défaites",
-    "how": [
-     "S'arrêter après deux défaites consécutives si l'on se sent émotionnel.",
-     "Sortir prendre l'air ou faire une autre activité pendant une ou deux journées si nécessaire."
-    ],
-    "notWhen": ""
-   },
-   "published": "2026-10-15",
-   "analyzedAt": "2026-11-03",
-   "status": "exploitable",
-   "lifespan": "intemporel",
-   "review": {
-    "human": "en attente"
-   },
-   "flags": [
-    {
-     "code": "source-unique",
-     "why": "Avis d'une seule personne : présenté comme tel."
     }
    ]
   },
@@ -165673,6 +165532,381 @@
     "notWhen": ""
    },
    "published": "2026-10-25",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-brMijJom840-1",
+   "claim": "Selon 유한 U Han : pour exploiter la portée maximale du Javelot de Nidalee sur les camps distants, configure le lancer normal du sort sur Maj + A (Shift + Q) tout en gardant le lancer rapide par défaut.",
+   "champions": [
+    "Nidalee"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "methode",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "grand-maitre",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir le sort A (Javelot / Coup de grâce) débloqué"
+   ],
+   "limits": [
+    "Nécessite de configurer une touche dédiée dans les paramètres du client"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-brMijJom840",
+     "locator": "[01:06]",
+     "lang": "ko",
+     "passage": "그러면 이제 어떻게 되냐면 그냥 Q를 던지면은 이렇게 그냥 창이 스마트키로 나가지만 여기서 Shift + Q를 누르면 이렇게 일반 시전으로 바뀌기 때문에 Q의 사정거리를 알 수 있기 때문에 Q를 극한으로 쓸 수 있는 거죠. 니달리는 저는 이거 꼭 해놔야 한다 생각해서 이거 등록해 주시기 바랍니다.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-19",
+      "window": "46-106s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne ni l'optimisation des dégâts et de la vitesse de déplacement dans sa justification, ni les Loups dans la situation."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Assigner le sort 1 en lancer normal sur Maj + A dans les options pour afficher l'indicateur de portée maximale avant de lancer ton javelot sur un camp.",
+   "observe": "Vérifier si le réticule de portée maximale atteint précisément le monstre de jungle à travers les murs sans avoir à t'avancer.",
+   "use": {
+    "when": "Avant de lancer un javelot à longue distance vers un camp de jungle caché ou éloigné (comme les Krugs ou les Loups).",
+    "why": "",
+    "who": "Joueur de Nidalee jungle.",
+    "how": [
+     "Ouvrir les paramètres des touches (Touche Échap) dans les sorts et summoners.",
+     "Assigner le sort 1 en lancer normal sur Shift + Q.",
+     "Utiliser Shift + Q pour afficher la portée maximale avant de projeter le javelot sur le camp ciblé."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-brMijJom840 : l'extrait 46-106s ne dit pas exactement cela (L'auteur ne mentionne ni l'optimisation des dégâts et de la vitesse de déplacement dans sa justification, ni les Loups dans la situation.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-brMijJom840-2",
+   "claim": "Selon 유한 U Han : lors du clean enchaîné des Krugs et du Roncier rouge avec Nidalee, ne t'enfonce pas trop dans l'enclos du buff rouge : garde une position intermédiaire pour maintenir l'aggro des petits Krugs et les achever en zone avec le E en même temps que le Rouge.",
+   "champions": [
+    "Nidalee"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "grand-maitre",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Avoir entamé les Krugs et disposer de la forme de cougar"
+   ],
+   "limits": [
+    "Exige un positionnement précis pour ne pas réinitialiser la patience des Krugs"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-brMijJom840",
+     "locator": "[02:04]",
+     "lang": "ko",
+     "passage": "여기가 좀 중요한데 레드 잡는다고 더 들어가면 밑에 돌거북 잡은 게 어그로 안 끌려서 안 따라옵니다. 따라서 지금 서 있는 위치 잘 기억해두고 밑에 돌거북이 어그로 끌리면 위로 쭉 당겨서 E로 레드 같이 맞추면서 마무리해주면 됩니다.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-19",
+      "window": "104-164s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Rester à l'orée de l'enclos du Roncier rouge pendant que les petits Krugs te suivent afin de frapper les deux camps simultanément avec Taillade (E cougar).",
+   "observe": "Vérifier que la jauge de patience des petits Krugs ne se vide pas lorsqu'ils montent vers le buff rouge.",
+   "use": {
+    "when": "Après avoir tué le grand Krug, au moment d'engager le Roncier rouge alors que les petits Krugs sont encore vivants.",
+    "why": "Si tu entres trop profondément dans le camp du Roncier rouge, les Krugs restants perdent leur aggro et ne te suivent pas, ce qui fait perdre du temps sur le parcours.",
+    "who": "Joueur de Nidalee jungle en plein premier tour de jungle (full clear).",
+    "how": [
+     "Lancer ton javelot sur le Roncier rouge en restant positionné à l'entrée de l'enclos sans trop avancer.",
+     "Attendre que les petits Krugs soient attirés vers ta position en hauteur.",
+     "Utiliser le E en forme féline pour toucher et achever les petits Krugs tout en entamant le Roncier rouge."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-19",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-3921-1",
+   "claim": "Selon We Teach League : « vise d'être un joueur du rang, pas le rang ». Plutôt que de viser le résultat (« je veux être Émeraude »), vise les compétences à développer pour y arriver (« je veux avoir les compétences d'un joueur Émeraude »).",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Vouloir progresser sur le long terme plutôt que chercher un gain de PL immédiat mais volatile"
+   ],
+   "limits": [
+    "Un pool restreint de 2 à 3 champions reste envisageable pour s'adapter aux drafts, mais nécessite de s'y engager sur la durée"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-3921",
+     "locator": "How chasing short-term LP stops your long-term climb",
+     "lang": "en",
+     "passage": "In order to gain LP in the long term, we need to create an environment for ourselves where we have a constant edge over our opponents, not an immediate but volatile advantage like a counter pick that will work for one or two games. For that, it's key to reduce the variables involved."
+    },
+    {
+     "content": "c-wtl-3921",
+     "locator": "Why learning new champs can still benefit you",
+     "lang": "en",
+     "passage": "If you are currently learning a champ, you are focused on that and that alone for a while. That means you have less mental energy available to actually improve at the game and climb the ranks until you have developed enough champ mastery to focus on what's happening around you again."
+    }
+   ],
+   "mentions": [
+    "Darius (exemple)",
+    "Mordekaiser (exemple)",
+    "Riven (exemple)",
+    "Sylas (exemple)",
+    "Malphite (exemple)"
+   ],
+   "action": "Choisis une compétence d'un joueur du rang visé à travailler, plutôt que de te fixer sur le rang lui-même.",
+   "observe": "Ta capacité à anticiper les échanges et les rapports de force par réflexe, sans devoir réfléchir aux mécaniques de ton personnage.",
+   "use": {
+    "when": "Quand tu planifies ta session de progression et que tu fixes tes objectifs de la semaine.",
+    "why": "Transformer un objectif abstrait en compétences mesurables et décomposables.",
+    "who": "Tous les joueurs cherchant à progresser en ranked",
+    "how": [
+     "Demande-toi quelles compétences a un joueur du rang que tu vises.",
+     "Choisis-en une et fais-en ton objectif de travail."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-15",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-3921-2",
+   "claim": "Selon We Teach League : structure tes revues de parties en sessions courtes de cinq minutes environ, focalisées sur un seul objectif d'apprentissage précis ou sur les causes de tes morts, plutôt que de regarder la partie entière sans but.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir défini au préalable un point technique ou tactique précis à corriger"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-3921",
+     "locator": "A step-by-step practice plan for ranking up in League of Legends",
+     "lang": "en",
+     "passage": "I record my games and review each game for roughly 5 minutes."
+    },
+    {
+     "content": "c-wtl-3921",
+     "locator": "A step-by-step practice plan for ranking up in League of Legends",
+     "lang": "en",
+     "passage": "During those 5 minutes, I look at one learning objective that I identified as a problem beforehand (remember the “Jinx example”).",
+     "mentionOnly": true
+    },
+    {
+     "content": "c-wtl-3921",
+     "locator": "A step-by-step practice plan for ranking up in League of Legends",
+     "lang": "en",
+     "passage": "Once I notice significant improvement in that specific skill in my gameplay, I move on to the next skill and repeat the learning cycle ."
+    }
+   ],
+   "mentions": [
+    "Jinx (exemple)",
+    "Darius (exemple)"
+   ],
+   "action": "Ouvre ton replay immédiatement après chaque partie pour analyser tes morts ou ton objectif d'apprentissage pendant 5 minutes chrono.",
+   "observe": "L'identification claire du déclencheur de tes erreurs (positionnement, poursuite imprudente, manque de vision) sans t'éparpiller.",
+   "use": {
+    "when": "Immédiatement après avoir terminé une partie classée.",
+    "why": "Revoir une partie sans axe de travail noie le joueur dans les détails. Un focus court et récurrent sur un seul point permet de transformer un constat flou en habitude corrigée.",
+    "who": "Tout joueur souhaitant progresser méthodiquement sans passer des heures sur des replays complets.",
+    "how": [
+     "Définis un objectif d'apprentissage unique avant ta session de jeu.",
+     "Après la partie, prends 5 minutes pour visionner exclusivement les séquences liées à cet objectif ou à tes morts.",
+     "Garde le même objectif sur plusieurs parties jusqu'à constater une amélioration claire avant de passer au suivant."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-15",
+   "analyzedAt": "2026-12-19",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-wtl-3921-3",
+   "claim": "Selon We Teach League : pour couper une série de défaites et préserver tes points de ligue, mets en place une routine d'arrêt : quitte le jeu pour faire une pause active dès deux défaites consécutives ou si l'émotion monte.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Enchaîner des défaites frustrantes ou ressentir de l'agacement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-wtl-3921",
+     "locator": "What happens when you lose?",
+     "lang": "en",
+     "passage": "The best thing you can do is develop strategies for yourself that will prevent you from self-sabotaging, such as tilt-queuing, since that can easily set you back days or weeks, which can feel very demotivating. One strategy that always worked well for me was to simply take a break."
+    },
+    {
+     "content": "c-wtl-3921",
+     "locator": "Practical advice to survive loss streaks",
+     "lang": "en",
+     "passage": "That can mean stepping away after a rough game and going for a walk before queuing up again, or ending your game session early after two losses once you can feel yourself getting emotional about it."
+    }
+   ],
+   "mentions": [],
+   "action": "Ferme le client League of Legends après deux défaites d'affilée et va marcher ou change d'activité au lieu de relancer la file.",
+   "observe": "L'évitement des sessions de jeu en pilote automatique sous le coup de la frustration (tilt-queue).",
+   "use": {
+    "when": "Après une partie éprouvante ou dès que tu cumules deux défaites consécutives et que l'émotion commence à peser.",
+    "why": "Relancer immédiatement sous le coup de l'énervement (tilt-queue) mène à l'auto-sabotage et peut anéantir des semaines de progression en quelques heures.",
+    "who": "Tout joueur sujet au tilt ou traversant une mauvaise passe en parties classées.",
+    "how": [
+     "Arrête ta session ou lève-toi pour marcher quelques minutes après une partie particulièrement rude.",
+     "Mets fin à la session de jeu après deux défaites dès que tu te sens touché émotionnellement.",
+     "Prends si nécessaire un ou deux jours de pause complète pour réinitialiser ton mental."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-15",
    "analyzedAt": "2026-12-19",
    "status": "exploitable",
    "lifespan": "intemporel",

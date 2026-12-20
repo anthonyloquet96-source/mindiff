@@ -849,7 +849,7 @@ function viewHome() {
       <div class="metabox-head">
         ${p ? `<a class="patch-badge" href="${href(gg, "actus", keyOf(p))}"><span class="label">Patch</span><b>${esc(patchOf(p, pe) || "—")}</b></a>` : ""}
         <div class="metabox-txt"><p class="metabox-title">${proT ? `Les plus joués · ${esc(proT.name)}` : proTlEnts.length ? `Les plus joués · ${esc(proTl.title.replace(/^Pro\s*—\s*/, ""))}` : ranked ? `En haut du classement ranked` : ""}</p>
-          <p class="fine">${proT ? `Taux de sélection sur ${proT.stats.totalGames} parties officielles` : proTlEnts.length ? esc(proTl.context || "") : ranked ? esc(ranked.context || "") : ""}${g === "all" ? ` · ${esc(SHORT[gg])}` : ""}</p></div>
+          <p class="fine">${proT ? `Taux de sélection sur ${proT.stats.totalGames} parties officielles` : proTlEnts.length ? esc(proTl.context || "") : ranked ? esc(ranked.context || "") + (p && ranked.patch && ranked.patch !== patchOf(p, pe) ? ` · relevé au patch ${esc(ranked.patch)}` : "") : ""}${g === "all" ? ` · ${esc(SHORT[gg])}` : ""}</p></div>
       </div>
       ${portraitRow(ents, { game: gg, stat: x => x.stat || "", label: "Méta du moment" })}
       <div class="metabox-links"><a class="btn ghost sm" href="${href(gg, "meta")}">Tier list</a>${p ? `<a class="btn ghost sm" href="${href(gg, "actus", keyOf(p))}">Changements du patch</a>` : ""}</div>

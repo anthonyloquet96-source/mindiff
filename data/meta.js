@@ -1,31 +1,31 @@
-// Tier lists et stratégies. LoL ranked vérifiée le 07/11/2026, le reste le 20/10/2026.
+// Tier lists et stratégies. LoL ranked vérifiée le 20/12/2026, le reste le 20/10/2026.
 // "id" = identifiant d'image (Data Dragon pour LoL). Valorant : images trouvées par nom via valorant-api.com.
 // "roster" : la liste complète est chargée en ligne, les personnages non classés s'affichent en bas.
 
 const TIERLISTS = [
   {
-    game: "lol", title: "Solo queue — patch 26.22", roster: "lol", status: "media",
-    scope: "ranked", patch: "26.22", context: "Solo queue · Émeraude et plus", sourcesDated: "7 nov. 2026", updated: "2026-11-07",
-    basis: "Tiers, win rate et pick rate de MOBA Trainer (Émeraude+, chiffres u.gg et op.gg réunis), relevés le 7 novembre, recoupés avec LoLValue (48 128 parties Émeraude+). Les champions joués dans moins de 1 % des parties à leur poste sont exclus.",
+    game: "lol", title: "Solo queue — patch 26.24", roster: "lol", status: "media",
+    scope: "ranked", patch: "26.24", context: "Solo queue · Émeraude et plus", sourcesDated: "20 déc. 2026", updated: "2026-12-20",
+    basis: "Tiers, win rate et pick rate de MOBA Trainer (Émeraude+, page mise à jour le 16 décembre), relevés le 20 décembre, recoupés avec les 5 premiers de chaque poste sur LoLValue (188 195 parties Émeraude+). Les champions joués dans moins de 1 % des parties à leur poste sont exclus.",
     groups: [
       { name: "Top", tiers: {
-        S: [{ id: "Kayle", name: "Kayle", stat: "54,1 %", note: "S aussi sur LoLValue" }, { id: "Singed", name: "Singed", stat: "53,6 %" }, { id: "Malphite", name: "Malphite", stat: "53,3 %", note: "1er sur LoLValue" }, { id: "Kled", name: "Kled", stat: "53,1 %" }, { id: "Shen", name: "Shen", stat: "52,9 %" }, { id: "Garen", name: "Garen", stat: "52,7 %" }, { id: "Teemo", name: "Teemo", stat: "52,7 %" }, { id: "Darius", name: "Darius", stat: "52,4 %" }],
+        S: [{ id: "Warwick", name: "Warwick", stat: "53,7 %" }, { id: "Kayle", name: "Kayle", stat: "53,7 %" }, { id: "Malphite", name: "Malphite", stat: "52,9 %", note: "1er sur LoLValue" }, { id: "Zaahen", name: "Zaahen", stat: "53,0 %", note: "S aussi sur LoLValue" }, { id: "Illaoi", name: "Illaoi", stat: "52,8 %" }, { id: "Teemo", name: "Teemo", stat: "52,6 %" }, { id: "Garen", name: "Garen", stat: "52,6 %" }],
       } },
       { name: "Jungle", tiers: {
-        S: [{ id: "Chogath", name: "Cho'Gath", stat: "53,8 %" }, { id: "Darius", name: "Darius", stat: "53,8 %", note: "Peu joué en jungle (1,2 %)" }, { id: "Sejuani", name: "Sejuani", stat: "53,7 %" }, { id: "Briar", name: "Briar", stat: "53,6 %" }, { id: "Belveth", name: "Bel'Veth", stat: "53,6 %" }, { id: "Shyvana", name: "Shyvana", stat: "53,5 %", note: "S aussi sur LoLValue" }, { id: "Lillia", name: "Lillia", stat: "53,4 %" }, { id: "MonkeyKing", name: "Wukong", stat: "53,4 %" }],
+        S: [{ id: "Sion", name: "Sion", stat: "57,3 %", note: "1er aussi sur LoLValue, à 53,5 %" }, { id: "Rammus", name: "Rammus", stat: "53,9 %" }, { id: "Zaahen", name: "Zaahen", stat: "53,9 %" }, { id: "Lillia", name: "Lillia", stat: "53,4 %", note: "S aussi sur LoLValue" }, { id: "Zyra", name: "Zyra", stat: "53,3 %", note: "S aussi sur LoLValue" }, { id: "RekSai", name: "Rek'Sai", stat: "53,3 %" }, { id: "Chogath", name: "Cho'Gath", stat: "53,2 %" }, { id: "Shyvana", name: "Shyvana", stat: "53,1 %" }],
       } },
       { name: "Mid", tiers: {
-        S: [{ id: "Vex", name: "Vex", stat: "54,2 %", note: "S aussi sur LoLValue" }, { id: "Ekko", name: "Ekko", stat: "53,8 %" }, { id: "Velkoz", name: "Vel'Koz", stat: "53,2 %", note: "S aussi sur LoLValue" }, { id: "Fizz", name: "Fizz", stat: "53,2 %" }, { id: "Ahri", name: "Ahri", stat: "52,9 %" }, { id: "Vladimir", name: "Vladimir", stat: "52,9 %" }, { id: "Katarina", name: "Katarina", stat: "52,8 %", note: "S aussi sur LoLValue" }],
+        S: [{ id: "Annie", name: "Annie", stat: "54,5 %", note: "S aussi sur LoLValue" }, { id: "Vex", name: "Vex", stat: "54,2 %" }, { id: "Fizz", name: "Fizz", stat: "53,7 %" }, { id: "Ekko", name: "Ekko", stat: "53,4 %" }, { id: "Ahri", name: "Ahri", stat: "52,9 %" }],
       } },
       { name: "ADC", tiers: {
-        S: [{ id: "Swain", name: "Swain", stat: "54,8 %", note: "Peu joué en bot (1,0 %)" }, { id: "Nilah", name: "Nilah", stat: "54,5 %", note: "Peu jouée (1,0 %)" }, { id: "KogMaw", name: "Kog'Maw", stat: "54,2 %", note: "S aussi sur LoLValue" }],
-        A: [{ id: "Xayah", name: "Xayah", stat: "53,5 %", note: "S sur LoLValue" }, { id: "Jinx", name: "Jinx", stat: "53,0 %" }, { id: "Yasuo", name: "Yasuo", stat: "53,0 %" }],
+        S: [{ id: "Swain", name: "Swain", stat: "54,8 %", note: "Peu joué en bot (1,1 %)" }, { id: "Velkoz", name: "Vel'Koz", stat: "54,4 %", note: "Peu joué en bot (1,0 %)" }, { id: "KogMaw", name: "Kog'Maw", stat: "54,1 %", note: "1er sur LoLValue" }, { id: "Yasuo", name: "Yasuo", stat: "53,4 %", note: "S aussi sur LoLValue" }],
+        A: [{ id: "Hwei", name: "Hwei", stat: "54,0 %", note: "S sur LoLValue · peu joué en bot (1,1 %)" }, { id: "Smolder", name: "Smolder", stat: "53,4 %" }, { id: "Nilah", name: "Nilah", stat: "53,4 %", note: "Peu jouée (1,1 %)" }, { id: "Viktor", name: "Viktor", stat: "53,3 %", note: "Peu joué en bot (1,2 %)" }, { id: "Twitch", name: "Twitch", stat: "52,8 %" }],
       } },
       { name: "Support", tiers: {
-        S: [{ id: "Leona", name: "Leona", stat: "53,6 %", note: "1re aussi sur LoLValue" }, { id: "Zilean", name: "Zilean", stat: "53,5 %" }, { id: "Braum", name: "Braum", stat: "53,3 %", note: "S aussi sur LoLValue" }, { id: "Rell", name: "Rell", stat: "53,3 %", note: "S aussi sur LoLValue" }, { id: "Senna", name: "Senna", stat: "53,2 %" }, { id: "Blitzcrank", name: "Blitzcrank", stat: "53,1 %" }, { id: "Thresh", name: "Thresh", stat: "52,4 %", note: "S aussi sur LoLValue" }],
+        S: [{ id: "Taric", name: "Taric", stat: "54,0 %", note: "S aussi sur LoLValue" }, { id: "Blitzcrank", name: "Blitzcrank", stat: "52,9 %", note: "S aussi sur LoLValue" }, { id: "Galio", name: "Galio", stat: "53,5 %", note: "S aussi sur LoLValue" }, { id: "Senna", name: "Senna", stat: "53,5 %" }, { id: "Braum", name: "Braum", stat: "53,2 %" }, { id: "Thresh", name: "Thresh", stat: "52,8 %", note: "1er sur LoLValue" }],
       } },
     ],
-    warnings: ["Les deux sources ne sont pas d'accord sur tout : en ADC, LoLValue met en tête Katarina et Vel'Koz (environ 1 % des parties, moins de 510 parties chacun), exclus ici. Les champions très peu joués (Karthus, Lissandra, Sion, Riven : moins de 1 %) sont exclus."],
+    warnings: ["Les deux sources ne sont pas d'accord sur tout : Sion en jungle est à 57,3 % sur MOBA Trainer et à 53,5 % sur LoLValue. En mid, LoLValue met en tête Kayle et Gwen (0,6 % des parties, moins de 1 200 parties chacune), exclues ici. Les champions très peu joués à leur poste (Zac et Anivia au top, Darius en jungle, Gwen et Gragas au mid, Karthus et Aurelion Sol en bot : moins de 1 %) sont exclus."],
     sources: [
       { name: "MOBA Trainer", url: "https://www.mobatrainer.com/lol/tier-list", kind: "media" },
       { name: "LoLValue", url: "https://lolvalue.com/lol-tier-list", kind: "media" },

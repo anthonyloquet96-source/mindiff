@@ -770,7 +770,7 @@ if (typeof document !== "undefined") { try{var t=JSON.parse(localStorage.getItem
       return tail ? `Added to your record: ${n} goal${n === "1" ? "" : "s"} completed. ${tail}` : m; }],
     [/^Mes objectifs validés \((\d+)\)$/, "My completed goals ($1)"],
     [/^(Top|Jungle|Mid|ADC|Support|top|jungle|mid|support)(?: · palier (\d+))? · cible (.+) · ([\d?]+)\/([\d?]+) parties$/, (m, r, p, t, a, b) => `${r}${p ? ` · level ${p}` : ""} · target ${numEn(t)} · ${a}/${b} games`],
-    [/^Cible atteinte (\d+) fois : c'est assez\. Joue encore (\d+) parties? pour valider l'objectif\.$/, (m, a, n) => `Target hit ${a} times: that's enough. Play ${n} more game${n === "1" ? "" : "s"} to confirm the goal.`],
+    [/^Cible atteinte (\d+) fois, le compte est bon\. Encore (\d+) parties? avant ton bilan\.$/, (m, a, n) => `Target hit ${a} times, that's what you needed. ${n} more game${n === "1" ? "" : "s"} before your review.`],
     [/^Ce cycle ne sera pas réussi : il reste (\d+) parties? et il faudrait encore (\d+) réussites?\. Ce n'est pas un échec : finis-le, le coach mesure aussi ton progrès et peut relancer le même objectif\.$/, (m, n, k) => `This cycle can't be passed anymore: ${n} game${n === "1" ? "" : "s"} left and you would still need ${k} success${k === "1" ? "" : "es"}. It's not a failure: finish it, the coach also measures your progress and may restart the same goal.`],
     [/^(Objectif atteint|Objectif) : (.+) · (\d+)\/(\d+) réussies$/, (m, o, l, a, b) => { const e = goalEn(l); return e ? `${o === "Objectif" ? "Goal" : "Goal reached"}: ${e} · ${a}/${b} successful` : m; }],
     // Fiche champion, page match, équipe, méta

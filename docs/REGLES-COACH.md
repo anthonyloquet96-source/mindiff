@@ -27,6 +27,16 @@ Aucun nouvel objectif n'est ouvert aux testeurs sans l'accord d'Anthony.
 - Mise de côté après « échec » ou « à revoir » : toute la famille du geste, pendant 10 parties valides au poste (`RULES.restGames`, 20/12) ; avant, elle ne finissait jamais pour un poste à une seule famille (Top, ADC).
 - Score de base : écart au repère × impact × actionnabilité × part de parties sous le repère (constantes du catalogue, jamais fixées par une IA).
 
+## Ambition du joueur (20/12/2026, `proposeFor`)
+
+- Choisie à la première ouverture, modifiable à tout moment : atteindre un rang, améliorer un point, progresser sur un champion, ou laisser le coach choisir.
+- Elle oriente **le choix** de l'objectif et l'ordre des blocs de « Mon suivi ». La cible garde les règles ci-dessus ; un objectif démarré n'est jamais remplacé (l'ambition attend le suivant).
+- Rang : repères du rang visé s'il est au-dessus du rang actuel. Le rang n'est jamais promis.
+- Point (`POINTS`) : uniquement des mesures déjà proposées d'elles-mêmes. Morts et combats n'y sont pas (trop de hasard sur 5 parties).
+- Champion : parties sur ce champion seulement, à partir de 15 au même poste ; 10 parties de suite avec d'autres champions = arrêt sans verdict.
+- Si l'ambition ne peut pas donner d'objectif mesuré, le coach choisit et dit pourquoi (`ambition_reason`).
+- Découverte (moins de 15 parties au poste) : 0 = explication et exemple ; 1 à 4 = un conseil ; 5 à 9 = premières mesures ; 10 à 14 = mesures et repères, marquées provisoires.
+
 ## Constats de partie (banc de 1 600 parties, Fer → Challenger)
 Gardés parce que nettement plus fréquents chez les bas rangs : écart de sbires par minute, temps passé mort ≥ 15 % (jungle : 4 morts avant 14 min), aucune ou une seule ward adverse détruite avant 20 min, peu de retours, premier grand objet tardif, mort juste avant un objectif, mort seul. **Situations à revoir** (question, pas reproche) : objectif disputé en infériorité, combat perdu sans toi. Retirés : gank subi, absent d'un objectif, plaques, or non dépensé (sans différence entre rangs).
 

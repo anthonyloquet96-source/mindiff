@@ -4,20 +4,22 @@
 
 import { normalizeMatch } from "../normalize.mjs";
 import { computeMetrics, METRIC_VERSION } from "../metrics.mjs";
-import { proposeGoal, evaluateGoal, transition, RULES } from "../goals.mjs";
+import { proposeFor, evaluateGoal, transition, latestAmbition, RULES } from "../goals.mjs";
 import { hasPlayer } from "./scrub.mjs";
 
 // Repères par rang (test privé) : { MASTER: { BOTTOM: { cs_at_10: {…} } }, … }. Le joueur vise le rang au-dessus du sien
 // (un Diamant vise le Master, un Challenger reste au niveau Challenger). Sans rang solo/duo : seuils pédagogiques du catalogue.
 // Des repères non découpés par rang (tests, ancien format) sont rendus tels quels.
 export const TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER", "GRANDMASTER", "CHALLENGER"];
-export async function refsForPlayer(riot, player, references) {
+// Ambition « atteindre un rang » : les repères de ce rang, s'ils existent et s'il est au-dessus du rang actuel.
+export async function refsForPlayer(riot, player, references, ambition = null) {
   if (!references || !Object.keys(references).some(k => TIERS.includes(k))) return { references, tier: null, target: null };
   const entries = await riot.call("league", { platform: player.platform, puuid: player.puuid }).catch(e => { if (e.code === "riot-cle-refusee") throw e; return []; });
   const tier = (entries || []).find(e => e.queueType === "RANKED_SOLO_5x5")?.tier || null;
   const i = TIERS.indexOf(tier);
-  if (i < 0) return { references: null, tier: null, target: null };
-  const target = TIERS[Math.min(i + 1, TIERS.length - 1)];
+  const aim = ambition?.type === "rang" && references[ambition.tier] && TIERS.indexOf(ambition.tier) > i ? ambition.tier : null;
+  if (i < 0 && !aim) return { references: null, tier: null, target: null };
+  const target = aim || TIERS[Math.min(i + 1, TIERS.length - 1)];
   return { references: references[target] || null, tier, target };
 }
 
@@ -61,12 +63,13 @@ export async function syncPlayer({ store, riot, playerId, count = RULES.historyM
     try { m = computeMetrics(raw.match, raw.timeline, player.puuid); } catch (e) { if (e.code === "joueur-absent") continue; throw e; }
     await store.putMetrics(playerId, { ...m, match_id: m.match_id || id });
   }
-  const goal = more ? null : await advanceGoals({ store, playerId, references: (await refsForPlayer(riot, player, references)).references, now });
+  const goal = more ? null : await advanceGoals({ store, playerId, references: (await refsForPlayer(riot, player, references, latestAmbition(await store.listGoals(playerId)))).references, now });
   return { matches: ids.length, fetched, recomputed, skipped, goal, more };
 }
 
 // Objectif : évalue celui en cours ; une fois tranché, il est archivé et le suivant est proposé
-export async function advanceGoals({ store, playerId, references = null, now = Date.now() }) {
+// ambition : celle du joueur si elle vient d'être choisie, sinon celle que porte son dernier objectif
+export async function advanceGoals({ store, playerId, references = null, now = Date.now(), ambition = null }) {
   const metrics = await store.listMetrics(playerId);
   const goals = await store.listGoals(playerId);
   let open = goals.find(g => ["active", "evaluating"].includes(g.status));
@@ -83,7 +86,21 @@ export async function advanceGoals({ store, playerId, references = null, now = D
   const role = mainRole(metrics);
   if (!role) return { status: "aucune-partie", goal: null };
   const past = await store.listGoals(playerId);
-  const { goal, diagnostic } = proposeGoal(metrics, role, { references, pastGoals: past, now });
+  const { goal, diagnostic } = proposeFor(metrics, role, { references, pastGoals: past, now, ambition: ambition || latestAmbition(past) });
   if (!goal) return { status: "pas-d-objectif", goal: null, diagnostic };
   return { status: "proposed", goal: await store.putGoal(playerId, goal) };
+}
+
+// Le joueur choisit ou change son ambition. Objectif démarré : il continue, l'ambition vaudra pour le suivant.
+// Objectif seulement proposé : recalculé tout de suite, à la même place (même identifiant).
+export async function setAmbition({ store, playerId, references = null, now = Date.now(), ambition }) {
+  const goals = await store.listGoals(playerId);
+  const open = goals.find(g => ["active", "evaluating"].includes(g.status));
+  if (open) return store.putGoal(playerId, { ...open, next_ambition: ambition });
+  const proposed = goals.find(g => g.status === "proposed");
+  if (!proposed) return (await advanceGoals({ store, playerId, references, now, ambition })).goal;
+  const metrics = await store.listMetrics(playerId), role = mainRole(metrics);
+  const { goal } = role ? proposeFor(metrics, role, { references, pastGoals: goals.filter(g => g.id !== proposed.id), now, ambition }) : { goal: null };
+  if (!goal) return store.putGoal(playerId, { ...proposed, ambition, ambition_fit: false, ambition_reason: "sans-objectif" });
+  return store.putGoal(playerId, { ...goal, id: proposed.id, chain_id: goal.chain_id === goal.id ? proposed.id : goal.chain_id });
 }

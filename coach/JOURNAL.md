@@ -2,6 +2,16 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-20 (ambition) — coach personnalisé, mode Découverte, suivi après chaque partie
+
+Demandé par Anthony le 20/12 : « quand on ouvre le coach […] je lui donne mon ambition actuelle […] de rank ou même d'améliorer un point […] ou de m'améliorer sur un perso », pour « éviter d'avoir toujours une seule interface unique ».
+
+- **Ambition** : écran de choix à la première ouverture, bandeau « Ton ambition » modifiable, page « Mon suivi » différente selon le choix (écarts avec le rang visé, courbe du point, fiche et parties du champion). Règles dans `docs/REGLES-COACH.md`. Route `POST /players/:id/ambition`. Gardée sur l'appareil et dans la colonne `extra` de l'objectif le plus récent : aucune migration. Page de confidentialité complétée.
+- **Découverte** : moins de 15 parties au poste, la carte montre l'avancement, les premières mesures et un conseil, au lieu de « Pas encore d'objectif ».
+- **Suivi** : valeur de chaque partie dans les pastilles, dernière partie détaillée (valeur, cible, habitude), ce qu'il reste à réussir.
+- **ChatGPT (6.3 Astra Élevé)** : 6 captures du mode démo envoyées (joueur inventé). Repris : choix en deux étapes, bandeau modifiable, objectif juste sous le bandeau, bouton pleine largeur, « Supprimer mes données » sorti de la carte, mention légale en double retirée, deux conseils visibles sur la fiche champion. Pas repris pour l'instant : fusion avec « Apprendre un champion sur 10 parties » ; conseils et vidéo repliés dans le bilan de partie ; onglets du bilan complet. Il signale aussi que le constat « wards adverses détruites » affiche des conseils sur la pose de wards : à vérifier.
+- **Vérifié** : 61 tests réussis sur 63, 2 ignorés faute de cache (nouveau test COACH-011, stockage Supabase compris). Simulation `--ambitions 1` : 800 joueurs inventés qui changent d'ambition tous les 3 cycles, aucun plantage ni objectif hors ambition. Écrans vus en mode démo au format téléphone, en français et en anglais. **Pas vérifié** : l'affichage dans l'espace connecté avec un vrai compte.
+
 ## 2026-12-20 (fin) — collecte 26.24 terminée, texte Riot à jour
 
 - **Collecte Diamant+ du patch 26.24 terminée** (17:52, clé personnelle) : 18 500 parties dans `coach/cache/timelines-perso` (3 500 de plus). Recalcul : 17 781 parties Diamant+, 172 champions avec au moins 30 parties ; builds, fiches champions et repères sur le patch 16.24 (3 500 parties sur ce patch, 2 632 sur le 16.23) ; 730 lignes de repères par rang envoyées ; fichiers envoyés au service, manifeste du 20/12 16:59 UTC. 60 tests réussis sur 62, 2 ignorés faute de cache. Pas vérifié : l'affichage dans l'espace connecté.

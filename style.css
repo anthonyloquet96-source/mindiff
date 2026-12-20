@@ -1743,3 +1743,27 @@ html.ptr-on, html.ptr-on body { overscroll-behavior-y: none; }
 .c2-cme-p { grid-column: 1 / -1; font-size: var(--fs-sm); color: var(--text-2); }
 .c2-cme-rows li.down .c2-cme-p { color: var(--bad); } .c2-cme-rows li.top .c2-cme-p { color: var(--ok); }
 .c2-cme-ref li { display: flex; justify-content: space-between; gap: var(--s3); padding: 6px var(--s3); border-radius: var(--r-sm); background: var(--surface-2); }
+
+/* Ambition du joueur, mode Découverte et suivi après chaque partie (20/12/2026) */
+.c2-amb { display: flex; align-items: center; gap: var(--s3); padding: var(--s3) var(--s4); border-radius: var(--r); background: var(--surface); }
+.c2-amb > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.c2-amb .label { margin: 0; } .c2-amb .btn { flex: none; align-self: center; }
+.c2-amb-free .btn { align-self: end; min-height: var(--tap); }
+.c2-amb-ic { flex: none; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: var(--accent-soft); color: var(--accent-text); }
+.c2-amb-ic .ic { width: 20px; height: 20px; }
+.c2-amb-list { display: grid; gap: var(--s2); }
+.c2-amb-opt { display: flex; align-items: center; gap: var(--s3); width: 100%; min-height: 56px; padding: var(--s3); border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--surface-2); color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.c2-amb-opt > span { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.c2-amb-opt > .ic { flex: none; width: 22px; height: 22px; color: var(--accent-text); } .c2-amb-opt > .ic:last-child { width: 16px; height: 16px; color: var(--text-3); }
+.c2-amb-opt:hover, .c2-amb-opt.on { border-color: var(--accent); }
+.c2-amb-tiers { display: flex; flex-wrap: wrap; gap: var(--s2); } .c2-amb-tiers .pill-btn { min-height: 44px; }
+.c2-amb-free { display: grid; grid-template-columns: 1fr auto; gap: var(--s2); align-items: end; } .c2-amb-free .form-msg { grid-column: 1 / -1; margin: 0; } .c2-amb-free .form-msg:empty { display: none; }
+.c2-amb-free input { width: 100%; min-height: var(--tap); border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--surface-2); color: inherit; font: inherit; padding: 0 var(--s3); }
+.c2-amb-pick .linkish { justify-self: start; align-self: flex-start; min-height: 44px; }
+.c2-wide { width: 100%; justify-content: center; }
+.c2-disc-bar { height: 8px; border-radius: 999px; background: var(--surface-3); overflow: hidden; } .c2-disc-bar i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.c2-disc-skills, .c2-disc-tip { display: grid; gap: var(--s2); } .c2-disc .label { margin: 0; }
+.c2-v1-dot { display: grid; place-items: center; }
+.c2-v1-prog .c2-v1-dot { width: 46px; height: 46px; } .c2-v1-dot b { font-size: 13px; font-weight: 700; color: #08130b; font-variant-numeric: tabular-nums; } .c2-v1-dot.ko b { color: #fff; }
+.c2-v1-game { display: grid; gap: 2px; padding: var(--s3); border-radius: var(--r-sm); background: var(--surface-2); border-left: 3px solid var(--text-3); } .c2-v1-game.ok { border-left-color: var(--ok); }
+.c2-v1-game p, .c2-v1-game .label { margin: 0; } .c2-v1-game b { font-size: 20px; font-variant-numeric: tabular-nums; }

@@ -81,5 +81,7 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | Filtrer les articles de paris dans les actus (proposé, sans réponse d'Anthony). Vérifié le 05/11 : aucun article de paris, seulement l'équipe « Betclic Apogee » | 03/11 | conversation |
 | Clé de production : après la décision d’Anthony, préparer l’accès de Riot, ajouter le lien du site à la description de l’app 895430 et la recoller | 05/11 | règles Riot lues le 05/11 |
 | À chaque nouveau patch : relancer la collecte Diamant+ (`coach/timelines.mjs`, environ 4 h) puis la chaîne de recalcul, et mettre à jour le texte Riot si le total change | 10/11 | JOURNAL 10/11 (soir) |
+| ✅ Fait le 20/12 : ambition du joueur, mode Découverte, suivi après chaque partie (pas encore vu avec un vrai compte connecté) | 20/12 | JOURNAL 20/12 (ambition) |
+| Constat « wards adverses détruites » : vérifier que les conseils affichés parlent bien de détruire, pas de poser ; unifier l'ambition champion avec « Apprendre sur 10 parties » | 20/12 | JOURNAL 20/12 (ambition) |
 | Conseils : trouver une source pour le farm entre 15 et 25 min (la rotation des conseils affichés est faite le 23/11) | 23/11 | JOURNAL 10/11 et 23/11 |
 | Après les premiers cycles terminés : bilan chiffré « le coach aide-t-il à progresser ? » (critère de Riot : aider les joueurs de façon mesurable) | 05/11 | developer.riotgames.com/docs/portal |

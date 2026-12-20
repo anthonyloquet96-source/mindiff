@@ -79,14 +79,14 @@ function makeGame(n, startMs, { cs10, win, deaths, seed }) {
   return { match, timeline };
 }
 
-// 22 parties passées (une par jour) : sbires à 10 min entre 49 et 63, quelques morts précoces
+// 22 parties passées par défaut (une par jour ; MINDIFF_DEMO_GAMES pour en mettre moins et voir le mode Découverte) : sbires à 10 min entre 49 et 63, quelques morts précoces
 const games = [];
 const DAY = 86400000;
-export function createDemo(now = Date.now()) {
+export function createDemo(now = Date.now(), n = Number(process.env.MINDIFF_DEMO_GAMES ?? 22)) {
   games.length = 0;
-  for (let i = 0; i < 22; i++) {
+  for (let i = 0; i < n; i++) {
     const r = rng(1000 + i);
-    games.push(makeGame(i, now - (22 - i) * DAY, { cs10: 49 + Math.floor(r() * 15), win: r() < 0.5, deaths: Math.floor(r() * 3), seed: 1000 + i }));
+    games.push(makeGame(i, now - (n - i) * DAY, { cs10: 49 + Math.floor(r() * 15), win: r() < 0.5, deaths: Math.floor(r() * 3), seed: 1000 + i }));
   }
   return { play: demoPlay, fetch: demoFetch, riotId: `${NAME}#${TAG}` };
 }

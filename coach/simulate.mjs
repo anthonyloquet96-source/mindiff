@@ -3,15 +3,17 @@
 // qui choisit les conseils affichés sous l'objectif (c2V1Tips, extraite de coach2.js), sur la base publiée (data/coach.json).
 // But : trouver les plantages, les impasses (plus d'objectif), et mesurer la répétition (mêmes objectifs, mêmes conseils).
 // Les profils décrivent la façon dont le joueur réagit ; ils ne disent rien de l'effet réel du coach.
-// Usage : node coach/simulate.mjs [--joueurs 20] [--cycles 12] [--base data/coach.json] [--json sortie.json]
+// --ambitions 1 : chaque joueur a une ambition (rang, point, champion, libre) et en change tous les 3 cycles.
+// Usage : node coach/simulate.mjs [--ambitions 1] [--joueurs 20] [--cycles 12] [--base data/coach.json] [--json sortie.json]
 
 import { readFile, writeFile } from "node:fs/promises";
 import vm from "node:vm";
 import { CATALOG } from "./metrics.mjs";
-import { proposeGoal, transition, evaluateGoal } from "./goals.mjs";
+import { proposeFor, transition, evaluateGoal, POINTS } from "./goals.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(`--${k}`); return i > 0 ? process.argv[i + 1] : d; };
-const PER = +arg("joueurs", 20), CYCLES = +arg("cycles", 12), BASE = arg("base", "data/coach.json"), OUT = arg("json", null);
+const PER = +arg("joueurs", 20), CYCLES = +arg("cycles", 12), BASE = arg("base", "data/coach.json"), OUT = arg("json", null), AMB = !!+arg("ambitions", 0);
+const AMBITIONS = [{ type: "libre" }, { type: "rang", tier: "PLATINUM" }, ...Object.keys(POINTS).map(point => ({ type: "point", point })), { type: "champion", champion: "Ahri" }, { type: "champion", champion: "Zed" }];
 const ROLES = ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"];
 // Écart typique d'une partie à l'autre et niveau de repli pour les mesures sans seuil pédagogique (ordres de grandeur, inventés)
 const SD = { cs_at_10: 8, cs_at_15: 12, cs_per_min: 0.8, farm_15_25: 1, gold_at_10: 400, xp_at_10: 350, gold_diff_at_15: 900, xp_diff_at_15: 700, early_deaths: 1.2, kill_participation: 0.12,
@@ -61,7 +63,7 @@ function makePlayer(role, profile, seed) {
       if (c.percent) v = Math.min(1, Math.max(0, v)); else if (!/diff/.test(k)) v = Math.max(0, v);
       metrics[k] = { value: v };
     }
-    return { match_id: `SIM_${seed}_${++n}`, valid: true, role: playRole, start_ms: ms, patch: "16.24", won: r() < 0.5, metrics };
+    return { match_id: `SIM_${seed}_${++n}`, valid: true, role: playRole, champion: n % 5 < 3 ? "Ahri" : "Syndra", start_ms: ms, patch: "16.24", won: r() < 0.5, metrics };
   };
   return { role, profile, seed, r, P, mean, game };
 }
@@ -74,7 +76,8 @@ function runPlayer(pl, T) {
   let waits = 0, pauses = 0;
   for (let cy = 1; cy <= CYCLES && pauses < CYCLES; cy++) {
     now += 24 * H;
-    const { goal } = proposeGoal(games, pl.role, { pastGoals: past, now });
+    const ambition = AMB ? AMBITIONS[(pl.seed + Math.floor((cy - 1) / 3)) % AMBITIONS.length] : null;
+    const { goal } = proposeFor(games, pl.role, { pastGoals: past, now, ambition });
     // Pas d'objectif : le joueur rejoue 10 parties et le coach réessaie ; deux essais vides de suite = impasse durable
     if (!goal) {
       if (++waits >= 2) { log.push({ cycle: cy, none: true, after: past.at(-1)?.outcome || "premier diagnostic" }); break; }
@@ -95,7 +98,7 @@ function runPlayer(pl, T) {
     }
     now = t;
     const shown = T.tips(goal, past).map(u => u.id);
-    log.push({ cycle: cy, metric: goal.metric, target: goal.target, baseline: goal.baseline, ref: goal.reference?.value, goalCycle: goal.cycle, outcome: ev?.outcome || "sans-verdict", tips: shown });
+    log.push({ cycle: cy, metric: goal.metric, target: goal.target, baseline: goal.baseline, ref: goal.reference?.value, goalCycle: goal.cycle, ambition, fit: goal.ambition_fit, why: goal.ambition_reason, champion: goal.champion || null, counted: ev?.goal?.progress?.counted, outcome: ev?.outcome || "sans-verdict", tips: shown });
     past.push({ ...ev.goal, created_at: goal.created_at, outcome: ev.outcome });
     if (!ev.outcome) break;
   }
@@ -151,6 +154,9 @@ for (const p of players) for (const l of p.log) {
   const dir = CATALOG[l.metric].direction === "lower" ? -1 : 1;
   if (dir * (l.target - l.baseline) <= 0) problems.push({ type: "cible pas meilleure que le départ", ...p, log: undefined, cycle: l.cycle, metric: l.metric, baseline: l.baseline, target: l.target });
   if (l.ref != null && dir * (l.target - l.ref) > 1e-9) problems.push({ type: "cible au-delà de la référence", role: p.role, profile: p.profile, seed: p.seed, cycle: l.cycle, metric: l.metric, target: l.target, ref: l.ref });
+  if (l.fit && l.ambition?.type === "point" && !POINTS[l.ambition.point].includes(l.metric)) problems.push({ type: "objectif hors du point choisi", role: p.role, seed: p.seed, cycle: l.cycle, metric: l.metric, ambition: l.ambition });
+  if (l.fit && l.ambition?.type === "champion" && l.champion !== l.ambition.champion) problems.push({ type: "objectif hors du champion choisi", role: p.role, seed: p.seed, cycle: l.cycle });
+  if (l.champion && l.ambition?.type !== "champion") problems.push({ type: "objectif champion sans l'avoir demandé", role: p.role, seed: p.seed, cycle: l.cycle });
   if (l.outcome === "sans-verdict") problems.push({ type: "cycle sans verdict après 40 parties", role: p.role, profile: p.profile, seed: p.seed, cycle: l.cycle, metric: l.metric });
 }
 const report = { at: new Date().toISOString(), base: { fichier: BASE, generatedAt: T.generatedAt, conseils: T.units }, reglage: { joueursParCas: PER, cycles: CYCLES },
@@ -169,6 +175,11 @@ console.log("Verdicts par profil :"); for (const [k, s] of Object.entries(report
 console.log("Objectifs proposés (poste, mesure, nombre de cycles) :", JSON.stringify(report.objectifsProposes));
 console.log("Même poste, même premier objectif → paires de conseils différentes :", pairs.map(x => `${x.cas} ${x.pairesDifferentes}/${x.joueurs}`).join(" · "));
 console.log("Impasses (poste, dernier verdict avant de ne plus avoir d'objectif) :", JSON.stringify(report.impassesParCause));
+if (AMB) {
+  const L = players.flatMap(p => p.log.filter(l => !l.none && l.ambition)), G = by(L, l => l.ambition.type === "point" ? l.ambition.point : l.ambition.champion || l.ambition.type);
+  console.log("Ambition suivie par l'objectif :", Object.entries(G).map(([k, v]) => `${k} ${pct(v.filter(l => l.fit).length, v.length)}`).join(" · "));
+  console.log("Sinon, pourquoi :", JSON.stringify(Object.fromEntries(Object.entries(by(L.filter(l => !l.fit), l => l.why)).map(([k, v]) => [k, v.length]))));
+}
 console.log("Cible identique après une maîtrise :", report.global.cibleIdentiqueApresMaitrise);
 console.log("Problèmes :", Object.keys(report.problemes).length ? Object.entries(report.problemes).map(([k, v]) => `${k} × ${v.length}`).join(" · ") : "aucun");
 for (const [k, v] of Object.entries(report.problemes)) console.log(`  ex. ${k} :`, JSON.stringify(v[0]));

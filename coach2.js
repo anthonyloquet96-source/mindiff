@@ -491,7 +491,7 @@ function viewCoach2(rest = []) {
   c2ui.lastTab = ti;
   const nav = `<nav class="tabs c2-tabs" aria-label="Coach">${tabs.map(([k, l, ic, to]) => `<a class="tab" href="${to}" ${k === tab ? 'aria-current="page"' : ""}>${icon(ic)}${l}</a>`).join("")}</nav>`;
   const body = tab === "parties" ? c2GamesTab() : tab === "preparer" ? c2Prepare() : tab === "champions" ? c2Champions() : c2Home();
-  return `<header class="c2-head"><h1 class="page-title" tabindex="-1">Coach</h1></header>${nav}${screen(body)}<p class="fine c2-foot"><a href="confidentialite.html" style="text-decoration: underline">Confidentialité et conditions</a> · ${RIOT_LEGAL}</p>`;
+  return `<header class="c2-head"><h1 class="page-title" tabindex="-1">Coach</h1></header>${nav}${screen(body)}`;
 }
 
 // Onglet « Parties » : toutes les parties lues, filtre par rôle
@@ -528,11 +528,15 @@ function c2Home() {
   if (typeof p === "string") return p;
   const err = c2ui.error ? `<div class="note warn">${icon("alert")}<span>${esc(c2ui.error)}</span><button class="btn ghost sm" data-action="c2-refresh">Réessayer</button></div>` : "";
   if (C2_EXTRAS) setTimeout(() => c2LoadLive(), 0);
-  const recent = p.games.slice(0, 3);
-  return `${c2ui.switching ? c2Connect(true) : ""}${err}${c2ProfileCard(p)}${C2_EXTRAS ? c2Live(p) : ""}${c2V1Card(p)}${c2V1Progress()}${c2PathLine()}${c2Ready(p)}${C2_EXTRAS ? c2Goal(p) : ""}
+  const V = c2ui.v1 || {}, amb = c2Ambition(), opened = ["active", "evaluating"].includes(V.goal?.status), known = !!V.goal || !!V.diagnostic;
+  const picking = c2ui.amb || (known && !amb && !opened && V.deleted !== C2.account?.riotId);
+  const champ = amb?.type === "champion" ? p.games.filter(g => String(g.champion).toLowerCase() === amb.champion.toLowerCase()) : [];
+  const recent = (champ.length ? champ : p.games).slice(0, 3);
+  const card = c2V1Card(p), own = !amb || picking ? "" : amb.type === "rang" ? c2AmbGaps(V, amb) : amb.type === "point" ? c2AmbCurve(amb, c2AmbRole(p)) : amb.type === "champion" ? c2AmbChampion(amb) : "";
+  return `${c2ui.switching ? c2Connect(true) : ""}${err}${c2ProfileCard(p)}${C2_EXTRAS ? c2Live(p) : ""}${picking ? c2AmbPicker(p) : known ? c2AmbBanner(p) : ""}${picking && !opened ? "" : card}${own}${c2V1Progress()}${amb?.type === "champion" && C2.path?.champ === amb.champion ? "" : c2PathLine()}${c2Ready(p)}${C2_EXTRAS ? c2Goal(p) : ""}
     <a class="c2-ready c2-bilan-link" href="${c2Href("bilan")}">${icon("tiers")}<span><b>Mon bilan complet</b><span class="fine">Tes erreurs qui reviennent, tes forces et les adversaires à préparer, sur une vingtaine de tes dernières parties</span></span>${icon("chevron")}</a>
-    ${recent.length ? `<section class="sec">${secHead("Dernières parties", seeAll(c2Href("parties"), "Toutes"))}${c2Games({ ...p, games: recent })}</section>` : ""}
-    <p class="fine c2-foot">Données officielles de Riot Games${p.benchmark ? ` · référence : ${c2n(p.benchmark.games)} parties ${esc(p.benchmark.level)} (patch ${esc(c2Patch(p.benchmark.patch))})` : ""}</p>`;
+    ${recent.length ? `<section class="sec">${secHead(champ.length ? c2L(`Tes parties avec ${c2Name(amb.champion)}`, `Your games with ${c2Name(amb.champion)}`) : "Dernières parties", seeAll(c2Href("parties"), "Toutes"))}${c2Games({ ...p, games: recent })}</section>` : ""}
+    <p class="fine c2-foot">Données officielles de Riot Games${p.benchmark ? ` · référence : ${c2n(p.benchmark.games)} parties ${esc(p.benchmark.level)} (patch ${esc(c2Patch(p.benchmark.patch))})` : ""}</p>${c2V1Erase()}`;
 }
 
 // ---------- Coach V1 : un objectif mesurable à la fois (routes /api/v1, calcul côté serveur, sans IA)
@@ -561,7 +565,9 @@ async function c2V1Load(force = false) {
     for (let i = 0; i < 100; i++) { const j = await c2V1(`/jobs/${job.job_id}`); if (j.status === "done" || j.status === "failed") { if (j.status === "failed") V.error = j.error === "riot-cle-refusee" ? "Clé Riot refusée ou expirée : les parties ne peuvent pas être mises à jour." : "La mise à jour des parties a échoué."; break; } await new Promise(r => setTimeout(r, 2000)); }
     V.syncing = false;
     const [active, progress, diag] = await Promise.all([c2V1(`/players/${V.pid}/goals/active`), c2V1(`/players/${V.pid}/progress`), c2V1(`/players/${V.pid}/diagnostic`)]);
-    Object.assign(V, { goal: active.goal, evaluations: active.evaluations, history: progress.goals, series: progress.series, diagnostic: diag });
+    Object.assign(V, { goal: active.goal, evaluations: active.evaluations, history: progress.goals, series: progress.series, diagnostic: diag, ambition: active.ambition });
+    if (active.ambition && (!c2Ambition() || C2.ambition.sent)) { const { type, tier, point, champion } = active.ambition; C2.ambition = { for: C2.account.riotId, value: JSON.parse(JSON.stringify({ type, tier, point, champion })), sent: true, at: Date.now() }; }
+    if (c2ui.v1 === V && c2Ambition() && !C2.ambition.sent) { await c2AmbitionSend(V); V.diagnostic = await c2V1(`/players/${V.pid}/diagnostic`); active.goal = V.goal; }
     c2ui.matches = null; // nouvelles parties : l'apprentissage de champion relit la liste
     c2LoadProfile(true); // et « Dernières parties » aussi, sans attendre les 2 minutes du cache
     // Résumé gardé sur l'appareil pour la carte de l'Accueil (sans relancer de synchronisation à chaque ouverture)
@@ -676,12 +682,155 @@ function c2Fx(kind, g, extra = {}) {
   o.addEventListener("pointerdown", () => setTimeout(done, 0));
   setTimeout(done, win ? 3600 : 2800);
 }
+// ---------- Ambition du joueur (20/12/2026, idée d'Anthony) : ce qu'il veut travailler oriente le choix de l'objectif
+// (coach/goals.mjs, proposeFor) et l'ordre des blocs de « Mon suivi ». La cible reste calculée sur ses parties.
+// Gardée sur l'appareil par compte, et par le serveur sur l'objectif le plus récent.
+const c2L = (fr, en) => (window.LANG === "en" ? en : fr);
+const C2_POINTS = { // mêmes points que POINTS (coach/goals.mjs) ; roles : postes où une mesure peut devenir un objectif
+  "farm-lane": { fr: "Farm en lane", en: "Laning farm", jfr: "Farm en début de partie", jen: "Early farm", roles: ["TOP", "JUNGLE", "MIDDLE", "BOTTOM"], metric: "cs_at_10" },
+  "farm-apres": { fr: "Farm après la lane", en: "Farm after lane", jfr: "Farm en milieu de partie", jen: "Mid-game farm", roles: ["TOP", "JUNGLE", "MIDDLE", "BOTTOM"], metric: "farm_15_25" },
+  xp: { fr: "Expérience et niveaux", en: "Experience and levels", roles: ["JUNGLE", "MIDDLE"], metric: "xp_at_10" },
+  vision: { fr: "Vision", en: "Vision", roles: ["JUNGLE", "MIDDLE", "UTILITY"], metric: "vision_per_min" },
+};
+const C2_TIER_EN = { IRON: "Iron", BRONZE: "Bronze", SILVER: "Silver", GOLD: "Gold", PLATINUM: "Platinum", EMERALD: "Emerald", DIAMOND: "Diamond" };
+const c2Tier = t => c2L(C2_TIER[t] || t, C2_TIER_EN[t] || C2_TIER[t] || t);
+const c2PointName = (k, role) => { const x = C2_POINTS[k]; return !x ? k : role === "JUNGLE" && x.jfr ? c2L(x.jfr, x.jen) : c2L(x.fr, x.en); };
+const c2RoleName = r => C2_V1_ROLE[r] || r;
+const c2Ambition = () => (C2.ambition?.for === C2.account?.riotId ? C2.ambition?.value : null) || null;
+const c2AmbRole = p => c2ui.v1?.goal?.role || c2ui.v1?.diagnostic?.role || { top: "TOP", jungle: "JUNGLE", mid: "MIDDLE", bottom: "BOTTOM", support: "UTILITY" }[p ? c2Role(p) : ""] || null;
+const c2AmbTitle = (a, role) => a.type === "rang" ? c2L(`Atteindre ${c2Tier(a.tier)}`, `Reach ${c2Tier(a.tier)}`) : a.type === "point" ? c2L("Améliorer : ", "Improve: ") + c2PointName(a.point, role)
+  : a.type === "champion" ? c2L("Progresser sur ", "Get better at ") + c2Name(a.champion) : c2L("Le coach choisit", "The coach decides");
+// Parties mesurées par le coach, chargées une fois (relues après chaque synchronisation)
+function c2V1Matches() {
+  const V = c2ui.v1 || {};
+  if (!V.pid) return null;
+  if (!c2ui.matches) { c2ui.matches = "busy"; c2V1(`/players/${V.pid}/matches`).then(r => { c2ui.matches = r.matches || []; render(false); }).catch(() => { c2ui.matches = []; }); }
+  return Array.isArray(c2ui.matches) ? c2ui.matches : null;
+}
+// Champions joués au coach : poste le plus joué et nombre de parties valides à ce poste
+function c2V1Champs() {
+  const by = {};
+  for (const m of c2V1Matches() || []) if (m.valid && m.role && m.champion) { const c = (by[m.champion] ||= {}); (c[m.role] ||= { n: 0, won: 0 }).n++; if (m.won) c[m.role].won++; }
+  return Object.entries(by).map(([id, roles]) => { const [role, x] = Object.entries(roles).sort((a, b) => b[1].n - a[1].n)[0]; return { id, role, ...x }; }).sort((a, b) => b.n - a.n);
+}
+async function c2AmbitionSend(V) {
+  const value = c2Ambition();
+  if (!value || !V.pid || C2.ambition.sent) return;
+  const r = await c2V1(`/players/${V.pid}/ambition`, "POST", { ambition: value });
+  if (c2ui.v1 !== V || c2Ambition() !== value) return;
+  // Sans objectif enregistré, le serveur n'a rien pour porter l'ambition : elle sera renvoyée à la prochaine ouverture
+  C2.ambition.sent = !!r.goal; V.goal = r.goal || V.goal; V.ambition = r.ambition; c2Save();
+}
+async function c2AmbitionSet(value) {
+  const V = (c2ui.v1 ||= {});
+  C2.ambition = { for: C2.account?.riotId, value, sent: false, at: Date.now() }; c2ui.amb = null; V.ambition = null; c2Save(); render(false);
+  document.querySelector(".c2-amb")?.scrollIntoView({ block: "center", behavior: "smooth" });
+  if (V.busy) return; // envoyée à la fin de la synchronisation en cours
+  try {
+    await c2AmbitionSend(V);
+    const d = await c2V1(`/players/${V.pid}/diagnostic`); if (c2ui.v1 === V) V.diagnostic = d; // écarts avec le rang visé
+  } catch (e) { V.error = e.message; }
+  render(false);
+}
+// Choix de l'ambition : une question, puis une précision (rang, point, champion). « Le coach choisit » tient en un toucher.
+function c2AmbPicker(p) {
+  const step = c2ui.amb?.step || "", cur = c2Ambition(), role = c2AmbRole(p), open = ["active", "evaluating"].includes(c2ui.v1?.goal?.status);
+  const row = (act, id, ic, title, text, on) => `<button class="c2-amb-opt${on ? " on" : ""}" data-action="${act}" data-id="${esc(id)}" aria-pressed="${!!on}">${ic}<span><b>${esc(title)}</b>${text ? `<span class="fine">${esc(text)}</span>` : ""}</span>${icon("chevron")}</button>`;
+  const back = `<button class="linkish" data-action="c2-v1-amb-step" data-id="">${c2L("Retour aux choix", "Back to the choices")}</button>`;
+  const wrap = (title, text, body, foot = "") => `<section class="c2-card c2-v1 c2-amb-pick"><p class="label">${c2L("Ton ambition", "Your ambition")}</p><h3 class="c2-v1-title">${title}</h3><p class="fine">${text}</p>${body}${open ? `<p class="fine">${c2L("Ton objectif en cours continue : ta nouvelle ambition comptera pour le suivant.", "Your current goal goes on: your new ambition will apply to the next one.")}</p>` : ""}${foot}</section>`;
+  if (step === "rang") {
+    const T = Object.keys(C2_TIER), i = T.indexOf(p?.rank?.tier), list = T.slice(i + 1);
+    return wrap(c2L("Quel rang veux-tu atteindre ?", "Which rank do you want to reach?"),
+      list.length ? c2L(`${i >= 0 ? `Tu es ${c2Tier(T[i])} aujourd'hui. ` : ""}Le coach comparera tes parties à celles des joueurs de ce rang, à ton poste.`, `${i >= 0 ? `You're ${c2Tier(T[i])} today. ` : ""}The coach will compare your games with players of that rank in your role.`) : c2L("Tu es déjà au plus haut rang : choisis plutôt un point ou un champion.", "You're already at the highest rank: pick a skill or a champion instead."),
+      `<div class="c2-amb-tiers">${list.map((t, k) => `<button class="pill-btn${cur?.tier === t ? " on" : ""}" data-action="c2-v1-amb-rang" data-id="${t}">${esc(c2Tier(t))}${k === 0 && i >= 0 ? ` <span class="fine">${c2L("prochaine étape", "next step")}</span>` : ""}</button>`).join("")}</div>`, back);
+  }
+  if (step === "point") return wrap(c2L("Sur quoi veux-tu progresser ?", "What do you want to improve?"), role ? c2L(`Ce que le coach sait mesurer ${c2RoleName(role) === "ADC" ? "en tant qu'ADC" : `en tant que ${c2RoleName(role)}`}.`, `What the coach can measure as ${c2RoleName(role)}.`) : c2L("Ce que le coach sait mesurer.", "What the coach can measure."),
+      `<div class="c2-amb-list">${Object.entries(C2_POINTS).filter(([, x]) => !role || x.roles.includes(role)).map(([k]) => row("c2-v1-amb-point", k, icon("target"), c2PointName(k, role), "", cur?.point === k)).join("")}</div>`
+      + `<p class="fine">${c2L("Les morts et les combats sont dans ton bilan, mais sans objectif mesuré : sur 5 parties, le hasard y pèse trop.", "Deaths and fights are in your review, without a measured goal: over 5 games, luck weighs too much.")}</p>`, back);
+  if (step === "champion") {
+    const mine = c2V1Champs().slice(0, 4), names = c2ChampList(), need = c2ui.v1?.diagnostic?.need || 15;
+    return wrap(c2L("Quel champion veux-tu travailler ?", "Which champion do you want to work on?"), c2L(`Ton objectif se mesurera seulement sur tes ranked avec lui, à partir de ${need} parties au même poste.`, `Your goal will only count your ranked games with them, from ${need} games in the same role.`),
+      `<div class="c2-amb-list">${mine.map(c => row("c2-v1-amb-champ", c.id, c2Img(c2Id(c.id) || c.id, "c2-av sm"), c2Name(c.id), `${c2RoleName(c.role)} · ${c2L(`${c.n} partie${c.n > 1 ? "s" : ""}${c.n < need ? `, encore ${need - c.n} pour un objectif` : ", objectif possible"}`, `${c.n} game${c.n > 1 ? "s" : ""}${c.n < need ? `, ${need - c.n} more for a goal` : ", goal available"}`)}`, cur?.champion === c.id)).join("")}</div>`
+      + `<div class="c2-amb-free"><label class="field"><span>${c2L("Un autre champion", "Another champion")}</span><input id="c2-amb-champ" list="c2-amb-champs" autocomplete="off" placeholder="${c2L("Nom du champion", "Champion name")}"></label><button class="btn ghost sm" data-action="c2-v1-amb-name">${c2L("Choisir", "Choose")}</button><datalist id="c2-amb-champs">${names.map(c => `<option value="${esc(c.name)}">`).join("")}</datalist><p class="fine form-msg" role="alert">${esc(c2ui.amb?.msg || "")}</p></div>`, back);
+  }
+  return wrap(c2L("Qu'est-ce que tu veux en ce moment ?", "What do you want right now?"), c2L("Le coach adapte tes objectifs et cette page à ta réponse. Tu peux changer quand tu veux.", "The coach adapts your goals and this page to your answer. You can change it anytime."),
+    `<div class="c2-amb-list">${row("c2-v1-amb-step", "rang", icon("trophy"), c2L("Atteindre un rang", "Reach a rank"), c2L("Travaille ce qui te sépare des joueurs de ce rang.", "Work on what separates you from players of that rank."), cur?.type === "rang")}${row("c2-v1-amb-step", "point", icon("target"), c2L("Améliorer un point précis", "Improve one skill"), c2L("Farm, niveaux ou vision : tu choisis, le coach mesure.", "Farm, levels or vision: you choose, the coach measures."), cur?.type === "point")}${row("c2-v1-amb-step", "champion", icon("users"), c2L("Progresser sur un champion", "Get better at a champion"), c2L("Des objectifs mesurés sur tes parties avec lui.", "Goals measured on your games with them."), cur?.type === "champion")}${row("c2-v1-amb-libre", "libre", icon("compass"), c2L("Laisser le coach choisir", "Let the coach decide"), c2L("Il part de tes parties et prend ce qui compte le plus.", "It starts from your games and picks what matters most."), cur?.type === "libre")}</div>`,
+    cur ? `<button class="linkish" data-action="c2-v1-amb-close">${c2L("Garder mon choix actuel", "Keep my current choice")}</button>` : "");
+}
+// Bandeau permanent : l'ambition, ce qu'elle change en ce moment, et le bouton pour en changer
+function c2AmbBanner(p) {
+  const a = c2Ambition(), V = c2ui.v1 || {}, g = V.goal, role = c2AmbRole(p);
+  if (!a) return `<section class="c2-amb"><span class="c2-amb-ic">${icon("target")}</span><div><b>${c2L("Dis au coach ce que tu veux", "Tell the coach what you want")}</b><span class="fine">${c2L("Un rang, un point précis ou un champion.", "A rank, a skill or a champion.")}</span></div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Choisir", "Choose")}</button></section>`;
+  const open = ["active", "evaluating"].includes(g?.status), later = open && JSON.stringify(g.next_ambition || g.ambition || null) !== JSON.stringify(g.ambition || null);
+  const tiers = Object.keys(C2_TIER), reached = a.type === "rang" && p.rank && tiers.indexOf(p.rank.tier) >= tiers.indexOf(a.tier);
+  const why = g?.ambition_fit === false ? g.ambition_reason : null;
+  const c = a.type === "champion" ? c2V1Champs().find(x => x.id.toLowerCase() === a.champion.toLowerCase()) : null, need = V.diagnostic?.need || 15, left = need - (c?.n || 0), name = a.type === "champion" ? c2Name(a.champion) : "";
+  const txt = reached ? c2L("Tu y es. Choisis la suite quand tu veux.", "You made it. Pick what's next whenever you like.")
+    : later ? c2L("Ton objectif en cours continue : cette ambition comptera pour le suivant.", "Your current goal goes on: this ambition will apply to the next one.")
+    : a.type === "champion" && left > 0 && Array.isArray(c2ui.matches) ? c2L(`${c ? `${c.n} partie${c.n > 1 ? "s" : ""} avec ${name} en ${c2RoleName(c.role)}` : `Pas encore de ranked avec ${name}`}. Encore ${left} pour un objectif sur ce champion ; en attendant, le coach choisit.`, `${c ? `${c.n} game${c.n > 1 ? "s" : ""} with ${name} as ${c2RoleName(c.role)}` : `No ranked game with ${name} yet`}. ${left} more for a goal on this champion; until then, the coach decides.`)
+    : why === "champion-sans-objectif" ? c2L(`Rien à te proposer sur ${name} pour l'instant (déjà au niveau, ou en pause) : le coach a choisi un autre objectif.`, `Nothing to suggest on ${name} for now (already at level, or paused): the coach picked another goal.`)
+    : why === "point-au-niveau" ? c2L("Tu es déjà au niveau des repères sur ce point : le coach a choisi autre chose.", "You're already at the benchmark on this skill: the coach picked something else.")
+    : why === "point-autre-poste" ? c2L("Ce point ne se mesure pas à ton poste : le coach a choisi autre chose.", "This skill isn't measured in your role: the coach picked something else.")
+    : why ? c2L("Pas d'objectif possible là-dessus pour l'instant : le coach a choisi autre chose.", "No goal possible on this for now: the coach picked something else.")
+    : a.type === "rang" ? c2L(`Tu travailles ce qui te sépare des joueurs ${c2Tier(a.tier)}. Ton rang dépend aussi d'autres choses : le coach ne le promet pas.`, `You work on what separates you from ${c2Tier(a.tier)} players. Your rank depends on other things too: the coach can't promise it.`)
+    : a.type === "libre" ? c2L("Il prend ce qui compte le plus dans tes parties.", "It picks what matters most in your games.") : "";
+  return `<section class="c2-amb">${a.type === "champion" ? c2Img(c2Id(a.champion) || a.champion, "c2-av sm") : `<span class="c2-amb-ic">${icon(a.type === "rang" ? "trophy" : a.type === "libre" ? "compass" : "target")}</span>`}<div><span class="label">${c2L("Ton ambition", "Your ambition")}</span><b>${esc(c2AmbTitle(a, role))}</b>${txt ? `<span class="fine">${esc(txt)}</span>` : ""}</div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Modifier", "Change")}</button></section>`;
+}
+// Mesures connues du joueur, une par famille, la plus loin du repère d'abord
+function c2V1SkillRows(V) {
+  const seen = new Set(), gap = s => (s.ref == null ? -9 : (s.direction === "lower" ? -1 : 1) * (s.ref - s.me) / (Math.abs(s.ref) || 1));
+  return [...(V.diagnostic?.skills || [])].sort((a, b) => gap(b) - gap(a)).filter(s => !seen.has(s.family) && seen.add(s.family)).map(s => ({ ...s, gap: gap(s) }));
+}
+// Ambition « rang » : où le joueur est déjà au niveau du rang visé, et où il ne l'est pas encore
+function c2AmbGaps(V, a) {
+  const aim = V.diagnostic?.target_tier === a.tier, rows = c2V1SkillRows(V).filter(s => s.ref != null).slice(0, 4);
+  if (!aim || !rows.length) return "";
+  return `<section class="c2-card"><p class="label">${esc(c2L(`Toi et les joueurs ${c2Tier(a.tier)}`, `You and ${c2Tier(a.tier)} players`))}</p><ul class="c2-cme-rows">${rows.map(s => `<li class="${s.gap <= 0 ? "up" : ""}"><span class="c2-cme-k">${esc(s.label)}</span><span class="c2-cme-v"><b>${esc(s.me_text)}</b><span class="fine">vs ${esc(s.ref_text)}</span></span>${s.gap <= 0 ? `<span class="c2-cme-p">${c2L("au niveau", "at level")}</span>` : ""}</li>`).join("")}</ul><p class="fine">${c2L("Ta médiane sur tes dernières ranked à ce poste, à côté de la leur. Le plus grand écart est en haut.", "Your median over your recent ranked games in this role, next to theirs. The widest gap comes first.")}</p></section>`;
+}
+// Ambition « point » : la courbe de cette mesure sur les 20 dernières parties au poste
+function c2AmbCurve(a, role) {
+  const k = C2_POINTS[a.point]?.metric, s = (c2ui.v1?.diagnostic?.skills || []).find(x => x.metric === k);
+  const vals = (c2V1Matches() || []).filter(m => m.valid && m.role === role && m.metrics?.[k] != null).slice(0, 20).reverse().map(m => m.metrics[k]);
+  if (!s || vals.length < 5) return "";
+  const W = 240, H = 64, lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1, y = v => (H - 4 - ((v - lo) / span) * (H - 8)).toFixed(1), x = i => ((i / (vals.length - 1)) * (W - 4) + 2).toFixed(1);
+  const best = s.direction === "lower" ? lo : hi;
+  return `<section class="c2-card c2-prog"><p class="label">${esc(c2PointName(a.point, role))}</p><p><b>${esc(s.label)}</b></p><svg class="c2-prog-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${c2L(`Tes ${vals.length} dernières parties`, `Your last ${vals.length} games`)}"><line x1="0" x2="${W}" y1="${y(s.me)}" y2="${y(s.me)}" class="base"/><polyline points="${vals.map((v, i) => `${x(i)},${y(v)}`).join(" ")}"/></svg><p class="fine">${esc(c2L(`Tes ${vals.length} dernières parties. D'habitude : ${s.me_text}${c2V1Unit(s)}. Ta meilleure : ${c2V1Fmt(s, best)}${c2V1Unit(s)}.`, `Your last ${vals.length} games. Usual: ${s.me_text}${c2V1Unit(s)}. Best: ${c2V1Fmt(s, best)}${c2V1Unit(s)}.`))}</p></section>`;
+}
+// Ambition « champion » : le portrait, ses parties, et le chemin vers sa fiche
+function c2AmbChampion(a) {
+  const id = c2Id(a.champion) || a.champion, c = c2V1Champs().find(x => x.id.toLowerCase() === a.champion.toLowerCase());
+  return `<a class="c2-ready" href="${c2Href("champions", id)}">${c2Img(id)}<span><b>${esc(c2L(`Ta fiche ${c2Name(id)}`, `Your ${c2Name(id)} page`))}</b><span class="fine">${esc(c ? c2L(`${c.n} ranked en ${c2RoleName(c.role)}, ${c.won} victoire${c.won > 1 ? "s" : ""} · conseils, build et matchups`, `${c.n} ranked as ${c2RoleName(c.role)}, ${c.won} win${c.won > 1 ? "s" : ""} · tips, build and matchups`) : c2L("Conseils, build et matchups", "Tips, build and matchups"))}</span></span>${icon("chevron")}</a>`;
+}
+// Mode Découverte : moins de 15 parties au poste. Ce que le coach sait déjà, à chaque étape, au lieu d'une carte vide.
+//   0 : ce qui va se passer · 1 à 4 : un conseil du poste · 5 à 9 : premières mesures · 10 à 14 : mesures et repères
+function c2V1Discover(V, lastTxt = "") {
+  const d = V.diagnostic, need = d.need || 15, n = Math.min(d.games || 0, need), role = d.role, left = need - n, a = c2Ambition();
+  const bar = `<div class="c2-disc-bar" role="img" aria-label="${c2L(`${n} parties sur ${need}`, `${n} of ${need} games`)}"><i style="width:${Math.round(100 * n / need)}%"></i></div>`;
+  const head = `<p class="label">${c2L("Découverte", "Discovery")}${role ? ` · ${esc(c2RoleName(role))}` : ""}</p><h3 class="c2-v1-title">${n ? c2L(`${n} partie${n > 1 ? "s" : ""} analysée${n > 1 ? "s" : ""} sur ${need}`, `${n} of ${need} games analysed`) : c2L("Le coach apprend à te connaître", "The coach is getting to know you")}</h3>${bar}`;
+  const next = `<p>${n ? c2L(`Encore ${left} ranked ${c2AsRole(role)} et tu auras ton premier objectif, calculé sur tes parties à toi.`, `${left} more ranked ${c2AsRole(role)} and you'll get your first goal, computed from your own games.`) : c2L(`Joue en ranked, toujours au même poste si tu peux. Après ${need} parties, tu auras ton premier objectif.`, `Play ranked, in the same role if you can. After ${need} games, you'll get your first goal.`)}</p>`;
+  const rows = n >= 5 ? c2V1SkillRows(V).slice(0, 4) : [];
+  const skills = rows.length ? `<div class="c2-disc-skills"><span class="label">${n >= 10 ? c2L("Tes repères se dessinent", "Your benchmarks take shape") : c2L("Tes premières mesures", "Your first numbers")}</span><ul class="c2-cme-rows">${rows.map(s => `<li><span class="c2-cme-k">${esc(s.label)}</span><span class="c2-cme-v"><b>${esc(s.me_text)}</b>${s.ref_text ? `<span class="fine">${c2L("repère", "benchmark")} ${esc(s.ref_text)}</span>` : ""}</span></li>`).join("")}</ul><p class="fine">${c2L(`Provisoire : sur ${n} parties, ces chiffres peuvent encore bouger.`, `Provisional: over ${n} games, these numbers can still move.`)}</p></div>` : "";
+  const ex = n ? "" : `<div class="c2-v1-ex"><span class="label">${c2L("Exemple d'objectif", "Example goal")}</span><p>${c2L("Tu fais 52 sbires à 10 min d'habitude. Ta cible : 56. C'est réussi si tu l'atteins dans 3 de tes 5 parties suivantes, victoire ou défaite.", "You usually have 52 CS at 10 min. Your target: 56. You pass if you reach it in 3 of your next 5 games, win or lose.")}</p></div>`;
+  const metric = a?.type === "point" && C2_POINTS[a.point].roles.includes(role) ? C2_POINTS[a.point].metric : role === "UTILITY" ? "vision_per_min" : "cs_at_10";
+  const tip = role ? c2V1Tips({ id: `decouverte-${role}-${Math.floor(n / 5)}`, metric, role }, []).slice(0, 1) : [];
+  const tipHtml = tip.length ? `<div class="c2-disc-tip"><span class="label">${c2L("À essayer dans ta prochaine partie", "To try in your next game (in French)")}</span><ul class="c2-tiplist"${window.LANG === "en" ? ' lang="fr" translate="no"' : ""}>${tip.map(u => c2Tip(u)).join("")}</ul></div>` : "";
+  return `<section class="c2-card c2-v1 c2-disc">${lastTxt}${head}${next}${skills}${ex}${tipHtml}<button class="btn ghost sm" data-action="c2-v1-sync"${V.busy ? " disabled" : ""}>${V.busy ? "Mise à jour…" : "Mettre à jour mes parties"}</button></section>`;
+}
+// Suivi après chaque partie : la dernière en grand (valeur, cible, comparée à ton habitude), puis toutes celles du cycle
+const c2V1Order = evs => [...evs].sort((a, b) => (Number(String(a.match_id).split("_")[1]) || 0) - (Number(String(b.match_id).split("_")[1]) || 0)); // numéros Riot croissants
+function c2V1Follow(g, evs) {
+  const e = evs.at(-1);
+  if (!e) return "";
+  const u = c2V1Unit(g), dir = g.direction === "lower" ? -1 : 1, d = e.value == null ? 0 : dir * (e.value - g.baseline);
+  const vs = d > 0 ? c2L("mieux que ton habitude", "better than your usual") : d < 0 ? c2L("en dessous de ton habitude", "below your usual") : c2L("comme ton habitude", "same as your usual");
+  return `<div class="c2-v1-game ${e.met ? "ok" : ""}"><span class="label">${c2L(`Partie ${evs.length} sur ${g.evaluation_games}`, `Game ${evs.length} of ${g.evaluation_games}`)}</span>${e.value == null ? `<p>${c2L("Mesure manquante pour cette partie.", "No measurement for this game.")}</p>` : `<p><b>${esc(c2V1Fmt(g, e.value) + u)}</b> · ${e.met ? c2L("cible atteinte", "target reached") : c2L(`cible ${g.target_text}`, `target ${g.target_text}`)}</p><p class="fine">${esc(`${vs} (${g.baseline_text})`)}</p>`}</div>`;
+}
 function c2V1Card(p) {
   if (C2_API == null) return "";
   setTimeout(() => c2V1Load(), 0);
   const V = c2ui.v1 || {};
   if (V.deleted && V.deleted === C2.account?.riotId) return `<section class="c2-card c2-v1"><p class="label">Mon objectif</p><p>Tes données du coach ont été supprimées : parties, mesures, objectifs et avis.</p><button class="btn ghost sm" data-action="c2-v1-restart">Recommencer avec le coach</button></section>`;
-  if (V.error && !V.goal) return `<section class="c2-card c2-v1"><p class="label">Mon objectif</p><p class="note warn">${icon("alert")}<span>${esc(V.error)}</span></p><button class="btn ghost sm" data-action="c2-v1-sync">Réessayer</button>${c2V1Erase()}</section>`;
+  if (V.error && !V.goal) return `<section class="c2-card c2-v1"><p class="label">Mon objectif</p><p class="note warn">${icon("alert")}<span>${esc(V.error)}</span></p><button class="btn ghost sm" data-action="c2-v1-sync">Réessayer</button></section>`;
   if (!V.goal && (V.busy || !V.diagnostic)) return `<section class="c2-card c2-v1 c2-loading c2-scan"><span class="c2-scan-beam" aria-hidden="true"></span><span>${V.syncing ? "Lecture de tes dernières ranked" : "Ton objectif"}<span class="c2-wait" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></span></section>`;
   const last = V.history?.[0];
   const lastTxt = last ? `<p class="c2-v1-last ${last.outcome}">${C2_V1_OUTCOME[last.outcome] || "Objectif précédent sans verdict"} : ${esc(last.label)}, cible ${esc(last.target_text)} (${last.progress?.met ?? "?"}/${last.progress?.counted ?? "?"} parties)${last.progress?.review ? ` ; ${esc(last.progress.review)}` : last.outcome === "inconclusive" ? " ; pas assez de parties au même poste" : ""}.</p>${c2V1Feedback(last)}` : "";
@@ -697,25 +846,26 @@ function c2V1Card(p) {
   }
   if (!g) {
     const rows = V.diagnostic?.rows || [], why = rows.find(r => r.reason)?.reason;
+    if (V.diagnostic?.need && (V.diagnostic.games || 0) < V.diagnostic.need) return c2V1Discover(V, lastTxt);
     // Déjà au niveau sur tout : pas d'objectif à proposer, ce n'est pas un manque de parties
     const atLevel = rows.length && rows.some(r => r.reason === "déjà au niveau de la référence") && rows.every(r => r.reason === "déjà au niveau de la référence" || /suspendu/.test(r.reason || ""));
     const msg = atLevel ? `Pas d'objectif à te proposer : tu es déjà au niveau des repères du coach sur tout ce qu'il suit à ce poste${V.diagnostic?.target_tier ? ` (meilleurs joueurs ${esc(C2_TIER[V.diagnostic.target_tier] || V.diagnostic.target_tier)})` : ""}.`
       : why ? `Pas encore d'objectif : ${esc(why)}.` : "Pas encore d'objectif : joue quelques ranked de plus.";
-    return `<section class="c2-card c2-v1"><p class="label">Mon objectif</p>${lastTxt}<p>${msg}</p>${atLevel || why ? "" : `<p class="fine">Il faut au moins 15 parties classées au même poste.</p>`}${c2V1Erase()}</section>`;
+    return `<section class="c2-card c2-v1"><p class="label">Mon objectif</p>${lastTxt}<p>${msg}</p>${atLevel || why ? "" : `<p class="fine">Il faut au moins 15 parties classées au même poste.</p>`}</section>`;
   }
   // Carte aérée (demande d'Anthony, 27/10) : l'essentiel d'abord (objectif, deux chiffres, ce qu'il faut faire en partie),
   // le détail (repère, règle de réussite, conseils de coachs) replié
   const ref = g.reference?.source === "metric_references" ? `Repère : joueurs ${esc(g.reference.level || "Diamant+")} à ce poste, ${g.reference.quantile === "p50" ? "médiane" : "quart des meilleurs"} ${esc(c2V1Fmt(g, g.reference.value))} (${c2n(g.reference.n)} parties).` : "Repère pédagogique du coach, en attendant assez de données mesurées.";
-  const evs = (V.evaluations || []).filter(e => e.counted);
-  const dots = Array.from({ length: g.evaluation_games }, (_, i) => { const e = evs[i]; return `<span class="c2-v1-dot ${!e ? "todo" : e.met ? "ok" : e.met === false ? "ko" : "na"}" title="${e ? (e.value == null ? "donnée manquante" : esc(c2V1Fmt(g, e.value))) : "à jouer"}"></span>`; }).join("");
+  const evs = c2V1Order((V.evaluations || []).filter(e => e.counted));
+  const dots = Array.from({ length: g.evaluation_games }, (_, i) => { const e = evs[i]; return `<span class="c2-v1-dot ${!e ? "todo" : e.met ? "ok" : e.met === false ? "ko" : "na"}" title="${e ? (e.value == null ? "donnée manquante" : esc(c2V1Fmt(g, e.value))) : "à jouer"}">${e && e.value != null ? `<b>${esc(c2V1Fmt(g, e.value))}</b>` : ""}</span>`; }).join("");
   // L'exercice commence par la cible (« Vise 7,8 … ») déjà affichée en grand : on ne garde que le geste à faire
   const how = (g.exercise || "").replace(/^Vise [^.]*\.\s*/, "") || g.exercise || "";
   const unit = g.unit && g.unit !== "%" ? `<small>${esc(g.unit === "/min" ? " / min" : " " + g.unit)}</small>` : "";
   const seenKey = `${g.id}:${g.status}`, enter = !c2Seen.has(seenKey);
   if (enter) { c2Seen.add(seenKey); setTimeout(c2CountUp, 0); }
-  const tier = c2V1Won(V.history).filter(x => x.metric === g.metric && x.role === g.role).length + 1;
+  const tier = c2V1Won(V.history).filter(x => x.metric === g.metric && x.role === g.role && (x.champion || null) === (g.champion || null)).length + 1;
   if (g.status === "proposed") setTimeout(() => c2Fx("new", g, { tier }), 0);
-  const head = `<p class="label">${g.status === "proposed" ? "Ton prochain objectif" : "Ton objectif en cours"} ${c2AsRole(g.role)}${tier > 1 ? ` · palier ${tier}` : ""}</p>${C2_V1_CATEGORY[g.category] ? `<p class="c2-v1-cat">${esc(C2_V1_CATEGORY[g.category])}</p>` : ""}
+  const head = `<p class="label">${g.status === "proposed" ? "Ton prochain objectif" : "Ton objectif en cours"} ${c2AsRole(g.role)}${g.champion ? ` · <b>${esc(c2Name(g.champion))}</b>` : ""}${tier > 1 ? ` · palier ${tier}` : ""}</p>${C2_V1_CATEGORY[g.category] ? `<p class="c2-v1-cat">${esc(C2_V1_CATEGORY[g.category])}</p>` : ""}
     <h3 class="c2-v1-title">${esc(g.label)}</h3>
     <div class="c2-v1-nums"><div><span class="fine">Toi aujourd'hui</span><b><span data-count>${esc(g.baseline_text)}</span>${unit}</b></div><span class="c2-v1-arrow" aria-hidden="true">→</span><div class="goal"><span class="fine">${g.direction === "lower" ? "Au plus" : "Ta cible"}</span><b><span data-count data-delay="250">${esc(g.target_text)}</span>${unit}</b></div></div>`;
   // Conseils sourcés rédigés en français (non traduits) : en anglais, le bloc entier reste en français, annoncé comme tel,
@@ -725,12 +875,12 @@ function c2V1Card(p) {
     ${tips.length ? `<details class="more c2-fold" data-fold="v1-tips"${c2ui.fold?.["v1-tips"] ? " open" : ""}><summary>Ce qu'en disent les coachs (${tips.length})</summary><ul class="c2-tiplist"${window.LANG === "en" ? ' lang="fr" translate="no"' : ""}>${tips.map(c2Tip).join("")}</ul></details>` : ""}`;
   const howHtml = how ? `<div class="c2-v1-ex"><span class="label">En partie, ${c2AsRole(g.role)}</span><p>${gloss(esc(how))}</p></div>` : "";
   const body = g.status === "proposed"
-    ? `${howHtml}<button class="btn primary" data-action="c2-v1-start" data-id="${esc(g.id)}">Je commence</button>${more}`
+    ? `${howHtml}<button class="btn primary c2-wide" data-action="c2-v1-start" data-id="${esc(g.id)}">Je commence</button>${more}`
     : `<div class="c2-v1-prog"><div class="c2-v1-dots" aria-label="${evs.filter(e => e.met).length} cibles atteintes sur ${evs.length} parties">${dots}</div>
-      <p class="fine">${evs.filter(e => e.met).length} / ${g.success_required} réussites · ${evs.length} / ${g.evaluation_games} parties</p>${c2V1Verdict(g, evs)}</div>
+      <p class="fine">${evs.filter(e => e.met).length} / ${g.success_required} réussites · ${evs.length} / ${g.evaluation_games} parties</p>${c2V1Follow(g, evs)}${c2V1Verdict(g, evs)}</div>
       ${howHtml}${more}
       <button class="btn ghost sm" data-action="c2-v1-sync"${V.busy ? " disabled" : ""}>${V.busy ? "Mise à jour…" : "Mettre à jour mes parties"}</button>`;
-  return `<section class="c2-card c2-v1 c2-v1-live${enter ? " c2-v1-enter" : ""}">${lastTxt}${head}${body}${V.error ? `<p class="fine">${esc(V.error)}</p>` : ""}${c2V1Trophies(V.history)}${c2V1Erase()}</section>`;
+  return `<section class="c2-card c2-v1 c2-v1-live${enter ? " c2-v1-enter" : ""}">${lastTxt}${head}${body}${V.error ? `<p class="fine">${esc(V.error)}</p>` : ""}${c2V1Trophies(V.history)}</section>`;
 }
 // Ce que chaque geste rapporte en partie, dit sans chiffre inventé (écran de validation)
 const C2_V1_WHY = {
@@ -743,7 +893,7 @@ const C2_V1_WHY = {
 const c2V1Why = m => C2_V1_WHY[m] || (/^(cs_|farm_)/.test(m) ? C2_V1_WHY.farm : "");
 // Objectifs maîtrisés, du plus ancien au plus récent : palier = combien de fois ce geste a été validé à ce poste
 const c2V1Won = (history = []) => history.filter(h => h.outcome === "achieved").sort((a, b) => (a.created_at || 0) - (b.created_at || 0))
-  .map((h, i, all) => ({ ...h, tier: all.slice(0, i + 1).filter(x => x.metric === h.metric && x.role === h.role).length }));
+  .map((h, i, all) => ({ ...h, tier: all.slice(0, i + 1).filter(x => x.metric === h.metric && x.role === h.role && (x.champion || null) === (h.champion || null)).length }));
 function c2V1Win(h, history) {
   const won = c2V1Won(history), me = won.find(x => x.id === h.id) || { tier: 1 };
   const evs = (h.evaluations || []).filter(e => e.counted), vals = evs.map(e => e.value).filter(v => v != null);
@@ -782,9 +932,10 @@ function c2V1Verdict(g, evs) {
   const met = evs.filter(e => e.met).length, left = Math.max(0, g.evaluation_games - evs.length), need = g.success_required;
   const games = n => `${n} partie${n > 1 ? "s" : ""}`;
   const state = !left ? ""
-    : met >= need ? `<p class="c2-v1-last achieved">Cible atteinte ${met} fois : c'est assez. Joue encore ${games(left)} pour valider l'objectif.</p>`
+    : met >= need ? `<p class="c2-v1-last achieved">Cible atteinte ${met} fois, le compte est bon. Encore ${games(left)} avant ton bilan.</p>`
     : met + left < need ? `<p class="c2-v1-last">Ce cycle ne sera pas réussi : il reste ${games(left)} et il faudrait encore ${need - met} réussite${need - met > 1 ? "s" : ""}. Ce n'est pas un échec : finis-le, le coach mesure aussi ton progrès et peut relancer le même objectif.</p>`
-    : "";
+    : evs.length ? `<p class="c2-v1-last">${c2L(`Encore ${need - met} réussite${need - met > 1 ? "s" : ""} à faire sur tes ${games(left)} restantes.`.replace("tes 1 partie restantes", "ta dernière partie"), `${need - met} more success${need - met > 1 ? "es" : ""} needed in your ${left} remaining game${left > 1 ? "s" : ""}.`)}</p>` : "";
+  if (g.champion) return `${state}<p class="fine">${c2L(`Seules tes ranked avec ${esc(c2Name(g.champion))} ${c2AsRole(g.role)} comptent. Après 10 parties de suite avec d'autres champions, l'objectif s'arrête sans verdict.`, `Only your ranked games with ${esc(c2Name(g.champion))} ${c2AsRole(g.role)} count. After 10 games in a row on other champions, the goal ends without a verdict.`)}</p>`;
   return `${state}<p class="fine">Seules tes ranked ${c2AsRole(g.role)} comptent : les parties à un autre poste ne font pas avancer le compteur.</p>`;
 }
 // Suppression RGPD de tout ce que le coach garde sur le joueur (DELETE /players/:id), confirmée dans la page
@@ -1770,9 +1921,9 @@ const C2_PATH_N = 10, C2_PATH_BASE = 5;
 function c2PathGames() {
   const P = C2.path, V = c2ui.v1 || {};
   if (!P || !V.pid) return null;
-  if (!c2ui.matches) { c2ui.matches = "busy"; c2V1(`/players/${V.pid}/matches`).then(r => { c2ui.matches = r.matches || []; render(false); }).catch(() => { c2ui.matches = []; }); }
-  if (!Array.isArray(c2ui.matches)) return null;
-  return c2ui.matches.filter(m => m.valid && m.champion === P.champ && m.role === P.role && m.start_ms > P.at).sort((a, b) => a.start_ms - b.start_ms).slice(0, C2_PATH_N);
+  const all = c2V1Matches();
+  if (!all) return null;
+  return all.filter(m => m.valid && m.champion === P.champ && m.role === P.role && m.start_ms > P.at).sort((a, b) => a.start_ms - b.start_ms).slice(0, C2_PATH_N);
 }
 function c2Path(id, pick) {
   const P = C2.path, name = esc(c2Name(id)), role = C2_V1_ROLE[pick.role] || pick.role;
@@ -1827,7 +1978,7 @@ function c2Champion(id) {
   const fold = (title, n, body, open = false) => `<details class="more"${open ? " open" : ""}><summary>${title}${n ? ` (${n})` : ""}</summary>${body}</details>`;
   return `<div class="c2-duel">${c2Img(id, "c2-av xl")}</div>${c2ChampMe(id)}${c2Builds(id)}
     <section class="c2-card c2-learn"><p class="label">Apprendre ${esc(name)}</p>
-      ${coaching.length ? fold("Astuces de Riot et des coachs", coaching.length, `<ul class="c2-tiplist">${coaching.map(c2Tip).join("")}</ul>`, true) : ""}
+      ${coaching.length ? `<ul class="c2-tiplist">${coaching.slice(0, 2).map(u => c2Tip(u)).join("")}</ul>${coaching.length > 2 ? fold(c2L("Autres astuces de coachs", "More coach tips"), coaching.length - 2, `<ul class="c2-tiplist">${coaching.slice(2).map(u => c2Tip(u)).join("")}</ul>`) : ""}` : ""}
       ${fold("Le jouer", official.length, official.length ? `<ul class="c2-tiplist">${official.map(c2Tip).join("")}</ul>` : `<p class="fine">Riot ne publie pas de conseils officiels pour ${esc(name)}. Des pages officielles sont en cours d'analyse.</p>`)}
       ${fold("L'affronter", t.against.length, t.against.length ? `<ul class="c2-tiplist">${t.against.map(c2Tip).join("")}</ul>` : `<p class="fine">Pas encore de conseil vérifié.</p>`)}
       ${vids.length ? fold("Vidéos", vids.length, c2VideoList(vids)) : ""}
@@ -2208,6 +2359,17 @@ document.addEventListener("click", async e => {
   if (!a) return;
   const V = (c2ui.v1 ||= {});
   if (a.dataset.action === "c2-v1-sync") c2V1Load(true);
+  if (a.dataset.action === "c2-v1-amb-open") { c2ui.amb = { step: "" }; render(false); document.querySelector(".c2-amb-pick")?.scrollIntoView({ block: "start", behavior: "smooth" }); }
+  if (a.dataset.action === "c2-v1-amb-close") { c2ui.amb = null; render(false); }
+  if (a.dataset.action === "c2-v1-amb-step") { c2ui.amb = { step: a.dataset.id }; render(false); }
+  if (a.dataset.action === "c2-v1-amb-libre") c2AmbitionSet({ type: "libre" });
+  if (a.dataset.action === "c2-v1-amb-rang") c2AmbitionSet({ type: "rang", tier: a.dataset.id });
+  if (a.dataset.action === "c2-v1-amb-point") c2AmbitionSet({ type: "point", point: a.dataset.id });
+  if (a.dataset.action === "c2-v1-amb-champ") c2AmbitionSet({ type: "champion", champion: a.dataset.id });
+  if (a.dataset.action === "c2-v1-amb-name") {
+    const id = c2Id(document.querySelector("#c2-amb-champ")?.value.trim() || "");
+    if (id) c2AmbitionSet({ type: "champion", champion: id }); else { c2ui.amb = { step: "champion", msg: c2L("Champion introuvable : choisis un nom dans la liste.", "Champion not found: pick a name from the list.") }; render(false); }
+  }
   if (a.dataset.action === "c2-v1-rel" || a.dataset.action === "c2-v1-side") {
     const F = ((V.fb ||= {})[a.dataset.id] ||= { side: [] });
     F.comment = document.querySelector(`.c2-v1-comment[data-id="${CSS.escape(a.dataset.id)}"]`)?.value || F.comment;

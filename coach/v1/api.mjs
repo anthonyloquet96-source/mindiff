@@ -16,8 +16,8 @@
 //   POST /api/v1/coach/chat                    (COACH-010)
 
 import { PLATFORMS } from "./riot.mjs";
-import { syncPlayer, mainRole, refsForPlayer } from "./sync.mjs";
-import { prioritize, transition, GOAL_VERSION, OUTCOMES } from "../goals.mjs";
+import { syncPlayer, mainRole, refsForPlayer, setAmbition } from "./sync.mjs";
+import { prioritize, transition, cleanAmbition, latestAmbition, championGames, referenceFor, RULES, GOAL_VERSION, OUTCOMES } from "../goals.mjs";
 import { CATALOG, METRIC_VERSION, formatMetric, labelOf, unitOf } from "../metrics.mjs";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -101,14 +101,23 @@ export async function handleV1({ method, path, query = {}, body = null }, ctx) {
     }
     if (sub === "/diagnostic" && method === "GET") {
       const role = CATALOG && (query.role && /^(TOP|JUNGLE|MIDDLE|BOTTOM|UTILITY)$/.test(query.role) ? query.role : mainRole(metrics));
-      if (!role) return { status: 200, body: { role: null, rows: [], note: "Aucune partie classée valide pour l'instant." } };
-      const tiered = riot ? await refsForPlayer(riot, player, references) : { references: null, tier: null, target: null };
-      return { status: 200, body: { role, metric_version: METRIC_VERSION, tier: tiered.tier, target_tier: tiered.target, rows: prioritize(metrics, role, { references: tiered.references }) } };
+      if (!role) return { status: 200, body: { role: null, rows: [], skills: [], games: 0, need: RULES.minGames, note: "Aucune partie classée valide pour l'instant." } };
+      const tiered = riot ? await refsForPlayer(riot, player, references, latestAmbition(await store.listGoals(player.id))) : { references: null, tier: null, target: null };
+      const rows = prioritize(metrics, role, { references: tiered.references });
+      return { status: 200, body: { role, metric_version: METRIC_VERSION, tier: tiered.tier, target_tier: tiered.target, rows, need: RULES.minGames, games: rows[0]?.games ?? 0, skills: skills(metrics, role, tiered.references) } };
     }
     const goals = await store.listGoals(player.id);
     if (sub === "/goals/active" && method === "GET") {
       const g = goals.find(x => ["active", "evaluating"].includes(x.status)) || goals.find(x => x.status === "proposed") || null;
-      return { status: 200, body: { goal: g ? withLabels(g) : null, evaluations: g ? await store.listEvaluations(g.id) : [] } };
+      return { status: 200, body: { goal: g ? withLabels(g) : null, evaluations: g ? await store.listEvaluations(g.id) : [], ambition: ambitionState(latestAmbition(goals), metrics) } };
+    }
+    // Ambition du joueur : rang, point à améliorer, champion ou choix laissé au coach (coach/goals.mjs, cleanAmbition)
+    if (sub === "/ambition" && method === "POST") {
+      const ambition = cleanAmbition(body?.ambition);
+      if (!ambition) return fail(400, "ambition-invalide", "Ambition inconnue.");
+      const tiered = riot ? await refsForPlayer(riot, player, references, ambition) : { references: null };
+      const g = await setAmbition({ store, playerId: player.id, references: tiered.references, ambition });
+      return { status: 200, body: { goal: g ? withLabels(g) : null, ambition: ambitionState(ambition, metrics) } };
     }
     const sm = sub.match(/^\/goals\/([^/]+)\/start$/);
     if (sm && method === "POST") {
@@ -142,6 +151,24 @@ export async function handleV1({ method, path, query = {}, body = null }, ctx) {
   } catch (e) {
     return fail(e.status && e.status >= 400 && e.status < 600 ? e.status : 500, e.code || "erreur", e.code ? e.message : "Erreur interne.");
   }
+}
+
+// Ambition et, pour un champion, où en est le joueur : parties au poste où il le joue le plus, et nombre requis
+function ambitionState(a, metrics) {
+  if (a?.type !== "champion") return a;
+  const c = championGames(metrics, a.champion);
+  return { ...a, role: c.role, games: c.count, need: RULES.minGames };
+}
+// Ce que le coach sait déjà du joueur à ce poste, sans attendre les 15 parties (mode Découverte) : médiane de chaque mesure
+// entraînable à partir de 5 parties ; le repère seulement à partir de 10. Provisoire, jamais un verdict.
+function skills(metrics, role, references) {
+  const games = metrics.filter(m => m.valid && m.role === role).slice(0, RULES.baselineGames);
+  return Object.entries(CATALOG).filter(([, c]) => c.trainable && c.roles.includes(role) && !/en attente de validation/.test(c.autoReason || "")).map(([k, c]) => {
+    const v = games.map(g => g.metrics[k]?.value).filter(x => x != null);
+    if (v.length < 5) return null;
+    const me = median(v), ref = v.length >= 10 ? referenceFor(k, role, references) : null;
+    return { metric: k, label: labelOf(k, role), unit: unitOf(k, role), direction: c.direction, family: c.family || k, n: v.length, me, me_text: formatMetric(k, me), ref: ref?.value ?? null, ref_text: ref ? formatMetric(k, ref.value) : null, ref_level: ref?.level || null };
+  }).filter(Boolean);
 }
 
 function withLabels(g) {

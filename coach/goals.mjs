@@ -36,6 +36,7 @@ export const RULES = {
   // atteint 70 % du meilleur score de base. Sous ce seuil on consolide : jamais un objectif secondaire juste pour varier.
   // Après un échec ou une alerte, la famille du geste revient au diagnostic une fois ce nombre de parties rejouées au poste
   restGames: 10,
+  championAway: 10,
   rotationNewCategory: 0.25, rotationRestedCategory: 0.15, rotationFloor: 0.7,
 };
 const FLOOR = { cs_at_10: 4, cs_at_15: 6, cs_per_min: 0.4, early_deaths: 0.75, kill_participation: 0.05, vision_per_min: 0.1, xp_at_10: 150, objective_participation: 0.1,
@@ -171,11 +172,63 @@ export function prioritize(games, role, { references = null, exclude = [], quant
   return out.sort((a, b) => (b.eligible - a.eligible) || ((b.score ?? -1) - (a.score ?? -1)) || a.metric.localeCompare(b.metric));
 }
 
+// Ambition du joueur (20/12/2026, idée d'Anthony) : ce qu'il veut travailler en ce moment. Elle oriente le CHOIX de l'objectif ;
+// la cible reste calculée sur ses vraies parties, avec les mêmes règles. Seules les mesures déjà proposées d'elles-mêmes
+// (autoPropose) peuvent devenir un objectif : une ambition n'active jamais une mesure suspendue.
+//   { type: "rang", tier }          : repères du rang visé (coach/v1/sync.mjs, refsForPlayer)
+//   { type: "point", point }        : une famille de gestes (POINTS)
+//   { type: "champion", champion }  : parties sur ce champion seulement, à partir de minGames au même poste
+//   { type: "libre" }               : le coach choisit (comportement d'origine)
+export const POINTS = { "farm-lane": ["cs_at_10", "cs_at_15"], "farm-apres": ["farm_15_25", "cs_per_min"], xp: ["xp_at_10"], vision: ["vision_per_min", "control_wards_20"] };
+const AMBITION_TIERS = ["IRON", "BRONZE", "SILVER", "GOLD", "PLATINUM", "EMERALD", "DIAMOND", "MASTER", "GRANDMASTER", "CHALLENGER"];
+export function cleanAmbition(a) {
+  if (a?.type === "rang" && AMBITION_TIERS.includes(a.tier)) return { type: "rang", tier: a.tier };
+  if (a?.type === "point" && Object.hasOwn(POINTS, a.point)) return { type: "point", point: a.point };
+  if (a?.type === "champion" && /^[A-Za-z0-9]{1,30}$/.test(a.champion || "")) return { type: "champion", champion: a.champion };
+  return a?.type === "libre" ? { type: "libre" } : null;
+}
+// Dernière ambition connue, portée par l'objectif le plus récent (next_ambition : changée pendant un objectif en cours)
+export const latestAmbition = goals => { const g = [...goals].sort((a, b) => b.created_at - a.created_at)[0]; return cleanAmbition(g?.next_ambition) || cleanAmbition(g?.ambition); };
+const sameChampion = (a, b) => String(a || "").toLowerCase() === String(b || "").toLowerCase();
+// Parties valides sur le champion visé, au poste où il est le plus joué
+export function championGames(games, champion) {
+  const own = games.filter(g => g.valid && g.role && sameChampion(g.champion, champion)), by = {};
+  for (const g of own) by[g.role] = (by[g.role] || 0) + 1;
+  const role = Object.keys(by).sort((a, b) => by[b] - by[a] || a.localeCompare(b))[0] || null;
+  return { role, count: role ? by[role] : 0, games: own };
+}
+
+// Objectif selon l'ambition. Si elle ne peut pas donner d'objectif mesuré, le coach choisit et dit pourquoi (ambition_reason).
+export function proposeFor(games, role, { references = null, pastGoals = [], now = Date.now(), ambition = null } = {}) {
+  const a = cleanAmbition(ambition), general = pastGoals.filter(g => !g.champion), opts = { references, pastGoals: general, now };
+  const tag = (r, fit, reason = null) => (r.goal && a ? { ...r, goal: { ...r.goal, ambition: a, ambition_fit: fit, ambition_reason: reason } } : r);
+  if (a?.type === "champion") {
+    const c = championGames(games, a.champion);
+    let reason = "champion-peu-joue";
+    if (c.count >= RULES.minGames) {
+      const r = proposeGoal(c.games, c.role, { ...opts, pastGoals: pastGoals.filter(g => sameChampion(g.champion, a.champion)) });
+      if (r.goal) return tag({ ...r, goal: { ...r.goal, champion: a.champion } }, true);
+      reason = "champion-sans-objectif";
+    }
+    return tag(proposeGoal(games, role, opts), false, reason);
+  }
+  if (a?.type === "point") {
+    const r = proposeGoal(games, role, { ...opts, focus: POINTS[a.point] });
+    if (r.goal) return tag(r, true);
+    const rows = r.diagnostic.filter(x => POINTS[a.point].includes(x.metric));
+    const reason = !rows.length ? "point-autre-poste" : rows.every(x => /^déjà|à moins d'un point|trop proche/.test(x.reason || "")) ? "point-au-niveau" : "point-indisponible";
+    return tag(proposeGoal(games, role, opts), false, reason);
+  }
+  return tag(proposeGoal(games, role, opts), true);
+}
+
 // Contrat d'objectif. Après un cycle « improving », le même objectif repart pour un nouveau cycle (même cible, même départ) ;
 // après un cycle « stable », il repart aussi, sauf si une autre catégorie (ou famille) vaut la rotation (RULES.rotationFloor) :
 // on ne fait pas tourner un joueur en rond sur le même geste (01/11). Après une maîtrise, la métrique repart au 60e centile ;
 // après un échec ou une alerte, sa famille est mise de côté pendant RULES.restGames parties au poste.
-export function proposeGoal(games, role, { references = null, pastGoals = [], now = Date.now() } = {}) {
+// focus : liste de mesures, les seules permises (ambition « améliorer un point »).
+export function proposeGoal(games, role, { references = null, pastGoals = [], now = Date.now(), focus = null } = {}) {
+  const inFocus = rows => (focus ? rows.filter(r => focus.includes(r.metric)) : rows);
   const closed = pastGoals.filter(g => g.role === role && g.outcome).sort((a, b) => b.created_at - a.created_at);
   const last = closed[0];
   const repeat = () => {
@@ -186,10 +239,11 @@ export function proposeGoal(games, role, { references = null, pastGoals = [], no
         status: "proposed", created_at: now, exercise: c.exercise ? c.exercise(last.target, last.role) : null },
     };
   };
-  if (last?.outcome === "improving") return repeat();
-  if (last?.outcome === "stable") {
+  const keep = last && (!focus || focus.includes(last.metric));
+  if (keep && last.outcome === "improving") return repeat();
+  if (keep && last.outcome === "stable") {
     const rows = prioritize(games, role, { references, exclude: [] });
-    const { rotation } = rotate(rows, closed);
+    const { rotation } = rotate(inFocus(rows), closed);
     if (!rotation?.excluded) return repeat();
   }
   // Mise de côté après un échec ou une alerte : toute la famille, tant que le joueur n'a pas rejoué restGames parties au poste
@@ -203,7 +257,7 @@ export function proposeGoal(games, role, { references = null, pastGoals = [], no
   const lastMastered = k => closed.find(g => g.outcome === "achieved" && g.metric === k)?.target ?? null;
   const lastMasteredAt = k => closed.find(g => g.outcome === "achieved" && g.metric === k)?.active_at ?? null;
   const rows = prioritize(games, role, { references, exclude, quantileFor: k => (mastered.has(k) ? RULES.targetQuantileAfterMastery : RULES.targetQuantile), masteredTarget: lastMastered, masteredSince: lastMasteredAt });
-  const { best, rotation } = rotate(rows, closed);
+  const { best, rotation } = rotate(inFocus(rows), closed);
   if (!best) return { goal: null, diagnostic: rows };
   const c = CATALOG[best.metric];
   const win = baselineWindow(games, role);
@@ -289,13 +343,16 @@ export function evaluateGoal(goal, games, now = Date.now()) {
   if (end != null && after.some(g => g.start_ms <= end)) throw Object.assign(new Error("Partie d'évaluation antérieure à la fin de la fenêtre de départ."), { code: "fuite-chronologique" });
   const dir = goal.direction === "higher" ? 1 : -1;
   const rows = [], counted = [];
-  let inRole = 0, offRole = 0, validObs = 0, met = 0, broken = null;
+  let inRole = 0, offRole = 0, offChampion = 0, validObs = 0, met = 0, broken = null;
   for (const g of after) {
     if (!g.valid) { rows.push({ match_id: g.match_id, counted: false, reason: g.invalid_reason }); continue; }
     // Le jeu a changé la mesure : les parties suivantes ne sont plus comparables au départ, le cycle s'arrête ici
     if ((broken = patchBreak(goal, g))) { rows.push({ match_id: g.match_id, counted: false, reason: "patch" }); break; }
     if (g.role !== goal.role) { offRole++; rows.push({ match_id: g.match_id, counted: false, reason: "autre-role" }); if (offRole >= goal.evaluation_games && inRole === 0) break; continue; }
     if (inRole >= goal.evaluation_games) break;
+    // Objectif sur un champion : les autres champions ne comptent pas ; 10 de suite sans lui = le joueur est passé à autre chose
+    if (goal.champion && !sameChampion(g.champion, goal.champion)) { offChampion++; rows.push({ match_id: g.match_id, counted: false, reason: "autre-champion" }); if (offChampion >= RULES.championAway) break; continue; }
+    offChampion = 0;
     inRole++; counted.push(g);
     const v = g.metrics[goal.metric]?.value ?? null;
     const ok = v != null && dir * (v - goal.target) >= 0;
@@ -318,12 +375,12 @@ export function evaluateGoal(goal, games, now = Date.now()) {
     else if (regressSd <= -RULES.regressionSd) outcome = "needs_review";
     else if (deltaSd >= RULES.progressSd) outcome = "improving";
     else outcome = goal.previous_outcome === "stable" ? "failed" : "stable";
-  } else if (broken || (offRole >= goal.evaluation_games && inRole === 0)) outcome = "inconclusive";
+  } else if (broken || offChampion >= RULES.championAway || (offRole >= goal.evaluation_games && inRole === 0)) outcome = "inconclusive";
   for (const r of rows) if (r.counted) r.guardrail_breach = breach.length > 0;
   let next = goal;
-  if ((inRole || offRole) && goal.status === "active") next = transition(goal, "evaluating", now);
+  if ((inRole || offRole || offChampion) && goal.status === "active") next = transition(goal, "evaluating", now);
   if (outcome) next = { ...transition(next.status === "evaluating" ? next : transition(next, "evaluating", now), outcome, now), outcome };
   const review = outcome === "needs_review" ? (breach.length ? `garde-fou dégradé : ${breach.map(k => CATALOG[k].label.toLowerCase()).join(", ")}` : "recul sur la métrique travaillée")
-    : outcome === "inconclusive" ? (broken ? `le patch ${patchName(broken)} a changé cette mesure, la comparaison avec ton départ ne serait pas juste` : "pas assez de parties valides au même poste") : null;
+    : outcome === "inconclusive" ? (offChampion >= RULES.championAway ? `${RULES.championAway} parties de suite avec d'autres champions` : broken ? `le patch ${patchName(broken)} a changé cette mesure, la comparaison avec ton départ ne serait pas juste` : "pas assez de parties valides au même poste") : null;
   return { goal: { ...next, progress: { counted: inRole, valid: validObs, met, needed: goal.success_required, window: goal.evaluation_games, delta_sd: deltaSd, guardrails: guard, review } }, evaluations: rows, outcome };
 }

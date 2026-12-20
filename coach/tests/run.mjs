@@ -1126,6 +1126,61 @@ await t("COACH-007 Après un échec ou une alerte : la mise de côté dure 10 pa
   return `Top et ADC après « échec » ou « à revoir » : famille écartée pendant ${RULES.restGames} parties au poste, puis un objectif revient (avant le 20/12 : plus jamais d'objectif).`;
 });
 
+await t("COACH-011 Ambition : elle oriente le choix, jamais la cible ni un objectif en cours ; sinon le coach choisit et dit pourquoi", "fixture", async () => {
+  const { proposeFor, proposeGoal, evaluateGoal, transition, cleanAmbition, latestAmbition, POINTS, RULES } = await import("../goals.mjs");
+  const { CATALOG } = await import("../metrics.mjs");
+  const { createStore } = await import("../v1/store.mjs");
+  const { handleV1 } = await import("../v1/api.mjs");
+  const { refsForPlayer } = await import("../v1/sync.mjs");
+  // Les points proposés au joueur ne contiennent que des mesures déjà proposées d'elles-mêmes, et le site a les mêmes
+  for (const [k, list] of Object.entries(POINTS)) for (const m of list) assert(CATALOG[m].trainable && CATALOG[m].autoPropose !== false, `${k} : ${m} n'est pas proposable`);
+  const src = await readFile(join(ROOT, "coach2.js"), "utf8"), box = vm.createContext({});
+  vm.runInContext(src.match(/const C2_POINTS = \{[\s\S]*?\n\};/)[0] + "\nthis.P = C2_POINTS;", box);
+  assert(Object.keys(box.P).join() === Object.keys(POINTS).join(), "points différents entre le site et le moteur");
+  for (const [k, x] of Object.entries(box.P)) assert(POINTS[k].includes(x.metric) && [...x.roles].sort().join() === ["TOP", "JUNGLE", "MIDDLE", "BOTTOM", "UTILITY"].filter(r => POINTS[k].some(m => CATALOG[m].roles.includes(r))).sort().join(), `postes du point ${k}`);
+  const game = (i, champion, role = "MIDDLE", x = {}) => ({ match_id: `EUW1_${1000 + i}`, valid: true, role, champion, start_ms: 1000 + i, patch: "16.24", won: true,
+    metrics: { cs_at_10: { value: 50 + (i % 5) }, cs_at_15: { value: 75 + (i % 7) }, cs_per_min: { value: 5 + (i % 4) / 10 }, farm_15_25: { value: 4.5 + (i % 4) / 10 }, xp_at_10: { value: 3600 + 40 * (i % 5) }, vision_per_min: { value: 0.3 + (i % 3) / 100 }, control_wards_20: { value: 0 }, ...x } });
+  const games = Array.from({ length: 30 }, (_, i) => game(30 - i, (30 - i) % 5 < 3 ? "Ahri" : "Syndra")), P = (ambition, o = {}) => proposeFor(games, "MIDDLE", { now: 5000, ambition, ...o }).goal;
+  const free = P(null), libre = P({ type: "libre" }), base = proposeGoal(games, "MIDDLE", { now: 5000 }).goal;
+  assert(JSON.stringify(free) === JSON.stringify(base) && libre.metric === base.metric && libre.target === base.target, "sans ambition, l'objectif a changé");
+  for (const point of Object.keys(POINTS)) { const g = P({ type: "point", point }); assert(g.ambition_fit && POINTS[point].includes(g.metric), `point ${point} : ${g.metric}`);
+    const row = proposeGoal(games, "MIDDLE", { now: 5000 }).diagnostic.find(r => r.metric === g.metric); assert(row.target === g.target && row.baseline === g.baseline, "l'ambition a changé la cible"); }
+  const ahri = P({ type: "champion", champion: "Ahri" }), syndra = P({ type: "champion", champion: "Syndra" });
+  assert(ahri.champion === "Ahri" && ahri.ambition_fit && ahri.baseline_window.games === 18, "objectif champion : " + JSON.stringify(ahri).slice(0, 200));
+  assert(!syndra.champion && !syndra.ambition_fit && syndra.ambition_reason === "champion-peu-joue" && syndra.metric === base.metric, "champion trop peu joué");
+  const strong = games.map(g => ({ ...g, metrics: { ...g.metrics, vision_per_min: { value: 2 } } })), vis = proposeFor(strong, "MIDDLE", { now: 5000, ambition: { type: "point", point: "vision" } }).goal;
+  assert(vis && !vis.ambition_fit && vis.ambition_reason === "point-au-niveau" && vis.metric !== "vision_per_min", "point déjà au niveau");
+  const top = proposeFor(games.map(g => ({ ...g, role: "TOP" })), "TOP", { now: 5000, ambition: { type: "point", point: "xp" } }).goal;
+  assert(top && top.ambition_reason === "point-autre-poste", "point d'un autre poste");
+  // Évaluation : seules les parties avec le champion comptent ; dix de suite sans lui arrêtent l'objectif sans verdict
+  const on = { ...transition(ahri, "active", 6000) }, after = (n, c, from = 7000, v = 99) => Array.from({ length: n }, (_, i) => game(from + i, c, "MIDDLE", { [ahri.metric]: { value: ahri.metric === "xp_at_10" ? 9999 : v } }));
+  const mixed = evaluateGoal(on, [...after(3, "Syndra"), ...after(3, "Ahri", 7010), ...games]);
+  assert(!mixed.outcome && mixed.goal.progress.counted === 3 && mixed.evaluations.filter(r => r.reason === "autre-champion").length === 3, "parties d'un autre champion comptées");
+  assert(evaluateGoal(on, [...after(4, "Syndra"), ...after(5, "Ahri", 7010), ...games]).outcome === "achieved", "objectif champion jamais validé");
+  const gone = evaluateGoal(on, [...after(1, "Ahri"), ...after(RULES.championAway, "Syndra", 7010), ...games]);
+  assert(gone.outcome === "inconclusive" && /autres champions/.test(gone.goal.progress.review), "objectif champion bloqué");
+  assert([null, {}, { type: "rang", tier: "BOIS" }, { type: "point", point: "toString" }, { type: "champion", champion: "<x>" }, { type: "autre" }].every(a => cleanAmbition(a) === null), "ambition invalide acceptée");
+  // Rang visé : ses repères, s'il est au-dessus du rang actuel ; sinon la règle d'origine (le rang juste au-dessus)
+  const refs = { PLATINUM: { a: 1 }, DIAMOND: { a: 2 } }, riot = { call: async () => [{ queueType: "RANKED_SOLO_5x5", tier: "GOLD" }] };
+  assert((await refsForPlayer(riot, {}, refs, { type: "rang", tier: "DIAMOND" })).target === "DIAMOND" && (await refsForPlayer(riot, {}, refs, { type: "rang", tier: "IRON" })).target === "PLATINUM" && (await refsForPlayer(riot, {}, refs)).target === "PLATINUM", "repères du rang visé");
+  // Route : proposé → recalculé à la même place ; démarré → gardé, l'ambition attend le suivant
+  const store = createStore(), pid = (await store.upsertPlayer({ puuid: "x", platform: "euw1" })).id, ctx = { store, riot: null };
+  for (const g of games) await store.putMetrics(pid, g);
+  const post = ambition => handleV1({ method: "POST", path: `/api/v1/players/${pid}/ambition`, body: { ambition } }, ctx), get = async () => (await handleV1({ method: "GET", path: `/api/v1/players/${pid}/goals/active` }, ctx)).body;
+  assert((await post({ type: "x" })).status === 400, "ambition invalide acceptée par la route");
+  const g1 = (await post({ type: "point", point: "farm-lane" })).body.goal, g2 = (await post({ type: "point", point: "vision" })).body.goal;
+  assert(g1.status === "proposed" && POINTS["farm-lane"].includes(g1.metric) && g2.id === g1.id && g2.metric === "vision_per_min" && (await store.listGoals(pid)).length === 1, "objectif proposé non recalculé");
+  await handleV1({ method: "POST", path: `/api/v1/players/${pid}/goals/${g2.id}/start` }, ctx);
+  const g3 = (await post({ type: "champion", champion: "Ahri" })).body, now = await get();
+  assert(g3.goal.metric === "vision_per_min" && now.goal.status === "active" && now.goal.target === g2.target && now.ambition.champion === "Ahri" && now.ambition.games === 18 && now.ambition.need === 15, "objectif en cours modifié par l'ambition");
+  assert(latestAmbition(await store.listGoals(pid)).type === "champion", "ambition suivante perdue");
+  // Découverte : mesures dès 5 parties, repère dès 10 ; aucune partie → réponse exploitable
+  const diag = async n => { const s = createStore(), id = (await s.upsertPlayer({ puuid: "y", platform: "euw1" })).id; for (const g of games.slice(0, n)) await s.putMetrics(id, g); return (await handleV1({ method: "GET", path: `/api/v1/players/${id}/diagnostic` }, { store: s, riot: null })).body; };
+  const [d0, d4, d7, d12] = [await diag(0), await diag(4), await diag(7), await diag(12)];
+  assert(d0.need === 15 && d0.games === 0 && d4.games === 4 && !d4.skills.length && d7.skills.length && d7.skills.every(s => s.ref == null) && d12.skills.some(s => s.ref_text), "mesures du mode Découverte");
+  return "point, champion et rang orientent le choix avec la même cible ; trop peu joué, déjà au niveau ou autre poste : le coach choisit et le dit ; objectif en cours intact ; 10 parties sans le champion : arrêt sans verdict ; Découverte dès 5 parties.";
+});
+
 await t("COACH-009/010 Conseils de l'objectif : geste mesuré, pas de fin de partie, même sélection sur le site et dans le tuteur", "fixture", async () => {
   const { tipsForGoal } = await import("../v1/tutor.mjs");
   const { CATALOG } = await import("../metrics.mjs");
@@ -1314,6 +1369,10 @@ await t("COACH-004 Stockage Supabase : même parcours que le serveur local, sur 
   await handleV1({ method: "POST", path: `/api/v1/players/${pid}/sync` }, ctx); await ctx.queue.idle();
   await handleV1({ method: "POST", path: `/api/v1/players/${pid}/sync` }, ctx); await ctx.queue.idle();
   assert(counts.match === 16 && objects.size === 16, "parties téléchargées deux fois ou JSON bruts absents");
+  // Ambition gardée dans la colonne extra, sans migration ; changer d'avis ne laisse pas l'ancien champion
+  { const amb = async ambition => { await handleV1({ method: "POST", path: `/api/v1/players/${pid}/ambition`, body: { ambition } }, ctx); return (await handleV1({ method: "GET", path: `/api/v1/players/${pid}/goals/active` }, ctx)).body; };
+    const name = (await store.listMetrics(pid))[0].champion, a = await amb({ type: "champion", champion: name }), b = await amb({ type: "libre" });
+    assert(a.goal.champion === name && a.ambition.champion === name && a.ambition.games === 16 && b.ambition.type === "libre" && !b.goal.champion && b.goal.id === a.goal.id, "ambition perdue sur Supabase : " + JSON.stringify([a.ambition, b.ambition, b.goal.champion])); }
   const g = (await handleV1({ method: "GET", path: `/api/v1/players/${pid}/goals/active` }, ctx)).body.goal;
   assert(g?.status === "proposed" && g.metric === "cs_at_10", "objectif non proposé sur Supabase");
   const st = (await handleV1({ method: "POST", path: `/api/v1/players/${pid}/goals/${g.id}/start` }, ctx)).body.goal;

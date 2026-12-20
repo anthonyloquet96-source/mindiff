@@ -50,7 +50,7 @@ export const RULES = [
   // Combat et carte
   [/\bharcèlement\b/g, "poke"], [/\bharceler\b/g, "poke"], [/\bharcèle(?:s|nt)?\b/g, "poke"], [/\bharcelez\b/g, "pokez"],
   [/\bcombats d'équipe\b/g, "teamfights"], [/\bcombat d'équipe\b/g, "teamfight"],
-  [/\bune escarmouche\b/g, "un skirmish"], [/\bescarmouches\b/g, "skirmishs"], [/\bescarmouche\b/g, "skirmish"],
+  [/\bune escarmouche\b/g, "un skirmish"], [/\bl['’]escarmouche\b/g, "le skirmish"], [/\bL['’]escarmouche\b/g, "Le skirmish"], [/\bd['’]escarmouches?\b/g, "de skirmish"], [/\bescarmouches\b/g, "skirmishs"], [/\bescarmouche\b/g, "skirmish"],
   [/\bcontrôle de la carte\b/g, "map control"],
   [/\benvahir\b/g, "invade"], [/\benvahi(?:s|t)\b/g, "invade"],
   [/\bplonger sous (?:la|ta|sa) tourelle\b/g, "dive"], [/\bplonger\b/g, "dive"],

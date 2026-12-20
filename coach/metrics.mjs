@@ -31,6 +31,8 @@ const MIN = 60000;
 const LATE = /baron|nashor|inhib|atakhan|ancien|elder/i;
 // Farm : « vague » seule ne suffit pas (presque tous les conseils de lane la citent) ; un conseil de ward n'est pas un conseil de farm
 const FARM_KB = { kbMatch: /\b(cs|farm\w*|sbires?|last[- ]?hit\w*|freeze|slow ?push|camps?|clear)\b/i, kbMatchRole: { JUNGLE: /\b(camps?|clear\w*|farm\w*|pathing|chemin|full ?clear|cs)\b/i }, kbThemesRole: { JUNGLE: ["lane", "vagues", "jungle"] }, kbAvoid: /baron|nashor|inhib|atakhan|ancien|elder|teamfight|siège|\bwards?\b|balise|jungler adverse|saute|sauter|skip/i };
+// Sbires à 10 et à 15 min : un conseil d'après la phase de lane est hors sujet (20/12)
+const FARM_KB_EARLY = { ...FARM_KB, kbAvoid: /baron|nashor|inhib|atakhan|ancien|elder|teamfight|siège|\bwards?\b|balise|jungler adverse|saute|sauter|skip|après la phase de lane|milieu de partie|mid[- ]?game|fin de partie|late ?game/i };
 
 // Niveau atteint avec une quantité d'XP (paliers cumulés de League of Legends, niveaux 2 à 11)
 const XP_LEVELS = [280, 660, 1140, 1720, 2400, 3180, 4060, 5040, 6120, 7300];
@@ -41,7 +43,7 @@ const levelFor = xp => 1 + XP_LEVELS.filter(x => xp >= x).length;
 export const CATALOG = {
   cs_at_10: {
     label: "Sbires à 10 min", family: "farm", unit: "sbires", direction: "higher", roles: ["MIDDLE", "JUNGLE", "TOP", "BOTTOM"], trainable: true, impact: 0.8, actionability: 0.9,
-    pedagogical: { MIDDLE: 70, TOP: 65, BOTTOM: 70, JUNGLE: 55 }, decimals: 0, kbThemes: ["lane", "vagues"], ...FARM_KB,
+    pedagogical: { MIDDLE: 70, TOP: 65, BOTTOM: 70, JUNGLE: 55 }, decimals: 0, kbThemes: ["lane", "vagues"], ...FARM_KB_EARLY,
     // Jungle : le compteur inclut les monstres (audit du 29/10 : les textes parlaient de wave et d'échanges en lane). Repère à 5:00 mesuré
     // sur 30 000 joueurs Diamant+ : 44 % du farm de 10 min en lane, 48 % en jungle (et non la moitié)
     labelRole: { JUNGLE: "CS à 10 min (sbires et monstres)" }, unitRole: { JUNGLE: "CS" },
@@ -51,7 +53,7 @@ export const CATALOG = {
   },
   cs_at_15: {
     label: "Sbires à 15 min", family: "farm", unit: "sbires", direction: "higher", roles: ["MIDDLE", "JUNGLE", "TOP", "BOTTOM"], trainable: true, impact: 0.7, actionability: 0.8,
-    pedagogical: { MIDDLE: 110, TOP: 100, BOTTOM: 110, JUNGLE: 90 }, decimals: 0, kbThemes: ["lane", "vagues"], ...FARM_KB,
+    pedagogical: { MIDDLE: 110, TOP: 100, BOTTOM: 110, JUNGLE: 90 }, decimals: 0, kbThemes: ["lane", "vagues"], ...FARM_KB_EARLY,
     labelRole: { JUNGLE: "CS à 15 min (sbires et monstres)" }, unitRole: { JUNGLE: "CS" },
     exercise: (t, role) => role === "JUNGLE"
       ? `Vise ${t} CS à 15:00, sbires et monstres : après chaque back, refais les camps sur ton chemin avant de chercher un combat.`

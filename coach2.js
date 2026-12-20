@@ -720,7 +720,7 @@ function c2V1Card(p) {
     <div class="c2-v1-nums"><div><span class="fine">Toi aujourd'hui</span><b><span data-count>${esc(g.baseline_text)}</span>${unit}</b></div><span class="c2-v1-arrow" aria-hidden="true">→</span><div class="goal"><span class="fine">${g.direction === "lower" ? "Au plus" : "Ta cible"}</span><b><span data-count data-delay="250">${esc(g.target_text)}</span>${unit}</b></div></div>`;
   // Conseils sourcés rédigés en français (non traduits) : en anglais, le bloc entier reste en français, annoncé comme tel,
   // plutôt que « When: Ta wave est freezée… »
-  const tips = c2V1Tips(g);
+  const tips = c2V1Tips(g, V.history);
   const more = `<details class="more c2-fold" data-fold="v1-why"${c2ui.fold?.["v1-why"] ? " open" : ""}><summary>Pourquoi cette cible</summary><ul class="c2-v1-why"><li><b>${esc(g.baseline_text)}</b><span>C'est ce que tu fais d'habitude (tes dernières ranked ${esc(C2_V1_ROLE[g.role] || "à ce poste")}).</span></li><li><b>${g.reference?.source === "metric_references" ? esc(c2V1Fmt(g, g.reference.value)) : esc(g.target_text)}</b><span>${g.reference?.source === "metric_references" ? `C'est ce que font les joueurs ${esc(g.reference.level || "Diamant+")} ${g.reference.quantile === "p50" ? "en moyenne" : "les plus forts"}. On y va par petites marches : ${esc(g.target_text)} d'abord.` : "C'est le repère du coach pour ce poste."}</span></li><li><b>${g.success_required}/${g.evaluation_games}</b><span>L'objectif est réussi si tu atteins ${esc(g.target_text)} dans ${g.success_required} de tes ${g.evaluation_games} prochaines ranked. Gagner ou perdre ne compte pas.</span></li></ul></details>
     ${tips.length ? `<details class="more c2-fold" data-fold="v1-tips"${c2ui.fold?.["v1-tips"] ? " open" : ""}><summary>Ce qu'en disent les coachs (${tips.length})</summary><ul class="c2-tiplist"${window.LANG === "en" ? ' lang="fr" translate="no"' : ""}>${tips.map(c2Tip).join("")}</ul></details>` : ""}`;
   const howHtml = how ? `<div class="c2-v1-ex"><span class="label">En partie, ${c2AsRole(g.role)}</span><p>${gloss(esc(how))}</p></div>` : "";
@@ -802,8 +802,10 @@ function c2V1Erase() {
 // recopiés ici et comparés par les tests. Aucun conseil plutôt qu'un conseil hors sujet.
 const C2_V1_LATE = /baron|nashor|inhib|atakhan|ancien|elder/i;
 const C2_V1_FARM = { themes: ["lane", "vagues"], match: /\b(cs|farm\w*|sbires?|last[- ]?hit\w*|freeze|slow ?push|camps?|clear)\b/i, matchRole: { JUNGLE: /\b(camps?|clear\w*|farm\w*|pathing|chemin|full ?clear|cs)\b/i }, themesRole: { JUNGLE: ["lane", "vagues", "jungle"] }, avoid: /baron|nashor|inhib|atakhan|ancien|elder|teamfight|siège|\bwards?\b|balise|jungler adverse|saute|sauter|skip/i };
+// Sbires à 10 et à 15 min : un conseil d'après la phase de lane est hors sujet (20/12)
+const C2_V1_FARM_EARLY = { ...C2_V1_FARM, avoid: /baron|nashor|inhib|atakhan|ancien|elder|teamfight|siège|\bwards?\b|balise|jungler adverse|saute|sauter|skip|après la phase de lane|milieu de partie|mid[- ]?game|fin de partie|late ?game/i };
 const C2_V1_TIPS = {
-  cs_at_10: C2_V1_FARM, cs_at_15: C2_V1_FARM, cs_per_min: C2_V1_FARM,
+  cs_at_10: C2_V1_FARM_EARLY, cs_at_15: C2_V1_FARM_EARLY, cs_per_min: C2_V1_FARM,
   early_deaths: { themes: ["survie", "methode"], match: /gank|\bmort|mourir|meurs|survi|recul|jungler adverse|track|danger|flash|minimap|dispara|\bmia\b|missing/i, avoid: C2_V1_LATE },
   kill_participation: { themes: ["teamfight", "macro"], match: /roam|rejoin|escarmouche|skirmish|combat|teamfight|gank|\baide|\bkills?\b|minimap/i, avoid: C2_V1_LATE },
   vision_per_min: { themes: ["vision", "methode"], match: /\bwards?\b|vision|balise|trinket|contr[ôo]le|sweep|oracle|lentille/i },
@@ -837,24 +839,65 @@ function c2V1Feedback(g) {
     <textarea class="c2-v1-comment" data-id="${esc(g.id)}" maxlength="1000" rows="2" placeholder="Un commentaire ? (facultatif)">${esc(F.comment || "")}</textarea>
     <button class="btn primary sm" data-action="c2-v1-fb-send" data-id="${esc(g.id)}"${F.relevance || F.side?.length ? "" : " disabled"}>Envoyer</button></details>`;
 }
-function c2V1Tips(g) {
+// >>> conseils-objectif (bloc extrait tel quel par les tests et par coach/simulate.mjs)
+// Qualité d'un conseil, de 0 à 85 (20/12, séance de travail avec ChatGPT, formule simplifiée) : statut, précision du « quand »
+// (situation décrite, repère de jeu, chiffre), précision du « comment » (étapes, condition), contre-indication donnée, moins les
+// signalements de la base. Elle mesure si le conseil est précis et bien contrôlé, pas s'il est juste : la justesse reste le travail
+// des règles de fiabilité. La note ne s'affiche pas.
+const C2_TIP_PENALTY = { "contexte-manquant": 20, "ecart-signale": 15, "sur-generalisation": 10, "contenu-ancien": 8, "une-partie": 6, "verification-legere": 4, "lecture-ia": 2, traduction: 2 };
+const C2_TIP_LANDMARK = /\b(waves?|vagues?|sbires?|canon|camps?|wards?|balises?|tourelles?|tours?|pv|mana|dragon|baron|h[ée]raut|larves|niveau|minutes?|min|back|rappel|jungler|buff|buisson|rivi[èe]re|objectif|ult\w*|flash)\b/i;
+function c2TipQuality(u) {
+  const when = u.use?.when || "", how = u.use?.how || [];
+  let q = (u.status === "exploitable" ? 30 : 18) + (u.context?.queue === "solo" ? 5 : 0)
+    + (when.length >= 40 ? 10 : when ? 5 : 0) + (C2_TIP_LANDMARK.test(when) ? 10 : 0) + (/\d/.test(when) ? 5 : 0)
+    + Math.min(3, how.length) * 5 + (how.some(x => /\b(si|sinon|sauf|tant que|jusqu'à|dès que)\b/i.test(x)) ? 5 : 0) + (u.use?.notWhen ? 5 : 0);
+  for (const c of new Set((u.flags || []).map(f => f.code))) q -= C2_TIP_PENALTY[c] || 0;
+  return Math.max(0, q);
+}
+// Conseils candidats pour un objectif, par rang : poste exact d'abord, puis exploitables avant provisoires
+function c2V1Ranked(g) {
   const L = C2_V1_TIPS[g.metric], role = { TOP: "top", JUNGLE: "jungle", MIDDLE: "mid", BOTTOM: "bottom", UTILITY: "support" }[g.role];
   if (!L || !COACH) return [];
   const match = L.matchRole?.[g.role] || L.match;
-  const ranked = COACH.units.filter(u => ["exploitable", "provisoire"].includes(u.status) && u.usage !== "correction" && u.nature !== "officiel" && !u.champions?.length && u.use?.when
+  return COACH.units.filter(u => ["exploitable", "provisoire"].includes(u.status) && u.usage !== "correction" && u.nature !== "officiel" && !u.champions?.length && u.use?.when
       && u.context?.queue !== "competition" && u.themes?.some(t => (L.themesRole?.[g.role] || L.themes).includes(t)) && (u.roles?.includes("all") || u.roles?.includes(role))
       && !L.avoid?.test(`${u.claim} ${u.use.when}`) && match.test(u.claim))
-    .map(u => ({ u, score: 2 + (u.roles?.includes(role) ? 1 : 0) }))
+    .map(u => ({ u, score: 2 + (u.roles?.includes(role) ? 1 : 0), q: c2TipQuality(u) }))
     .sort((a, b) => b.score - a.score || (a.u.status !== "exploitable") - (b.u.status !== "exploitable") || a.u.id.localeCompare(b.u.id));
-  if (!ranked.length) return [];
-  // Rotation (23/11) : parmi les conseils de même rang que le premier (même poste, même statut), le point de départ dépend
-  // de l'objectif. Il change donc à chaque nouveau cycle et reste fixe pendant le cycle. Les rangs inférieurs ne passent jamais devant.
-  const top = ranked.filter(x => x.score === ranked[0].score && x.u.status === ranked[0].u.status);
-  let h = 0;
-  for (const ch of String(g.id || "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
-  const start = top.length > 2 ? h % top.length : 0;
-  return [...top.slice(start), ...top.slice(0, start), ...ranked.slice(top.length)].slice(0, 2).map(x => x.u);
 }
+// Les 2 conseils d'un objectif. seen : conseils déjà montrés à ce joueur (identifiant → numéro du cycle où il l'a vu).
+//  1. un conseil jamais vu passe avant un conseil déjà vu ; s'il faut en remontrer un, le plus ancien d'abord ;
+//  2. à nouveauté égale, le rang (poste exact, puis exploitable) : un conseil d'un autre rang ne passe jamais devant ;
+//  3. dans le premier rang, les mieux notés (à 10 points du meilleur) tournent selon l'objectif : deux joueurs n'ont pas
+//     forcément les mêmes, et l'objectif garde les siens pendant tout le cycle ;
+//  4. le second conseil vient d'une autre source que le premier quand c'est possible.
+function c2V1Pick(g, seen) {
+  const ranked = c2V1Ranked(g);
+  if (!ranked.length) return [];
+  const fresh = ranked.filter(x => !seen.has(x.u.id)), old = ranked.filter(x => seen.has(x.u.id)).sort((a, b) => seen.get(a.u.id) - seen.get(b.u.id));
+  let order = old;
+  if (fresh.length) {
+    const tier = fresh.filter(x => x.score === fresh[0].score && x.u.status === fresh[0].u.status).sort((a, b) => b.q - a.q || a.u.id.localeCompare(b.u.id));
+    const band = tier.filter(x => x.q >= tier[0].q - 10);
+    let h = 0;
+    for (const ch of String(g.id || "")) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+    const start = band.length > 2 ? h % band.length : 0;
+    order = [...band.slice(start), ...band.slice(0, start), ...tier.slice(band.length), ...fresh.filter(x => !tier.includes(x)), ...old];
+  }
+  const src = x => x.u.evidence?.[0]?.content || x.u.id;
+  const first = order[0], second = order.slice(1).find(x => !seen.has(x.u.id) === !seen.has(first.u.id) && x.score === first.score && x.u.status === first.u.status && src(x) !== src(first)) || order[1];
+  return [first, second].filter(Boolean).map(x => x.u);
+}
+// past : les objectifs précédents du joueur (V.history). Ce qu'ils ont montré est recalculé dans l'ordre, sans rien stocker :
+// le résultat est le même sur tous les appareils du joueur.
+function c2V1Tips(g, past = []) {
+  const seen = new Map();
+  [...past].filter(h => h && h.id !== g.id && h.metric && (g.created_at == null || h.created_at == null || h.created_at <= g.created_at))
+    .sort((a, b) => (a.created_at ?? 0) - (b.created_at ?? 0))
+    .forEach((h, i) => c2V1Pick(h, seen).forEach(u => seen.set(u.id, i)));
+  return c2V1Pick(g, seen);
+}
+// <<< conseils-objectif
 // Gestes travaillés (métrique + poste) : niveau de départ, niveau récent et écart en écart-type personnel ;
 // partagé par « Ta progression » et « Ta semaine »
 function c2V1Skills(V) {

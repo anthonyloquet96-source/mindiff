@@ -35,7 +35,7 @@ const gauss = r => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r(
 async function loadTips() {
   const src = await readFile(new URL("../coach2.js", import.meta.url), "utf8");
   const from = src.indexOf("const C2_V1_LATE"), to = src.indexOf("// Résultat d'un cycle de 5 parties");
-  const fn = src.match(/function c2V1Tips\(g\) \{[\s\S]*?\n\}\n/)?.[0];
+  const fn = src.match(/\/\/ >>> conseils-objectif[\s\S]*?\/\/ <<< conseils-objectif/)?.[0];
   if (from < 0 || to < 0 || !fn) throw new Error("c2V1Tips introuvable dans coach2.js");
   const COACH = JSON.parse(await readFile(BASE, "utf8"));
   const ctx = vm.createContext({});
@@ -94,7 +94,7 @@ function runPlayer(pl, T) {
       if (ev.outcome) break;
     }
     now = t;
-    const shown = T.tips(goal).map(u => u.id);
+    const shown = T.tips(goal, past).map(u => u.id);
     log.push({ cycle: cy, metric: goal.metric, target: goal.target, baseline: goal.baseline, ref: goal.reference?.value, goalCycle: goal.cycle, outcome: ev?.outcome || "sans-verdict", tips: shown });
     past.push({ ...ev.goal, created_at: goal.created_at, outcome: ev.outcome });
     if (!ev.outcome) break;

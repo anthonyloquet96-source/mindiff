@@ -2,6 +2,34 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-20 (nuit) — séance avec ChatGPT, conseils classés par qualité, mémoire des conseils déjà vus
+
+Demandé par Anthony le 20/12 : travailler avec ChatGPT (6.3 Astra) sur les conseils, Riot, le design, et rendre l'expérience « unique et évolutive ». ChatGPT reste un partenaire de réflexion : chaque point repris ci-dessous a été vérifié ici avant d'être appliqué.
+
+- **Envoyé à ChatGPT** (compte d'Anthony, modèle « 6.3 Astra Élevé », conversation « Audit des conseils MINDIFF ») : un brief du produit et l'export des 839 conseils de coachs utilisables. Aucune donnée de testeur, aucun Riot ID, aucune clé, aucune statistique tirée des clés Riot.
+- **Son audit des conseils** : une formule de classement, 153 identifiants annotés dont 18 « à suspendre », des regroupements de conseils voisins, les cases minces, une mémoire des conseils par joueur, des niveaux de difficulté. Ses deux fichiers (une page HTML, un script Python) n'ont pas été téléchargés.
+- **Ses 18 « à suspendre », relus un par un contre le passage cité de chaque source** :
+  - 9 conseils corrigés par `coach/kb/corrections.json` (11 entrées) : « Sablier de Zoé » → Sablier de Zhonya ; « Visage glacial » → Jeu de jambes ; E de Syndra pendant la projection et non avant ; potions « sous 70 % » contredisant le conseil ; « 3v3 » présenté comme une supériorité numérique ; « en toute sécurité », « systématiquement », « garantit » absents des passages (4 conseils). Noms français vérifiés sur Data Dragon 16.24.1 ;
+  - 1 conseil retiré (`u-ai-yt-AcCpGeCewDM-7`, QSS contre Malzahar) : le passage cité ne soutient pas le conseil ;
+  - 8 laissés tels quels : fidèles à leur source (opinion présentée comme telle). ChatGPT se trompait sur un point : « Protège-bras du savant » est bien le nom français officiel ;
+  - les corrections seront publiées au prochain passage de la veille.
+- **Faute de vocabulaire trouvée au passage** : la mise en jargon joueur écrivait « l'skirmish » (10 fois dans la base publiée). `coach/vocab.mjs` corrigé (« le skirmish », « de skirmish »).
+- **Nouvelle sélection des 2 conseils sous un objectif** (`coach2.js`, bloc « conseils-objectif ») :
+  1. un conseil jamais montré au joueur passe avant un conseil déjà vu ; l'historique est recalculé à partir de ses objectifs précédents, sans rien stocker ;
+  2. à nouveauté égale, le rang d'avant (poste exact, puis exploitable) ;
+  3. dans le premier rang, les conseils les mieux notés (à 10 points du meilleur) tournent selon l'objectif ;
+  4. le second conseil vient d'une autre source que le premier quand c'est possible.
+  - Note de qualité (0 à 85, jamais affichée) : statut, précision du « quand » et du « comment », contre-indication, moins les signalements de la base. Elle mesure la précision, pas la justesse. Inspirée de la formule de ChatGPT, simplifiée.
+  - Sbires à 10 et à 15 min : les conseils « après la phase de lane », « milieu de partie », « late game » sont écartés (même motif côté site et côté catalogue).
+- **Simulation rejouée sur les mêmes 800 joueurs** (avant → après) : mêmes 2 conseils qu'au cycle précédent 4 % → 0 % ; 2 conseils déjà vus 33 % → 2 % (ADC 46 % → 8 %) ; conseils différents vus par joueur 11,6 → 19,6. Conseils que le coach peut montrer sous un objectif : 112 → 372 (235 pour les objectifs proposés automatiquement). 60 tests réussis sur 62, 2 ignorés faute de cache.
+- **Limite** : la pertinence d'un conseil pour un objectif repose toujours sur des mots-clés. Exemple vu à la relecture : un conseil sur le « proxy farming » sort au premier cycle d'un Top qui travaille ses sbires à 10 min. Pas vérifié : l'affichage dans l'espace connecté.
+- **Riot, d'après ChatGPT, vérifié sur developer.riotgames.com le 20/12** :
+  - confirmé : le billet « Hello from Riot DevRel » (décembre 2026, /devrel-update-december-2026.html) parle d'un retard « (4 digit) » de demandes de clés et d'attentes de plus de 12 mois pour certains ; en 2027 l'équipe compte réduire ce retard (pas « le résorber ») ;
+  - confirmé (/docs/portal) : clé personnelle pour le développeur ou une petite communauté privée, pas d'usage public ;
+  - non retrouvé : « il faut une application de production approuvée avant de demander Riot Sign-On » et « relancer plusieurs fois retarde le traitement ». À ne pas répéter comme des faits ;
+  - ses hypothèses, à étudier : accès de démonstration permanent pour le relecteur, vidéo de 90 secondes en anglais, expliquer l'usage de SPECTATOR-V5, vérifier que des conditions d'utilisation existent sur le site.
+- **Design et produit, propositions de ChatGPT non appliquées** (à décider avec Anthony) : carte d'objectif plus courte avec conseils repliés, mode « Découverte » avant 15 parties, suivi visible après chaque partie (« 3/5 »), verdicts qui disent la suite, boutons « Utile · Déjà connu · Pas adapté » sous chaque conseil, parcours « régularité » pour les joueurs au niveau des repères, identifiants de gestes et niveaux de difficulté des conseils.
+
 ## 2026-12-20 (soir) — batterie de simulation, impasse après un échec corrigée
 
 Demandé par Anthony le 20/12 : « plusieurs simulations avec une batterie de test […] détecter des bugs, détecter si un même joueur a toujours les mêmes conseils ».

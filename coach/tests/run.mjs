@@ -1152,10 +1152,10 @@ await t("COACH-009/010 Conseils de l'objectif : geste mesuré, pas de fin de par
   }
   // Rotation sur le site : même objectif → mêmes conseils ; d'un objectif à l'autre, tous les conseils de premier rang finissent par sortir ;
   // un conseil d'un autre rang (tous postes, ou provisoire) ne passe jamais devant ceux du poste
-  const fn = src.match(/function c2V1Tips\(g\) \{[\s\S]*?\n\}\n/)[0];
+  const fn = src.match(/\/\/ >>> conseils-objectif[\s\S]*?\/\/ <<< conseils-objectif/)[0];
   const pool = [1, 2, 3, 4, 5].map(i => u(`u-mid-${i}`, `Selon X : last hit n° ${i} sous tourelle.`, ["lane"], ["mid"]));
   pool.push(u("u-tous", "Selon X : last hit chaque sbire du canon.", ["lane"]), { ...u("u-prov", "Selon X : farm en priorité.", ["lane"], ["mid"]), status: "provisoire" });
-  vm.runInContext(`const COACH = ${JSON.stringify({ units: pool })};\n${fn}\nthis.tips = c2V1Tips;`, ctx);
+  vm.runInContext(`const COACH = ${JSON.stringify({ units: pool })};\n${fn}\nthis.tips = c2V1Tips; this.quality = c2TipQuality;`, ctx);
   const shown = id => [...ctx.tips({ id, metric: "cs_at_10", role: "MIDDLE" })].map(x => x.id);
   const seen = new Set();
   for (let i = 0; i < 40; i++) {
@@ -1167,7 +1167,31 @@ await t("COACH-009/010 Conseils de l'objectif : geste mesuré, pas de fin de par
   assert(seen.size === 5, `rotation incomplète : ${[...seen]}`);
   vm.runInContext(`COACH.units.splice(2, 3)`, ctx);
   assert(shown("x").join() === "u-mid-1,u-mid-2", `sans choix, l'ordre habituel : ${shown("x")}`);
-  return "farm : seul le conseil de last hit (camps en jungle) ; ward, Baron et « pousse ta vague » écartés ; motifs identiques site/tuteur ; rotation des conseils d'un objectif à l'autre, stable pendant un cycle.";
+  // Mémoire des conseils (20/12) : avec l'historique du joueur, un conseil déjà montré ne revient qu'une fois tous les autres vus
+  vm.runInContext(`COACH.units.length = 0; COACH.units.push(...${JSON.stringify(pool)})`, ctx);
+  const past = [], all = [];
+  for (let i = 0; i < 3; i++) {
+    const g = { id: `cycle-${i}`, metric: "cs_at_10", role: "MIDDLE", created_at: i + 1 };
+    const got = [...ctx.tips(g, past)].map(x => x.id);
+    assert(got.length === 2 && got.join() === [...ctx.tips(g, past)].map(x => x.id).join(), "conseils instables avec un historique");
+    assert(!got.some(id => all.includes(id)), `conseil remontré alors qu'il en restait de nouveaux (cycle ${i + 1}) : ${got}`);
+    all.push(...got); past.push(g);
+  }
+  assert(new Set(all).size === 6 && all.slice(0, 5).every(id => id.startsWith("u-mid-")) && all[5] === "u-prov", `ordre de découverte : ${all}`);
+  // 4e cycle : il ne reste qu'un conseil neuf (celui de tous les postes) ; le second est le plus anciennement vu
+  const fourth = [...ctx.tips({ id: "cycle-3", metric: "cs_at_10", role: "MIDDLE", created_at: 4 }, past)].map(x => x.id);
+  assert(fourth[0] === "u-tous" && all.slice(0, 2).includes(fourth[1]), `quand tout a été vu : ${fourth}`);
+  // L'objectif en cours n'entre pas dans son propre historique ; un objectif plus récent non plus
+  const g0 = { id: "cycle-0", metric: "cs_at_10", role: "MIDDLE", created_at: 1 };
+  assert([...ctx.tips(g0, past)].map(x => x.id).join() === [...ctx.tips(g0, [])].map(x => x.id).join(), "l'historique postérieur change les conseils d'un ancien objectif");
+  // Qualité : un conseil précis passe devant un conseil vague du même rang ; les signalements coûtent des points
+  const precise = { ...u("u-a", "Selon X : last hit sous tourelle.", ["lane"], ["mid"]), use: { when: "Ta wave arrive sous ta tourelle avant 10 minutes et le canon est en vie.", how: ["Compte les coups de tourelle.", "Frappe après le deuxième coup si le sbire est un mêlée."], notWhen: "Si tu es zoné." } };
+  const vague = { ...u("u-b", "Selon X : last hit mieux.", ["lane"], ["mid"]), use: { when: "Souvent.", how: [] } };
+  const flagged = { ...precise, id: "u-c", flags: [{ code: "sur-generalisation" }, { code: "sur-generalisation" }, { code: "contenu-ancien" }] };
+  assert(ctx.quality(precise) > ctx.quality(vague) + 20 && ctx.quality(precise) - ctx.quality(flagged) === 18, `qualité : ${ctx.quality(precise)} / ${ctx.quality(vague)} / ${ctx.quality(flagged)}`);
+  vm.runInContext(`COACH.units.length = 0; COACH.units.push(...${JSON.stringify([vague, flagged, precise])})`, ctx);
+  assert(shown("y")[0] === "u-a", `le conseil le plus précis d'abord : ${shown("y")}`);
+  return "farm : seul le conseil de last hit (camps en jungle) ; ward, Baron et « pousse ta vague » écartés ; motifs identiques site/tuteur ; rotation des conseils d'un objectif à l'autre, stable pendant un cycle ; avec l'historique du joueur, aucun conseil remontré tant qu'il en reste de nouveaux ; le plus précis d'abord.";
 });
 
 await t("File de lecture : les vidéos qui comblent un manque des objectifs V1 passent devant, les saisons périmées reculent", "fixture", async () => {

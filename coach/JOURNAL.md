@@ -2,6 +2,12 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-20 (fin) — collecte 26.24 terminée, texte Riot à jour
+
+- **Collecte Diamant+ du patch 26.24 terminée** (17:52, clé personnelle) : 18 500 parties dans `coach/cache/timelines-perso` (3 500 de plus). Recalcul : 17 781 parties Diamant+, 172 champions avec au moins 30 parties ; builds, fiches champions et repères sur le patch 16.24 (3 500 parties sur ce patch, 2 632 sur le 16.23) ; 730 lignes de repères par rang envoyées ; fichiers envoyés au service, manifeste du 20/12 16:59 UTC. 60 tests réussis sur 62, 2 ignorés faute de cache. Pas vérifié : l'affichage dans l'espace connecté.
+- **Texte de la clé personnelle mis à jour sur le portail Riot** (App 897844, accord d'Anthony du 20/12 : « Vas-y fais tout ») : « about 20,900 public EUW ranked matches », « between Oct 27 and Dec 20, repeated after a new patch », « and to check offline which goals are reliable ». 1 405 caractères. Relu après enregistrement : le nouveau texte est en ligne, l'ancien « 8,000 » n'y est plus ; l'application reste « Approved » ; l'App 895430 reste « Pending Review ». La clé n'a été ni lue ni affichée. `coach/etat.mjs` relancé ensuite : clé acceptée.
+- **À revoir par Anthony** : le texte dit toujours « for about two weeks » pour la durée du test ; la date de fin n'est pas fixée.
+
 ## 2026-12-20 (nuit) — séance avec ChatGPT, conseils classés par qualité, mémoire des conseils déjà vus
 
 Demandé par Anthony le 20/12 : travailler avec ChatGPT (6.3 Astra) sur les conseils, Riot, le design, et rendre l'expérience « unique et évolutive ». ChatGPT reste un partenaire de réflexion : chaque point repris ci-dessous a été vérifié ici avant d'être appliqué.

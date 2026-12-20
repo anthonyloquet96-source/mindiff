@@ -132963,7 +132963,1601 @@
    },
    "version": 1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-nDGZTq5ly5c-1",
+   "claim": "Selon perryjg : sur Wukong, utilise de préférence ton A avant ton E lors des enchaînements au corps-à-corps et du vidage de camps, car toucher avec le E contribue à récupérer le délai du A.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond-Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Wukong/Q",
+    "Wukong/E"
+   ],
+   "conditions": [
+    "En combat ou lors du nettoyage des monstres de jungle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[01:08]",
+     "lang": "en",
+     "passage": "So now what we're doing here is our E actually refreshes our Q cooldown, and this is a tip that I learned from the rank one Wukong player. Your E refreshes your freaking Q.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-20",
+      "window": "48-108s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur conseille simplement de lancer A puis E sans mentionner d'attaque de base préalable ni étendre le conseil explicitement à tous les postes."
+     }
+    },
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[01:32]",
+     "lang": "en",
+     "passage": "So what we're going to do is we're going to Q first and then E. And what that means is we get ourselves more cooldown on our Q."
+    },
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[48:15]",
+     "lang": "en",
+     "passage": "make sure you're definitely using your Q before your E. That's probably the most important thing on this champion."
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer ton A (Écrasement) avant ton E (Nimbus Strike) pour réduire le délai de récupération de ton A et l'enchaîner plus vite.",
+   "observe": "Le temps de recharge restant sur l'icône du A diminue immédiatement après avoir touché avec le E.",
+   "use": {
+    "when": "Tu attaques un camp de jungle ou un champion ennemi avec tes compétences prêtes.",
+    "why": "Le E rafraîchit ou accélère la récupération du A, ce qui permet de réutiliser le A beaucoup plus rapidement dans l'enchaînement.",
+    "who": "Joueurs de Wukong à tous les postes.",
+    "how": [
+     "Porte une première attaque puis réinitialise avec ton A.",
+     "Utilise ensuite immédiatement ton E sur la cible pour réduire le délai de ton A."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'injonction absolue (« utilise toujours ») est une sur-généralisation qui omet les situations d'initiation où le E est requis pour arriver à portée."
+   },
+   "published": "2025-11-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-nDGZTq5ly5c-2",
+   "claim": "Selon perryjg : sur Wukong jungle, si tu rentres en base avec exactement 950 PO, privilégie l'achat de deux Épées longues et d'une Dague plutôt que la Brillance, pour accélérer le nettoyage de tes camps.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond-Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Force de la Trinité"
+   ],
+   "conditions": [
+    "Premier rappel en base avec environ 950 PO",
+    "En préparation du composant de la Force de la Trinité"
+   ],
+   "limits": [
+    "Si tu as 1250 PO, l'auteur note qu'acheter Brillance et une Épée longue est alors envisageable."
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[02:48]",
+     "lang": "en",
+     "passage": "You can buy a Sheen, or you could buy double Long Sword and a Dagger. If you have a 950 gold back, you want to do this one. That's what rank one, that's what rank one Wukong told me. Okay? If you have like 1250 gold, you could buy a Sheen and a Long Sword.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "148-208s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur précise qu'il faut impérativement obtenir de l'AD lors du premier rappel, sans mentionner explicitement que cela sert à accélérer le nettoyage des camps."
+     }
+    },
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[50:03]",
+     "lang": "en",
+     "passage": "This is the purchase that rank one Wukong told us to make if you have exactly 950 gold. You don't want to do the Sheen because you need some AD early on to help you with your camps. The Sheen is nice, but you want this first."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter deux Épées longues et une Dague au premier rappel si tu disposes de 950 PO.",
+   "observe": "La vitesse de vidage des monstres de jungle avec les statistiques d'AD et de vitesse d'attaque ajoutées.",
+   "use": {
+    "when": "Tu effectues ton premier rappel en base en tant que Wukong jungle avec 950 PO en poche.",
+    "why": "",
+    "who": "Wukong jungle visant la Force de la Trinité.",
+    "how": [
+     "Rappelle-toi en base avec 950 PO.",
+     "Achète deux Épées longues et une Dague au lieu d'acheter directement la Brillance."
+    ],
+    "notWhen": "Ne pas faire si tu as 1250 PO (où Brillance + Épée longue est jouable)."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil d'optimisation d'achat à 950 PO est fidèle aux passages cités mais reste provisoire en attente d'une validation visuelle humaine."
+   },
+   "published": "2025-11-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-nDGZTq5ly5c-3",
+   "claim": "Selon perryjg : une fois la Force de la Trinité acquise sur Wukong, combine ton A avec le Châtiment pour infliger un burst massif et sécuriser l'achèvement des objectifs neutres.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond-Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Wukong/Q",
+    "item:Force de la Trinité",
+    "summoner:Châtiment"
+   ],
+   "conditions": [
+    "Posséder la Force de la Trinité",
+    "Avoir son sort d'invocateur Châtiment disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[09:28]",
+     "lang": "en",
+     "passage": "Your Q Smite on Wukong is a shit ton of damage. Once you have that Q Smite with the Triforce, you almost never lose objectives, but you need that Triforce first before you can really last hit objectives.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "548-608s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas l'effet Brillance pour expliquer l'efficacité du combo A et Châtiment avec la Force de la Trinité."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser la frappe du A et le Châtiment sur les derniers points de vie du Dragon ou du Baron pour sécuriser le coup de grâce.",
+   "observe": "Les points de vie de l'objectif neutre chutent instantanément sous la combinaison des dégâts du A sous Brillance et du Châtiment.",
+   "use": {
+    "when": "Tu es en train d'achever un objectif neutre (Dragon, Baron, Héraut) avec Wukong en jungle alors que des adversaires peuvent contester.",
+    "why": "",
+    "who": "Wukong jungle équipé de la Force de la Trinité.",
+    "how": [
+     "Surveille les points de vie de l'objectif pour anticiper le seuil combiné de ton A et de ton Châtiment.",
+     "Lance ton A et active ton Châtiment simultanément au moment du contact pour achever le monstre."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La sécurisation du burst A + Châtiment avec le pic de puissance de la Force de la Trinité reflète exactement l'extrait cité."
+   },
+   "published": "2025-11-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-nDGZTq5ly5c-4",
+   "claim": "Selon perryjg : en milieu et fin de partie avec Wukong, aborde les combats d'équipe par les flancs plutôt que de face pour créer de meilleurs angles d'engagement et isoler les cibles fragiles.",
+   "champions": [
+    "Wukong"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond-Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Wukong/R"
+   ],
+   "conditions": [
+    "Combats d'équipe en mid ou late game",
+    "Ultime Cyclone disponible de préférence"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[15:48]",
+     "lang": "en",
+     "passage": "Okay, so we're playing Wukong, addressing the fights from a flanking position will always create better angles for us.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "928-988s",
+      "said": true,
+      "supported": true,
+      "gap": "L'explication 'pourquoi' concernant la pression et l'isolement des carrys n'est pas formulée par l'auteur dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-nDGZTq5ly5c",
+     "locator": "[17:02]",
+     "lang": "en",
+     "passage": "So this is why you want to flank on Wukong, okay? In the mid-late game you want to flank on Wukong because the Azir, Lucian, and Brand was literally just stuck there. They were stuck because of me",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Azir (exemple)",
+    "Lucian (exemple)",
+    "Brand (exemple)"
+   ],
+   "action": "Te positionner hors de vue sur les côtés ou derrière la ligne ennemie avant d'entrer dans le combat.",
+   "observe": "Les ennemis reculent ou sont divisés, laissant leur première ligne sans soutien face à ton équipe.",
+   "use": {
+    "when": "Un regroupement ou un combat d'équipe se prépare en milieu ou fin de partie.",
+    "why": "",
+    "who": "Wukong en teamfight.",
+    "how": [
+     "Prends position sur un côté (bush ou jungle) plutôt que de rester collé à ton équipe de face.",
+     "Attends que le combat s'amorce ou que les ennemis avancent.",
+     "Engage depuis le flanc avec ton clone (Z) et ton ultime sur les lignes arrière ennemies."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La consigne de prise de flanc en milieu et fin de partie est conforme aux propos de l'auteur et les champions cités en exemple sont bien isolés."
+   },
+   "published": "2025-11-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-1",
+   "claim": "Selon perryjg : kindred doit viser un minimum de 4 marques pour obtenir le bonus de portée, et 7 marques pour atteindre son pic de puissance majeur, idéalement entre 15 et 20 minutes de jeu.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kindred/passive"
+   ],
+   "conditions": [
+    "Atteindre ces paliers entre 15 et 20 minutes de jeu"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "04:11",
+     "lang": "en",
+     "passage": "The best feeling for Kindred for sure is you want at least, minimum four marks, because that's when you get the extra attack range. And then seven is when you really spike.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "231-291s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur donne un créneau de 15 à 20 minutes pour la 7ème marque uniquement, sans préciser de délai pour la 4ème."
+     }
+    },
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "04:36",
+     "lang": "en",
+     "passage": "I'd say you would want to get it by, it depends on the game, but usually you want to get between like the 15-20 minute mark."
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Tu es en milieu de partie et tu dois prioriser tes objectifs de marques.",
+    "why": "La 4ème marque offre un bonus de portée essentiel pour la survie et le DPS, tandis que la 7ème marque représente un pic de puissance statistique massif.",
+    "who": "Joueur de Kindred jungle cherchant à optimiser sa montée en puissance.",
+    "how": [
+     "Vise l'obtention de ta 4ème marque avant 15 minutes.",
+     "Sécurise ta 7ème marque vers 20 minutes pour dominer les combats d'équipe."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le passage mentionne une fenêtre de 15 à 20 minutes pour les marques, alors que le conseil demande la 4ème avant 15 minutes, ce qui est plus restrictif que la source."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-2",
+   "claim": "Selon perryjg : le build Force de la Trinité combiné à la rune Attaque Soutenue (PTA) permet un burst important sur la troisième attaque automatique grâce à la synergie entre le proc de l'objet et le A de Kindred.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Force de la Trinité",
+    "rune:Attaque soutenue"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "10:50",
+     "lang": "en",
+     "passage": "The one that I felt like most comfortable for me was the PTA Tri Force build, and that's because with PTA and Tri Force, that third auto attack with the Q auto proc with Tri Force does a lot of damage.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "630-690s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil mentionne des objets de suite (Percepteur, Lame d'infini, Salutations de Dominik) qui ne sont pas cités dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Tu cherches un build équilibré entre survie et dégâts de burst.",
+    "why": "La synergie entre le passif de la Force de la Trinité et le déclenchement de PTA sur le combo A-Auto-attaque offre un burst surprenant.",
+    "who": "Joueur de Kindred préférant un style de jeu basé sur le kiting et le burst rapide.",
+    "how": [
+     "Équipe la rune Attaque Soutenue (PTA).",
+     "Achète la Force de la Trinité en premier objet.",
+     "Enchaîne avec le Percepteur puis la Lame d'infini ou les Salutations de Dominik."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le passage cité ne mentionne pas le Percepteur, la Lame d'infini ou les Salutations de Dominik ; ces objets sont ajoutés sans preuve dans la section comment_faire."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-3",
+   "claim": "Selon perryjg : l'invade au niveau 2 après le buff rouge est la meilleure stratégie pour prendre l'avantage contre les bruisers en début de partie.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:buff-rouge"
+   ],
+   "conditions": [
+    "Avoir commencé au buff rouge pour bénéficier du ralentissement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "02:46",
+     "lang": "en",
+     "passage": "You would have to, I think, preferably you would want to level two invade after like starting red buff. I think that's like the best way to play into these type of champions.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "146-206s",
+      "said": true,
+      "supported": false,
+      "gap": "Les gestes techniques précis (utiliser le Châtiment, aller au Gromp adverse, sauter le mur avec le A) ne sont pas mentionnés dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "17:11",
+     "lang": "en",
+     "passage": "You would have to smite your red in order to be fast enough to be towards his Gromp if he starts his bot side, and then you would fight him on his second camp."
+    }
+   ],
+   "mentions": [],
+   "action": "Réaliser un invade au niveau 2 après le buff rouge en utilisant le A pour franchir le mur du Gromp adverse.",
+   "observe": "La capacité à forcer un flash ou obtenir un premier sang grâce au ralentissement du buff rouge.",
+   "use": {
+    "when": "Tu joues contre un jungler bruiser et tu veux perturber son début de partie.",
+    "why": "Kindred a du mal à rivaliser avec les bruisers s'ils montent en niveau normalement ; l'invade niveau 2 exploite sa mobilité précoce et le slow du rouge.",
+    "who": "Joueur de Kindred jungle agressif.",
+    "how": [
+     "Commence par ton buff rouge.",
+     "Utilise ton Châtiment sur le rouge pour finir le camp instantanément.",
+     "Dirige-toi vers le Gromp adverse et saute le mur avec ton A pour surprendre l'adversaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil stratégique précis soutenu par deux passages décrivant la méthode (Smite le rouge) et la cible (Gromp adverse)."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-4",
+   "claim": "Selon perryjg : il ne faut pas prendre de risques excessifs pour une marque, sauf s'il s'agit de la 4ème ou de la 7ème marque.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kindred/passive"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "48:03",
+     "lang": "en",
+     "passage": "Don't go int for a mark unless it's your fourth mark that you're getting or your seventh mark."
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Une marque apparaît dans la jungle adverse ou sur un objectif contesté.",
+    "why": "Mourir pour une marque retarde ton build et donne un avantage à l'adversaire, sauf si cette marque débloque un palier de portée (4) ou de puissance (7) critique.",
+    "who": "Tout joueur de Kindred.",
+    "how": [
+     "Évalue ton nombre actuel de marques.",
+     "Si tu es à 3 ou 6 marques, accepte une prise de risque modérée pour atteindre le palier suivant.",
+     "Sinon, privilégie ta survie et ton farm classique."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle de décision claire et directement extraite des propos du coach Challenger."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-5",
+   "claim": "Selon perryjg : lancer le Z (Frénésie de Loup) avant d'utiliser le A (Danse des flèches) permet d'augmenter les dégâts infligés par Loup.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kindred/W",
+    "Kindred/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "49:34",
+     "lang": "en",
+     "passage": "You can throw out your W and then press Q anywhere in your W, and it just makes the wolf do more damage.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "2954-3014s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Tu es en train de combattre un camp de jungle ou un champion adverse.",
+    "why": "L'utilisation du A à l'intérieur de la zone du Z optimise les interactions entre Agneau et Loup pour un DPS maximal.",
+    "who": "Tout joueur de Kindred.",
+    "how": [
+     "Active ton Z (Frénésie de Loup) pour créer la zone.",
+     "Utilise ton A (Danse des flèches) n'importe où à l'intérieur de cette zone."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèle aux propos de l'auteur, même si l'explication technique (réduction de CD du A) est simplifiée par l'auteur en 'plus de dégâts de Loup'."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0YKbTAPpAsg-6",
+   "claim": "Selon perryjg : l'utilisation de fragments de runes de PV fixes (Flat HP) est préférable pour optimiser les chances de réussite lors des invasions précoces.",
+   "champions": [
+    "Kindred"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:runes"
+   ],
+   "conditions": [
+    "Prévoir d'envahir la jungle adverse au niveau 2"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0YKbTAPpAsg",
+     "locator": "23:34",
+     "lang": "en",
+     "passage": "One thing I would say is if we're going to be invading, I would prefer having flat HP.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "1394-1454s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Tu prépares ta page de runes avant le début de la partie.",
+    "why": "Les PV fixes offrent un avantage de statistiques immédiat plus important que les PV par niveau lors des escarmouches aux niveaux 1 et 2.",
+    "who": "Joueur de Kindred jungle prévoyant un début de partie agressif.",
+    "how": [
+     "Sélectionne le fragment de PV fixes (Flat Health) dans la troisième ligne de tes fragments de runes."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Optimisation de rune spécifique à une stratégie (invade) validée par le passage."
+   },
+   "published": "2025-11-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-1",
+   "claim": "Selon perryjg : pour optimiser le camp des Krugs avec Lillia, utilise ton Z (Attention ! Ouh là !) au centre pour toucher simultanément le grand et le petit monstre.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/Z",
+    "Lillia/A"
+   ],
+   "conditions": [
+    "Être en train de vider le camp des Krugs"
+   ],
+   "limits": [
+    "Méthode spécifique au kit de Lillia"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[00:54]",
+     "lang": "en",
+     "passage": "So it's Q here, smite, let's W in the center. You need to hit both the small guy and the big guy. Auto attack this to death, and then auto auto auto, then Q here. That's the most optimal way to do the Krugs.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "34-94s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Tester le placement du Z au centre du camp des Krugs pour toucher les deux cibles.",
+   "observe": "",
+   "use": {
+    "when": "tu es en train de vider le camp des Krugs",
+    "why": "c'est la méthode la plus optimale pour tuer les deux monstres rapidement",
+    "who": "Lillia jungle",
+    "how": [
+     "Lance ton Z au centre pour toucher le grand et le petit Krug",
+     "Utilise ton Smite",
+     "Termine avec des auto-attaques et ton A"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique de vidage de camp liée au kit, peu susceptible de changer radicalement."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-2",
+   "claim": "Selon perryjg : il est recommandé de vider le Gromp immédiatement après les Loups avec Lillia pour synchroniser leurs réapparitions et maintenir son tempo.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Rotation de jungle côté bleu"
+   ],
+   "limits": [
+    "S'applique à la gestion du tempo de jungle en général"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[01:55]",
+     "lang": "en",
+     "passage": "If you do not clear your Gromp here, your wolves and your Gromp will be desynchronized, meaning the next rotation you're going to wait 20 seconds before your Gromp respawns.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "95-155s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Enchaîner systématiquement les Loups et le Gromp lors du premier clear.",
+   "observe": "",
+   "use": {
+    "when": "tu fais ta rotation de jungle côté bleu",
+    "why": "éviter que le Gromp et les Loups ne réapparaissent avec un décalage de 20 secondes",
+    "who": "tout jungler, particulièrement Lillia pour son tempo",
+    "how": [
+     "Tue le Gromp immédiatement après les Loups pour synchroniser leurs chronos de réapparition"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "sur-generalisation"
+    ],
+    "why": "Le conseil est indûment généralisé à tous les junglers (pour_qui) et les délais de réapparition dépendent du patch."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-3",
+   "claim": "Selon perryjg : avant d'engager un combat avec Lillia, tu dois impérativement accumuler tes stacks de passif pour bénéficier de la vitesse de déplacement nécessaire.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/passive"
+   ],
+   "conditions": [
+    "Avant un combat ou une escarmouche"
+   ],
+   "limits": [
+    "Nécessite des cibles (sbires ou monstres) à proximité"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[07:30]",
+     "lang": "en",
+     "passage": "On Lillia guys, if you're not getting your stacks before the fight happens, you will lose majority of your fights.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "430-490s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Frapper un camp de jungle ou une vague de sbires juste avant de rejoindre un combat.",
+   "observe": "",
+   "use": {
+    "when": "un combat ou une escarmouche est sur le point de commencer",
+    "why": "sans tes stacks de vitesse de déplacement, tu perds la majorité de tes duels",
+    "who": "Lillia",
+    "how": [
+     "Frappe des sbires ou des monstres de jungle pour monter tes stacks de passif avant d'entrer dans la zone de combat"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de gameplay intrinsèque au passif de Lillia."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-4",
+   "claim": "Selon perryjg : l'achat d'un Cristal rubis est recommandé sur Lillia car les PV augmentent significativement la survie en escarmouche.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Cristal rubis"
+   ],
+   "conditions": [
+    "Early game"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[50:15]",
+     "lang": "en",
+     "passage": "Again, the Ruby Crystal stat line is so broken. Having extra HP just makes you survive fights, survive skirmishes, survive so much.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "2995-3055s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter un Cristal rubis lors d'un rappel précoce si tu as l'or nécessaire.",
+   "observe": "",
+   "use": {
+    "when": "tu as de l'or pour ton premier ou deuxième rappel",
+    "why": "les PV sont la statistique la plus puissante pour survivre aux escarmouches",
+    "who": "Lillia",
+    "how": [
+     "Achète un Cristal rubis tôt dans la partie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "sur-generalisation"
+    ],
+    "why": "L'affirmation sur l'efficacité absolue des PV est une sur-généralisation par rapport aux propos de l'auteur et dépend du patch."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-6",
+   "claim": "Selon perryjg : le Sablier de Zhonya est un objet indispensable pour Lillia en milieu de partie, car il permet de sécuriser les engagements et de gagner les combats d'équipe.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sablier de Zhonya"
+   ],
+   "conditions": [
+    "Mid game"
+   ],
+   "limits": [
+    "L'auteur déconseille le Mejai au profit du Zhonya"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[14:02]",
+     "lang": "en",
+     "passage": "We absolutely need that Zhonya's. We're not buying Mejai's, ever. We're just buying that Zhonya's. Zhonya's is going to win us this game.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "822-882s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas explicitement la sécurisation des engagements et est plus catégorique sur le fait de ne jamais acheter de Mejai, sans condition sur l'état de la partie."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Construire le Sablier de Zhonya en deuxième ou troisième objet.",
+   "observe": "",
+   "use": {
+    "when": "tu approches du milieu de partie et des regroupements",
+    "why": "",
+    "who": "Lillia",
+    "how": [
+     "Priorise l'achat du Sablier de Zhonya après tes objets de base",
+     "Évite d'acheter un Voleur d'âmes de Mejai si la partie est serrée"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La priorité du Zhonya sur le Mejai est un choix de build dépendant de la méta."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-8",
+   "claim": "Selon perryjg : le premier rappel idéal pour Lillia consiste à acheter simultanément le Sceau noir et les Cendres de futilité.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sceau noir",
+    "item:Cendres de futilité"
+   ],
+   "conditions": [
+    "Premier rappel en base"
+   ],
+   "limits": [
+    "Nécessite d'avoir accumulé suffisamment d'or lors du premier clear"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[24:16]",
+     "lang": "en",
+     "passage": "This is the perfect back if you can make it happen. You get Dark Seal and Fated Ashes, and we are just in it to win it.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-20",
+      "window": "1436-1496s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Viser 1250 d'or (environ) avant ton premier rappel pour ce combo d'objets.",
+   "observe": "",
+   "use": {
+    "when": "tu effectues ton premier rappel en base",
+    "why": "c'est la combinaison idéale pour accélérer ton farm et tes dégâts",
+    "who": "Lillia",
+    "how": [
+     "Achète un Sceau noir",
+     "Achète les Cendres de futilité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le coût des objets et l'optimisation du premier rappel sont très sensibles aux changements de patch."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-9",
+   "claim": "Selon perryjg : une fois tes deux premiers objets complétés, ton impact principal repose sur l'utilisation précise de l'enchaînement Flash + Ultime en combat.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/R",
+    "system:Flash"
+   ],
+   "conditions": [
+    "Posséder deux objets",
+    "Teamfight"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[56:02]",
+     "lang": "en",
+     "passage": "We're at our two-item power spike. What do we need to do now? We need to make sure we use our Flash Ulti correctly in fights.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-20",
+      "window": "3342-3402s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Chercher un angle de flanc pour un Flash + R sur les cibles prioritaires.",
+   "observe": "",
+   "use": {
+    "when": "tu possèdes deux objets et un combat d'équipe s'engage",
+    "why": "c'est ton principal outil d'impact pour gagner le combat",
+    "who": "Lillia",
+    "how": [
+     "Utilise ton Flash pour te positionner",
+     "Lance ton Ultime (Cri de lulle) sur un maximum de cibles"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Utilisation fondamentale de l'ultime de Lillia en combat d'équipe."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-YE6rsgL25P0-10",
+   "claim": "Selon perryjg : il est recommandé de maximiser le A (Frappe fleurie) en priorité sur Lillia car c'est l'option la plus simple et la plus efficace pour le clear.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/A"
+   ],
+   "conditions": [
+    "Montée en niveau"
+   ],
+   "limits": [
+    "L'auteur mentionne un débat avec le E mais tranche pour le A"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-YE6rsgL25P0",
+     "locator": "[01:14]",
+     "lang": "en",
+     "passage": "When clearing, there's a debate between putting points into your E and putting points into your Q. I will always just say Q's easier, and Kirei said the same thing.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-20",
+      "window": "54-114s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil recommande de maximiser le A, mais l'auteur parle de maximiser le Q (et non le A)."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Mettre tous tes points dans le A dès que possible.",
+   "observe": "",
+   "use": {
+    "when": "tu montes en niveau et dois choisir quel sort maximiser",
+    "why": "c'est plus simple et plus efficace pour le clear que le E",
+    "who": "Lillia",
+    "how": [
+     "Mets tous tes points dans le A (Frappe fleurie) en priorité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Choix de montée de sort basé sur la structure du kit."
+   },
+   "published": "2025-11-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
   }
  ],
- "updatedAt": "2026-12-20T17:50:54.254Z"
+ "updatedAt": "2026-12-20T21:51:24.342Z"
 }

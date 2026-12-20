@@ -2,7 +2,20 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
-## 2026-12-20 — reprise après un mois : point complet
+## 2026-12-20 (suite) — tier list 26.24, publication du site plus solide
+
+Demandé par Anthony le 20/12 (« Vas-y fais tout », en réponse à la liste des priorités).
+
+- **Tier list Ranked LoL mise à jour sur le patch 26.24** (`data/meta.js`), même méthode que le 07/11 :
+  - sources : MOBA Trainer (mobatrainer.com/lol/tier-list, Émeraude+, « Last updated Dec 16, 2026 », 263 lignes champion + poste) et LoLValue (lolvalue.com/lol-tier-list, 188 195 parties Émeraude+, mise à jour le 20/12). Les deux `robots.txt` relus le 20/12 autorisent ces pages ; pages lues avec notre collecteur, chiffres relevés dans le texte brut ;
+  - règle : tiers S+ et S de MOBA Trainer par poste (plus le tier A en ADC), champions joués dans moins de 1 % des parties à leur poste exclus. Note quand LoLValue place le champion dans ses 5 premiers du poste ;
+  - désaccord signalé sur la page : Sion en jungle, 57,3 % sur MOBA Trainer et 53,5 % sur LoLValue ;
+  - **pas vérifié à l'écran** au moment où cette entrée est écrite.
+- **Accueil** (`app.js`) : quand la tier list date d'un autre patch que le patch courant, le bloc « Méta en bref » l'écrit (« relevé au patch X »). Il l'affichait jusqu'ici sous le numéro du patch courant.
+- **Publication du site** (`.github/workflows/collecte.yml`, avec l'accord d'Anthony du 20/12) : les 12 échecs du mois venaient tous du même point. Le site est envoyé, mais GitHub ne le retrouve pas tout de suite au moment de le publier. Ajout d'un second essai une minute plus tard. Rien d'autre n'est changé dans ce fichier.
+- **Esport** : pas touché. Le bloc affiche un tournoi terminé et « aucun match programmé », ce qui est exact en intersaison. Les données esport viennent du collecteur et d'une saisie à la main : rien n'est inventé.
+
+
 
 Demandé par Anthony le 20/12 (point général, portail Riot, tour du site, mise à jour si rien n'a tourné).
 

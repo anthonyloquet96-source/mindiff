@@ -24,7 +24,7 @@ jobs:
     timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy3.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -75,5 +75,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # Le site vient d'être envoyé : il arrive que GitHub ne le retrouve pas tout de suite (« Fetching artifact metadata failed »,
+      # 12 échecs du 24/11 au 19/12). Premier essai sans faire échouer le passage, second essai une minute plus tard.
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Second essai de publication
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Publier (second essai)
+        id: deploy3
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:36:04.062Z",
+ "generatedAt": "2026-12-20T17:52:30.920Z",
  "rulesLock": {
   "ok": true,
   "changed": [],
@@ -554,7 +554,7 @@
    "lastCount": 15
   }
  },
- "lastDiscovery": "2026-12-20T12:08:54.042Z",
+ "lastDiscovery": "2026-12-20T17:18:12.971Z",
  "failures": [],
  "quarantine": [
   {
@@ -573,28 +573,6 @@
   }
  ],
  "rejected": [
-  {
-   "id": "u-ai-yt-w0I6RgsNiT0-12",
-   "reasons": [
-    {
-     "code": "citation-trop-longue",
-     "why": "Passage de plus de 320 caractères : résumer plutôt que republier."
-    }
-   ],
-   "at": "2026-11-15",
-   "origin": "analyse-automatique"
-  },
-  {
-   "id": "u-ai-yt-jWaDRV5Q5eY-2",
-   "reasons": [
-    {
-     "code": "citation-non-entendue",
-     "why": "c-yt-jWaDRV5Q5eY : passage absent de l'extrait 814-874s relu par gemini-3.8-flash."
-    }
-   ],
-   "at": "2026-11-15",
-   "origin": "analyse-automatique"
-  },
   {
    "id": "u-ai-yt-jWaDRV5Q5eY-3",
    "reasons": [
@@ -2900,10 +2878,38 @@
    ],
    "at": "2026-12-20",
    "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-3",
+   "reasons": [
+    {
+     "code": "citation-non-entendue",
+     "why": "c-yt-X4ShRJaeGac : passage absent de l'extrait 456-516s relu par gemini-3.6-flash."
+    },
+    {
+     "code": "citation-trop-longue",
+     "why": "Passage de plus de 320 caractères : résumer plutôt que republier."
+    }
+   ],
+   "at": "2026-12-20",
+   "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-4",
+   "reasons": [
+    {
+     "code": "citation-non-entendue",
+     "why": "c-yt-X4ShRJaeGac : passage absent de l'extrait 616-676s relu par gemini-3.6-flash."
+    }
+   ],
+   "at": "2026-12-20",
+   "origin": "analyse-automatique"
   }
  ],
  "pending": [
-  "c-yt-Z2gUle8UAIw"
+  "c-yt-nDGZTq5ly5c",
+  "c-yt-0YKbTAPpAsg",
+  "c-yt-YE6rsgL25P0"
  ],
  "review": [
   "u-lucian-2620-ad",
@@ -4073,7 +4079,6 @@
   "u-ai-yt-tlLBXLnoxV4-2",
   "u-ai-yt-tlLBXLnoxV4-3",
   "u-ai-yt-AcCpGeCewDM-4",
-  "u-ai-yt-AcCpGeCewDM-7",
   "u-ai-yt-S2qIBehdJ9E-1",
   "u-ai-yt-S2qIBehdJ9E-2",
   "u-ai-yt-S2qIBehdJ9E-3",
@@ -4691,7 +4696,15 @@
   "u-ai-yt-qa3JKZFeaHs-3",
   "u-ai-yt-0iPb5vwtUNk-1",
   "u-ai-yt-0iPb5vwtUNk-2",
-  "u-ai-yt-u7ZsBlWjELs-3"
+  "u-ai-yt-u7ZsBlWjELs-3",
+  "u-ai-yt-Z2gUle8UAIw-1",
+  "u-ai-yt-Z2gUle8UAIw-2",
+  "u-ai-yt-Z2gUle8UAIw-3",
+  "u-ai-yt-X4ShRJaeGac-1",
+  "u-ai-yt-X4ShRJaeGac-2",
+  "u-ai-yt-X4ShRJaeGac-5",
+  "u-ai-yt-X4ShRJaeGac-6",
+  "u-ai-yt-X4ShRJaeGac-7"
  ],
  "contested": [],
  "retired": [
@@ -4769,6 +4782,11 @@
    "id": "u-dd-rammus-a3",
    "reason": "Conseil officiel périmé : il cite « Secousses », une compétence que Rammus n'a plus (son ultime actuel dans Data Dragon 16.22.1 est « Frappe ascendante »). Riot ne l'a pas mis à jour. https://ddragon.leagueoflegends.com/cdn/16.22.1/data/fr_FR/champion/Rammus.json",
    "by": "Claude Code (série de contrôle sur texte du 10/11, délégation d'Anthony du 25/10/2026)"
+  },
+  {
+   "id": "u-ai-yt-AcCpGeCewDM-7",
+   "reason": "Le passage cité ne soutient pas le conseil : le coach y dit être mort pendant l'ultime de Malzahar alors qu'il avait la QSS (« I have QSS... I died during the cast »). Le conseil confondait aussi Cimeterre mercuriel et Ceinture de mercure.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)"
   }
  ],
  "corrections": [
@@ -6909,16 +6927,176 @@
    "after": null,
    "by": "Claude Code (série de contrôle sur texte du 10/11, délégation d'Anthony du 25/10/2026)",
    "reason": "Kit relu sur Data Dragon 16.22.1 : Malheur et Désespoir (passif) : la prochaine compétence de base de Vex effraie les ennemis et interrompt les ruées. https://ddragon.leagueoflegends.com/cdn/16.22.1/data/fr_FR/champion/Vex.json"
+  },
+  {
+   "at": "2026-12-20T16:36:42.413Z",
+   "action": "corrige",
+   "unit": "u-ai-yt--zf1q616s20-4",
+   "field": "claim",
+   "before": "Selon Mysteriaslol : construire un Sablier de Zoé sur Kassadin permet de sauter dans la mêlée avec la Fissure (R) tout en utilisant la stase pour attendre le rechargement de tes compétences.",
+   "after": "Selon Mysteriaslol : construire un Sablier de Zhonya sur Kassadin permet de sauter dans la mêlée avec la Fissure (R) tout en utilisant la stase pour attendre le rechargement de tes compétences.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Nom d'objet faux : la source dit « Zhonya's » ; nom français officiel « Sablier de Zhonya » (Data Dragon 16.24.1, fr_FR)."
+  },
+  {
+   "at": "2026-12-20T16:36:42.417Z",
+   "action": "corrige",
+   "unit": "u-ai-yt--zf1q616s20-4",
+   "field": "use",
+   "before": {
+    "when": "En milieu ou fin de partie lors d'engagements complexes ou face à d'importants dégâts physiques.",
+    "why": "La stase protège Kassadin après son saut initial et lui donne le temps de récupérer le délai de récupération de son ultime et de ses compétences.",
+    "who": "Joueur de Kassadin mid",
+    "how": [
+     "Acheter le Sablier de Zoé",
+     "Utiliser le R pour sauter au combat",
+     "Activer la stase du Sablier de Zoé pour attendre la recharge des sorts"
+    ],
+    "notWhen": ""
+   },
+   "after": {
+    "when": "En milieu ou fin de partie lors d'engagements complexes ou face à d'importants dégâts physiques.",
+    "why": "La stase protège Kassadin après son saut initial et lui donne le temps de récupérer le délai de récupération de son ultime et de ses compétences.",
+    "who": "Joueur de Kassadin mid",
+    "how": [
+     "Acheter le Sablier de Zhonya",
+     "Utiliser le R pour sauter au combat",
+     "Activer la stase du Sablier de Zhonya pour attendre la recharge des sorts"
+    ],
+    "notWhen": ""
+   },
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Nom d'objet faux : la source dit « Zhonya's » ; nom français officiel « Sablier de Zhonya » (Data Dragon 16.24.1, fr_FR)."
+  },
+  {
+   "at": "2026-12-20T16:36:42.423Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-HY0ZBCnJubg-2",
+   "field": "claim",
+   "before": "Selon Chreak : jouer Akali avec le Visage glacial (Fleet Footwork) et Second Souffle (Second Wind) avec un bouclier de Doran permet de ne pas perdre sa phase de lane contre les mages.",
+   "after": "Selon Chreak : jouer Akali avec Jeu de jambes (Fleet Footwork) et Second Souffle (Second Wind) avec un bouclier de Doran permet de ne pas perdre sa phase de lane contre les mages.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Nom de rune faux : Fleet Footwork se nomme « Jeu de jambes » en français (Data Dragon 16.24.1, fr_FR), comme l'écrit déjà le « comment »."
+  },
+  {
+   "at": "2026-12-20T16:36:42.426Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-QsVLhis7QGQ-1",
+   "field": "claim",
+   "before": "Selon Mysteriaslol : en tant que Syndra contre Yasuo, tu peux interrompre son ultime en lançant ton E (Dispersion des faibles) juste avant d'être projeté en l'air, de sorte que l'onde de choc le frappe pendant qu'il tente de lancer son R.",
+   "after": "Selon Mysteriaslol : en tant que Syndra contre Yasuo, tu peux interrompre son ultime en lançant ton E (Dispersion des faibles) pendant que tu es projeté en l'air, de sorte que l'onde de choc le frappe pendant qu'il tente de lancer son R.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Contresens : le passage dit « See how I E the Yasuo when I'm knocked up », donc pendant la projection, pas avant."
+  },
+  {
+   "at": "2026-12-20T16:36:42.429Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-C1gAFf1_9Os-2",
+   "field": "use",
+   "before": {
+    "when": "pendant l'early game lorsque tu prends des dégâts de poke de ton vis-à-vis en jouant un mage",
+    "why": "De sorte à ce que si vous affrontez un assassin de ne jamais mourir, si vous vous faites gank vous ne mourrez pas et ainsi de suite.",
+    "who": "joueurs de mages sur la voie du milieu",
+    "how": [
+     "Vérifie que tes points de vie descendent sous les 70 % suite à un échange",
+     "Active immédiatement ta potion de soin pour remonter à 100 %",
+     "Maintiens cette habitude pour parer aux ganks et aux agressions surprises"
+    ],
+    "notWhen": "si tu joues un tank ou un combattant avec Bouclier de Doran et Second Souffle qui peut rentabiliser les bas PV"
+   },
+   "after": {
+    "when": "pendant l'early game lorsque tu prends des dégâts de poke de ton vis-à-vis en jouant un mage",
+    "why": "De sorte à ce que si vous affrontez un assassin de ne jamais mourir, si vous vous faites gank vous ne mourrez pas et ainsi de suite.",
+    "who": "joueurs de mages sur la voie du milieu",
+    "how": [
+     "Après un échange, n'attends pas de descendre sous 70 % de tes points de vie",
+     "Active ta potion de soin tout de suite pour rester proche de 100 %",
+     "Maintiens cette habitude pour parer aux ganks et aux agressions surprises"
+    ],
+    "notWhen": "si tu joues un tank ou un combattant avec Bouclier de Doran et Second Souffle qui peut rentabiliser les bas PV"
+   },
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Le « comment » contredisait le conseil et le passage (« vos potions doivent être utilisées au-dessus de 70 % de vos HP pour rester à 100 % »)."
+  },
+  {
+   "at": "2026-12-20T16:36:42.431Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-C9mbXu7HgEA-2",
+   "field": "use",
+   "before": {
+    "when": "Tu es sur une ligne, un ennemi important est mort, et tu vois un adversaire clé réapparaître loin de l'action tandis que tes coéquipiers s'approchent d'une cible.",
+    "why": "Disposer d'un avantage numérique et d'un timing court permet de surprendre l'ennemi avant que ses renforts n'arrivent.",
+    "who": "Joueur ADC en milieu de partie",
+    "how": [
+     "Surveille les positions des ennemis sur la mini-carte pour identifier une situation de supériorité numérique (par exemple un 3v3 ou un 4v3).",
+     "Utilise ton ultime de déplacement ou de vitesse pour rejoindre l'action de manière fulgurante.",
+     "Suis l'engagement de ton support pour enchaîner sur les cibles contrôlées."
+    ],
+    "notWhen": "Ne rejoins pas le combat si l'ennemi manquant peut arriver rapidement ou si le nombre d'adversaires sur place est supérieur ou égal au tien."
+   },
+   "after": {
+    "when": "Tu es sur une ligne, un ennemi important est mort, et tu vois un adversaire clé réapparaître loin de l'action tandis que tes coéquipiers s'approchent d'une cible.",
+    "why": "Disposer d'un avantage numérique et d'un timing court permet de surprendre l'ennemi avant que ses renforts n'arrivent.",
+    "who": "Joueur ADC en milieu de partie",
+    "how": [
+     "Surveille les positions des ennemis sur la mini-carte pour identifier une situation de supériorité numérique (par exemple un 4v3).",
+     "Utilise ton ultime de déplacement ou de vitesse pour rejoindre l'action de manière fulgurante.",
+     "Suis l'engagement de ton support pour enchaîner sur les cibles contrôlées."
+    ],
+    "notWhen": "Ne rejoins pas le combat si l'ennemi manquant peut arriver rapidement ou si le nombre d'adversaires sur place est supérieur ou égal au tien."
+   },
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Un 3v3 n'est pas une supériorité numérique."
+  },
+  {
+   "at": "2026-12-20T16:36:42.434Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-tx6BJ7rbFoA-3",
+   "field": "claim",
+   "before": "Selon 경희대 챌린저 정글러 [비굿펄] : tu peux voler les corbins adverses en toute sécurité si le jungler ennemi vient de gank et doit rentrer à la base, car tu bénéficies d'une fenêtre de 7 secondes correspondant à son rappel.",
+   "after": "Selon 경희대 챌린저 정글러 [비굿펄] : tu peux voler les corbins adverses si le jungler ennemi vient de gank et doit rentrer à la base, car tu bénéficies d'une fenêtre de 7 secondes correspondant à son rappel.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "« En toute sécurité » n'est pas dans le passage : la source parle seulement d'une fenêtre de 7 secondes pendant le back."
+  },
+  {
+   "at": "2026-12-20T16:36:42.436Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-YJtOWRVdwyc-4",
+   "field": "claim",
+   "before": "Selon DovahNDo : pour réussir un dive sous tourelle en toute sécurité, tu dois t'assurer d'avoir au moins six sbires pour pouvoir commencer à attaquer l'adversaire au corps à corps sans prendre trop de dégâts de la tourelle trop tôt.",
+   "after": "Selon DovahNDo : avant un dive sous tourelle, tu dois t'assurer d'avoir au moins six sbires pour pouvoir commencer à attaquer l'adversaire au corps à corps sans prendre trop de dégâts de la tourelle trop tôt.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "« En toute sécurité » n'est pas dans le passage : la source donne un minimum de six sbires, pas une garantie."
+  },
+  {
+   "at": "2026-12-20T16:36:42.439Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-4_t0goUSOA0-9",
+   "field": "claim",
+   "before": "Selon perryjg : achète systématiquement deux Balises de contrôle pour sécuriser le Baron Nashor lorsque ton équipe dispose d'un avantage permettant de le tenter.",
+   "after": "Selon perryjg : achète deux Balises de contrôle pour sécuriser le Baron Nashor lorsque ton équipe dispose d'un avantage permettant de le tenter.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "« Systématiquement » n'est pas dans le passage : la source décrit un achat dans une situation précise (« I want to buy two pink wards here »)."
+  },
+  {
+   "at": "2026-12-20T16:36:42.442Z",
+   "action": "corrige",
+   "unit": "u-ai-yt-6Mtnol53ivM-4",
+   "field": "claim",
+   "before": "Selon 챌린저 미드김홍주 : face à une composition adverse qui fonce sur toi (dive/engage), acheter un Protège-bras du savant en deuxième objet garantit ta survie pour maximiser ton potentiel de dégâts en combat d'équipe.",
+   "after": "Selon 챌린저 미드김홍주 : face à une composition adverse qui fonce sur toi (dive/engage), acheter un Protège-bras du savant en deuxième objet t'aide à survivre pour maximiser ton potentiel de dégâts en combat d'équipe.",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "« Garantit ta survie » dépasse le passage : la source dit qu'elle peut carry le combat si l'adversaire ne l'attrape pas."
+  },
+  {
+   "at": "2026-12-20T16:36:42.445Z",
+   "action": "retire",
+   "unit": "u-ai-yt-AcCpGeCewDM-7",
+   "by": "Claude Code (relecture du 20/12 contre les passages cités, après l'audit de ChatGPT ; délégation d'Anthony du 25/10/2026)",
+   "reason": "Le passage cité ne soutient pas le conseil : le coach y dit être mort pendant l'ultime de Malzahar alors qu'il avait la QSS (« I have QSS... I died during the cast »). Le conseil confondait aussi Cimeterre mercuriel et Ceinture de mercure."
   }
  ],
  "statusLog": [
-  {
-   "at": "2026-10-28T21:30:45.470Z",
-   "unit": "u-ai-yt-2DGVHHI6FLc-2",
-   "from": "exploitable",
-   "to": "provisoire",
-   "why": "c-yt-2DGVHHI6FLc : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet. Avis d'une seule personne : présenté comme tel."
-  },
   {
    "at": "2026-10-28T21:30:45.470Z",
    "unit": "u-ai-yt-2DGVHHI6FLc-3",
@@ -7611,134 +7789,19 @@
    "from": "exploitable",
    "to": "remplacée",
    "why": "Contenu réanalysé."
+  },
+  {
+   "at": "2026-12-20T17:52:30.900Z",
+   "unit": "u-ai-yt-AcCpGeCewDM-7",
+   "from": "provisoire",
+   "to": "retire",
+   "why": "c-yt-AcCpGeCewDM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet. Avis d'une seule personne : présenté comme tel."
   }
  ],
  "costs": {
   "today": 0,
   "month": 0,
   "calls": [
-   {
-    "at": "2026-12-19T21:27:37.367Z",
-    "content": "c-yt--zf1q616s20",
-    "model": "gemini-3-flash-preview",
-    "input": 5867,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:27:51.976Z",
-    "content": "c-yt--zf1q616s20",
-    "model": "gemini-3-flash-preview",
-    "input": 5834,
-    "output": 78,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:28:04.722Z",
-    "content": "c-yt--zf1q616s20",
-    "model": "gemini-3-flash-preview",
-    "input": 5860,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:28:28.566Z",
-    "content": "c-yt--zf1q616s20",
-    "model": "gemini-3-flash-preview",
-    "input": 5884,
-    "output": 68,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:28:45.328Z",
-    "content": "c-yt--zf1q616s20",
-    "model": "gemini-3-flash-preview",
-    "input": 5898,
-    "output": 84,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:29:10.133Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 9241,
-    "output": 4349,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-19T21:29:26.332Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 7749,
-    "output": 2188,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-19T21:29:38.134Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 5851,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:29:50.904Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 5874,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:30:04.792Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 5871,
-    "output": 33,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:30:16.732Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 5867,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:30:31.916Z",
-    "content": "c-yt-lN8wasQCuTg",
-    "model": "gemini-3-flash-preview",
-    "input": 5855,
-    "output": 61,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-19T21:32:11.066Z",
-    "content": "c-yt-mG8l1DSePn8",
-    "model": "gemini-3-flash-preview",
-    "input": 5327,
-    "output": 31328,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-19T21:32:29.871Z",
-    "content": "c-yt-mG8l1DSePn8",
-    "model": "gemini-3-flash-preview",
-    "input": 5066,
-    "output": 1192,
-    "usd": 0
-   },
    {
     "at": "2026-12-20T05:03:46.361Z",
     "content": "c-yt-tYzqjn10QZc",
@@ -8046,6 +8109,128 @@
     "model": "gemini-3.8-flash",
     "input": 5969,
     "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:37:49.926Z",
+    "content": "c-yt-Z2gUle8UAIw",
+    "model": "gemini-3.8-flash",
+    "input": 12091,
+    "output": 4619,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-20T17:39:35.925Z",
+    "content": "c-yt-Z2gUle8UAIw",
+    "model": "gemini-3.6-flash",
+    "input": 7153,
+    "output": 2736,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-20T17:44:59.452Z",
+    "content": "c-yt-Z2gUle8UAIw",
+    "model": "gemini-3-flash-preview",
+    "input": 5936,
+    "output": 75,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:45:43.465Z",
+    "content": "c-yt-Z2gUle8UAIw",
+    "model": "gemini-3.6-flash",
+    "input": 5931,
+    "output": 91,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:46:28.035Z",
+    "content": "c-yt-Z2gUle8UAIw",
+    "model": "gemini-3.6-flash",
+    "input": 5918,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:47:33.264Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 22627,
+    "output": 7503,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-20T17:48:23.107Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 9612,
+    "output": 4211,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-20T17:49:04.612Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 5880,
+    "output": 80,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:49:32.400Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 5923,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:49:49.242Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 5900,
+    "output": 76,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:50:08.223Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3.6-flash",
+    "input": 5920,
+    "output": 106,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:50:20.305Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3-flash-preview",
+    "input": 5924,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:50:34.165Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3-flash-preview",
+    "input": 5904,
+    "output": 81,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-20T17:50:47.890Z",
+    "content": "c-yt-X4ShRJaeGac",
+    "model": "gemini-3-flash-preview",
+    "input": 5950,
+    "output": 77,
     "usd": 0,
     "kind": "verification-extrait"
    }

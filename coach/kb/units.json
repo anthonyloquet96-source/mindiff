@@ -132212,7 +132212,758 @@
    },
    "version": 1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-Z2gUle8UAIw-1",
+   "claim": "Selon perryjg : en tant que jungler, n'essaie pas de secourir une voie en train de perdre lourdement : cela risque de ruiner ta partie. Ignore ses demandes d'aide, sécurise ton propre farm et joue exclusivement avec tes coéquipiers stables ou en avance.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Un coéquipier perd lourdement sa lane et demande de l'aide par des pings",
+    "Au moins un coéquipier dans la partie reste stable ou en avance"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[00:22]",
+     "lang": "en",
+     "passage": "Trying to save your losing lanes is the biggest and fastest way to just completely throw games on the spot. I'm going to show you guys what to do when you have losing lanes.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "2-62s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur préconise d'ignorer les pings mais ne mentionne pas explicitement l'action technique de les muter."
+     }
+    },
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[00:43]",
+     "lang": "en",
+     "passage": "Pretty much guys, if you go to any losing lane, you're walking into a trap, you're going to throw your game, and you have to make sure you avoid them as much as humanly possible."
+    },
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[05:05]",
+     "lang": "en",
+     "passage": "So as long as there's someone who's playing okay, they're not dying a bunch, not inting the game, you can work around them."
+    }
+   ],
+   "mentions": [
+    "Talon (exemple)",
+    "Soraka (exemple)",
+    "Gwen (exemple)"
+   ],
+   "action": "Désactiver les signaux (mute pings) du joueur qui feed et planifier ses déplacements vers les lanes stables ou dominantes.",
+   "observe": "Taux de réussite des ganks et réduction des morts évitables en début/milieu de partie.",
+   "use": {
+    "when": "Un ou plusieurs laners alliés meurent à répétition et spamment des signaux d'aide pendant que d'autres voies tiennent ou gagnent.",
+    "why": "Aller sur une voie qui perd constitue un piège qui donne des morts gratuites et fait perdre la partie au jungler au lieu de capitaliser sur les forces existantes.",
+    "who": "Junglers confrontés à des coéquipiers en grande difficulté.",
+    "how": [
+     "Muter les pings du joueur qui perd et spamme pour ne pas se laisser déconcentrer.",
+     "Refuser d'intervenir sur sa voie et éviter cette zone de la carte.",
+     "Orienter ses escarmouches et ses ganks uniquement autour des alliés qui tiennent leur voie ou qui ont l'avantage."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-04-14",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-Z2gUle8UAIw-2",
+   "claim": "Selon perryjg : conserve une trajectoire stricte de vidage complet de tes camps (full clear) sans dévier tant que ton premier objet majeur n'est pas terminé. Attends de posséder cet objet pour engager des actions proactives ou risquées.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Phase de jeu précédant l'obtention du premier objet complété"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[02:27]",
+     "lang": "en",
+     "passage": "We're going to keep full clearing. We're going to play a structured game around ourselves. We're not going to break off anything from our full clear. This is the standard way to play the game. Once we have completed our items, then we can start breaking off our full clear and we can start doing things.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "127-187s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur explique qu'il faut attendre d'avoir terminé ses objets pour dévier du vidage complet de ses camps, mais il ne détaille pas explicitement la justification énoncée dans le champ « pourquoi »."
+     }
+    },
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[05:26]",
+     "lang": "en",
+     "passage": "But until I get my completed item, I'm going to play a more safe, cautious style of league here, like cautious jungling where I'm just playing for my item, guaranteeing my items, and then I can look for more proactive plays around the map."
+    }
+   ],
+   "mentions": [],
+   "action": "Refuser les escarmouches contestées avant de posséder son premier objet complété et enchaîner ses camps de façon méthodique.",
+   "observe": "Vitesse d'atteinte du premier pic d'objet et CS par minute du jungler.",
+   "use": {
+    "when": "Début de partie avant le premier achat d'objet complété.",
+    "why": "",
+    "who": "Junglers axés sur leurs pics de puissance d'objets.",
+    "how": [
+     "Enchaîner ses séries de camps en vidage complet sans interrompre son cycle.",
+     "Effectuer son rappel en boutique pour acheter son premier objet majeur complété.",
+     "Chercher des escarmouches agressives et des invasions une fois l'objet en inventaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-04-14",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-Z2gUle8UAIw-3",
+   "claim": "Selon perryjg : avant de lancer un objectif neutre majeur comme le baron Nashor, cherche d'abord à forcer et remporter le combat contre l'équipe ennemie afin d'éliminer le risque qu'elle te le vole.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "L'équipe ennemie est en vie et en mesure de venir contester l'objectif"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[18:10]",
+     "lang": "en",
+     "passage": "What we can do is transfer this into a Baron. And the goal is not necessarily to do the Baron, the goal is to fight them.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "1070-1130s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Z2gUle8UAIw",
+     "locator": "[18:41]",
+     "lang": "en",
+     "passage": "But like the idea is you want to fight them before the objective, so then you don't have any any any risk of it getting stolen."
+    }
+   ],
+   "mentions": [],
+   "action": "Attendre l'arrivée adverse autour de la fosse pour initier le combat au lieu de frapper l'objectif.",
+   "observe": "Nombre de barons ou dragons sécurisés sans tentative de vol par le jungler adverse.",
+   "use": {
+    "when": "Prise de position autour d'un objectif majeur (Baron/Dragon) alors que l'équipe adverse conteste.",
+    "why": "Entamer l'objectif sous pression ennemie expose à une prise en sandwich et à un vol ; éliminer les adversaires d'abord garantit l'objectif sans contestation.",
+    "who": "Joueurs et junglers en situation de contester ou de sécuriser un grand objectif neutre.",
+    "how": [
+     "Prendre le contrôle du terrain autour de la fosse d'objectif pour contraindre les ennemis à s'approcher.",
+     "Engager et éliminer les adversaires avant d'attaquer le monstre neutre.",
+     "Sécuriser l'objectif une fois la menace ennemie écartée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2026-04-14",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-1",
+   "claim": "Selon perryjg : sur Kha'Zix, lors du tout premier vide de la jungle (first clear), chercher à isoler les monstres des camps est un piège ; il faut se concentrer sur les grands monstres sans chercher l'isolement.",
+   "champions": [
+    "Kha'Zix"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kha'Zix/passive"
+   ],
+   "conditions": [
+    "Premier vide de la jungle (first clear)"
+   ],
+   "limits": [
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[21:36]",
+     "lang": "en",
+     "passage": "Going for isolation on the first clear is usually a trap.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "1276-1336s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison donnée (« pourquoi ») ainsi que la précision sur les tours ultérieurs de jungle (« a_eviter ») ne sont pas mentionnées dans la vidéo."
+     }
+    },
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[57:32]",
+     "lang": "en",
+     "passage": "for the first clear, going for isolation is definitely a trap. So try not to, you know, focus on isolation for the first clear too much."
+    }
+   ],
+   "mentions": [],
+   "action": "Attaquer directement les grands monstres des camps sans essayer de séparer ou d'isoler les petits monstres lors du premier vide.",
+   "observe": "Un gain de temps et une meilleure consistance sur le temps de nettoyage du premier tour de jungle.",
+   "use": {
+    "when": "Lors du premier tour de nettoyage des camps de jungle en début de partie.",
+    "why": "",
+    "who": "Joueurs de Kha'Zix en jungle.",
+    "how": [
+     "Focaliser ses attaques auto et compétences directement sur le grand monstre du camp.",
+     "Ignorer le positionnement des petits monstres durant le premier vide."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de nettoyage de jungle fidèle aux propos de la source, maintenu au statut provisoire du fait de l'analyse par lecture IA."
+   },
+   "published": "2025-12-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-2",
+   "claim": "Selon perryjg : pour optimiser le camp des Krugs avec Kha'Zix, lancer le Z (W) par-dessus le mur permet de séparer le grand et le petit Krug afin de bénéficier de l'isolation du A (Q) sur le petit puis le grand.",
+   "champions": [
+    "Kha'Zix"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kha'Zix/W",
+    "Kha'Zix/Q"
+   ],
+   "conditions": [
+    "Nettoyage du camp des Krugs"
+   ],
+   "limits": [
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[21:13]",
+     "lang": "en",
+     "passage": "So you can W the Krugs over the wall, and then if you walk away a little bit, you'll separate the Krugs, and then you can get an isolated Q on the small Krug, and then you just focus the big one down.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-20",
+      "window": "1253-1313s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[56:29]",
+     "lang": "en",
+     "passage": "So we're going to W over the wall and then drag it over, and then what usually happens is they'll separate. So you Q this, and then you can kind of just focus the big one down."
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le Z à travers le mur sur les Krugs puis reculer légèrement avant d'attaquer.",
+   "observe": "Les deux Krugs se séparent, permettant de déclencher l'isolement du A.",
+   "use": {
+    "when": "En arrivant au camp des Krugs en tant que Kha'Zix.",
+    "why": "Permet d'isoler le petit Krug pour le tuer d'un A isolé puis de finir le grand Krug également isolé.",
+    "who": "Joueurs de Kha'Zix en jungle.",
+    "how": [
+     "Lancer le Z (W) sur les Krugs par-dessus le mur.",
+     "Reculer de quelques pas pour forcer le petit et le grand Krug à se séparer.",
+     "Utiliser le A (Q) isolé sur le petit Krug puis éliminer le grand."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique d'optimisation du camp des Krugs étayée par la citation, conservée en provisoire en raison du mode d'acquisition IA."
+   },
+   "published": "2025-12-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-5",
+   "claim": "Selon perryjg : sur Kha'Zix, la première évolution prioritaire au niveau 6 est le A (Q) pour maximiser le DPS et la puissance en duel, suivie du R au niveau 11 en cas d'avance pour accentuer le snowball.",
+   "champions": [
+    "Kha'Zix"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kha'Zix/Q",
+    "Kha'Zix/R"
+   ],
+   "conditions": [
+    "Attribution des évolutions aux niveaux 6 et 11"
+   ],
+   "limits": [
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[17:09]",
+     "lang": "en",
+     "passage": "the first evolution is usually Q, mainly for the increased DPS and the dueling power. So, it's pretty much unmatched for giving Kha the lead he needs.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "1009-1069s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[17:09]",
+     "lang": "en",
+     "passage": "The second evolution, we can run either W or R. We run R evolve if we need, you know, if we're strong and we can effectively kill."
+    }
+   ],
+   "mentions": [],
+   "action": "Evoluer le A au niveau 6 puis le R au niveau 11 lorsque la partie est à votre avantage.",
+   "observe": "Une vitesse de nettoyage accrue et une dominance marquée dans les duels 1v1.",
+   "use": {
+    "when": "Au passage des niveaux 6 et 11 sur Kha'Zix.",
+    "why": "L'évolution du A apporte le DPS et la capacité de duel nécessaires pour créer une avance, et le R permet de multiplier les éliminations invisibles.",
+    "who": "Joueurs de Kha'Zix.",
+    "how": [
+     "Evoluer le A (Q) au niveau 6.",
+     "Evoluer le R au niveau 11 si vous êtes en avance et cherchez à tuer les cibles fragiles."
+    ],
+    "notWhen": "Evoluer le R au niveau 11 si votre équipe manque cruellement de contrôle/frontline et a besoin de l'évolution du Z (W) pour peel."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Choix d'évolution des compétences conforme aux propos de l'auteur, classé provisoire en raison de la provenance IA et de la dépendance à la méta."
+   },
+   "published": "2025-12-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-6",
+   "claim": "Selon perryjg : un très léger délai existe lorsqu'un champion adverse s'éloigne de ses alliés avant d'être considéré comme isolé ; lancer le A (Q) de Kha'Zix trop tôt fait perdre le bonus d'isolation.",
+   "champions": [
+    "Kha'Zix"
+   ],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Kha'Zix/passive",
+    "Kha'Zix/Q"
+   ],
+   "conditions": [
+    "Attaque d'une cible se séparant de son groupe ou de sa vague"
+   ],
+   "limits": [
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[28:35]",
+     "lang": "en",
+     "passage": "That's mainly because you used the Q too early. Sometimes it's better to just hold the Q in case the enemy like repositions, and so if you held it for like maybe like half a second there... You would have got the damage off",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "1695-1755s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste ajoute une explication technique sur le fonctionnement interne du jeu (le verrouillage du calcul de l'isolation) que l'auteur ne mentionne pas."
+     }
+    },
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[55:30]",
+     "lang": "en",
+     "passage": "when someone becomes isolated, there's like a brief delay before they become isolated. It's like a very, very small delay."
+    }
+   ],
+   "mentions": [],
+   "action": "Attendre une demi-seconde supplémentaire avant de lancer le A (Q) pour s'assurer que le marqueur d'isolation s'active visuellement sur la cible.",
+   "observe": "L'application effective des dégâts accrus de l'isolation.",
+   "use": {
+    "when": "Lorsqu'un ennemi s'écarte tout juste de ses sbires ou coéquipiers.",
+    "why": "",
+    "who": "Joueurs de Kha'Zix.",
+    "how": [
+     "Temporiser le lancement du A (Q) d'une fraction de seconde.",
+     "Vérifier le marqueur d'isolement avant d'appuyer sur la touche."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Explication du délai d'activation de la mécanique d'isolation et temporisation du Q parfaitement appuyée par les citations."
+   },
+   "published": "2025-12-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-X4ShRJaeGac-7",
+   "claim": "Selon perryjg : les bottes de rang 2 sont un luxe dispensable sur Kha'Zix ; il vaut mieux conserver les bottes de rang 1 et investir rapidement ses pièces d'or dans des objets de dégâts d'attaque (AD).",
+   "champions": [
+    "Kha'Zix"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Achat d'équipement en cours de partie"
+   ],
+   "limits": [
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[51:17]",
+     "lang": "en",
+     "passage": "tier two boots, I think we consider them a luxury, right? All that matters is that you you get your AD and you get your your main items. And if that means, you know, sacrificing the tier two boots for a little bit, then by all means, like you should probably, you know, just sit on the tier one for a bit.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-20",
+      "window": "3057-3117s",
+      "said": true,
+      "supported": true,
+      "gap": "La mention des '20 premières minutes' est une interprétation temporelle de l'analyste, l'auteur parlant simplement de retarder l'achat des bottes de rang 2 au profit des objets de dégâts."
+     }
+    },
+    {
+     "content": "c-yt-X4ShRJaeGac",
+     "locator": "[31:06]",
+     "lang": "en",
+     "passage": "You can just sit on tier one boots for a long time as Kha'Zix. You don't really need to invest in boots so early, but he always likes it."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter les bottes de niveau 1 après le premier objet complet et retarder les bottes de niveau 2 pour acheter des épées longues et objets de dégâts.",
+   "observe": "Un palier de dégâts atteint plus rapidement pour éliminer les cibles en un combo.",
+   "use": {
+    "when": "Lors des retours en base (recalls) pendant les 20 premières minutes.",
+    "why": "Kha'Zix a un besoin critique de dégâts d'attaque (AD) pour valider ses seuils d'assassinat. La vitesse de déplacement des bottes niv 2 peut être compensée par la Lame spectrale de Youmuu.",
+    "who": "Joueurs de Kha'Zix.",
+    "how": [
+     "Acheter les bottes simples de rang 1.",
+     "Conserver l'or pour finaliser les objets majeurs d'AD/Léthalité avant d'améliorer les bottes."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil sur la gestion de l'or et des bottes fidèle au contenu, maintenu en provisoire du fait de l'accès par lecture IA."
+   },
+   "published": "2025-12-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
   }
  ],
- "updatedAt": "2026-12-20T12:36:02.072Z"
+ "updatedAt": "2026-12-20T17:50:54.254Z"
 }

@@ -131949,7 +131949,270 @@
    },
    "version": 1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0iPb5vwtUNk-1",
+   "claim": "Selon 유한 U Han : en jouant Qiyana dans la jungle, prends le E au niveau 3 si une opportunité de gank se présente immédiatement ; sinon, mets un second point dans le Q pour continuer à vider tes camps plus rapidement.",
+   "champions": [
+    "Qiyana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Qiyana/Q",
+    "Qiyana/E"
+   ],
+   "conditions": [
+    "Premier passage dans la jungle avec Qiyana"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0iPb5vwtUNk",
+     "locator": "[01:13]",
+     "lang": "ko",
+     "passage": "여기서 이제 3레벨은 갱 각이 나오면 E를 찍고 그게 아니면 Q를 찍는 건데 지금은 Q를 찍을게요.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-20",
+      "window": "53-113s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur n'explique pas pourquoi le E apporte de la mobilité ou le Q des dégâts de clear, et il n'indique pas de regarder les voies adjacentes."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Au niveau 3 pendant ton premier clear, vérifie l'état des voies adjacentes : monte le E si un gank est jouable, sinon choisis le Q pour optimiser la vitesse de farm.",
+   "observe": "L'impact sur la vitesse de complétion du clear de jungle vs l'opportunité de kill sur une lane avancée.",
+   "use": {
+    "when": "Tu passes niveau 3 pendant le premier vidage de la jungle avec Qiyana.",
+    "why": "",
+    "who": "Qiyana jungle.",
+    "how": [
+     "Regarder les voies adjacentes au moment d'atteindre le niveau 3.",
+     "Si une cible est gankable, attribuer le point de compétence à Audace (E).",
+     "Si aucune opportunité n'apparaît, attribuer le point à Courroux élémentaire / Lame d'Ixtal (Q) et continuer le farm."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'énoncé doit être formellement attribué à l'auteur pour respecter les critères d'une opinion exploitable."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-0iPb5vwtUNk-2",
+   "claim": "Selon 유한 U Han : en fin d'équipement sur Qiyana jungle, l'Ange gardien est le choix par défaut en dernier objet, mais le Crochet de serpent doit le remplacer si l'équipe ennemie dispose d'importants boucliers.",
+   "champions": [
+    "Qiyana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Qiyana",
+    "item:Ange gardien",
+    "item:Crochet de serpent"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0iPb5vwtUNk",
+     "locator": "[03:44]",
+     "lang": "ko",
+     "passage": "그리고 4코어 도미닉, 이제 뭐 신발 하나 갖다 칠게요 일단. 그리고 막코어로는 가엔, 뭐 요런 식으로 좀 많이 가시더라고요 샤벨 님이.",
+     "autoChecked": {
+      "by": "gemini-3.7-flash",
+      "at": "2026-12-20",
+      "window": "204-264s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne justifie pas le choix de l'Ange gardien par la sécurité lors des engagements décisifs."
+     }
+    },
+    {
+     "content": "c-yt-0iPb5vwtUNk",
+     "locator": "[03:52]",
+     "lang": "ko",
+     "passage": "근데 이제 만약에 상대가 막 보호막 밸류가 좀 좋은 애들이에요. 그럼 여기서 가엔이 아니라 독사 정도 갈 수 있을 것 같고."
+    }
+   ],
+   "mentions": [],
+   "action": "Adapter le dernier objet en choisissant le Crochet de serpent si les adversaires ont de gros générateurs de boucliers, ou l'Ange gardien par défaut.",
+   "observe": "La quantité de points de bouclier réduite sur les cibles prioritaires lors des combats d'équipe.",
+   "use": {
+    "when": "Choix du dernier objet complet en fin de partie sur Qiyana jungle.",
+    "why": "",
+    "who": "Qiyana jungle.",
+    "how": [
+     "Vérifier les champions et objets ennemis générateurs de boucliers.",
+     "Si l'adversaire dispose d'une forte valeur de bouclier, acheter le Crochet de serpent.",
+     "Sinon, choisir l'Ange gardien."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'énoncé doit être formellement attribué à l'auteur et reste provisoire car le build dépend de l'équilibrage des objets sans patch renseigné."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-u7ZsBlWjELs-3",
+   "claim": "Selon perryjg : à bas elo, évite de chercher des dives sous tourelle si tu ne te sens pas parfaitement confiant : l'exécution y est beaucoup plus exigeante et il est possible de monter jusqu'au rang Maître sans recourir au dive.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Niveau inférieur à Maître et manque de maîtrise ou de confiance sur les mécaniques de dive"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-u7ZsBlWjELs",
+     "locator": "[08:00] (parole)",
+     "lang": "en",
+     "passage": "I would say if you're lower elos diving is significantly harder than if you aren't a higher elo player, so kind of stay away from diving if you're not too confident. You'll be able to confidently climb to Masters without the need to dive.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-20",
+      "window": "460-520s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prioriser les ganks et contre-ganks classiques au lieu de forcer des dives sous tourelle risqués en solo queue à bas et moyen niveau.",
+   "observe": "Diminution des morts sous la tourelle ennemie dues à une mauvaise coordination lors d'un dive.",
+   "use": {
+    "when": "Une situation propice au dive se présente mais tu joues à bas elo et tu n'es pas pleinement confiant sur l'exécution.",
+    "why": "Les dives sous tourelle demandent une coordination et une précision d'exécution bien plus complexes à bas niveau, et ne sont pas nécessaires pour grimper jusqu'au rang Maître.",
+    "who": "Junglers en progression à bas ou moyen niveau (sous le rang Maître).",
+    "how": [
+     "Évalue ton niveau de confiance et de maîtrise avant d'envisager une action sous tourelle ennemie.",
+     "Renonce au dive sous tourelle si l'exécution te semble incertaine.",
+     "Focalise tes actions sur les ganks classiques et les contre-ganks basés sur l'état des vagues."
+    ],
+    "notWhen": "Si tu maîtrises parfaitement l'exécution du dive ou si tu joues à haut niveau."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La recommandation méthodologique pour les rangs inférieurs à Maître est fidèlement appuyée par le passage cité."
+   },
+   "published": "2026-06-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-20",
+   "validity": {
+    "checkedAt": "2026-12-20",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-20",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-20"
   }
  ],
- "updatedAt": "2026-12-20T05:10:06.409Z"
+ "updatedAt": "2026-12-20T12:36:02.072Z"
 }

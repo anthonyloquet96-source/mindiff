@@ -34,6 +34,8 @@ export const RULES = {
   // Rotation anti-monotonie (brainstorm du 01/11/2026 avec GPT-6) : bonus de score pour une catégorie jamais travaillée, pour une
   // catégorie absente des 3 derniers cycles ; la catégorie (sinon la famille) du dernier cycle est écartée dès qu'un autre candidat
   // atteint 70 % du meilleur score de base. Sous ce seuil on consolide : jamais un objectif secondaire juste pour varier.
+  // Après un échec ou une alerte, la famille du geste revient au diagnostic une fois ce nombre de parties rejouées au poste
+  restGames: 10,
   rotationNewCategory: 0.25, rotationRestedCategory: 0.15, rotationFloor: 0.7,
 };
 const FLOOR = { cs_at_10: 4, cs_at_15: 6, cs_per_min: 0.4, early_deaths: 0.75, kill_participation: 0.05, vision_per_min: 0.1, xp_at_10: 150, objective_participation: 0.1,
@@ -114,7 +116,7 @@ export function prioritize(games, role, { references = null, exclude = [], quant
     const row = { metric: key, label: c.labelRole?.[role] || c.label, category: c.category, games: comparable.length, valid: valid.length, eligible: false, reason: null };
     if (comparable.length < RULES.minGames) { out.push({ ...row, reason: `moins de ${RULES.minGames} parties comparables` }); continue; }
     if (share < RULES.minValidShare) { out.push({ ...row, reason: `moins de ${Math.round(RULES.minValidShare * 100)} % d'observations valides` }); continue; }
-    if (exclude.includes(key)) { out.push({ ...row, reason: "mise de côté après un échec ou une alerte, jusqu'au prochain diagnostic" }); continue; }
+    if (exclude.includes(key)) { out.push({ ...row, reason: `mise de côté après un échec ou une alerte, elle revient après ${RULES.restGames} parties jouées à ce poste` }); continue; }
     const dir = c.direction === "higher" ? 1 : -1;
     const recent = comparable.slice(0, RULES.baselineGames).map(g => g.metrics[key]?.value).filter(v => v != null);
     const windowBaseline = median(recent);
@@ -172,7 +174,7 @@ export function prioritize(games, role, { references = null, exclude = [], quant
 // Contrat d'objectif. Après un cycle « improving », le même objectif repart pour un nouveau cycle (même cible, même départ) ;
 // après un cycle « stable », il repart aussi, sauf si une autre catégorie (ou famille) vaut la rotation (RULES.rotationFloor) :
 // on ne fait pas tourner un joueur en rond sur le même geste (01/11). Après une maîtrise, la métrique repart au 60e centile ;
-// après un échec ou une alerte, sa famille est mise de côté.
+// après un échec ou une alerte, sa famille est mise de côté pendant RULES.restGames parties au poste.
 export function proposeGoal(games, role, { references = null, pastGoals = [], now = Date.now() } = {}) {
   const closed = pastGoals.filter(g => g.role === role && g.outcome).sort((a, b) => b.created_at - a.created_at);
   const last = closed[0];
@@ -190,7 +192,13 @@ export function proposeGoal(games, role, { references = null, pastGoals = [], no
     const { rotation } = rotate(rows, closed);
     if (!rotation?.excluded) return repeat();
   }
-  const exclude = last && ["failed", "needs_review"].includes(last.outcome) ? Object.keys(CATALOG).filter(k => fam(k) === fam(last.metric)) : [];
+  // Mise de côté après un échec ou une alerte : toute la famille, tant que le joueur n'a pas rejoué restGames parties au poste
+  // depuis la fin du cycle (simulation du 20/12 : sans cette limite, un Top ou un ADC, qui n'ont que la famille « farm »,
+  // restaient sans objectif pour toujours après un seul échec).
+  const setAside = last && ["failed", "needs_review"].includes(last.outcome);
+  const closedAt = setAside ? Math.max(...[`${last.outcome}_at`, "archived_at", "evaluating_at", "created_at"].map(k => last[k]).filter(v => v != null)) : null;
+  const rested = setAside && games.filter(g => g.valid && g.role === role && g.start_ms != null && g.start_ms > closedAt).length >= RULES.restGames;
+  const exclude = setAside && !rested ? Object.keys(CATALOG).filter(k => fam(k) === fam(last.metric)) : [];
   const mastered = new Set(closed.filter(g => g.outcome === "achieved").map(g => g.metric));
   const lastMastered = k => closed.find(g => g.outcome === "achieved" && g.metric === k)?.target ?? null;
   const lastMasteredAt = k => closed.find(g => g.outcome === "achieved" && g.metric === k)?.active_at ?? null;

@@ -24,6 +24,7 @@ Aucun nouvel objectif n'est ouvert aux testeurs sans l'accord d'Anthony.
 - Évaluation : 5 parties valides au poste après le démarrage, cible atteinte dans 3 = **maîtrisé** ; médiane +0,25 σ = **en progrès** ; recul ≥ 0,75 σ ou garde-fou dégradé = **à revoir** ; sinon **stable**, puis **échec** après deux cycles stables ; moins de 4 parties valides = **inconclusif**.
 - Garde-fous : dégradation nette = médiane −0,75 σ ET 4 parties sur 5 sous le quart bas personnel. Par poste : sbires et XP à 10 min, part de la partie passée mort, score de vision par ward (jungle, mid, support), participation aux objectifs (jungle), vision/min (support). La participation aux kills n'est plus un veto.
 - Rotation anti-monotonie : bonus +25 % catégorie jamais travaillée, +15 % absente des 3 derniers cycles ; la catégorie (sinon la famille) du dernier cycle est écartée si un autre candidat vaut ≥ 70 % du meilleur score ; après « stable », rotation si une alternative existe, sinon le même objectif repart ; « en progrès » repart toujours.
+- Mise de côté après « échec » ou « à revoir » : toute la famille du geste, pendant 10 parties valides au poste (`RULES.restGames`, 20/12) ; avant, elle ne finissait jamais pour un poste à une seule famille (Top, ADC).
 - Score de base : écart au repère × impact × actionnabilité × part de parties sous le repère (constantes du catalogue, jamais fixées par une IA).
 
 ## Constats de partie (banc de 1 600 parties, Fer → Challenger)

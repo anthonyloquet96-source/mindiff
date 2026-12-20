@@ -875,7 +875,7 @@ await t("COACH-008 Cycle de vie (goals-2) : maîtrise, progrès, stable, alerte,
   const cont = proposeGoal(games, "MIDDLE", { pastGoals: [{ ...imp.goal, status: "archived", created_at: 3 }], now: 9 }).goal;
   assert(cont.metric === "cs_at_10" && cont.cycle === 2 && cont.target === 65 && cont.chain_id === "g" && cont.previous_outcome === "improving" && cont.baseline_window.to_ms === 50, "cycle suivant mal construit");
   for (const outcome of ["failed", "needs_review"]) {
-    const next = proposeGoal(games, "MIDDLE", { pastGoals: [{ metric: "cs_at_15", role: "MIDDLE", status: "archived", outcome, created_at: 2 }] }).goal;
+    const next = proposeGoal(games, "MIDDLE", { pastGoals: [{ metric: "cs_at_15", role: "MIDDLE", status: "archived", outcome, created_at: 5000 }] }).goal; // cycle clos après ces parties : aucune partie de repos
     assert(!next || !["cs_at_10", "cs_at_15", "cs_per_min"].includes(next.metric), `famille reproposée après ${outcome}`);
   }
   return "maîtrise 3/5 même en perdant ; progrès ≥ 0,25·s ; stable au 1er cycle, échec au 2e cycle stable ; recul ou garde-fou dégradé → alerte ; une seule mauvaise partie ignorée ; fuite chronologique refusée ; cycle suivant ou famille mise de côté.";
@@ -1098,6 +1098,32 @@ await t("COACH-010 Tuteur : n'invente aucun chiffre, cite des conseils existants
   assert((await tutor({ question: "x", context: ctx, ask: async () => good, usage, playerId: "p" })).status === 429, "quota quotidien absent");
   assert((await tutor({ question: "  ", context: ctx, ask: async () => good })).status === 400, "question vide acceptée");
   return "réponse fidèle acceptée ; chiffre ou conseil inventé → réponse écartée ; formats français reconnus ; panne et quota signalés.";
+});
+
+await t("COACH-007 Après un échec ou une alerte : la mise de côté dure 10 parties, pas pour toujours (Top, ADC)", "fixture", async () => {
+  const { proposeGoal, RULES } = await import("../goals.mjs");
+  const { CATALOG } = await import("../metrics.mjs");
+  const fam = k => CATALOG[k]?.family || k;
+  // 30 parties régulières sous les seuils pédagogiques ; valeurs alternées pour un écart typique non nul
+  const game = (role, i) => ({ match_id: `S${i}`, valid: true, role, start_ms: 1000 + i, patch: "16.24", won: i % 2 === 0,
+    metrics: { cs_at_10: { value: 50 + (i % 5) }, cs_at_15: { value: 75 + (i % 7) }, cs_per_min: { value: 5 + (i % 4) / 10 }, farm_15_25: { value: 4.5 + (i % 4) / 10 }, xp_at_10: { value: 3600 + 40 * (i % 5) }, vision_per_min: { value: 0.3 + (i % 3) / 100 }, dead_share: { value: 0.14 } } });
+  const games = role => Array.from({ length: 30 }, (_, i) => game(role, 30 - i));
+  const closed = (role, outcome) => ({ id: "x", chain_id: "x", cycle: 2, metric: "cs_at_10", role, direction: "higher", baseline: 52, target: 55, status: "archived", outcome, created_at: 2000, active_at: 2001, [`${outcome}_at`]: 2100 });
+  const rest = role => [...Array.from({ length: RULES.restGames }, (_, i) => game(role, 2000 + RULES.restGames - i)), ...games(role)];
+  for (const role of ["TOP", "BOTTOM"]) for (const outcome of ["failed", "needs_review"]) {
+    // Juste après le cycle, et jusqu'à restGames − 1 parties rejouées : la famille « farm » reste écartée, donc pas d'objectif
+    for (const list of [games(role), rest(role).slice(1)]) {
+      const now0 = proposeGoal(list, role, { pastGoals: [closed(role, outcome)], now: 9000 });
+      assert(!now0.goal && now0.diagnostic.every(d => !d.eligible) && now0.diagnostic.some(d => d.metric === "cs_at_15" && /mise de côté.*revient après/.test(d.reason || "")), `${role} après ${outcome} : famille reproposée trop tôt (${now0.goal?.metric})`);
+    }
+    // restGames parties rejouées au poste : le diagnostic repart, un objectif est proposé
+    const back = proposeGoal(rest(role), role, { pastGoals: [closed(role, outcome)], now: 9000 });
+    assert(back.goal && fam(back.goal.metric) === "farm" && !back.diagnostic.some(d => /mise de côté/.test(d.reason || "")), `${role} après ${outcome} : toujours sans objectif après ${RULES.restGames} parties`);
+  }
+  // Les parties jouées à un autre poste ne comptent pas comme repos
+  const off = [...Array.from({ length: RULES.restGames }, (_, i) => game("JUNGLE", 2000 + RULES.restGames - i)), ...games("TOP")];
+  assert(!proposeGoal(off, "TOP", { pastGoals: [closed("TOP", "failed")], now: 9000 }).goal, "parties à un autre poste comptées comme repos");
+  return `Top et ADC après « échec » ou « à revoir » : famille écartée pendant ${RULES.restGames} parties au poste, puis un objectif revient (avant le 20/12 : plus jamais d'objectif).`;
 });
 
 await t("COACH-009/010 Conseils de l'objectif : geste mesuré, pas de fin de partie, même sélection sur le site et dans le tuteur", "fixture", async () => {

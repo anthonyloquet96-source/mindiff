@@ -591,6 +591,7 @@ if (typeof document !== "undefined") { try{var t=JSON.parse(localStorage.getItem
   const reasonEn = r => r
     .replace(/^moins de (\d+) parties comparables$/, "fewer than $1 comparable games").replace(/^moins de (\d+) % d'observations valides$/, "less than $1% valid data")
     .replace(/^mise de côté après un échec ou une alerte, jusqu'au prochain diagnostic$/, "set aside after a failure or an alert, until the next diagnostic")
+    .replace(/^mise de côté après un échec ou une alerte, elle revient après (\d+) parties jouées à ce poste$/, "set aside after a failure or an alert, it comes back after $1 games played in this role")
     .replace(/^deux échecs de suite : mise de côté jusqu'au prochain diagnostic$/, "two failures in a row: set aside until the next diagnostic")
     .replace(/^aucune référence pour ce rôle$/, "no benchmark for this role").replace(/^déjà au niveau de la référence$/, "already at the benchmark level")
     .replace(/^objectif automatique suspendu \(risque de jeu passif\)$/, "automatic goal suspended (risk of passive play)");

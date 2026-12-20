@@ -2,6 +2,27 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-20 (soir) — batterie de simulation, impasse après un échec corrigée
+
+Demandé par Anthony le 20/12 : « plusieurs simulations avec une batterie de test […] détecter des bugs, détecter si un même joueur a toujours les mêmes conseils ».
+
+- **Nouvel outil `coach/simulate.mjs`** : 800 joueurs inventés (5 postes × 8 façons de réagir × 20 joueurs, graine fixe), 12 cycles chacun, avec le vrai moteur d'objectifs (`coach/goals.mjs`) et la vraie fonction qui choisit les 2 conseils affichés sous l'objectif (`c2V1Tips`, extraite de `coach2.js`), sur la base publiée du 20/12 12:36 UTC (1 801 conseils). Aucun appel réseau, aucune donnée de joueur réel. Limites : joueurs inventés, seuils pédagogiques du catalogue (pas les repères par rang du test privé) ; la simulation trouve des défauts de logique, elle ne dit rien de l'effet du coach.
+- **Défaut trouvé et corrigé : plus jamais d'objectif après un échec.** Après « échec » ou « à revoir », la famille du geste est mise de côté. La mise de côté se lisait sur le dernier objectif clos ; quand aucun autre objectif n'était possible, aucun nouvel objectif n'était créé, donc le dernier objectif clos restait le même et la mise de côté ne finissait jamais. Top et ADC n'ont que la famille « farm » : 213 des 320 joueurs simulés à ces postes finissaient sans objectif pour toujours, avec le message « mise de côté […] jusqu'au prochain diagnostic ».
+  - Correction (`RULES.restGames = 10`) : la famille revient au diagnostic dès que le joueur a rejoué 10 parties valides à ce poste depuis la fin du cycle. La famille entière reste écartée entre-temps (décision du 26/10 inchangée). Message : « mise de côté après un échec ou une alerte, elle revient après 10 parties jouées à ce poste » (traduit en anglais).
+  - Test ajouté (« COACH-007 Après un échec ou une alerte ») ; l'ancien test COACH-008 gardé, avec un objectif clos daté après les parties. 60 tests réussis sur 62, 2 ignorés faute de cache.
+  - Variante non retenue, à décider avec Anthony : proposer tout de suite un geste voisin (sbires à 15 min après un échec sur les sbires à 10 min) au lieu d'une pause de 10 parties.
+- **Mesures de répétition** (après correction, 8 029 cycles simulés) :
+  - mêmes 2 conseils qu'au cycle précédent : 4 % des cycles ;
+  - 2 conseils déjà vus tous les deux par ce joueur : 33 % des cycles (46 % en Top et ADC, 20 % en jungle et mid) ;
+  - conseils différents vus par joueur sur le parcours : 11,6 en moyenne (9 en Top, ADC et support ; 15 en jungle et mid) ;
+  - objectifs différents par joueur : 3,2 (1,7 en support, qui n'a que 2 objectifs proposés automatiquement) ;
+  - aucun plantage, aucun objectif sans conseil, aucune cible au-delà du repère, aucune cible moins bonne que le départ.
+- **Autres constats, non corrigés** :
+  - 223 joueurs sur 800 finissent « au niveau des repères » et n'ont plus d'objectif (dont 69 supports après une maîtrise). C'est voulu, mais l'écran ne propose alors rien d'autre ;
+  - 10 fois, la même cible revient juste après une maîtrise (cible collée au repère) ;
+  - mesure sur la base en ligne : sous un objectif, le coach ne peut montrer que 112 conseils différents sur les 552 conseils généraux de coaching (1 674 conseils utilisables au total, dont 835 infos officielles Riot). Cases les plus minces : morts en early (2 à 5 conseils par poste), farm 15–25 min (0 à 5), XP à 10 min hors jungle (2 à 4). Le tri ne tient pas compte de la qualité de la source.
+- **ChatGPT** (demande du 20/12 : brief complet, travail sur les conseils, Riot, design) : pas fait, l'extension Chrome ne répondait pas (« Browser extension is not connected », 3 essais).
+
 ## 2026-12-20 (suite) — tier list 26.24, publication du site plus solide
 
 Demandé par Anthony le 20/12 (« Vas-y fais tout », en réponse à la liste des priorités).

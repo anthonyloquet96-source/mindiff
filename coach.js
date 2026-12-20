@@ -256,32 +256,45 @@ function coachResources() {
 }
 
 // ---------- Liens depuis le reste de l'application
+// Tête de l'accueil (20/12/2026, demande d'Anthony : « que le coach soit vraiment mis en avant ») : l'objectif du joueur en grand,
+// ou la promesse du coach pour un visiteur. L'entrée animée se joue une fois par ouverture du site.
+let chStart = 0;
+// Un nouveau dessin de la page pendant l'entrée la reprend où elle en était ; elle attend la fin de la présentation
+const chReplay = () => { chStart = 0; if (route.view === "home") render(false); };
+function chEnter() {
+  if (typeof guideSeen === "function" && !guideSeen()) return "";
+  const now = performance.now(); chStart ||= now;
+  const at = now - chStart; if (at > 2200) return "";
+  if (at > 30) requestAnimationFrame(() => document.querySelector(".ch")?.getAnimations({ subtree: true }).forEach(a => { a.currentTime = at; }));
+  return " ch-in";
+}
 function coachHomeCard() {
   if (!COACH) return "";
-  // Nouveau coach (aperçu) : compte connecté et service disponible → objectif en cours et dernière partie
-  // Objectif en cours (dernier résumé reçu du coach) : anneau de réussites, poste, cible. « vise » et la cible restent sur
-  // la même ligne (espaces insécables) ; en anglais, i18n.js traduit la ligne entière (« CS at 10 min: aim for 70 CS »)
-  const S = typeof C2 !== "undefined" && C2_API != null && C2.v1Snap?.for === C2.account?.riotId ? C2.v1Snap : null;
+  const on = typeof C2 !== "undefined" && C2_API != null && C2.account, S = on && C2.v1Snap?.for === C2.account.riotId ? C2.v1Snap : null, P = on ? C2.profile : null;
+  const last = P?.games?.[0], fresh = last && Array.isArray(C2.seen) && !C2.seen.includes(last.id);
+  const L = (fr, en) => (window.LANG === "en" ? en : fr), enter = chEnter();
+  const mark = `<span class="ch-mark" aria-hidden="true">${icon("coach")}</span>`;
+  const nums = (a, b, unit) => `<div class="ch-nums">${a ? `<div><span>${L("Toi", "You")}</span><b>${esc(a)}</b></div><i class="ch-go" aria-hidden="true"></i>` : ""}<div class="to"><span>${L("Cible", "Target")}</span><b>${esc(b)}</b></div>${unit ? `<em>${esc(unit)}</em>` : ""}</div>`;
+  const segs = (list, n) => `<div class="ch-segs" aria-hidden="true">${Array.from({ length: n }, (_, i) => `<i class="${list[i] === true ? "ok" : list[i] === false ? "ko" : ""}" style="--i:${i}"></i>`).join("")}</div>`;
+  const news = fresh ? `<a class="ch-new" href="${c2Href("partie", last.id)}"><span>${L("Nouvelle partie à relire", "New game to review")}</span><b>${esc(c2Name(last.champion))}, ${last.win ? L("victoire", "win") : L("défaite", "loss")}</b>${icon("chevron")}</a>` : "";
   if (S) {
-    const last = C2.profile?.games?.[0], fresh = last && Array.isArray(C2.seen) && !C2.seen.includes(last.id);
-    const unit = S.unit && S.unit !== "%" ? (S.unit === "/min" ? " / min" : " " + S.unit) : "";
-    const left = Math.max(0, S.of - S.counted), deg = Math.round(Math.min(1, S.met / (S.need || 1)) * 360);
-    const sub = fresh ? `Nouvelle partie à relire : ${c2Name(last.champion)}, ${last.win ? "victoire" : "défaite"}`
-      : S.status === "proposed" ? "Prêt à commencer : ouvre le coach" : `${S.met} réussite${S.met > 1 ? "s" : ""} sur ${S.counted} · ${left} partie${left > 1 ? "s" : ""} à jouer`;
-    return `<a class="hgoal${fresh ? " hot" : ""}" href="${c2Href()}">
-      <span class="hgoal-ring" style="--deg:${deg}deg" aria-label="${S.met} réussites sur ${S.need} nécessaires"><b>${S.met}/${S.need}</b></span>
-      <span class="hgoal-txt"><span class="fine">${S.status === "proposed" ? "Ton prochain objectif" : "Ton objectif"} ${c2AsRole(S.role)}</span>
-        <b>${esc(S.label)} : vise&nbsp;${esc(S.target + unit).replace(/ /g, "&nbsp;")}</b><span class="fine">${esc(sub)}</span></span>${icon("chevron")}</a>`;
+    const unit = S.unit && S.unit !== "%" ? (S.unit === "/min" ? "/ min" : S.unit) : "", left = Math.max(0, S.of - S.counted), need = Math.max(0, S.need - S.met);
+    const marks = Array.isArray(S.marks) ? S.marks : Array.from({ length: S.counted }, (_, i) => i < S.met);
+    const line = S.status === "proposed" ? L("Choisi sur tes parties. 3 réussites sur 5, et c'est validé.", "Picked from your games. 3 successes out of 5 and it's done.").replace("3", S.need).replace("5", S.of)
+      : need === 0 ? L(`Le compte est bon. Encore ${left} partie${left > 1 ? "s" : ""} avant ton bilan.`, `You've got what you need. ${left} more game${left > 1 ? "s" : ""} before your review.`)
+      : L(`Encore ${need} réussite${need > 1 ? "s" : ""} sur ${left} partie${left > 1 ? "s" : ""}.`, `${need} more success${need > 1 ? "es" : ""} in ${left} game${left > 1 ? "s" : ""}.`);
+    return `<section class="ch goal${enter}" aria-label="${L("Ton coach", "Your coach")}">${mark}<a class="ch-body" href="${c2Href()}">
+      <p class="ch-kick">${S.status === "proposed" ? L("Ton prochain objectif", "Your next goal") : L("Ton objectif", "Your goal")} · ${esc((r => r[0].toUpperCase() + r.slice(1))(String(C2_V1_ROLE[S.role] || S.role)))}</p><h1 class="ch-title" tabindex="-1">${esc(S.label)}</h1>
+      ${nums(S.base, S.target, unit)}${segs(marks, S.of)}<p class="ch-line">${line}</p>
+      <span class="btn primary ch-cta">${S.status === "proposed" ? L("Commencer", "Start") : L("Voir mon objectif", "See my goal")}</span></a>${news}</section>`;
   }
-  if (typeof C2 !== "undefined" && C2_API != null && C2.account && C2.profile) {
-    const P = C2.profile, g = c2GoalState(P, c2Role(P)), last = P.games[0];
-    const fresh = last && Array.isArray(C2.seen) && !C2.seen.includes(last.id);
-    const line = fresh ? `Nouvelle partie à relire : ${c2Name(last.champion)}, ${last.win ? "victoire" : "défaite"}`
-      : g?.t ? `${g.reached ? "Objectif atteint" : "Objectif"} : ${g.t.label} · ${g.okN}/${g.last5.length} réussies` : "Bilan de tes dernières parties";
-    return `<a class="cstrip ${fresh ? "hot" : ""}" href="${c2Href()}">${icon("target")}<span class="cstrip-txt"><b>Mon coach</b><span class="fine">${esc(line)}</span></span>${icon("chevron")}</a>`;
-  }
-  const p = coach.profile;
-  return `<a class="cstrip" href="${href("lol", "coach")}">${icon("target")}<span class="cstrip-txt"><b>Mon coach</b><span class="fine">Le bilan de tes parties classées, un objectif à la fois</span></span>${icon("chevron")}</a>`;
+  if (P) return `<section class="ch${enter}" aria-label="${L("Ton coach", "Your coach")}">${mark}<a class="ch-body" href="${c2Href()}"><p class="ch-kick">${L("Ton coach", "Your coach")}</p><h1 class="ch-title" tabindex="-1">${L("Il apprend à te connaître.", "Getting to know you.")}</h1>
+      <p class="ch-line">${L("Chaque ranked compte : ouvre le coach pour voir où tu en es.", "Every ranked game counts: open the coach to see where you stand.")}</p><span class="btn primary ch-cta">${L("Ouvrir mon coach", "Open my coach")}</span></a>${news}</section>`;
+  const invite = typeof C2_PILOT !== "undefined" && C2_PILOT && C2_API == null;
+  return `<section class="ch visitor${enter}" aria-label="${L("Ton coach", "Your coach")}">${mark}<a class="ch-body" href="${href("lol", "coach")}"><p class="ch-kick">${L("Coach LoL", "LoL coach")}</p><h1 class="ch-title" tabindex="-1">${L("Sache enfin quoi travailler.", "Know what to work on.")}</h1>
+      <p class="ch-line">${L("Le coach lit tes ranked, choisit un seul objectif et vérifie partie après partie.", "The coach reads your ranked games, picks one goal and checks it game after game.")}</p>
+      <div class="ch-demo"><p>${L("Exemple · Sbires à 10 min", "Example · CS at 10 min")}</p>${nums("58", "61", "")}${segs([true, false, true, true], 5)}</div>
+      <span class="btn primary ch-cta">${L("Découvrir le coach", "Meet the coach")}</span>${invite ? `<p class="fine">${L("En test privé, sur invitation.", "In private testing, by invitation.")}</p>` : ""}</a></section>`;
 }
 // Patch : changements des champions du profil, d'après la lecture des notes officielles
 function coachPatchBlock(patch) {
@@ -295,7 +308,7 @@ function coachPatchBlock(patch) {
     ${units.map(u => `<p>${esc(u.claim)}</p>`).join("")}
     ${touched.filter(c => !units.some(u => u.champions.includes(c))).map(c => `<p>${esc(c)} est modifié dans ce patch (voir les faits ci-dessous).</p>`).join("")}
     ${untouched.length ? `<p class="fine">Non modifié${untouched.length > 1 ? "s" : ""} dans ce patch : ${esc(untouched.join(", "))}.</p>` : ""}
-    ${touched.length ? `<a class="btn ghost sm" href="${href("lol", "coach", "avec", touched[0])}">${icon("target")}Préparer ma session avec ${esc(touched[0])}</a>` : ""}
+    ${touched.length ? `<a class="btn ghost sm" href="${href("lol", "coach", "avec", touched[0])}">${icon("coach")}Préparer ma session avec ${esc(touched[0])}</a>` : ""}
   </section>`;
 }
 // Fiche champion et stratégie : préparation proposée seulement si le champion est couvert
@@ -304,7 +317,7 @@ function coachPrepLink(name, label = "Préparer avec ce champion") {
   if (!COACH) return "";
   // Fiche du champion dans le nouveau coach (l'ancienne préparation, #/lol/coach/avec, menait à l'ancien coach et perdait le champion)
   const id = typeof c2Id === "function" ? c2Id(name) : null;
-  return `<a class="btn ghost sm" href="${id ? href("lol", "coach", "champions", id) : href("lol", "coach", "avec", name)}">${icon("target")}${esc(label)}</a>${coachCovered(name) ? "" : `<span class="fine">${esc(name)} n'est pas encore couvert par le coach : conseils de méthode seulement.</span>`}`;
+  return `<a class="btn ghost sm" href="${id ? href("lol", "coach", "champions", id) : href("lol", "coach", "avec", name)}">${icon("coach")}${esc(label)}</a>${coachCovered(name) ? "" : `<span class="fine">${esc(name)} n'est pas encore couvert par le coach : conseils de méthode seulement.</span>`}`;
 }
 
 // ---------- Événements propres au coach

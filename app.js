@@ -18,7 +18,7 @@ const SOON = [["val", "Valorant"], ["cs2", "Counter-Strike 2"], ["fn", "Fortnite
 const NAV = [
   { id: "home", label: "Accueil", icon: "home" },
   { id: "competitions", label: "Compétitions", icon: "trophy" },
-  { id: "coach", label: "Coach", icon: "target" }, // au centre, mis en avant dans la barre du bas
+  { id: "coach", label: "Coach", icon: "coach" }, // au centre, mis en avant dans la barre du bas
   { id: "meta", label: "Méta", icon: "tiers" },
   { id: "actus", label: "Actus", icon: "news" },
 ];
@@ -303,6 +303,8 @@ const href = (...parts) => "#/" + parts.filter(p => p != null && p !== "").map(e
 const sheetHref = (game, key) => location.hash.replace(/\/fiche\/[^/]*$/, "") + "/fiche/" + encodeURIComponent(key);
 
 const ICONS = {
+  // Symbole du coach (20/12/2026) : le D et le 1 du logo. Le D est ouvert en haut, le 1 monte par l'ouverture.
+  coach: '<path class="ck-d" pathLength="100" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="butt" stroke-linejoin="miter" d="M8.600 4.400H4.200V20.600H10.200C16.600 20.600 20.400 17.200 20.400 12.400 20.400 8.900 18.500 6.300 15.600 5"/><path class="ck-1" fill="currentColor" stroke="none" d="M7.600 11.300 11.300 1.800H14V16.600H10.900V10.300L10.500 11.300Z"/>',
   help: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6M12 17h.01"/>',
   home: '<path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
   trophy: '<path d="M7 4h10v4a5 5 0 0 1-10 0V4zM12 13v4M8 21h8M10 17h4M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/>',
@@ -808,14 +810,16 @@ function viewHome() {
     <a class="qcell" href="${href(g, "competitions")}">${icon("trophy")}<span>Tournois</span></a>
     <a class="qcell" href="${href(g, "competitions", "matchs")}">${icon("calendar")}<span>Matchs</span></a>
     <a class="qcell" href="${href(g, "meta")}">${icon("tiers")}<span>Tier lists</span></a>
-    <a class="qcell" href="${href(g, "coach")}">${icon("target")}<span>Coach</span></a>
+    <a class="qcell" href="${href(g, "actus")}">${icon("news")}<span>Actus</span></a>
   </nav>`;
 
   // 3. Prochains matchs (2 ou 3), sans celui déjà affiché à la une : s'il était le seul, on le dit au lieu de « aucun match »
   const heroMatch = lead && nextMatchOf(lead);
   const upcoming = ts.flatMap(t => tMatches(t).map(m => ({ m, t }))).filter(x => (x.m.state === "unstarted" || x.m.state === "inProgress") && x.m.start && known(x.m) && x.m.id !== heroMatch?.id)
     .sort((a, b) => (a.m.state === "inProgress" ? -1 : 0) - (b.m.state === "inProgress" ? -1 : 0) || a.m.start.localeCompare(b.m.start)).slice(0, 3);
-  const nextHtml = `<section class="sec">${secHead("Prochains matchs", seeAll(href(g, "competitions", "matchs")))}
+  // Saison terminée et rien de programmé : une ligne, pas deux blocs vides
+  const idle = lead?.status === "finished" && !upcoming.length;
+  const nextHtml = idle ? `<section class="sec">${secHead("Esport", seeAll(href(g, "competitions")))}<div class="briefs"><a class="brief" href="${href(lead.game, "tournoi", lead.id)}"><span class="brief-cat">Terminé</span><span class="brief-title">${esc(lead.name)}</span><span class="brief-date">Résultats</span></a></div></section>` : `<section class="sec">${secHead("Prochains matchs", seeAll(href(g, "competitions", "matchs")))}
     ${upcoming.length ? `<div class="mlist">${upcoming.map(x => matchCard(x.m, x.t)).join("")}</div>` : heroMatch ? `<p class="inline-empty">Pas d'autre match programmé pour l'instant.</p>` : `<p class="inline-empty">Aucun match programmé dans les données${g === "val" ? " : le calendrier Valorant n'est pas encore relié à une source automatique" : ""}.</p>`}
   </section>`;
 
@@ -866,7 +870,7 @@ function viewHome() {
     }).join("")}</div></section>` : "";
 
   return `<div class="home">
-    <div class="home-main">${leadHtml || empty("Aucune compétition suivie", "Aucun tournoi n'est disponible dans les données pour ce jeu.")}${g === "lol" ? coachHomeCard() : ""}${quick}</div>
+    <div class="home-main">${g === "lol" ? coachHomeCard() : ""}${quick}${idle ? "" : leadHtml || empty("Aucune compétition suivie", "Aucun tournoi n'est disponible dans les données pour ce jeu.")}</div>
     <div class="home-side">${nextHtml}${resHtml}${metaHtml ? `<section class="sec">${secHead("Méta en bref", seeAll(href(g, "meta")))}${metaHtml}</section>` : ""}${briefs}</div>
   </div>`;
 }
@@ -1565,6 +1569,7 @@ function closeSheet() {
 
 // ============================================================ 8. Routeur, rendu, événements
 
+const ONLY_GAME = (l => (l.length === 1 ? l[0] : null))(ENABLED_GAMES.filter(x => !LOCKED.includes(x)));
 function parseRoute() {
   const raw = location.hash.replace(/^#\/?/, "");
   let parts = raw.split("/").filter(Boolean).map(p => { try { return decodeURIComponent(p); } catch { return p; } });
@@ -1575,12 +1580,12 @@ function parseRoute() {
   const LEGACY_V1 = { tournois: "competitions", matchs: "competitions", classements: "competitions", actus: "actus", tier: "meta", strats: "coach", accueil: null };
   if (parts[0] in LEGACY_V1) {
     const [v, g, tid, tab] = parts;
-    if (v === "accueil" || !g) return { game: null, view: "select", rest: [], sheet };
+    if (v === "accueil" || !g) return ONLY_GAME ? { game: ONLY_GAME, view: "home", rest: [], sheet, redirect: true } : { game: null, view: "select", rest: [], sheet };
     if (v === "tournois" && tid) return { game: g, view: "tournoi", rest: [tid, { resume: "apercu", matchs: "matchs" }[tab] || tab], sheet, redirect: true };
     return { game: g, view: LEGACY_V1[v], rest: v === "matchs" ? ["matchs"] : v === "strats" ? ["strategies"] : [], sheet, redirect: true };
   }
   let [g, view = "home", ...rest] = parts;
-  if (!g || !(g === "all" || ENABLED_GAMES.includes(g))) return { game: null, view: "select", rest: [], sheet: null };
+  if (!g || !(g === "all" || ENABLED_GAMES.includes(g))) return ONLY_GAME ? { game: ONLY_GAME, view: "home", rest: [], sheet: null, redirect: true } : { game: null, view: "select", rest: [], sheet: null };
   const V2 = { matchs: ["competitions", ["matchs"]], tier: ["meta", []], enregistres: ["favoris", []] };
   if (V2[view]) return { game: g, view: V2[view][0], rest: V2[view][1], sheet, redirect: true };
   // Les stratégies sont passées dans l'onglet Coach : les anciennes adresses restent valables
@@ -1797,17 +1802,14 @@ function connectLive() {
 // en cours : chaque partie est éclairée tour à tour, avec Précédent / Suivant. Un élément absent de la page est sauté.
 
 const GUIDE_STORIES = [
-  { nav: null, icon: "target", kicker: "Bienvenue sur", title: "MINDIFF", text: "Le site LoL pour suivre l'esport, comprendre la méta et progresser en ranked." },
-  { nav: "home", icon: "home", kicker: "Accueil", title: "L'essentiel du jour", text: "Le prochain match, les derniers résultats, la méta en bref et ce qu'il faut retenir." },
-  { nav: "competitions", icon: "trophy", kicker: "Compétitions", title: "Tout l'esport", text: "Calendriers, classements, résumé de chaque partie pro et bilan des champions joués." },
-  { nav: "coach", icon: "target", kicker: "Coach", title: "Ton coach personnel", text: "Il lit tes ranked et te donne un objectif à la fois, avec les conseils de vrais coachs." },
-  { nav: "meta", icon: "tiers", kicker: "Méta", title: "Les champions du moment", text: "Les plus joués en compétition et en ranked, poste par poste, patch après patch." },
-  { nav: "actus", icon: "news", kicker: "Actus", title: "Les news vérifiées", text: "Patchs, esport et annonces, chacune avec sa source." },
-  { nav: null, icon: "help", kicker: "Astuce", title: "Perdu ? Touche « ? »", text: "Le bouton « ? » en bas à droite t'explique chaque partie de la page. Et les mots du jargon en orange s'expliquent au toucher." },
+  { nav: "coach", icon: "coach", kicker: "MINDIFF", title: "Ton coach LoL", text: "Il lit tes ranked et te donne une seule chose à travailler. Puis il vérifie, partie après partie." },
+  { nav: "meta", icon: "tiers", kicker: "Autour du coach", title: "Méta, esport, actus", text: "Les champions du moment, les compétitions et les news, toujours avec la source." },
+  { nav: null, icon: "help", kicker: "Astuce", title: "Un doute ?", text: "Le bouton en bas à droite explique la page. Les mots du jargon en orange s'expliquent au toucher." },
 ];
 
 const GUIDE_TOURS = {
   home: [
+    [".ch", "Ton coach", "Ton objectif du moment, ou ce que le coach peut faire pour toi. Touche pour l'ouvrir."],
     [".hero", "Le match à suivre", "Le prochain grand match, ou celui en cours, avec son tournoi et sa phase."],
     ["section.sec@Prochains matchs", "Prochains matchs", "Les matchs à venir, du plus proche au plus lointain. Touche un match pour voir le détail."],
     ["section.sec@Méta en bref", "Méta en bref", "Les champions les plus joués en ce moment : un aperçu, le détail est dans Méta."],
@@ -1859,7 +1861,7 @@ function guideStories(start = 0) {
   document.body.appendChild(o);
   let i = start, timer = null;
   const DUR = 4200;
-  const close = () => { clearTimeout(timer); guideMark(); o.classList.add("out"); setTimeout(() => o.remove(), 350); document.removeEventListener("keydown", key); };
+  const close = () => { clearTimeout(timer); guideMark(); if (typeof chReplay === "function") setTimeout(chReplay, 150); o.classList.add("out"); setTimeout(() => o.remove(), 350); document.removeEventListener("keydown", key); };
   const go = n => { if (n < 0) n = 0; if (n >= GUIDE_STORIES.length) return close(); i = n; show(); };
   const key = e => { if (e.key === "Escape") close(); if (e.key === "ArrowRight") go(i + 1); if (e.key === "ArrowLeft") go(i - 1); };
   document.addEventListener("keydown", key);

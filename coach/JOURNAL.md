@@ -2,6 +2,16 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-20 (le coach en tête) — nouvel accueil, symbole du coach, animations, plan de pub
+
+Demandé par Anthony le 20/12 : « que le coach soit vraiment mis en avant », « changer ce pictogramme pour autre chose, à notre logo », « des animations beaucoup plus fortes ».
+
+- **Accueil** : l'adresse du site ouvre directement League of Legends (plus de choix de jeu tant qu'un seul est ouvert). Le coach occupe le premier écran : l'objectif du joueur en grand, ou la promesse du coach avec un exemple pour un visiteur. Esport, méta et actus passent dessous ; un tournoi terminé tient en une ligne. Présentation de première visite : 3 écrans au lieu de 7, le coach d'abord.
+- **Symbole du coach** : le D ouvert et le 1 du logo, à la place de la cible. Même idée trouvée de son côté par ChatGPT (6.3 Astra).
+- **Animations** : le D se trace, le 1 monte (accueil, entrée dans le coach une fois par ouverture, nouvel objectif, objectif rempli) ; les cinq parties deviennent des segments inclinés comme le 1 ; piste avec la cible pour la dernière partie. Retirés : halo du bouton, rayons, éclats.
+- **Plan de pub** : `docs/PLAN-PUB.md`. Rien n'a été généré ni dépensé.
+- **Vérifié** : 61 tests sur 63, 2 ignorés faute de cache. Écrans vus en démo : téléphone, petit téléphone, ordinateur, thème clair, anglais. **Pas vérifié** : fluidité sur un vrai téléphone, compte connecté.
+
 ## 2026-12-20 (ambition) — coach personnalisé, mode Découverte, suivi après chaque partie
 
 Demandé par Anthony le 20/12 : « quand on ouvre le coach […] je lui donne mon ambition actuelle […] de rank ou même d'améliorer un point […] ou de m'améliorer sur un perso », pour « éviter d'avoir toujours une seule interface unique ».

@@ -485,7 +485,7 @@ function viewCoach2(rest = []) {
   const tab = { parties: "parties", preparer: "preparer", draft: "preparer", face: "preparer", champions: "champions" }[sub] || "suivi";
   if (sub === "face") c2ui.prep = "face";
   if (sub === "draft") c2ui.prep = "draft";
-  const tabs = [["suivi", "Mon suivi", "target", c2Href()], ["parties", "Mes parties", "list", c2Href("parties")], ["preparer", "Préparer", "bracket", c2Href("preparer")], ["champions", "Champions", "users", c2Href("champions")]].filter(t => C2_EXTRAS || t[0] !== "preparer");
+  const tabs = [["suivi", "Mon suivi", "coach", c2Href()], ["parties", "Mes parties", "list", c2Href("parties")], ["preparer", "Préparer", "bracket", c2Href("preparer")], ["champions", "Champions", "users", c2Href("champions")]].filter(t => C2_EXTRAS || t[0] !== "preparer");
   const ti = tabs.findIndex(x => x[0] === tab);
   if (enter && c2ui.lastTab != null && c2ui.lastTab !== ti) slide = ti > c2ui.lastTab ? " c2-from-r" : " c2-from-l";
   c2ui.lastTab = ti;
@@ -573,7 +573,7 @@ async function c2V1Load(force = false) {
     // Résumé gardé sur l'appareil pour la carte de l'Accueil (sans relancer de synchronisation à chaque ouverture)
     const g = active.goal, evs = (active.evaluations || []).filter(e => e.counted);
     if (c2ui.v1 !== V) return; // compte changé pendant la synchronisation
-    C2.v1Snap = g ? { for: C2.account.riotId, label: g.label, role: g.role, target: g.target_text, unit: g.unit, status: g.status, met: evs.filter(e => e.met).length, counted: evs.length, need: g.success_required, of: g.evaluation_games, week: c2Week(V) } : null;
+    C2.v1Snap = g ? { for: C2.account.riotId, label: g.label, role: g.role, base: g.baseline_text, marks: c2V1Order(evs).map(e => e.met), target: g.target_text, unit: g.unit, status: g.status, met: evs.filter(e => e.met).length, counted: evs.length, need: g.success_required, of: g.evaluation_games, week: c2Week(V) } : null;
     c2Save();
     if (typeof pushSync === "function") pushSync(true); // résumé de la semaine à jour pour la notification du lundi
   } catch (e) { V.error = e.message; V.syncing = false; }
@@ -626,7 +626,7 @@ document.addEventListener("pointerdown", e => {
 document.addEventListener("click", e => {
   const a = e.target.closest?.(".bottom-nav .nav-coach");
   if (!a || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  if (a.getAttribute("aria-current") === "page") c2Warp(); else c2Intro(a);
+  if (a.getAttribute("aria-current") === "page" || c2ui.introDone) c2Warp(); else { c2ui.introDone = true; c2Intro(a); }
 });
 // Venant de l'intro, la page est déjà cachée (coach-hold) : on la révèle dans la même image que le warp, sans délai,
 // sinon on la voit un instant avant l'animation
@@ -636,8 +636,8 @@ function c2Warp(now) {
   const go = () => { v.classList.remove("coach-warp"); void v.offsetWidth; v.classList.add("coach-warp"); v.classList.remove("coach-hold"); setTimeout(() => v.classList.remove("coach-warp"), 900); };
   now ? go() : setTimeout(go, 40);
 }
-// Écran d'accueil du coach (1,6 s, un toucher le passe) : fond qui s'ouvre depuis le bouton, icône qui tourne, anneau,
-// « COACH » lettre par lettre, puis l'écran se retire vers le haut et la page entre en warp
+// Écran d'accueil du coach (1,5 s, un toucher le passe) : le fond s'ouvre depuis le bouton, le D se trace, le 1 monte par
+// l'ouverture avec un trait de lumière, puis l'écran se retire vers le haut et la page entre
 function c2Intro(from) {
   document.querySelector(".coach-intro")?.remove();
   // La page du coach se dessine juste derrière : on la cache tout de suite pour qu'elle n'apparaisse pas avant l'intro
@@ -647,12 +647,11 @@ function c2Intro(from) {
   const r = from.getBoundingClientRect(), o = document.createElement("div");
   o.className = "coach-intro"; o.setAttribute("aria-hidden", "true");
   o.style.setProperty("--x", r.left + r.width / 2 + "px"); o.style.setProperty("--y", r.top + r.height / 2 + "px");
-  o.innerHTML = `<div class="ci-stage"><span class="ci-ring"></span><span class="ci-ring r2"></span><span class="ci-icon">${typeof icon === "function" ? icon("target") : ""}</span>
-    <p class="ci-kicker">Bienvenue dans</p><h2 class="ci-title">${[..."COACH"].map((c, i) => `<span style="--i:${i}">${c}</span>`).join("")}</h2><p class="ci-sub">Un objectif à la fois.</p></div>`;
+  o.innerHTML = `<div class="ci-stage"><span class="ci-beam"></span><span class="ci-mark">${icon("coach")}</span><p class="ci-sub">${c2L("Une chose à la fois.", "One thing at a time.")}</p></div>`;
   document.body.appendChild(o);
   const done = () => { if (!o.isConnected || o.classList.contains("out")) return; o.classList.add("out"); c2Warp(true); setTimeout(() => o.remove(), 500); };
   o.addEventListener("pointerdown", done);
-  setTimeout(done, 1600);
+  setTimeout(done, 1500);
 }
 // Grands écrans de l'objectif (demande d'Anthony, 31/10), joués une fois par objectif et mémorisés sur l'appareil :
 // « Objectif rempli » (trophée, ondes, éclats, lettres) puis « Nouvel objectif » (cible, chiffres avant → cible).
@@ -666,16 +665,18 @@ function c2Fx(kind, g, extra = {}) {
   const win = kind === "win", o = document.createElement("div");
   o.className = `c2-fx ${win ? "win" : "new"}`; o.setAttribute("aria-hidden", "true");
   const en = window.LANG === "en", word = win ? (en ? "DONE" : "REMPLI") : (en ? "GOAL" : "OBJECTIF");
-  const sparks = win ? Array.from({ length: 28 }, (_, i) => `<i style="--a:${(i * 360) / 28 + (i % 3) * 4}deg;--d:${110 + (i % 5) * 34}px;--s:${4 + (i % 3) * 2}px;--t:${(i % 4) * 60}ms"></i>`).join("") : "";
+  // Les cinq parties du cycle : vides au départ, remplies quand l'objectif est atteint
+  const of = g.evaluation_games || 5, res = win ? c2V1Order(g.progress?.evaluations || []).map(e => e.met) : [];
+  const segs = `<div class="ch-segs fx-segs">${Array.from({ length: of }, (_, i) => `<i class="${win && res.length ? (res[i] === true ? "ok" : res[i] === false ? "ko" : "") : win && i < (g.progress?.met || 0) ? "ok" : ""}" style="--i:${i}"></i>`).join("")}</div>`;
   const unit = g.unit && g.unit !== "%" ? ` ${g.unit === "/min" ? "/ min" : g.unit}` : "";
   const sub = win ? `<span>${esc(g.label)}</span> · ${g.progress?.met ?? "?"}/${g.progress?.counted ?? "?"} ${en ? "games" : "parties"}` : `<span>${esc(g.label)}</span>${extra.tier > 1 ? ` · ${en ? "level" : "palier"} ${extra.tier}` : ""}`;
   const nums = win ? "" : `<p class="fx-nums"><span>${esc(g.baseline_text)}${esc(unit)}</span><b>→</b><span class="to">${esc(g.target_text)}${esc(unit)}</span></p>`;
   o.innerHTML = `<div class="fx-rays"></div><div class="fx-stage">
-    <span class="fx-ring"></span><span class="fx-ring r2"></span><span class="fx-ring r3"></span><span class="fx-sparks">${sparks}</span>
-    <span class="fx-icon">${icon(win ? "trophy" : "target")}</span>
+    <span class="ci-beam"></span>
+    <span class="fx-icon">${icon("coach")}</span>
     <p class="fx-kicker">${win ? (en ? "Goal" : "Objectif") : (en ? "New" : "Nouvel")}</p>
     <h2 class="fx-title">${[...word].map((c, i) => `<span style="--i:${i}">${c}</span>`).join("")}</h2>
-    <p class="fx-sub">${sub}</p>${nums}<p class="fx-tap">${en ? "Tap to continue" : "Touche pour continuer"}</p></div>`;
+    <p class="fx-sub">${sub}</p>${nums}${segs}<p class="fx-tap">${en ? "Tap to continue" : "Touche pour continuer"}</p></div>`;
   document.body.appendChild(o);
   if (win) navigator.vibrate?.([40, 60, 90]);
   const done = () => { if (!o.isConnected || o.classList.contains("out")) return; o.classList.add("out"); c2Warp(true); setTimeout(() => o.remove(), 600); };
@@ -745,7 +746,7 @@ function c2AmbPicker(p) {
       `<div class="c2-amb-tiers">${list.map((t, k) => `<button class="pill-btn${cur?.tier === t ? " on" : ""}" data-action="c2-v1-amb-rang" data-id="${t}">${esc(c2Tier(t))}${k === 0 && i >= 0 ? ` <span class="fine">${c2L("prochaine étape", "next step")}</span>` : ""}</button>`).join("")}</div>`, back);
   }
   if (step === "point") return wrap(c2L("Sur quoi veux-tu progresser ?", "What do you want to improve?"), role ? c2L(`Ce que le coach sait mesurer ${c2RoleName(role) === "ADC" ? "en tant qu'ADC" : `en tant que ${c2RoleName(role)}`}.`, `What the coach can measure as ${c2RoleName(role)}.`) : c2L("Ce que le coach sait mesurer.", "What the coach can measure."),
-      `<div class="c2-amb-list">${Object.entries(C2_POINTS).filter(([, x]) => !role || x.roles.includes(role)).map(([k]) => row("c2-v1-amb-point", k, icon("target"), c2PointName(k, role), "", cur?.point === k)).join("")}</div>`
+      `<div class="c2-amb-list">${Object.entries(C2_POINTS).filter(([, x]) => !role || x.roles.includes(role)).map(([k]) => row("c2-v1-amb-point", k, icon("coach"), c2PointName(k, role), "", cur?.point === k)).join("")}</div>`
       + `<p class="fine">${c2L("Les morts et les combats sont dans ton bilan, mais sans objectif mesuré : sur 5 parties, le hasard y pèse trop.", "Deaths and fights are in your review, without a measured goal: over 5 games, luck weighs too much.")}</p>`, back);
   if (step === "champion") {
     const mine = c2V1Champs().slice(0, 4), names = c2ChampList(), need = c2ui.v1?.diagnostic?.need || 15;
@@ -754,13 +755,13 @@ function c2AmbPicker(p) {
       + `<div class="c2-amb-free"><label class="field"><span>${c2L("Un autre champion", "Another champion")}</span><input id="c2-amb-champ" list="c2-amb-champs" autocomplete="off" placeholder="${c2L("Nom du champion", "Champion name")}"></label><button class="btn ghost sm" data-action="c2-v1-amb-name">${c2L("Choisir", "Choose")}</button><datalist id="c2-amb-champs">${names.map(c => `<option value="${esc(c.name)}">`).join("")}</datalist><p class="fine form-msg" role="alert">${esc(c2ui.amb?.msg || "")}</p></div>`, back);
   }
   return wrap(c2L("Qu'est-ce que tu veux en ce moment ?", "What do you want right now?"), c2L("Le coach adapte tes objectifs et cette page à ta réponse. Tu peux changer quand tu veux.", "The coach adapts your goals and this page to your answer. You can change it anytime."),
-    `<div class="c2-amb-list">${row("c2-v1-amb-step", "rang", icon("trophy"), c2L("Atteindre un rang", "Reach a rank"), c2L("Travaille ce qui te sépare des joueurs de ce rang.", "Work on what separates you from players of that rank."), cur?.type === "rang")}${row("c2-v1-amb-step", "point", icon("target"), c2L("Améliorer un point précis", "Improve one skill"), c2L("Farm, niveaux ou vision : tu choisis, le coach mesure.", "Farm, levels or vision: you choose, the coach measures."), cur?.type === "point")}${row("c2-v1-amb-step", "champion", icon("users"), c2L("Progresser sur un champion", "Get better at a champion"), c2L("Des objectifs mesurés sur tes parties avec lui.", "Goals measured on your games with them."), cur?.type === "champion")}${row("c2-v1-amb-libre", "libre", icon("compass"), c2L("Laisser le coach choisir", "Let the coach decide"), c2L("Il part de tes parties et prend ce qui compte le plus.", "It starts from your games and picks what matters most."), cur?.type === "libre")}</div>`,
+    `<div class="c2-amb-list">${row("c2-v1-amb-step", "rang", icon("trophy"), c2L("Atteindre un rang", "Reach a rank"), c2L("Travaille ce qui te sépare des joueurs de ce rang.", "Work on what separates you from players of that rank."), cur?.type === "rang")}${row("c2-v1-amb-step", "point", icon("coach"), c2L("Améliorer un point précis", "Improve one skill"), c2L("Farm, niveaux ou vision : tu choisis, le coach mesure.", "Farm, levels or vision: you choose, the coach measures."), cur?.type === "point")}${row("c2-v1-amb-step", "champion", icon("users"), c2L("Progresser sur un champion", "Get better at a champion"), c2L("Des objectifs mesurés sur tes parties avec lui.", "Goals measured on your games with them."), cur?.type === "champion")}${row("c2-v1-amb-libre", "libre", icon("compass"), c2L("Laisser le coach choisir", "Let the coach decide"), c2L("Il part de tes parties et prend ce qui compte le plus.", "It starts from your games and picks what matters most."), cur?.type === "libre")}</div>`,
     cur ? `<button class="linkish" data-action="c2-v1-amb-close">${c2L("Garder mon choix actuel", "Keep my current choice")}</button>` : "");
 }
 // Bandeau permanent : l'ambition, ce qu'elle change en ce moment, et le bouton pour en changer
 function c2AmbBanner(p) {
   const a = c2Ambition(), V = c2ui.v1 || {}, g = V.goal, role = c2AmbRole(p);
-  if (!a) return `<section class="c2-amb"><span class="c2-amb-ic">${icon("target")}</span><div><b>${c2L("Dis au coach ce que tu veux", "Tell the coach what you want")}</b><span class="fine">${c2L("Un rang, un point précis ou un champion.", "A rank, a skill or a champion.")}</span></div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Choisir", "Choose")}</button></section>`;
+  if (!a) return `<section class="c2-amb"><span class="c2-amb-ic">${icon("coach")}</span><div><b>${c2L("Dis au coach ce que tu veux", "Tell the coach what you want")}</b><span class="fine">${c2L("Un rang, un point précis ou un champion.", "A rank, a skill or a champion.")}</span></div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Choisir", "Choose")}</button></section>`;
   const open = ["active", "evaluating"].includes(g?.status), later = open && JSON.stringify(g.next_ambition || g.ambition || null) !== JSON.stringify(g.ambition || null);
   const tiers = Object.keys(C2_TIER), reached = a.type === "rang" && p.rank && tiers.indexOf(p.rank.tier) >= tiers.indexOf(a.tier);
   const why = g?.ambition_fit === false ? g.ambition_reason : null;
@@ -774,7 +775,7 @@ function c2AmbBanner(p) {
     : why ? c2L("Pas d'objectif possible là-dessus pour l'instant : le coach a choisi autre chose.", "No goal possible on this for now: the coach picked something else.")
     : a.type === "rang" ? c2L(`Tu travailles ce qui te sépare des joueurs ${c2Tier(a.tier)}. Ton rang dépend aussi d'autres choses : le coach ne le promet pas.`, `You work on what separates you from ${c2Tier(a.tier)} players. Your rank depends on other things too: the coach can't promise it.`)
     : a.type === "libre" ? c2L("Il prend ce qui compte le plus dans tes parties.", "It picks what matters most in your games.") : "";
-  return `<section class="c2-amb">${a.type === "champion" ? c2Img(c2Id(a.champion) || a.champion, "c2-av sm") : `<span class="c2-amb-ic">${icon(a.type === "rang" ? "trophy" : a.type === "libre" ? "compass" : "target")}</span>`}<div><span class="label">${c2L("Ton ambition", "Your ambition")}</span><b>${esc(c2AmbTitle(a, role))}</b>${txt ? `<span class="fine">${esc(txt)}</span>` : ""}</div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Modifier", "Change")}</button></section>`;
+  return `<section class="c2-amb">${a.type === "champion" ? c2Img(c2Id(a.champion) || a.champion, "c2-av sm") : `<span class="c2-amb-ic">${icon(a.type === "rang" ? "trophy" : a.type === "libre" ? "compass" : "coach")}</span>`}<div><span class="label">${c2L("Ton ambition", "Your ambition")}</span><b>${esc(c2AmbTitle(a, role))}</b>${txt ? `<span class="fine">${esc(txt)}</span>` : ""}</div><button class="btn ghost sm" data-action="c2-v1-amb-open">${c2L("Modifier", "Change")}</button></section>`;
 }
 // Mesures connues du joueur, une par famille, la plus loin du repère d'abord
 function c2V1SkillRows(V) {
@@ -818,12 +819,17 @@ function c2V1Discover(V, lastTxt = "") {
 }
 // Suivi après chaque partie : la dernière en grand (valeur, cible, comparée à ton habitude), puis toutes celles du cycle
 const c2V1Order = evs => [...evs].sort((a, b) => (Number(String(a.match_id).split("_")[1]) || 0) - (Number(String(b.match_id).split("_")[1]) || 0)); // numéros Riot croissants
+// Piste de la partie : on part de l'habitude du joueur, la barre avance jusqu'à sa valeur, la marque est la cible
+function c2V1Track(g, v) {
+  const lo0 = Math.min(g.baseline, g.target, v), hi0 = Math.max(g.baseline, g.target, v), pad = (hi0 - lo0 || 1) * .35, lo = lo0 - pad, hi = hi0 + pad, at = x => (100 * (g.direction === "lower" ? hi - x : x - lo) / (hi - lo)).toFixed(1);
+  return `<div class="c2-track" aria-hidden="true" style="--from:${at(g.baseline)}%;--to:${at(v)}%;--goal:${at(g.target)}%"><i></i><b></b></div>`;
+}
 function c2V1Follow(g, evs) {
   const e = evs.at(-1);
   if (!e) return "";
   const u = c2V1Unit(g), dir = g.direction === "lower" ? -1 : 1, d = e.value == null ? 0 : dir * (e.value - g.baseline);
   const vs = d > 0 ? c2L("mieux que ton habitude", "better than your usual") : d < 0 ? c2L("en dessous de ton habitude", "below your usual") : c2L("comme ton habitude", "same as your usual");
-  return `<div class="c2-v1-game ${e.met ? "ok" : ""}"><span class="label">${c2L(`Partie ${evs.length} sur ${g.evaluation_games}`, `Game ${evs.length} of ${g.evaluation_games}`)}</span>${e.value == null ? `<p>${c2L("Mesure manquante pour cette partie.", "No measurement for this game.")}</p>` : `<p><b>${esc(c2V1Fmt(g, e.value) + u)}</b> · ${e.met ? c2L("cible atteinte", "target reached") : c2L(`cible ${g.target_text}`, `target ${g.target_text}`)}</p><p class="fine">${esc(`${vs} (${g.baseline_text})`)}</p>`}</div>`;
+  return `<div class="c2-v1-game ${e.met ? "ok" : ""}"><span class="label">${c2L(`Partie ${evs.length} sur ${g.evaluation_games}`, `Game ${evs.length} of ${g.evaluation_games}`)}</span>${e.value == null ? `<p>${c2L("Mesure manquante pour cette partie.", "No measurement for this game.")}</p>` : `<p><b>${esc(c2V1Fmt(g, e.value) + u)}</b> · ${e.met ? c2L("cible atteinte", "target reached") : c2L(`cible ${g.target_text}`, `target ${g.target_text}`)}</p>${c2V1Track(g, e.value)}<p class="fine">${esc(`${vs} (${g.baseline_text})`)}</p>`}</div>`;
 }
 function c2V1Card(p) {
   if (C2_API == null) return "";

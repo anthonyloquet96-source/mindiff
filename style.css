@@ -1767,3 +1767,55 @@ html.ptr-on, html.ptr-on body { overscroll-behavior-y: none; }
 .c2-v1-prog .c2-v1-dot { width: 46px; height: 46px; } .c2-v1-dot b { font-size: 13px; font-weight: 700; color: #08130b; font-variant-numeric: tabular-nums; } .c2-v1-dot.ko b { color: #fff; }
 .c2-v1-game { display: grid; gap: 2px; padding: var(--s3); border-radius: var(--r-sm); background: var(--surface-2); border-left: 3px solid var(--text-3); } .c2-v1-game.ok { border-left-color: var(--ok); }
 .c2-v1-game p, .c2-v1-game .label { margin: 0; } .c2-v1-game b { font-size: 20px; font-variant-numeric: tabular-nums; }
+
+/* Le coach en tête (20/12/2026) : symbole « le 1 sort du D », accueil, intro, piste de partie */
+.ch { position: relative; overflow: hidden; border-radius: var(--r-lg); background: #0b0b0d; color: #fff; border: 1px solid #232326; isolation: isolate; }
+.ch::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(120% 70% at 100% 0, rgba(var(--accent-rgb), .22), transparent 60%); }
+.ch-mark { position: absolute; z-index: -1; right: -34px; top: 0; width: 232px; height: 232px; color: #fff; } .ch-mark .ic { width: 100%; height: 100%; }
+.ch-mark .ck-d { opacity: .09; } .ch-mark .ck-1 { fill: var(--accent); opacity: .92; }
+.ch-body { display: flex; flex-direction: column; gap: var(--s3); padding: var(--s6) var(--s5) var(--s5); color: inherit; }
+.ch.visitor .ch-body, .ch.goal .ch-body { min-height: min(62svh, 520px); } .ch .ch-title { margin-top: auto; }
+.ch-kick { margin: 0; font-size: var(--fs-sm); font-weight: 700; color: #ff8a66; }
+.ch-title { margin: 0; max-width: 11em; font-size: clamp(34px, 10.5vw, 52px); font-weight: 800; line-height: 1; letter-spacing: -.04em; text-wrap: balance; outline: none; }
+.ch.goal .ch-title { font-size: clamp(28px, 8vw, 40px); }
+.ch-line { margin: 0; max-width: 30em; font-size: var(--fs-md); line-height: 1.4; color: #d1d1d6; } .ch .fine { margin: 0; color: #98989f; text-align: center; }
+.ch-nums { display: flex; align-items: flex-end; gap: var(--s3); font-variant-numeric: tabular-nums; } .ch-nums > div { display: grid; } .ch-nums span { font-size: var(--fs-sm); color: #98989f; }
+.ch-nums b { font-size: clamp(52px, 17vw, 84px); font-weight: 800; line-height: .95; letter-spacing: -.05em; color: #8e8e93; } .ch-nums .to b { color: var(--accent); } .ch-nums em { font-style: normal; font-weight: 600; padding-bottom: 8px; color: #98989f; }
+.ch-go { flex: 0 1 44px; height: 3px; margin-bottom: 30px; background: linear-gradient(90deg, #8e8e93, var(--accent)); transform-origin: 0 50%; }
+.ch-segs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5px; } .ch-segs { padding: 0 3px; } .ch-segs i { height: 12px; border-radius: 1px; background: #2c2c2e; transform: skewX(-21deg); } .ch-segs i.ok { background: #30d158; } .ch-segs i.ko { background: #ff5c50; }
+.ch-demo { display: grid; gap: var(--s2); } .ch-demo p { margin: 0; font-size: var(--fs-sm); color: #98989f; } .ch-demo .ch-nums b { font-size: 44px; } .ch-demo .ch-go { margin-bottom: 19px; }
+.ch-cta { width: 100%; min-height: 52px; justify-content: center; font-size: var(--fs-md); }
+.ch-new { display: flex; align-items: center; gap: var(--s2); padding: var(--s3) var(--s5); border-top: 1px solid #232326; color: #fff; font-size: var(--fs-sm); } .ch-new span { color: #98989f; } .ch-new b { flex: 1; }
+.ch-new .ic { width: 16px; height: 16px; }
+.ch-in .ch-mark .ck-d, .ci-mark .ck-d { stroke-dasharray: 100; animation: ck-d .7s cubic-bezier(.6, 0, .2, 1) both; }
+.ch-in .ch-mark .ck-1, .ci-mark .ck-1 { animation: ck-1 .6s cubic-bezier(.16, 1, .3, 1) .5s both; }
+@keyframes ck-d { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes ck-1 { from { transform: translateY(26px); opacity: 0; } 40% { opacity: 1; } to { transform: none; } }
+.ch-in .ch-kick, .ch-in .ch-title, .ch-in .ch-line, .ch-in .ch-nums > div { animation: ch-up .55s cubic-bezier(.16, 1, .3, 1) .35s both; } .ch-in .ch-title { animation-delay: .42s; } .ch-in .ch-line { animation-delay: .52s; } .ch-in .ch-nums > div { animation-delay: .6s; } .ch-in .ch-nums .to { animation-delay: .95s; }
+.ch-in .ch-go { animation: ch-go .4s cubic-bezier(.6, 0, .2, 1) .7s both; } .ch-in .ch-segs i { animation: ch-seg .28s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(1.1s + var(--i) * 90ms); transform-origin: 0 50%; }
+@keyframes ch-up { from { transform: translateY(22px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes ch-seg { from { transform: skewX(-21deg) scaleX(0); } to { transform: skewX(-21deg); } }
+@keyframes ch-go { from { transform: scaleX(0); } to { transform: none; } }
+.ci-mark { width: min(46vw, 200px); aspect-ratio: 1; color: #fff; overflow: hidden; } .ci-mark .ic { width: 100%; height: 100%; } .ci-mark .ck-1 { fill: var(--accent); }
+.ci-beam { position: absolute; left: 50%; top: 50%; width: 3px; height: 130vh; margin-left: -1px; background: linear-gradient(transparent, var(--accent) 45%, transparent); transform: translateY(-50%) scaleY(0); animation: ci-beam .7s cubic-bezier(.16, 1, .3, 1) .55s both; }
+@keyframes ci-beam { 0% { transform: translateY(20%) scaleY(0); opacity: 1; } 60% { opacity: .9; } 100% { transform: translateY(-70%) scaleY(1); opacity: 0; } }
+.bottom-nav .nav-coach .ic { width: 27px; height: 27px; padding: 12px; }
+.bottom-nav .nav-coach:active .ic { transform: scale(.9); } .bottom-nav .nav-coach[aria-current="page"] .ic { animation: none; }
+.bottom-nav .nav-coach[aria-current="page"] .ck-1 { animation: ck-1 .5s cubic-bezier(.16, 1, .3, 1) both; }
+.c2-track { position: relative; height: 10px; margin: 8px 0 6px; border-radius: 3px; background: var(--surface-3); } .c2-track i { position: absolute; inset: 0 auto 0 0; width: var(--to); border-radius: 3px; background: var(--text-3); animation: c2-track .9s cubic-bezier(.16, 1, .3, 1) .2s both; }
+.c2-v1-game.ok .c2-track i { background: var(--ok); } .c2-track b { position: absolute; left: var(--goal); top: -5px; width: 3px; height: 20px; margin-left: -1px; border-radius: 2px; background: var(--accent); }
+@keyframes c2-track { from { width: var(--from); } to { width: var(--to); } }
+@media (prefers-reduced-motion: reduce) { .ch-in *, .c2-track i, .nav-coach .ck-1 { animation: none !important; } }
+.qcell .ic { color: var(--text-2); }
+.bottom-nav .nav-coach .ic { box-shadow: 0 0 0 4px var(--bg); }
+.c2-fx.win, .c2-fx.new { --c: var(--accent-rgb); } .c2-fx .fx-rays { display: none; }
+.c2-fx .fx-title span { background: none; -webkit-text-fill-color: #fff; color: #fff; filter: none; animation: fx-slam .5s cubic-bezier(.2, .9, .2, 1.1) calc(.95s + var(--i) * 60ms) both; }
+.c2-fx.win .fx-icon, .c2-fx.new .fx-icon { width: 150px; border-radius: 0; height: 150px; background: none; box-shadow: none; animation: none; color: #fff; overflow: hidden; } .c2-fx .fx-icon .ic { width: 100%; height: 100%; }
+.c2-fx .ck-1 { fill: var(--accent); animation: ck-1 .6s cubic-bezier(.16, 1, .3, 1) .5s both; } .c2-fx .ck-d { stroke-dasharray: 100; animation: ck-d .7s cubic-bezier(.6, 0, .2, 1) both; }
+.fx-segs { width: min(280px, 76vw); margin: 18px auto 0; } .fx-segs i { animation: ch-seg .32s cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(1.5s + var(--i) * 90ms); transform-origin: 0 50%; }
+/* Les parties du cycle : segments inclinés comme le 1, partout dans le coach */
+.c2-v1-dots { padding: 0 5px; } .c2-v1-dot { border-radius: 2px; transform: skewX(-21deg); box-shadow: none !important; } .c2-v1-dot b { transform: skewX(21deg); }
+.c2-v1-prog .c2-v1-dots { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5px; } .c2-v1-prog .c2-v1-dot { width: auto; height: 40px; } .c2-v1-dot b { font-size: 15px; }
+.c2-v1-enter .c2-v1-dot { animation-name: c2-seg-in; } @keyframes c2-seg-in { from { opacity: 0; transform: translateY(14px) skewX(-21deg); } to { opacity: 1; transform: skewX(-21deg); } }
+.gd-slide { max-width: min(420px, 100%); min-width: 0; } .gd-nav { width: 100%; max-width: 320px; box-sizing: border-box; } .gd-nav-i { flex: 1 1 0; width: auto; min-width: 0; }
+@media (max-width: 379px) { .top-inner { gap: 4px; } .top-actions .icon-btn { width: 33px; min-width: 0; } .gs-btn { padding: 0 8px; } } @media (max-width: 340px) { .top-actions .icon-btn { width: 29px; } }

@@ -11,7 +11,7 @@ Ce fichier dit ce qui est fait et ce qui reste à faire, pour Anthony comme pour
 ## Vérifié automatiquement
 
 <!-- AUTO:début -->
-_Vérifié automatiquement le 22/11/2026 19:56:25 par `coach/etat.mjs`._
+_Vérifié automatiquement le 20/12/2026 13:14:31 par `coach/etat.mjs`._
 
 | | Point | Constat |
 |---|---|---|
@@ -20,7 +20,7 @@ _Vérifié automatiquement le 22/11/2026 19:56:25 par `coach/etat.mjs`._
 | ✅ | Service en ligne (Worker) | répond ; secrets posés : Riot oui, Supabase oui |
 | ✅ | Testeurs inscrits | 1 actif(s), 0 parti(s) |
 | ⚠️ | Cycles d'objectif terminés | 0 terminé(s) ; en cours : 0 ; proposés pas encore commencés : 3 |
-| ⚠️ | Clé Riot du Worker (preuve par l'usage) | dernière partie récupérée chez Riot : 13/11 09:23 |
+| ⚠️ | Clé Riot du Worker (preuve par l'usage) | dernière partie récupérée chez Riot : 22/11 20:18 |
 | ✅ | Dernière partie évaluée pour un objectif | 13/11 09:23 |
 | ✅ | Code publié | tout est sur main |
 <!-- AUTO:fin -->
@@ -66,6 +66,9 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | Site, avant la relecture de Riot : tuile Valorant « Bientôt » : la garder ou la cacher. (Tier list Ranked : mise à jour le 07/11 sur le patch 26.22 à la demande d'Anthony, voir JOURNAL 07/11 ; à refaire à chaque patch) | 05/11 | tour du site par Claude le 05/11 |
 | Avant d'inviter les testeurs : faire le tour de l'espace connecté sur téléphone (jamais vérifié par Claude), et trancher les 5 points de `docs/RGPD.md` § 5 (page de confidentialité fausse pour un testeur, suppression du compte, date de fin du test, adresse de contact, accord Cloudflare). Relire `docs/TEST-PRIVE.md` (message d'invitation, guide) | 10/11 | JOURNAL 10/11 |
 | Texte déclaré à Riot (app 897844) : se connecter au portail Riot, puis donner le feu vert à Claude pour coller le texte à jour (ou le coller soi-même). Le texte en ligne annonce « environ 8 000 parties, du 27/10 au 05/11 » ; il y en a environ 17 400 au 23/11 | 23/11 | `coach/riot-mise-a-jour-2026-11-10.md`, JOURNAL 23/11 |
+| Clé de production (app 895430) : toujours « Pending Review » le 20/12, aucun message de Riot. Décider s'il faut ouvrir un ticket au support Riot pour demander où en est la relecture | 20/12 | portail lu le 20/12, JOURNAL 20/12 |
+| Site : tier list Ranked arrêtée au 07/11 (patch 26.22) et affichée sous « Patch 26.24 » sur l'accueil ; esport arrêté au Play-In des Worlds (19/10). Décider : mettre à jour, ou masquer ces blocs | 20/12 | tour du site du 20/12 |
+| Publication du site : 12 échecs passagers en un mois à l'étape de déploiement (rattrapés au passage suivant). Donner l'accord pour que Claude regarde `collecte.yml` | 20/12 | JOURNAL 20/12 |
 | Essayer « Supprimer mon compte » avec un compte jetable (jamais vérifié sur un vrai compte), et relire la page de confidentialité corrigée. Restent à décider : date de fin du test, adresse de contact, accord Cloudflare | 23/11 | `docs/RGPD.md` § 5, JOURNAL 23/11 |
 | Clé de production : choisir comment Riot pourra essayer le coach (code de démonstration envoyé par message sur le portail, ou vidéo du parcours) | 05/11 | règles Riot lues le 05/11 (developer.riotgames.com/docs/lol) |
 

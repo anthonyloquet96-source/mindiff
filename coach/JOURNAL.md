@@ -2,7 +2,25 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
-## 2026-11-23 — suppression du compte, page de confidentialité, collecte 26.23 lancée
+## 2026-12-20 — reprise après un mois : point complet
+
+Demandé par Anthony le 20/12 (point général, portail Riot, tour du site, mise à jour si rien n'a tourné).
+
+- **Automatismes du 23/11 au 20/12** (`gh run list`) :
+  - veille du coach : aucun échec depuis la correction du 22/11 (un passage annulé le 03/12). La base passe de 1 445 à 1 798 conseils, dont 1 007 exploitables, 664 provisoires, 111 à revalider. Patch courant 26.24 ;
+  - publication du site : 12 échecs sur le mois, tous à l'étape de déploiement des pages (« Fetching artifact metadata failed »), chaque fois rattrapés par le passage suivant. Pas corrigé : `collecte.yml` ne se touche pas sans l'accord d'Anthony ;
+  - actus : à jour (dernier article du 18/12).
+- **Test privé** (`coach/etat.mjs`) : 1 testeur, 0 cycle terminé, 0 en cours, 3 objectifs proposés non commencés. Dernière partie récupérée le 22/11, dernière partie évaluée le 13/11. Rien n'a bougé en un mois.
+- **Portail Riot** (lu le 20/12, Anthony connecté) :
+  - App 895430 « MINDIFF » (clé de production) : toujours « Pending Review ». Onglet Messages vide, aucune question de Riot ;
+  - App 897844 (clé personnelle) : « Approved ». Le texte en ligne annonce toujours « about 8,000 … Nov 5 ». Texte à jour pas collé : l'accord d'Anthony n'a pas été redonné et le total change avec la collecte du jour.
+- **Tour du site public** (Chrome, 20/12) : accueil, compétitions, matchs, méta, actus, fiche champion, coach (écran d'invitation), champions, favoris, Valorant. Aucune erreur, aucune image cassée.
+  - **Tier list Ranked périmée** : relevé du 07/11 sur le patch 26.22. La page Méta le dit (« données de plus de deux semaines »), mais l'accueil l'affiche sous « Patch 26.24 » sans avertissement.
+  - **Esport à l'arrêt** : seul le Play-In des Worlds (15 au 19/10) est affiché, « aucun calendrier disponible ».
+  - Pas vérifié : espace connecté, affichage sur téléphone.
+- **Mise à jour lancée** : collecte Diamant+ du patch 26.24 (`--max 18500`, 3 500 parties, environ 4 h). Les builds et fiches champions sont sur le 26.23 en attendant.
+
+, page de confidentialité, collecte 26.23 lancée
 
 Demandé par Anthony le 23/11 (« Fais ce que t'as à faire », en réponse à la liste des points en attente).
 

@@ -50,7 +50,7 @@ Les trois premières questions sont déjà posées dans l'appli à la fin d'un c
 ## Suivi pendant le test
 - `node --env-file=.env coach/etat.mjs` : testeurs inscrits, cycles en cours et terminés, dernière partie récupérée.
 - `node --env-file=.env coach/pilot-report.mjs` : rapport du test privé.
-- Bilan chiffré « le coach aide-t-il à progresser ? » : à construire, voir `coach/ETAT.md`.
+- Bilan chiffré « le coach aide-t-il à progresser ? » : c'est `coach/pilot-report.mjs --supabase`, qui existe déjà. Pour chaque cycle terminé : niveau de départ, 5 parties évaluées, progrès, maîtrise comparée au hasard, garde-fous, avis du testeur. Testeurs anonymisés. Il ne dit rien tant qu'aucun cycle n'est terminé.
 
 ## Ce que le test doit prouver
 Riot accorde la clé de production à un produit qui aide les joueurs de façon mesurable. Au 10/11 : 1 testeur inscrit, 0 cycle terminé. Il faut des cycles terminés, par plusieurs joueurs, à plusieurs postes.

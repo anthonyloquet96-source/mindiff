@@ -13,6 +13,8 @@ Demandé par Anthony le 20/12 (« Vas-y fais tout », en réponse à la liste de
   - **pas vérifié à l'écran** au moment où cette entrée est écrite.
 - **Accueil** (`app.js`) : quand la tier list date d'un autre patch que le patch courant, le bloc « Méta en bref » l'écrit (« relevé au patch X »). Il l'affichait jusqu'ici sous le numéro du patch courant.
 - **Publication du site** (`.github/workflows/collecte.yml`, avec l'accord d'Anthony du 20/12) : les 12 échecs du mois venaient tous du même point. Le site est envoyé, mais GitHub ne le retrouve pas tout de suite au moment de le publier. Ajout d'un second essai une minute plus tard. Rien d'autre n'est changé dans ce fichier.
+- **Ticket au support Riot** : brouillon dans `coach/riot-ticket-relecture-2026-12-20.md` (où en est la relecture, accès de démonstration ou vidéo au choix de Riot). À envoyer par Anthony.
+- **Bilan chiffré par testeur** : rien à construire. `coach/pilot-report.mjs --supabase` le fait déjà et il est couvert par les tests ; lancé le 20/12 : 0 cycle terminé. Erreur de Claude : l'état et `docs/TEST-PRIVE.md` le disaient « à construire » depuis le 10/11. Corrigé.
 - **Esport** : pas touché. Le bloc affiche un tournoi terminé et « aucun match programmé », ce qui est exact en intersaison. Les données esport viennent du collecteur et d'une saisie à la main : rien n'est inventé.
 
 

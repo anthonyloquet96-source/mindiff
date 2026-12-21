@@ -134557,7 +134557,1142 @@
    },
    "version": 1,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-1",
+   "claim": "Selon perryjg : ne choisis Lillia que si la composition adverse ne peut pas facilement s'équiper de Sandales de Mercure ou du sort d'invocateur Purge.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Lillia/R",
+    "item:Sandales de Mercure",
+    "spell:Purge"
+   ],
+   "conditions": [
+    "Phase de sélection des champions (draft)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[03:41]",
+     "lang": "en",
+     "passage": "So I think Lillia is only good if the draft allows it. When I say that, it basically means that the enemy team shouldn't go Mercs ideally or Cleanse.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "201-261s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier lors du draft si les champions ennemis achètent naturellement de la ténacité ou peuvent équiper Purge avant de verrouiller Lillia.",
+   "observe": "L'impact et la durée des endormissements de ton ultime en fonction de la ténacité adverse.",
+   "use": {
+    "when": "En phase de sélection des champions, au moment d'évaluer la pertinence de jouer Lillia.",
+    "why": "Lillia perd une grande partie de son utilité si les cibles adverses réduisent fortement ou annulent le contrôle de son ultime avec des Mercures ou Purge.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Observer la composition adverse en cours de sélection",
+     "Évaluer si les adversaires vont naturellement acheter des Sandales de Mercure ou choisir le sort Purge",
+     "Ne sélectionner Lillia que si la composition ennemie n'a pas accès facilement à ces réponses"
+    ],
+    "notWhen": "Si l'équipe adverse a des profils achetant idéalement des Mercures ou équipant Purge."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil dépend du contexte de méta et d'équilibrage du patch 14, antérieur au patch actuel 26.24."
+   },
+   "published": "2025-11-13",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-2",
+   "claim": "Selon perryjg : lillia doit être jouée comme un champion de powerfarm en complétant l'intégralité de ses six camps au premier clear, sans tenter aucun gank.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/passive",
+    "Lillia/Q"
+   ],
+   "conditions": [
+    "Premier clear de la partie (niveaux 1 à 4)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[07:25]",
+     "lang": "en",
+     "passage": "So I consider Lillia like a powerfarm champion. When I say powerfarm champion, you don't go for any ganks in your first clear. You legit full clear, almost no matter what.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "425-485s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un full clear méthodique de tes 6 camps lors du premier passage en ignorant les opportunités de gank précoce.",
+   "observe": "Le niveau et les ressources obtenus avant ton premier rappel en base.",
+   "use": {
+    "when": "Dès le début de la partie, lors de ton premier cycle dans la jungle.",
+    "why": "Lillia est un champion de powerfarm qui a besoin d'assurer ses niveaux et son économie sans ralentir sa rotation.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Démarrer ton premier camp de jungle",
+     "Enchaîner l'intégralité de tes six camps sans t'arrêter pour tenter un gank",
+     "Effectuer ton premier retour en base dès le clear terminé"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel sur le premier clear de Lillia, fidèle au passage et au contexte d'usage."
+   },
+   "published": "2025-11-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-3",
+   "claim": "Selon perryjg : kindred est un matchup pénible pour Lillia et constitue le bannissement prioritaire à effectuer.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Kindred"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "champion:Kindred"
+   ],
+   "conditions": [
+    "Phase de bannissement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[11:12]",
+     "lang": "en",
+     "passage": "Kindred is like an annoying matchup for Lillia. So if you ban a champion, ban Kindred.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "652-712s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Bannir Kindred lors de la phase de draft avant de verrouiller Lillia.",
+   "observe": "La suppression d'un matchup à distance capable d'envahir et de punir Lillia en début de partie.",
+   "use": {
+    "when": "Pendant la sélection des champions, lors du choix de ton ban en jungle.",
+    "why": "Kindred représente un vis-à-vis particulièrement pénible à négocier pour Lillia.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Sélectionner Kindred dans la liste des bannissements",
+     "Verrouiller le ban de Kindred"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La priorité de bannissement d'un champion dépend de l'état de la méta et du patch 14 par rapport à la version courant 26.24."
+   },
+   "published": "2025-11-13",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-5",
+   "claim": "Selon perryjg : en teamfight avec Lillia, utilise ton A sur la première ligne ennemie tout en visant la ligne arrière avec ton E, sans jamais gaspiller le E sur la première ligne.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/Q",
+    "Lillia/E"
+   ],
+   "conditions": [
+    "Combat d'équipe structuré avec frontline et backline adverses"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[64:52]",
+     "lang": "en",
+     "passage": "Q the frontline while trying to E the backline. Never E the frontline.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "3872-3932s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Frapper les cibles de devant avec ton A pour générer de la vitesse, et réserver ta trajectoire de E pour atteindre les carrys en arrière.",
+   "observe": "L'application de la poussière de rêve sur la ligne arrière ennemie à distance.",
+   "use": {
+    "when": "En teamfight face à des adversaires organisés avec des tanks devant et des cibles fragiles derrière.",
+    "why": "Le A suffit à toucher la première ligne et accumuler les charges de vitesse, tandis que le E doit être conservé pour marquer les cibles prioritaires en retrait et préparer l'ultime.",
+    "who": "Joueur de Lillia en combat d'équipe.",
+    "how": [
+     "Toucher la première ligne avec le A (Frappe fleurie) pour empiler tes charges de passif",
+     "Viser les carrys de la ligne arrière avec le E (Graine tournoyante)",
+     "Éviter absolument de lancer le E sur les cibles de première ligne"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de ciblage en teamfight intemporel et parfaitement justifié par la source."
+   },
+   "published": "2025-11-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-6",
+   "claim": "Selon perryjg : en duel ou escarmouche avec Lillia, touche la cible avec le A puis attends deux secondes avant de lancer le R : cela permet de placer un deuxième A avant l'endormissement, d'attendre deux secondes pour caler le Z, puis d'avoir le A à nouveau prêt deux secondes après.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/Q",
+    "Lillia/W",
+    "Lillia/R"
+   ],
+   "conditions": [
+    "Duel ou escarmouche où l'on cherche à maximiser les dégâts avec l'ultime"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[65:24]",
+     "lang": "en",
+     "passage": "Q him here, and then wait two seconds, then you want to R him. Because then you can use one more Q before sleep, wait two seconds again, then W, and then you have your Q again in two seconds.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "3904-3964s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Temporiser deux secondes entre ton premier A et l'activation du R pour maximiser les rotations de A durant l'endormissement.",
+   "observe": "L'enchaînement fluide de trois A et d'un Z centré autour de la fenêtre d'endormissement.",
+   "use": {
+    "when": "Lors d'un combat ou d'une escarmouche où tu touches un ennemi avec ton A et prépares ton ultime.",
+    "why": "Temporiser deux secondes avant le R permet de récupérer le délai du A pour l'utiliser une seconde fois juste avant le sommeil, puis de frapper avec le Z et d'avoir un troisième A immédiatement disponible.",
+    "who": "Joueur de Lillia en combat rapproché.",
+    "how": [
+     "Toucher l'ennemi avec le A (Frappe fleurie)",
+     "Attendre 2 secondes puis activer le R (Douce berceuse)",
+     "Lancer un second A avant l'endormissement effectif, attendre 2 secondes pour placer le Z (Attention, désolée !), puis relancer le A dès sa réapparition 2 secondes plus tard"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Gestion précise du délai de récupération du A lors d'un combo avec ultime, intemporelle et fidèle à la source."
+   },
+   "published": "2025-11-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-1",
+   "claim": "Selon perryjg : nunu est un champion faible dans les duels 1v1 avant le niveau 6 et dépend de ses coéquipiers pour infliger des dégâts lors des combats.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Être avant le niveau 6"
+   ],
+   "limits": [
+    "Dépend de la présence de coéquipiers"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "06:16",
+     "lang": "en",
+     "passage": "the most obvious glaring weakness of Nunu is that before you hit level six, the enemy jungler can basically almost every single time win 1v1 trade or win 1v1 duel against you, right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "356-416s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Évite les duels en 1v1 contre le jungler adverse en début de partie sans l'aide de tes coéquipiers.",
+   "observe": "Vérifie la position de tes alliés avant de t'engager dans un combat de jungle.",
+   "use": {
+    "when": "Tu te trouves dans ta jungle ou en rivière avant d'avoir atteint le niveau 6 et tu croises le jungler adverse.",
+    "why": "Les dégâts de Nunu sont trop faibles en début de partie pour remporter un combat en solitaire.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Évite d'engager le jungler adverse seul avant le niveau 6.",
+     "Appelle tes coéquipiers si tu dois contester un camp ou un objectif."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'énoncé retranscrit fidèlement l'analyse du joueur sur la faiblesse des duels de Nunu avant le niveau 6."
+   },
+   "published": "2025-11-01",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-2",
+   "claim": "Selon perryjg : l'achat idéal lors du premier retour en base sur Nunu est l'achat combiné du Sceau noir et des bottes pour maximiser l'impact des ratios AP.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Sceau noir"
+   ],
+   "conditions": [
+    "Avoir assez d'or lors du premier retour en base"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "07:56",
+     "lang": "en",
+     "passage": "The ideal first base on Nunu is Dark Seal and boots. You just want to get your Dark Seal proccing as fast as possible.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "456-516s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Achète le Sceau noir et des bottes lors de ton premier retour en base sur Nunu.",
+   "observe": "Regarde ton or disponible lors de ton premier rappel.",
+   "use": {
+    "when": "Tu termines ton premier clear et tu disposes de suffisamment d'or pour ta première boutique.",
+    "why": "Nunu possède des ratios AP très élevés qui rendent l'AP du Sceau noir extrêmement rentable dès le début.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Ouvre la boutique lors de ton premier retour.",
+     "Achète le Sceau noir et des bottes."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil de build correspond précisément aux recommandations de la source pour le premier retour."
+   },
+   "published": "2025-11-01",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-3",
+   "claim": "Selon perryjg : pour réussir un combo Châtiment et Consommer (Q) sur un monstre, lance d'abord Consommer, attends environ une demi-seconde pour compenser l'animation, puis appuie sur Châtiment pour qu'ils s'exécutent sur la même image.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Nunu/Q",
+    "system:smite"
+   ],
+   "conditions": [
+    "Disposer de Consommer (Q) et de Châtiment"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "14:23",
+     "lang": "en",
+     "passage": "you always want to Q first and then smite because your smite is instant while your Q has a small animation that it takes.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "843-903s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Exécute ton combo Q puis Châtiment avec un léger délai pour sécuriser les objectifs.",
+   "observe": "Regarde si le monstre meurt instantanément sans laisser de battement pour un vol adverse.",
+   "use": {
+    "when": "Tu t'apprêtes à sécuriser un monstre épique ou un camp avec Consommer et Châtiment.",
+    "why": "Le sort Châtiment est instantané tandis que Consommer possède une petite animation de lancement.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Appuie sur la touche de Consommer (Q).",
+     "Attends environ une demi-seconde.",
+     "Appuie sur Châtiment pour synchroniser les deux dégâts."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La mécanique du combo Consommer et Châtiment est explicitement détaillée et correcte par rapport au passage."
+   },
+   "published": "2025-11-01",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-_IxNZFkxxmY-1",
+   "claim": "Selon perryjg : erreur fréquente : farmer ses camps au lieu d'anticiper les combats ou d'aider son équipe. L'auteur conseille de quitter les camps pour se positionner là où le combat va commencer.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Platinum",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le joueur est en train de faire des camps de jungle alors qu'un combat commence ou se prépare."
+   ],
+   "limits": [
+    "Basé sur une review de partie en niveau Platine."
+   ],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-_IxNZFkxxmY",
+     "locator": "[32:06]",
+     "lang": "en",
+     "passage": "You need to think about where the fight will begin and how to get yourself in a position to win the fight, not the damn camps.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1906-1966s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Darius (exemple)",
+    "Fiddlesticks (exemple)",
+    "Malphite (exemple)"
+   ],
+   "action": "Arrêter immédiatement de faire ses camps dès qu'un combat éclate ou se dessine pour se placer en position d'intervenir.",
+   "observe": "Le joueur quitte ses camps dès qu'un allié engage ou se positionne pour un combat proche.",
+   "use": {
+    "when": "un combat ou une escarmouche commence sur la carte et tes camps de jungle sont en train d'être nettoyés",
+    "why": "pour ne pas arriver en retard aux combats et pour s'adapter à la situation de l'équipe plutôt que de se focaliser sur le farm",
+    "who": "joueur de jungle",
+    "how": [
+     "interrompre le camp en cours dès que le combat se prépare",
+     "se déplacer en direction de l'action pour anticiper le positionnement"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est parfaitement soutenu par les citations, le contexte d'usage est complet et il s'agit d'un principe macro intemporel de gestion de la jungle."
+   },
+   "published": "2025-09-30",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-1",
+   "claim": "Selon perryjg : en Kayn Rouge, il faut privilégier l'arbre de runes Précision avec Conquérant, Triomphe, Hâte et Baroud d'honneur, car les dégâts par seconde et le soin dépendent de la fréquence des sorts plutôt que de la vitesse d'attaque.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "champion:Kayn",
+    "rune:Conquérant"
+   ],
+   "conditions": [
+    "Jouer Kayn sous sa forme rouge (Darkin)"
+   ],
+   "limits": [
+    "Conseil spécifique à Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[08:10]",
+     "lang": "en",
+     "passage": "Alright let's talk about red Kayn runes. So we're going to go Conqueror, Triumph, Haste into Last Stand. It's really straightforward.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "470-530s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionne Conquérant, Triomphe, Hâte et Baroud d'honneur dans l'arbre Précision lorsque tu joues Kayn Rouge.",
+   "observe": "Vérifie tes runes en sélection de champion pour t'assurer d'avoir pris Hâte au lieu de Légende : Alacrité.",
+   "use": {
+    "when": "Tu es dans le salon de sélection des champions et tu configures tes runes pour une partie avec Kayn.",
+    "why": "En tant que combattant (bruiser) sous forme rouge, tu n'utilises pas tes attaques de base en boucle mais tes sorts de façon fréquente, et Baroud d'honneur augmente tes dégâts lorsque tu as moins de 30% de PV.",
+    "who": "Joueurs de Kayn positionnés dans la jungle optant pour la forme rouge.",
+    "how": [
+     "Choisis l'arbre Précision avec Conquérant et Triomphe.",
+     "Sélectionne Hâte (Ability Haste) à la place de la vitesse d'attaque.",
+     "Prends Baroud d'honneur en dernier."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle au passage cité, le contexte d'usage est complet et l'avis du coach est clairement présenté."
+   },
+   "published": "2025-07-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-2",
+   "claim": "Selon perryjg : pour réaliser les combos de Kayn plus rapidement et nettoyer la jungle de manière optimale, il faut enchaîner l'attaque automatique et le A (Meurtre vertigineux) de façon instantanée (auto-Q) sans introduire de temps mort.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayn",
+    "skill:Q"
+   ],
+   "conditions": [
+    "Être en train de clear ses camps de jungle ou d'engager un combat avec Kayn"
+   ],
+   "limits": [
+    "Concerne uniquement le kit de Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[19:36]",
+     "lang": "en",
+     "passage": "What I'm doing is I'm literally auto queuing immediately. This will help clear your your your camps by a lot if you go auto Q immediately right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1156-1216s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Exécute ton attaque de base puis ton A immédiatement sans délai pour accélérer ton clear.",
+   "observe": "Regarde si ton A s'active instantanément après l'impact de l'attaque de base sur le monstre ou le champion.",
+   "use": {
+    "when": "Tu es en train d'attaquer un monstre de la jungle ou un champion ennemi et tu t'apprêtes à utiliser ton sort Meurtre vertigineux (Q).",
+    "why": "L'enchaînement trop lent fait perdre un temps précieux et réduit l'efficacité globale du combo et du nettoyage des camps.",
+    "who": "Joueurs de Kayn cherchant à optimiser la vitesse de leur premier tour de jungle.",
+    "how": [
+     "Cible ta cible avec une attaque de base.",
+     "Appuie immédiatement sur la touche de ton A (Meurtre vertigineux) sans attendre la fin complète de l'animation de l'attaque."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur l'enchaînement immédiat attaque de base et A est parfaitement appuyé par la transcription."
+   },
+   "published": "2025-07-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-3",
+   "claim": "Selon perryjg : en début de partie sur Kayn, il faut éviter les combats à outrance et se concentrer sur le farm, car le nombre d'orbes obtenus pour obtenir sa forme augmente drastiquement à partir de la neuvième minute par rapport à la troisième.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayn"
+   ],
+   "conditions": [
+    "Début de partie (early game) avec Kayn"
+   ],
+   "limits": [
+    "Valable pour le champion Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[25:47]",
+     "lang": "en",
+     "passage": "Here's the thing: you want to avoid fights early on Kayn, because as the game progresses, you get more orbs from fights. So the amount of orbs you get from a minute three fight, compared to a minute nine fight is drastically different.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1527-1587s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Évite les escarmouches inutiles avant 8-9 minutes et privilégie le farm de tes camps pour débloquer ta forme plus efficacement plus tard.",
+   "observe": "Vérifie le chronomètre de jeu et ta participation aux combats de début de partie pour juger si tu t'engages trop tôt.",
+   "use": {
+    "when": "La partie vient de commencer et une escarmouche éclate sur la rivière ou en bas de la carte avant la dixième minute.",
+    "why": "Les combats menés très tôt rapportent nettement moins d'orbes de transformation que ceux réalisés autour de la neuvième minute.",
+    "who": "Tout joueur débutant ou intermédiaire jouant Kayn dans la jungle.",
+    "how": [
+     "Ferme tes camps de jungle en priorité pendant les premières minutes.",
+     "Cède les escarmouches risquées ou lointaines si tu risques d'y perdre des ressources.",
+     "Attends d'approcher de la neuvième minute pour chercher activement les combats générateurs d'orbes."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La justification sur l'évolution du gain d'orbes selon le minutage concorde avec les dires du coach."
+   },
+   "published": "2025-07-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-4",
+   "claim": "Selon perryjg : en combat d'équipe avec Kayn Assassin (bleu), il ne faut jamais chercher à engager le combat en premier, mais plutôt attendre que les ennemis s'engagent pour surgir par les murs et attaquer les cibles fragiles.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayn"
+   ],
+   "conditions": [
+    "Jouer Kayn Assassin (bleu) lors d'un combat d'équipe"
+   ],
+   "limits": [
+    "Réservé au style de jeu de Kayn Assassin"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[29:59]",
+     "lang": "en",
+     "passage": "Blue Kayn on the other hand, you realistically never engage. Ever ever ever. People get this wrong all the time. Oh, on blue Kayn I can start fights, I can go in. You don't actually want to do that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1779-1839s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisse ton équipe initier ou attends que l'équipe adverse engage avant de contourner par les décors pour frapper en traître.",
+   "observe": "Regarde la position de tes coéquipiers et de l'adversaire avant de lancer ton sort de déplacement dans les murs.",
+   "use": {
+    "when": "Un combat d'équipe se prépare sur la carte et tu joues Kayn sous sa forme bleue.",
+    "why": "Kayn bleu est un assassin fragile qui ne possède pas les statistiques pour tanker une initiation frontale et dépend de l'effet de surprise par les murs.",
+    "who": "Joueurs de Kayn en forme bleue participant à des teamfights.",
+    "how": [
+     "Patiente hors de vue, positionné dans les murs grâce à ton E (Caisse à ombres).",
+     "Laisse les hostilités être initiées par tes alliés ou tes ennemis.",
+     "Surgis par l'arrière ou les flancs pour cibler les champions vulnérables."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'affirmation sur l'interdiction d'engager en premier avec le Kayn bleu respecte strictement le passage cité."
+   },
+   "published": "2025-07-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-21",
+   "validity": {
+    "checkedAt": "2026-12-21",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-21",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-21"
   }
  ],
- "updatedAt": "2026-12-20T21:51:24.342Z"
+ "updatedAt": "2026-12-21T05:56:57.000Z"
 }

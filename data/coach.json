@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:51:25.772Z",
+ "generatedAt": "2026-12-21T05:56:58.891Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -1064,16 +1064,20 @@
    },
    "Kayn": {
     "role": null,
-    "units": 6,
+    "units": 10,
     "themes": [
      "champion",
      "matchup",
      "jungle",
-     "methode"
+     "methode",
+     "build",
+     "lane",
+     "macro",
+     "teamfight"
     ],
-    "actions": 1,
+    "actions": 5,
     "official": 5,
-    "coaching": 1
+    "coaching": 5
    },
    "Kennen": {
     "role": null,
@@ -2464,7 +2468,7 @@
    },
    "Lillia": {
     "role": null,
-    "units": 9,
+    "units": 11,
     "themes": [
      "champion",
      "synergie",
@@ -2475,9 +2479,9 @@
      "vagues",
      "teamfight"
     ],
-    "actions": 8,
+    "actions": 10,
     "official": 4,
-    "coaching": 5
+    "coaching": 7
    },
    "Zoe": {
     "role": null,
@@ -2562,16 +2566,16 @@
    }
   },
   "themes": {
-   "lane": 344,
+   "lane": 345,
    "survie": 96,
-   "teamfight": 72,
+   "teamfight": 74,
    "synergie": 14,
-   "matchup": 84,
+   "matchup": 85,
    "methode": 123,
    "vagues": 177,
    "vision": 66,
-   "macro": 290,
-   "jungle": 179
+   "macro": 293,
+   "jungle": 184
   },
   "partial": [
    "Ashe"
@@ -18058,12 +18062,12 @@
    "lang": "en",
    "published": "2025-11-13",
    "retrievedAt": "2026-10-21",
-   "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "patch": "14",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
    "descriptionExcerpt": "Get your free ticket to my upcoming Jungle Fundamentals LIVE EVENT on Nov 23: https://go.junglekingdom.gg/register-now?utm_source=youtube\\u0026utm_medium=description\\u0026utm_campaign=webinar-1 \n\n📈 COACHING - https://junglekingdom.gg/?utm_source=perryjg_youtube\n\n#1 Jungle Community - https://discor",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.5-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 9,
     "matched": [
@@ -18075,6 +18079,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de perryjg ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash",
+    "fps": 1,
+    "at": "2026-12-21",
+    "sha256": "52787435048f656d41a24300b05fa07f833d27532c3e4340ec454d5ff8251676",
+    "segments": 31,
+    "observations": 40,
+    "duration": "71:58",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 399413
+   },
+   "analyzedAt": "2026-12-21",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Un joueur de Lillia jungle peut apprendre à sélectionner le champion uniquement face à des compositions sans Mercures ni Purge, à sécuriser un premier clear intégral sans gank, à choisir Rylai ou Créateur de failles en deuxième objet selon les dégâts alliés avec Zhonya en troisième, et à espacer ses sorts de deux secondes pour tripler l'usage de son A autour de son ultime.",
+   "quality": {
+    "level": "élevée",
+    "why": "Contenu animé par un ancien coach professionnel et joueur de rang 1 Lillia (Kirei), proposant des règles de décision claires en draft, pathing, itemisation et micro-timing de compétences."
    }
   },
   {
@@ -18352,11 +18379,11 @@
    "published": "2025-11-01",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
    "descriptionExcerpt": "Get your free ticket to my upcoming Jungle Fundamentals LIVE EVENT on Nov 23: https://go.junglekingdom.gg/register-now?utm_source=youtube\\u0026utm_medium=description\\u0026utm_campaign=webinar-1  \n\n📈 COACHING - https://junglekingdom.gg/?utm_source=perryjg_youtube\n\nSpecial thanks to: @Pentaless-kd4fn",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3-flash-preview : transcription et 16 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 9,
     "matched": [
@@ -18368,6 +18395,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de perryjg ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3-flash-preview",
+    "fps": 1,
+    "at": "2026-12-21",
+    "sha256": "6e4a397f50d078eb31f6f2759ef653f61a25de35c0247dd0ac46aa64814d5436",
+    "segments": 32,
+    "observations": 16,
+    "duration": "14:59",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 383114
+   },
+   "analyzedAt": "2026-12-21",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Apprends à optimiser le pathing de Nunu, l'utilisation de sa boule de neige pour conserver les bonus de vitesse de déplacement après un camp, et l'importance de jouer autour de ton ADC.",
+   "quality": {
+    "level": "élevée",
+    "why": "Le contenu présente des explications détaillées de haut niveau par un joueur classé rang 1 mondial sur le champion, avec des conseils précis sur le pathing, les conditions de victoire et les mécaniques."
    }
   },
   {
@@ -18516,12 +18566,12 @@
    "lang": "en",
    "published": "2025-07-23",
    "retrievedAt": "2026-10-21",
-   "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "patch": "2025",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
    "descriptionExcerpt": "Get your free ticket to my upcoming Jungle Fundamentals LIVE EVENT on Nov 23: https://go.junglekingdom.gg/register-now?utm_source=youtube\\u0026utm_medium=description\\u0026utm_campaign=webinar-1  \n\n📈 COACHING - https://junglekingdom.gg/?utm_source=perryjg_youtube\n\n#1 Jungle Community - https://disco",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.5-flash-lite : transcription et 32 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 9,
     "matched": [
@@ -18534,6 +18584,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de perryjg ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash-lite",
+    "fps": 1,
+    "at": "2026-12-21",
+    "sha256": "1278cd356601ce8b649ba71faf843c81816675fe06b6641db449682255fffb92",
+    "segments": 65,
+    "observations": 32,
+    "duration": "34:03",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 198026
+   },
+   "analyzedAt": "2026-12-21",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 4,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Un joueur de Kayn apprend à maîtriser le timing de sa forme en évitant les combats superflus avant 9 minutes, à adapter ses runes et objets selon la forme choisie (Rouge ou Bleue), et à exploiter les décors pour surprendre l'ennemi.",
+   "quality": {
+    "level": "élevée",
+    "why": "Le contenu présente un guide complet, structuré et détaillé par un ancien joueur professionnel (PerryJG), couvrant les runes, les objets, les mécaniques de combo et la macro-stratégie spécifique au champion."
    }
   },
   {
@@ -18573,12 +18646,12 @@
    "lang": "en",
    "published": "2025-09-30",
    "retrievedAt": "2026-10-21",
-   "patch": null,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
+   "patch": "none",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
    "descriptionExcerpt": "📈 COACHING - https://junglekingdom.gg/?utm_source=perryjg_youtube\n\n#1 Jungle Community - https://discord.gg/perryjg\n\nCONNECT WITH ME\n⭐Twitch: https://www.twitch.tv/perryjg\n⭐Patreon: https://www.patreon.com/PerryJG\n⭐Twitter: https://twitter.com/perryjglol\n⭐Instagram: https://www.instagram.com/perryj",
    "backfill": true,
-   "note": "Ancien guide ajouté à la demande (recherche dans la chaîne) : à lire par Gemini.",
+   "note": "Lue par gemini-3.5-flash-lite : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 9,
     "matched": [
@@ -18588,6 +18661,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "ancien guide de perryjg ciblé à la demande ; métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash-lite",
+    "fps": 1,
+    "at": "2026-12-21",
+    "sha256": "02aa24196d73a6a426cc0bceb879d1a2651408eed094d851d8b2437d410ea577",
+    "segments": 739,
+    "observations": 40,
+    "duration": "05:31",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 322792
+   },
+   "analyzedAt": "2026-12-21",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "En jungle mid-game, il faut s'adapter aux mouvements de son équipe et anticiper les combats plutôt que de farmer en boucle ses camps.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'auteur (ancien joueur pro) détaille précisément les erreurs de vision globale, de tempo et de prise de décision d'un joueur Platine."
    }
   },
   {
@@ -21796,7 +21892,7 @@
    "published": "2026-10-06",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 6600,
+   "views": 6700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -22569,7 +22665,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 803,
+   "views": 804,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -22627,7 +22723,7 @@
    "published": "2026-03-18",
    "retrievedAt": "2026-10-21",
    "patch": "null",
-   "views": 1000,
+   "views": 1100,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -29054,7 +29150,7 @@
    "published": "2026-10-29",
    "retrievedAt": "2026-10-30",
    "patch": null,
-   "views": 9900,
+   "views": 10000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -30366,7 +30462,7 @@
    "ageMonths": 1,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 9100,
+   "views": 9200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -30625,7 +30721,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 492,
+   "views": 494,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -38424,7 +38520,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-07",
    "patch": null,
-   "views": 7000,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39176,7 +39272,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 7900,
+   "views": 8000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -41610,7 +41706,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-14",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -42002,7 +42098,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": "none",
-   "views": 195000,
+   "views": 196000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -48588,7 +48684,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 8400,
+   "views": 8500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51245,7 +51341,7 @@
    "ageMonths": 0.1,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 9600,
+   "views": 9700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51823,7 +51919,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51883,7 +51979,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 3700,
+   "views": 3800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52539,7 +52635,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-08",
    "patch": null,
-   "views": 3800,
+   "views": 3900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -57904,7 +58000,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 6400,
+   "views": 6500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58117,7 +58213,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-11",
    "patch": null,
-   "views": 41000,
+   "views": 42000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58258,7 +58354,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-12",
    "patch": null,
-   "views": 5700,
+   "views": 5800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58492,7 +58588,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 7900,
+   "views": 8000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58520,7 +58616,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 32000,
+   "views": 33000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58622,7 +58718,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 7700,
+   "views": 7800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58781,7 +58877,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58809,7 +58905,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 9600,
+   "views": 9900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58838,7 +58934,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 9700,
+   "views": 10000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59061,7 +59157,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 8600,
+   "views": 8800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59166,7 +59262,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 5000,
+   "views": 5200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59271,7 +59367,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 3,
+   "views": 4,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59324,7 +59420,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59398,7 +59494,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59607,7 +59703,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 4500,
+   "views": 5300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59634,7 +59730,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 7700,
+   "views": 8200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59661,7 +59757,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 1,
+   "views": 2,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59768,7 +59864,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 7100,
+   "views": 7500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59823,7 +59919,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 3600,
+   "views": 3900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59851,7 +59947,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 4300,
+   "views": 5100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59879,7 +59975,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59906,7 +60002,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 11000,
+   "views": 13000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -59965,7 +60061,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 3400,
+   "views": 4000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59994,7 +60090,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 5400,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60020,7 +60116,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 1700,
+   "views": 4300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60047,7 +60143,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 1200,
+   "views": 3000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -171782,6 +171878,1070 @@
     {
      "code": "contenu-ancien",
      "why": "c-yt-YE6rsgL25P0 publié le 2025-11-15 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-1",
+   "claim": "Selon perryjg : ne choisis Lillia que si la composition adverse ne peut pas facilement s'équiper de Sandales de Mercure ou du summoner Purge.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Phase de sélection des champions (draft)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[03:41]",
+     "lang": "en",
+     "passage": "So I think Lillia is only good if the draft allows it. When I say that, it basically means that the enemy team shouldn't go Mercs ideally or Cleanse.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "201-261s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier lors du draft si les champions ennemis achètent naturellement de la ténacité ou peuvent équiper Purge avant de verrouiller Lillia.",
+   "observe": "L'impact et la durée des endormissements de ton ultime en fonction de la ténacité adverse.",
+   "use": {
+    "when": "En phase de sélection des champions, au moment d'évaluer la pertinence de jouer Lillia.",
+    "why": "Lillia perd une grande partie de son utilité si les cibles adverses réduisent fortement ou annulent le contrôle de son ult avec des Mercures ou Purge.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Observer la composition adverse en cours de sélection",
+     "Évaluer si les adversaires vont naturellement acheter des Sandales de Mercure ou choisir le sort Purge",
+     "Ne sélectionner Lillia que si la composition ennemie n'a pas accès facilement à ces réponses"
+    ],
+    "notWhen": "Si l'équipe adverse a des profils achetant idéalement des Mercures ou équipant Purge."
+   },
+   "published": "2025-11-13",
+   "analyzedAt": "2026-12-21",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 (patch 14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-CE0NxVhy15s : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-CE0NxVhy15s publié le 2025-11-13 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Lillia/R modifié au patch 26.20, après 14."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-2",
+   "claim": "Selon perryjg : lillia doit être jouée comme un champion de powerfarm en complétant l'intégralité de ses six camps au premier clear, sans tenter aucun gank.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Premier clear de la partie (niveaux 1 à 4)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[07:25]",
+     "lang": "en",
+     "passage": "So I consider Lillia like a powerfarm champion. When I say powerfarm champion, you don't go for any ganks in your first clear. You legit full clear, almost no matter what.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "425-485s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un full clear méthodique de tes 6 camps lors du premier passage en ignorant les opportunités de gank précoce.",
+   "observe": "Le niveau et les ressources obtenus avant ton premier rappel en base.",
+   "use": {
+    "when": "Dès le début de la partie, lors de ton premier cycle dans la jungle.",
+    "why": "Lillia est un champion de powerfarm qui a besoin d'assurer ses niveaux et son économie sans ralentir sa rotation.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Démarrer ton premier camp de jungle",
+     "Enchaîner l'intégralité de tes six camps sans t'arrêter pour tenter un gank",
+     "Effectuer ton premier back dès le clear terminé"
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-13",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 (patch 14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-CE0NxVhy15s : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-CE0NxVhy15s publié le 2025-11-13 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-3",
+   "claim": "Selon perryjg : kindred est un matchup pénible pour Lillia et constitue le bannissement prioritaire à effectuer.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Kindred"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Phase de bannissement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[11:12]",
+     "lang": "en",
+     "passage": "Kindred is like an annoying matchup for Lillia. So if you ban a champion, ban Kindred.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "652-712s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Bannir Kindred lors de la phase de draft avant de verrouiller Lillia.",
+   "observe": "La suppression d'un matchup à distance capable d'envahir et de punir Lillia en début de partie.",
+   "use": {
+    "when": "Pendant la sélection des champions, lors du choix de ton ban en jungle.",
+    "why": "Kindred représente un vis-à-vis particulièrement pénible à négocier pour Lillia.",
+    "who": "Joueur de Lillia jungle.",
+    "how": [
+     "Sélectionner Kindred dans la liste des bannissements",
+     "Verrouiller le ban de Kindred"
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-13",
+   "analyzedAt": "2026-12-21",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 (patch 14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-CE0NxVhy15s : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-CE0NxVhy15s publié le 2025-11-13 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-5",
+   "claim": "Selon perryjg : en teamfight avec Lillia, utilise ton A sur la première ligne ennemie tout en visant la lane arrière avec ton E, sans jamais gaspiller le E sur la première ligne.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Combat d'équipe structuré avec frontline et backline adverses"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[64:52]",
+     "lang": "en",
+     "passage": "Q the frontline while trying to E the backline. Never E the frontline.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "3872-3932s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Frapper les cibles de devant avec ton A pour générer de la vitesse, et réserver ta trajectoire de E pour atteindre les carrys en arrière.",
+   "observe": "L'application de la poussière de rêve sur la ligne arrière ennemie à distance.",
+   "use": {
+    "when": "En teamfight face à des adversaires organisés avec des tanks devant et des cibles fragiles derrière.",
+    "why": "Le A suffit à toucher la première ligne et accumuler les charges de vitesse, tandis que le E doit être conservé pour marquer les cibles prioritaires en retrait et préparer l'ult.",
+    "who": "Joueur de Lillia en teamfight.",
+    "how": [
+     "Toucher la première ligne avec le A (Frappe fleurie) pour empiler tes charges de passif",
+     "Viser les carrys de la lane arrière avec le E (Graine tournoyante)",
+     "Éviter absolument de lancer le E sur les cibles de première ligne"
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-13",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 (patch 14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-CE0NxVhy15s : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-CE0NxVhy15s publié le 2025-11-13 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CE0NxVhy15s-6",
+   "claim": "Selon perryjg : en duel ou skirmish avec Lillia, touche la cible avec le A puis attends deux secondes avant de lancer le R : cela permet de placer un deuxième A avant l'endormissement, d'attendre deux secondes pour caler le Z, puis d'avoir le A à nouveau prêt deux secondes après.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Duel ou escarmouche où l'on cherche à maximiser les dégâts avec l'ultime"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CE0NxVhy15s",
+     "locator": "[65:24]",
+     "lang": "en",
+     "passage": "Q him here, and then wait two seconds, then you want to R him. Because then you can use one more Q before sleep, wait two seconds again, then W, and then you have your Q again in two seconds.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "3904-3964s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Temporiser deux secondes entre ton premier A et l'activation du R pour maximiser les rotations de A durant l'endormissement.",
+   "observe": "L'enchaînement fluide de trois A et d'un Z centré autour de la fenêtre d'endormissement.",
+   "use": {
+    "when": "Lors d'un combat ou d'un skirmish où tu touches un ennemi avec ton A et prépares ton ult.",
+    "why": "Temporiser deux secondes avant le R permet de récupérer le délai du A pour l'utiliser une seconde fois juste avant le sommeil, puis de frapper avec le Z et d'avoir un troisième A immédiatement disponible.",
+    "who": "Joueur de Lillia en combat rapproché.",
+    "how": [
+     "Toucher l'ennemi avec le A (Frappe fleurie)",
+     "Attendre 2 secondes puis activer le R (Douce berceuse)",
+     "Lancer un second A avant l'endormissement effectif, attendre 2 secondes pour placer le Z (Attention, désolée !), puis relancer le A dès sa réapparition 2 secondes plus tard"
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-13",
+   "analyzedAt": "2026-12-21",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 (patch 14) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-CE0NxVhy15s : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-CE0NxVhy15s publié le 2025-11-13 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Lillia/R modifié au patch 26.20, après 14."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-1",
+   "claim": "Selon perryjg : nunu est un champion faible dans les duels 1v1 avant le niveau 6 et dépend de ses coéquipiers pour infliger des dégâts lors des combats.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Être avant le niveau 6"
+   ],
+   "limits": [
+    "Dépend de la présence de coéquipiers"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "06:16",
+     "lang": "en",
+     "passage": "the most obvious glaring weakness of Nunu is that before you hit level six, the enemy jungler can basically almost every single time win 1v1 trade or win 1v1 duel against you, right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "356-416s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Évite les duels en 1v1 contre le jungler adverse en début de partie sans l'aide de tes coéquipiers.",
+   "observe": "Vérifie la position de tes alliés avant de t'engager dans un combat de jungle.",
+   "use": {
+    "when": "Tu te trouves dans ta jungle ou en rivière avant d'avoir atteint le niveau 6 et tu croises le jungler adverse.",
+    "why": "Les dégâts de Nunu sont trop faibles en début de partie pour remporter un combat en solitaire.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Évite d'engager le jungler adverse seul avant le niveau 6.",
+     "Appelle tes coéquipiers si tu dois contester un camp ou un objectif."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-01",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-m4Ww5Itl0CI : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-m4Ww5Itl0CI publié le 2025-11-01 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-2",
+   "claim": "Selon perryjg : l'achat idéal lors du premier back sur Nunu est l'achat combiné du Sceau noir et des bottes pour maximiser l'impact des ratios AP.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir assez d'or lors du premier retour en base"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "07:56",
+     "lang": "en",
+     "passage": "The ideal first base on Nunu is Dark Seal and boots. You just want to get your Dark Seal proccing as fast as possible.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "456-516s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Achète le Sceau noir et des bottes lors de ton premier retour en base sur Nunu.",
+   "observe": "Regarde ton or disponible lors de ton premier rappel.",
+   "use": {
+    "when": "Tu termines ton premier clear et tu disposes de suffisamment d'or pour ta première boutique.",
+    "why": "Nunu possède des ratios AP très élevés qui rendent l'AP du Sceau noir extrêmement rentable dès le début.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Ouvre la boutique lors de ton premier retour.",
+     "Achète le Sceau noir et des bottes."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-01",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-m4Ww5Itl0CI : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-m4Ww5Itl0CI publié le 2025-11-01 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-m4Ww5Itl0CI-3",
+   "claim": "Selon perryjg : pour réussir un combo Châtiment et Consommer (Q) sur un monstre, lance d'abord Consommer, attends environ une demi-seconde pour compenser l'animation, puis appuie sur Châtiment pour qu'ils s'exécutent sur la même image.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger 2000 LP",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Disposer de Consommer (Q) et de Châtiment"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-m4Ww5Itl0CI",
+     "locator": "14:23",
+     "lang": "en",
+     "passage": "you always want to Q first and then smite because your smite is instant while your Q has a small animation that it takes.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "843-903s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Exécute ton combo Q puis Châtiment avec un léger délai pour sécuriser les objectifs.",
+   "observe": "Regarde si le monstre meurt instantanément sans laisser de battement pour un vol adverse.",
+   "use": {
+    "when": "Tu t'apprêtes à sécuriser un monstre épique ou un camp avec Consommer et Châtiment.",
+    "why": "Le sort Châtiment est instantané tandis que Consommer possède une petite animation de lancement.",
+    "who": "Joueur de Nunu en jungle",
+    "how": [
+     "Appuie sur la touche de Consommer (Q).",
+     "Attends environ une demi-seconde.",
+     "Appuie sur Châtiment pour synchroniser les deux dégâts."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-11-01",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-m4Ww5Itl0CI : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-m4Ww5Itl0CI publié le 2025-11-01 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-_IxNZFkxxmY-1",
+   "claim": "Selon perryjg : erreur fréquente : farmer ses camps au lieu d'anticiper les combats ou d'aider son équipe. L'auteur conseille de quitter les camps pour se positionner là où le combat va commencer.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Platinum",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Le joueur est en train de faire des camps de jungle alors qu'un combat commence ou se prépare."
+   ],
+   "limits": [
+    "Basé sur une review de partie en niveau Platine."
+   ],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-_IxNZFkxxmY",
+     "locator": "[32:06]",
+     "lang": "en",
+     "passage": "You need to think about where the fight will begin and how to get yourself in a position to win the fight, not the damn camps.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1906-1966s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Darius (exemple)",
+    "Fiddlesticks (exemple)",
+    "Malphite (exemple)"
+   ],
+   "action": "Arrêter immédiatement de faire ses camps dès qu'un combat éclate ou se dessine pour se placer en position d'intervenir.",
+   "observe": "Le joueur quitte ses camps dès qu'un allié engage ou se positionne pour un combat proche.",
+   "use": {
+    "when": "un combat ou un skirmish commence sur la carte et tes camps de jungle sont en train d'être nettoyés",
+    "why": "pour ne pas arriver en retard aux combats et pour s'adapter à la situation de l'équipe plutôt que de se focaliser sur le farm",
+    "who": "joueur de jungle",
+    "how": [
+     "interrompre le camp en cours dès que le combat se prépare",
+     "se déplacer en direction de l'action pour anticiper le positionnement"
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-09-30",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-_IxNZFkxxmY : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-1",
+   "claim": "Selon perryjg : en Kayn Rouge, il faut privilégier l'arbre de runes Précision avec Conquérant, Triomphe, Hâte et Baroud d'honneur, car les dégâts par seconde et le soin dépendent de la fréquence des sorts plutôt que de la vitesse d'attaque.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Jouer Kayn sous sa forme rouge (Darkin)"
+   ],
+   "limits": [
+    "Conseil spécifique à Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[08:10]",
+     "lang": "en",
+     "passage": "Alright let's talk about red Kayn runes. So we're going to go Conqueror, Triumph, Haste into Last Stand. It's really straightforward.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "470-530s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionne Conquérant, Triomphe, Hâte et Baroud d'honneur dans l'arbre Précision lorsque tu joues Kayn Rouge.",
+   "observe": "Vérifie tes runes en sélection de champion pour t'assurer d'avoir pris Hâte au lieu de Légende : Alacrité.",
+   "use": {
+    "when": "Tu es dans le salon de sélection des champions et tu configures tes runes pour une partie avec Kayn.",
+    "why": "En tant que combattant (bruiser) sous forme rouge, tu n'utilises pas tes attaques de base en boucle mais tes sorts de façon fréquente, et Baroud d'honneur augmente tes dégâts lorsque tu as moins de 30% de PV.",
+    "who": "Joueurs de Kayn positionnés dans la jungle optant pour la forme rouge.",
+    "how": [
+     "Choisis l'arbre Précision avec Conquérant et Triomphe.",
+     "Sélectionne Hâte (Ability Haste) à la place de la vitesse d'attaque.",
+     "Prends Baroud d'honneur en dernier."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-07-23",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-fCtgytR5MT4 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-fCtgytR5MT4 publié le 2025-07-23 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-2",
+   "claim": "Selon perryjg : pour réaliser les combos de Kayn plus rapidement et nettoyer la jungle de manière optimale, il faut enchaîner l'attaque automatique et le A (Meurtre vertigineux) de façon instantanée (auto-Q) sans introduire de temps mort.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Être en train de clear ses camps de jungle ou d'engager un combat avec Kayn"
+   ],
+   "limits": [
+    "Concerne uniquement le kit de Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[19:36]",
+     "lang": "en",
+     "passage": "What I'm doing is I'm literally auto queuing immediately. This will help clear your your your camps by a lot if you go auto Q immediately right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1156-1216s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Exécute ton attaque de base puis ton A immédiatement sans délai pour accélérer ton clear.",
+   "observe": "Regarde si ton A s'active instantanément après l'impact de l'attaque de base sur le monstre ou le champion.",
+   "use": {
+    "when": "Tu es en train d'attaquer un monstre de la jungle ou un champion ennemi et tu t'apprêtes à utiliser ton sort Meurtre vertigineux (Q).",
+    "why": "L'enchaînement trop lent fait perdre un temps précieux et réduit l'efficacité globale du combo et du nettoyage des camps.",
+    "who": "Joueurs de Kayn cherchant à optimiser la vitesse de leur premier tour de jungle.",
+    "how": [
+     "Cible ta cible avec une attaque de base.",
+     "Appuie immédiatement sur la touche de ton A (Meurtre vertigineux) sans attendre la fin complète de l'animation de l'attaque."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-07-23",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-fCtgytR5MT4 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-fCtgytR5MT4 publié le 2025-07-23 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-3",
+   "claim": "Selon perryjg : en début de partie sur Kayn, il faut éviter les combats à outrance et se concentrer sur le farm, car le nombre d'orbes obtenus pour obtenir sa forme augmente drastiquement à partir de la neuvième minute par rapport à la troisième.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Début de partie (early game) avec Kayn"
+   ],
+   "limits": [
+    "Valable pour le champion Kayn"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[25:47]",
+     "lang": "en",
+     "passage": "Here's the thing: you want to avoid fights early on Kayn, because as the game progresses, you get more orbs from fights. So the amount of orbs you get from a minute three fight, compared to a minute nine fight is drastically different.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1527-1587s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Évite les escarmouches inutiles avant 8-9 minutes et privilégie le farm de tes camps pour débloquer ta forme plus efficacement plus tard.",
+   "observe": "Vérifie le chronomètre de jeu et ta participation aux combats de début de partie pour juger si tu t'engages trop tôt.",
+   "use": {
+    "when": "La partie vient de commencer et un skirmish éclate sur la rivière ou en bas de la carte avant la dixième minute.",
+    "why": "Les combats menés très tôt rapportent nettement moins d'orbes de transformation que ceux réalisés autour de la neuvième minute.",
+    "who": "Tout joueur débutant ou intermédiaire jouant Kayn dans la jungle.",
+    "how": [
+     "Ferme tes camps de jungle en priorité pendant les premières minutes.",
+     "Cède les skirmishs risquées ou lointaines si tu risques d'y perdre des ressources.",
+     "Attends d'approcher de la neuvième minute pour chercher activement les combats générateurs d'orbes."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-07-23",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-fCtgytR5MT4 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-fCtgytR5MT4 publié le 2025-07-23 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-fCtgytR5MT4-4",
+   "claim": "Selon perryjg : en teamfight avec Kayn Assassin (bleu), il ne faut jamais chercher à engager le combat en premier, mais plutôt attendre que les ennemis s'engagent pour surgir par les murs et attaquer les cibles fragiles.",
+   "champions": [
+    "Kayn"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "teamfight",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger / Pro",
+    "region": "NA / KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Jouer Kayn Assassin (bleu) lors d'un combat d'équipe"
+   ],
+   "limits": [
+    "Réservé au style de jeu de Kayn Assassin"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-fCtgytR5MT4",
+     "locator": "[29:59]",
+     "lang": "en",
+     "passage": "Blue Kayn on the other hand, you realistically never engage. Ever ever ever. People get this wrong all the time. Oh, on blue Kayn I can start fights, I can go in. You don't actually want to do that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-21",
+      "window": "1779-1839s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisse ton équipe initier ou attends que l'équipe adverse engage avant de contourner par les décors pour frapper en traître.",
+   "observe": "Regarde la position de tes coéquipiers et de l'adversaire avant de lancer ton sort de déplacement dans les murs.",
+   "use": {
+    "when": "Un teamfight se prépare sur la carte et tu joues Kayn sous sa forme bleue.",
+    "why": "Kayn bleu est un assassin fragile qui ne possède pas les statistiques pour tanker une initiation frontale et dépend de l'effet de surprise par les murs.",
+    "who": "Joueurs de Kayn en forme bleue participant à des teamfights.",
+    "how": [
+     "Patiente hors de vue, positionné dans les murs grâce à ton E (Caisse à ombres).",
+     "Laisse les hostilités être initiées par tes alliés ou tes ennemis.",
+     "Surgis par l'arrière ou les flancs pour cibler les champions vulnérables."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-07-23",
+   "analyzedAt": "2026-12-21",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-fCtgytR5MT4 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-fCtgytR5MT4 publié le 2025-07-23 : à confirmer sur le kit et la méta actuels."
     },
     {
      "code": "source-unique",

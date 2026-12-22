@@ -136409,7 +136409,351 @@
    },
    "version": 1,
    "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-1BPNf48xUnk-1",
+   "claim": "Selon Zen Coaching : en ADC, l'indicateur principal pour réussir ses échanges de coups sur la voie est le niveau de vie de ses propres sbires : quand l'adversaire s'avance pour achever un sbire, son déplacement est prévisible et il devient vulnérable.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Pendant la phase de laning au poste d'ADC"
+   ],
+   "limits": [
+    "Ne pas prioriser le coup d'attaque si cela fait manquer le dernier coup sur un sbire ennemi"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1BPNf48xUnk",
+     "locator": "[02:59]",
+     "lang": "en",
+     "passage": "When you're trading, you look at your own minions, because when you look at your own minions, you know when your minions are going to die and you know when the enemy is going to hit them.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "159-219s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas qu'il faut éviter l'échange si cela fait rater un dernier coup sur un sbire ennemi."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Attaquer le champion adverse au moment exact où il déclenche son attaque pour achever l'un de tes sbires en fin de vie.",
+   "observe": "L'incapacité de l'adversaire à riposter immédiatement pendant son animation d'attaque.",
+   "use": {
+    "when": "un de tes sbires est sur le point de mourir et l'adversaire s'avance pour l'achever",
+    "why": "En surveillant tes propres sbires, tu sais précisément quand et où l'adversaire doit attaquer, ce qui te donne le timing d'échange idéal.",
+    "who": "Tout joueur au poste d'ADC.",
+    "how": [
+     "Observer la barre de vie de tes propres sbires",
+     "Repérer le sbire que l'adversaire cherche à achever",
+     "Lancer une attaque automatique sur l'adversaire au moment où il frappe le sbire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2024-09-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-1BPNf48xUnk-2",
+   "claim": "Selon Zen Coaching : en tant qu'ADC, il ne faut pas harceler l'adversaire avec une attaque automatique si cela implique de manquer le dernier coup sur un sbire.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1BPNf48xUnk",
+     "locator": "[03:46]",
+     "lang": "en",
+     "passage": "do not auto attack the enemy if that means you're going to lose a CS. A permanent 15 gold is so much more valuable than a single auto.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "206-266s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sécuriser l'or du sbire au lieu de porter une attaque de harcèlement quand les deux choix se présentent simultanément.",
+   "observe": "Un cumul d'or stable sans retards de composants d'objets.",
+   "use": {
+    "when": "un sbire ennemi s'apprête à mourir en même temps qu'une occasion d'attaquer l'adversaire se présente",
+    "why": "L'or permanent garanti par le sbire a une valeur supérieure et durable par rapport à un simple coup de harcèlement.",
+    "who": "Tout joueur jouant ADC.",
+    "how": [
+     "Surveiller la vie des sbires ennemis",
+     "Porter l'attaque automatique finale pour achever le sbire",
+     "Reporter le harcèlement après l'obtention du dernier coup"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": ""
+   },
+   "published": "2024-09-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-1BPNf48xUnk-4",
+   "claim": "Selon Zen Coaching : en ADC, acheter une balise de contrôle est déconseillé lorsque la vague repousse vers soi ou si l'on n'a pas le contrôle de la voie, car la balise sera inévitablement perdue.",
+   "champions": [],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "vision",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "bronze à diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "item:Balise de contrôle"
+   ],
+   "conditions": [
+    "Partie en solo queue du niveau Bronze à Diamant au poste d'ADC"
+   ],
+   "limits": [
+    "Ne s'applique pas au niveau Challenger où l'équipe exploite activement la balise collectivement"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1BPNf48xUnk",
+     "locator": "[10:47]",
+     "lang": "en",
+     "passage": "there's no reason to ever really buy a pink ward as an AD carry, especially with the wave coming into you, and with the fact that if you're playing ADC that doesn't really have control of the lane, then you're inevitably going to lose that pink ward anyway",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "627-687s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas explicitement de conserver l'or pour des composants de dégâts ni le niveau Argent, et il ne parle pas de jeu d'équipe compétitif."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ne pas acheter de balise de contrôle lors de ses retours en boutique en tant qu'ADC dans les rangs Bronze à Diamant.",
+   "observe": "Une meilleure économie d'or pour compléter ses objets majeurs plus rapidement.",
+   "use": {
+    "when": "au rappel en boutique en tant qu'ADC, tout particulièrement si la vague repousse vers sa tourelle ou si la voie n'est pas sous contrôle",
+    "why": "Sans priorité de voie ou sans coordination d'équipe, la balise sera détruite rapidement par les adversaires et représentera un investissement d'or perdu.",
+    "who": "Joueur ADC de niveau Bronze, Argent, Or, Platine ou Diamant.",
+    "how": [
+     "Ignorer la balise de contrôle lors du passage en boutique",
+     "Conserver l'or pour acheter des composants de dégâts direct"
+    ],
+    "notWhen": "en partie Challenger ou en jeu d'équipe compétitif de très haut niveau"
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "Le passage cité n'évoque pas la tranche de rangs « de Bronze à Diamant » attribuée dans l'énoncé et le champ pour_qui."
+   },
+   "published": "2024-09-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-1BPNf48xUnk-5",
+   "claim": "Selon Zen Coaching : grâce au mode Lance-roquettes de son A, la portée d'attaque de Jinx dépasse la portée de base de Jhin (550), ce qui lui donne un avantage de portée dans ce matchup.",
+   "champions": [
+    "Jinx"
+   ],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "matchup",
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Jhin"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Jinx/Q"
+   ],
+   "conditions": [
+    "Matchup Jinx contre Jhin en botlane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1BPNf48xUnk",
+     "locator": "[01:23]",
+     "lang": "en",
+     "passage": "With Jinx's empowered Q, not empowered, but her Q, her rocket mode, her auto attack range is higher than Jhin.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "63-123s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Activer le mode roquette de Jinx pour attaquer Jhin hors de sa portée de contre-attaque de 550.",
+   "observe": "L'incapacité de Jhin à répliquer aux attaques automatiques à distance de Jinx.",
+   "use": {
+    "when": "en phase de voie face à Jhin",
+    "why": "La portée de Jhin est limitée à 550 unités, tandis que le A en mode roquette de Jinx offre une portée supérieure ainsi qu'un nettoyage de vague plus rapide.",
+    "who": "Joueur ADC jouant Jinx contre Jhin.",
+    "how": [
+     "Basculer en mode Lance-roquettes (A) avec Jinx",
+     "Garder une distance supérieure à 550 unités par rapport à Jhin",
+     "Frapper Jhin ou la vague de sbires à grande distance"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante"
+    ],
+    "why": "La citation prouve bien l'avantage de portée du mode roquette de Jinx sur Jhin mais ne mentionne pas la capacité de nettoyage de vague supérieure."
+   },
+   "published": "2024-09-23",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
   }
  ],
- "updatedAt": "2026-12-22T01:05:54.946Z"
+ "updatedAt": "2026-12-22T14:51:21.889Z"
 }

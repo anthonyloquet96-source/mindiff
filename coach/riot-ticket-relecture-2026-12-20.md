@@ -1,6 +1,6 @@
 # Ticket au support Riot : où en est la relecture de l'app 895430 ? (brouillon du 20/12/2026)
 
-**À envoyer par Anthony**, connecté à son compte : https://support-developer.riotgames.com → « Create a Ticket » (ou « Submit a request »). Claude ne l'envoie pas.
+**Envoyé le 22/12/2026** (demande n° 142250184, Anthony connecté ; date écrite : « since at least October 26, 2026 »). Brouillon d'origine : **à envoyer par Anthony**, connecté à son compte : https://support-developer.riotgames.com → « Create a Ticket » (ou « Submit a request »). Claude ne l'envoie pas.
 
 ## Pourquoi
 - Portail lu le 20/12 : App 895430 « MINDIFF » toujours « Pending Review », onglet Messages vide.

@@ -2,6 +2,15 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-22 — ticket envoyé au support Riot (clé de production)
+
+Demandé par Anthony le 21/12, confirmé le 22/12 (« tout refaire et finaliser, pas besoin de mon autorisation ») ; Anthony s'est connecté lui-même.
+
+- Vérifié avant l'envoi : aucun ticket déjà envoyé (« My requests » vide) ; `etat.mjs` : 1 testeur actif, 0 cycle terminé (1 en cours), donc la phrase « not produced completed goal cycles yet » reste vraie.
+- Le portail Riot n'affiche pas la date de dépôt de l'app 895430. Le commit fc793cb du 26/10 la note déjà « Pending Review » : le message dit donc « since at least October 26, 2026 ».
+- Envoyé le 22/12 : demande n° 142250184, objet « Production key application 895430 (MINDIFF) - review status », jeu League of Legends, App ID 895430. Texte identique au brouillon, sauf la date.
+- Prochaine étape : lire la réponse sur https://support-developer.riotgames.com/hc/en-us/requests (connecté).
+
 ## 2026-12-20 (le coach en tête) — nouvel accueil, symbole du coach, animations, plan de pub
 
 Demandé par Anthony le 20/12 : « que le coach soit vraiment mis en avant », « changer ce pictogramme pour autre chose, à notre logo », « des animations beaucoup plus fortes ».

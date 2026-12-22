@@ -136753,7 +136753,1491 @@
    },
    "version": 1,
    "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-nUgg1fDES94-1",
+   "claim": "Selon perryjg : en début de partie, demande à tes laners s'ils auront la priorité pour adapter ton chemin de jungle en conséquence.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "equipe",
+    "rank": "Diamond Tier 1",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Contexte de jeu compétitif ou Clash"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nUgg1fDES94",
+     "locator": "00:48",
+     "lang": "en",
+     "passage": "Your job as a jungler is to ask your laners if they have prio or not. So did you ask your laners if they have prio?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "28-88s",
+      "said": true,
+      "supported": false,
+      "gap": "La raison invoquée dans le conseil ajoute des précisions (invasion, dive, farm) que l'auteur n'énonce pas explicitement dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Demander explicitement à tes laners s'ils peuvent push avant de finir ton premier camp.",
+   "observe": "",
+   "use": {
+    "when": "Pendant la phase de draft ou les premières secondes de la partie.",
+    "why": "",
+    "who": "Le jungler dans un environnement coordonné.",
+    "how": [
+     "Identifier les matchups sur chaque lane",
+     "Demander à tes laners s'ils prévoient d'avoir la priorité (prio)",
+     "Ajuster ton pathing vers la lane qui a la priorité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil méthodologique intemporel sur la communication en équipe, indépendant de l'équilibrage."
+   },
+   "published": "2024-08-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-nUgg1fDES94-2",
+   "claim": "Selon perryjg : pour un envahissement (invade) en début de partie, attends d'avoir le niveau 3, ce qui correspond généralement au crash de la troisième vague.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vagues"
+   ],
+   "context": {
+    "queue": "equipe",
+    "rank": "Diamond Tier 1",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir une lane avec priorité"
+   ],
+   "limits": [
+    "L'auteur déconseille d'envahir avant le niveau 4 s'il n'y a pas d'avantage clair"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nUgg1fDES94",
+     "locator": "05:14",
+     "lang": "en",
+     "passage": "The rule of thumb is you must invade once you have level 3. It's a three-wave invade is what we call it.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "294-354s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur n'explique pas explicitement que le niveau 3 offre un kit complet ni le dilemme imposé à l'adversaire par la vague."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser ton entrée dans la jungle adverse avec le crash de la vague de canon alliée.",
+   "observe": "",
+   "use": {
+    "when": "En début de partie (early game) lors d'une tentative d'invasion.",
+    "why": "",
+    "who": "Jungler agressif jouant avec des laners dominants.",
+    "how": [
+     "Vérifier que tes laners atteignent le niveau 3 avec la vague de canon",
+     "Attendre d'avoir toi-même tes trois compétences",
+     "Entrer dans la jungle adverse au moment où la vague s'écrase sous la tour ennemie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La synchronisation entre le niveau 3 du jungler et le crash de la 3e vague dépend des réglages d'XP et de vitesse de clean, susceptibles d'avoir changé entre le patch 14 et 26."
+   },
+   "published": "2024-08-13",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-nUgg1fDES94-3",
+   "claim": "Selon perryjg : si l'équipe adverse prend le dragon, réagis immédiatement en prenant un objectif opposé comme les larves du Néant ou les camps de jungle du haut.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "equipe",
+    "rank": "Diamond Tier 1",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:larves-du-neant"
+   ],
+   "conditions": [
+    "Être dans l'impossibilité de contester le dragon"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nUgg1fDES94",
+     "locator": "14:18",
+     "lang": "en",
+     "passage": "If Maokai does dragon, what do you normally want to take in response? Void grubs or top side camps, or gank top.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "838-898s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison (le principe de l'échange ou trade) est une déduction de l'analyste, l'auteur ne l'énonçant pas explicitement dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [
+    "Maokai (exemple)"
+   ],
+   "action": "Traverser la carte vers le haut dès que le jungler adverse est repéré au dragon.",
+   "observe": "",
+   "use": {
+    "when": "L'équipe adverse a le contrôle du bas de la carte et commence le dragon.",
+    "why": "",
+    "who": "Jungler",
+    "how": [
+     "Identifier la position du jungler adverse au dragon",
+     "Se diriger vers les larves du Néant (Void Grubs) ou le Herald",
+     "Vider la jungle adverse du côté opposé si les objectifs ne sont pas disponibles"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'échange d'objectifs (Dragon vs Larves) est un principe solide, mais la valeur relative de ces objectifs varie fortement selon les patchs."
+   },
+   "published": "2024-08-13",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-nUgg1fDES94-4",
+   "claim": "Selon perryjg : reste caché dans le brouillard de guerre le plus possible ; l'absence d'information sur ta position empêche les adversaires de jouer agressivement.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "vision",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Diamond Tier 1",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nUgg1fDES94",
+     "locator": "25:16",
+     "lang": "en",
+     "passage": "The enemy laners can't play that aggressively if they don't know where the enemy jungler is, period.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "1496-1556s",
+      "said": true,
+      "supported": false,
+      "gap": "L'utilisation des lentilles de brouillage et l'exemple du push de vague pour permettre un back ne sont pas mentionnés dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Éviter de rester visible sur une lane sans objectif immédiat.",
+   "observe": "",
+   "use": {
+    "when": "Entre deux camps de jungle ou en attendant une opportunité de gank.",
+    "why": "La menace invisible (Fog of War) est une pression psychologique qui force l'ennemi à la prudence.",
+    "who": "Jungler",
+    "how": [
+     "Ne pas se montrer sur les vagues de sbires inutilement",
+     "Utiliser les lentilles de brouillage pour vérifier que tu n'es pas vu",
+     "Rester dans l'ombre jusqu'au moment de l'action"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe fondamental de la jungle lié au brouillard de guerre, totalement indépendant du patch."
+   },
+   "published": "2024-08-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-nUgg1fDES94-6",
+   "claim": "Selon perryjg : en milieu de partie, le jungler et le support doivent se déplacer ensemble pour sécuriser la vision et mettre de la pression sur la carte.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "support"
+   ],
+   "themes": [
+    "vision",
+    "synergie",
+    "macro"
+   ],
+   "context": {
+    "queue": "equipe",
+    "rank": "Diamond Tier 1",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-nUgg1fDES94",
+     "locator": "58:04",
+     "lang": "en",
+     "passage": "Stay with your support as much as you can in the mid game to pressure vision. Transition pressure to side lanes.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "3464-3524s",
+      "said": true,
+      "supported": false,
+      "gap": "Les gestes détaillés dans le conseil sont des interprétations qui ne sont pas explicitement formulées par l'auteur dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Synchroniser tes déplacements avec ton support pour entrer dans la jungle adverse.",
+   "observe": "",
+   "use": {
+    "when": "Pendant la phase de transition vers le milieu de partie (mid-game).",
+    "why": "Le binôme jungle/support est le moteur de la vision et de la sécurité pour les rotations de l'équipe.",
+    "who": "Jungler et Support.",
+    "how": [
+     "Attendre que le support ait fini de poser sa vision sur une lane",
+     "Se regrouper pour entrer ensemble dans les zones non éclairées",
+     "Coordonner l'utilisation des balises de contrôle et des lentilles"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro-jeu standard en milieu de partie pour le jeu coordonné, non affecté par les changements de stats."
+   },
+   "published": "2024-08-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-F-7vOPwJcJk-1",
+   "claim": "Selon perryjg : contre Fiddlesticks, conserve ton Z (Gueule spectrale) pour interrompre ses canalisations ou charge-le plus longtemps pour temporiser si tu ne gagnes pas le duel direct.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Fiddlesticks"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant+",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viego/W",
+    "Fiddlesticks/W"
+   ],
+   "conditions": [
+    "Duel 1v1 contre Fiddlesticks"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-F-7vOPwJcJk",
+     "locator": "[03:00]",
+     "lang": "en",
+     "passage": "very specific fighting thing against Fiddlesticks is hold your W for their channel spells. So don't use it, or you charge W longer when playing a 1v1 to stall.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "160-220s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne précise pas explicitement que le Drain est la source principale de survie et de dégâts de Fiddlesticks."
+     }
+    }
+   ],
+   "mentions": [
+    "Fiddlesticks (exemple)"
+   ],
+   "action": "Attendre que Fiddlesticks lance son Drain (Z) avant de lancer ton propre Z pour l'étourdir.",
+   "observe": "",
+   "use": {
+    "when": "Tu affrontes Fiddlesticks en 1v1 dans la jungle ou en escarmouche.",
+    "why": "",
+    "who": "Viego en matchup contre Fiddlesticks.",
+    "how": [
+     "Ne pas lancer le Z instantanément à l'engagement",
+     "Attendre le début de l'animation du Drain adverse",
+     "Lancer le Z pour interrompre la canalisation"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de matchup spécifique et actionnable basé sur l'interruption d'une canalisation clé."
+   },
+   "published": "2024-07-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-F-7vOPwJcJk-2",
+   "claim": "Selon perryjg : évitez de lancer votre Z (Gueule spectrale) en simple pression rapide (tap) dans la plupart des situations, car charger la compétence augmente significativement sa portée et son efficacité.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant+",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viego/W"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-F-7vOPwJcJk",
+     "locator": "[48:57]",
+     "lang": "en",
+     "passage": "Again, you just tap your W. Please never tap your W, it is so bad.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "2917-2977s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas explicitement la réduction de la portée et de la durée de l'étourdissement, il dit seulement que c'est « mauvais » et qu'il faut charger pour tuer."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "S'entraîner à maintenir la touche Z enfoncée même pour des engagements courts.",
+   "observe": "",
+   "use": {
+    "when": "Lors de n'importe quel engagement ou tentative d'étourdissement.",
+    "why": "",
+    "who": "Tout joueur de Viego.",
+    "how": [
+     "Maintenir la touche Z pour charger la compétence",
+     "Viser l'adversaire pendant le chargement",
+     "Relâcher pour déclencher l'étourdissement"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'utilisation du terme 'jamais' est une hyperbole de coach ; il existe des cas de niche (proc passif immédiat, interruption au corps à corps) où le tap est utile."
+   },
+   "published": "2024-07-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-F-7vOPwJcJk-3",
+   "claim": "Selon perryjg : économise ton E (Chemin tourmenté) et ne l'utilise que si la valeur stratégique est élevée, car son délai de récupération est trop long pour être gaspillé.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant+",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viego/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-F-7vOPwJcJk",
+     "locator": "[36:20]",
+     "lang": "en",
+     "passage": "Save your E, don't use it on the wrong wall. Save your E more, don't use it unless there is high value. It's too long of a cooldown to just throw out.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "2160-2220s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Réduire la fréquence d'utilisation du E lors des déplacements simples dans la jungle.",
+   "observe": "",
+   "use": {
+    "when": "En phase de déplacement ou de préparation d'un gank.",
+    "why": "Le E est un outil de camouflage et de vitesse crucial ; s'il est en récupération lors d'un combat imprévu, Viego perd beaucoup de puissance.",
+    "who": "Joueur de Viego.",
+    "how": [
+     "Identifier si l'utilisation du E va permettre un kill ou une fuite",
+     "Ne pas l'utiliser systématiquement pour accélérer le clean de jungle",
+     "Choisir soigneusement le mur pour maximiser la zone de camouflage"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de ressource (CD) classique pour Viego dont le E est l'unique outil de mobilité/furtivité."
+   },
+   "published": "2024-07-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-F-7vOPwJcJk-4",
+   "claim": "Selon perryjg : ne gaspille pas ton Saut éclair juste avant un objectif majeur ; il ne doit être utilisé que s'il garantit la victoire de l'objectif dans les 30 secondes qui précèdent.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "vision"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant+",
+    "region": "non-precise"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "summoner:Flash"
+   ],
+   "conditions": [
+    "Un objectif majeur (Dragon, Baron) apparaît bientôt"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-F-7vOPwJcJk",
+     "locator": "[15:33]",
+     "lang": "en",
+     "passage": "Do not use your Flash before objectives. You can only use it during slash 30 seconds before, so it helps you win the objective.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "913-973s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des justifications techniques (smite, esquive de CC) et des conditions de réussite (kill net sans risque) absentes de l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier le chronomètre des objectifs avant de tenter un 'play' agressif impliquant le Flash.",
+   "observe": "",
+   "use": {
+    "when": "Moins d'une minute avant l'apparition d'un Dragon ou du Baron Nashor.",
+    "why": "",
+    "who": "Principalement les junglers, mais valable pour tous les rôles.",
+    "how": [
+     "Regarder le timer de l'objectif",
+     "Si < 60s, conserver le Flash pour le combat d'équipe à venir",
+     "N'utiliser le Flash que si cela assure un kill net sans risque de mourir avant l'objectif"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu intemporel sur la gestion des délais de récupération des sorts d'invocateur avant les objectifs."
+   },
+   "published": "2024-07-07",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-rTjbhsa6msw-1",
+   "claim": "Selon perryjg : adapte ton premier objet selon la composition (BotRK contre 2+ tanks, Kraken sinon), en tenant compte de l'obsolescence potentielle de ce conseil de juillet 2024 sur le patch 26.24.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "NA"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Lame du roi déchu",
+    "item:Tueur de krakens"
+   ],
+   "conditions": [
+    "Viego joue dans un rôle de carry AD bruiser"
+   ],
+   "limits": [
+    "L'auteur déconseille le build crit pur car trop risqué"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rTjbhsa6msw",
+     "locator": "19:22",
+     "lang": "en",
+     "passage": "Against two or more tanks, Blade of the Ruined King is the best first item to buy. If you're playing versus one or less tanks, look to buy Kraken Slayer.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "1142-1202s",
+      "said": true,
+      "supported": false,
+      "gap": "Le numéro de patch 26.24 est erroné et l'auteur justifie ces objets par le besoin de dégâts pour obtenir des réinitialisations, non par un besoin de statistiques défensives."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier le nombre de tanks adverses avant de terminer le premier objet.",
+   "observe": "Le nombre de champions adverses ayant des PV élevés ou de l'armure.",
+   "use": {
+    "when": "Tu dois choisir ton premier objet de puissance après ton premier ou deuxième rappel.",
+    "why": "",
+    "who": "Viego Jungle",
+    "how": [
+     "Compte le nombre de tanks dans l'équipe adverse",
+     "Achète la Lame du Roi Déchu si ce nombre est supérieur ou égal à 2",
+     "Achète le Tueur de Krakens si l'équipe adverse est majoritairement fragile"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "sur-generalisation"
+    ],
+    "why": "L'itemisation est obsolète (juillet 2024) et le passage ne mentionne pas le build crit ou le rôle de bruiser."
+   },
+   "published": "2024-07-06",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-rTjbhsa6msw-2",
+   "claim": "Selon perryjg : pour maximiser les dégâts au corps-à-corps, utilise le combo A-Auto-Z-Auto-R-Auto en respectant un léger délai après le Z pour garantir l'attaque de base intermédiaire.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "NA"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viego/Q",
+    "Viego/W",
+    "Viego/R"
+   ],
+   "conditions": [
+    "Être à portée de corps-à-corps de la cible"
+   ],
+   "limits": [
+    "Nécessite que la cible soit en zone d'exécution pour l'ultime"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rTjbhsa6msw",
+     "locator": "03:07",
+     "lang": "en",
+     "passage": "What you want to do is you want to Q, auto, W, auto, R, auto. And you can sort of see how there's a little delay between my R and my W. The reason why is if I R too early, I won't get that extra auto attack at the end.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "167-227s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pratiquer l'enchaînement en outil d'entraînement pour intégrer le délai avant le R.",
+   "observe": "L'animation de l'auto-attaque après le Z doit être terminée avant de lancer R.",
+   "use": {
+    "when": "Tu es juste à côté d'une cible que tu veux tuer rapidement.",
+    "why": "Lancer l'ultime trop tôt annule l'animation de l'attaque de base déclenchée par le Z, perdant ainsi des dégâts cruciaux.",
+    "who": "Tout joueur de Viego",
+    "how": [
+     "Lance A puis une attaque de base",
+     "Lance Z puis une attaque de base",
+     "Attends la fin de l'animation d'attaque avant de lancer R"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le délai sert à garantir l'auto-attaque après le Z, pas la 'dernière' attaque du combo (celle après l'ultime)."
+   },
+   "published": "2024-07-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-rTjbhsa6msw-3",
+   "claim": "Selon perryjg : optimise ton tempo en évitant de rester sur la carte avec plus de 1000 pièces d'or ; rentre à la base pour transformer ton avantage financier en puissance réelle (conseil général de jungle).",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "NA"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rTjbhsa6msw",
+     "locator": "02:02",
+     "lang": "en",
+     "passage": "you should try to avoid staying on the map with a thousand gold. It is simply much better to recall and play for tempo.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "102-162s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un rappel dès que tu accumules 1000 PO si tes camps sont faits ou si une opportunité d'objectif n'est pas immédiate.",
+   "observe": "Ton compteur d'or en bas à droite de l'écran.",
+   "use": {
+    "when": "Tu as fini ton cycle de jungle ou un gank et tu possèdes une somme importante d'or.",
+    "why": "Viego est beaucoup plus fort une fois qu'il possède ses premiers composants d'objets ; garder l'or sur soi est une perte de puissance statistique face à l'adversaire.",
+    "who": "Joueurs de Viego cherchant à snowball",
+    "how": [
+     "Surveille ton or accumulé",
+     "Identifie une fenêtre de rappel après avoir poussé une vague ou vidé tes camps",
+     "Achète tes composants pour maintenir la pression de combat"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Ce principe de tempo est une règle générale de jungle et ne devrait pas être restreint à Viego dans le champ 'champions'."
+   },
+   "published": "2024-07-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-rTjbhsa6msw-4",
+   "claim": "Selon perryjg : ne prends pas la possession d'une âme instantanément : utilise d'abord tous les sorts de base de Viego pour maximiser tes dégâts avant de changer de kit.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "NA"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viego/passive"
+   ],
+   "conditions": [
+    "Une élimination vient d'avoir lieu"
+   ],
+   "limits": [
+    "Sauf si tu as besoin de l'invulnérabilité immédiate pour survivre"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rTjbhsa6msw",
+     "locator": "25:59",
+     "lang": "en",
+     "passage": "When I kill him, I don't instantly take the possession. What I do is I use all the tools in my kit, my every single spell, and then I take the possession.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "1539-1599s",
+      "said": true,
+      "supported": true,
+      "gap": "L'aversion concernant la situation de PV bas n'est pas explicitée par l'auteur dans l'extrait."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vider ses délais de récupération (A, Z, E) juste avant de cliquer sur l'âme ennemie.",
+   "observe": "La barre de vie de l'ennemi et la disponibilité de tes sorts.",
+   "use": {
+    "when": "Un ennemi meurt et son âme apparaît au sol.",
+    "why": "Cela permet de maximiser le DPS total produit par Viego avant qu'il ne perde l'accès à ses propres sorts durant la possession.",
+    "who": "Tout joueur de Viego",
+    "how": [
+     "Lance A et Z sur les ennemis restants",
+     "Active ton E pour la vitesse d'attaque",
+     "Possède l'âme seulement après avoir utilisé tes capacités"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "La contre-indication sur l'invulnérabilité pour survivre n'est pas mentionnée dans le passage cité."
+   },
+   "published": "2024-07-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-rTjbhsa6msw-5",
+   "claim": "Selon perryjg : contre des champions mobiles, charge ton Z et utilise ton Saut éclair vers eux, mais patiente sans relâcher le sort pour forcer leur compétence d'esquive avant de tirer.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Ezreal"
+   },
+   "context": {
+    "queue": "tous",
+    "rank": "Challenger",
+    "region": "NA"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viego/W",
+    "summoner:Saut éclair"
+   ],
+   "conditions": [
+    "L'adversaire a un sort de mobilité disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-rTjbhsa6msw",
+     "locator": "07:06",
+     "lang": "en",
+     "passage": "charge your W, Flash at them, wait, keep walking, and let's say they reposition from here to here, now I've guaranteed myself to land after they've used their spell.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "406-466s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ezreal (exemple)"
+   ],
+   "action": "Maintenir la touche Z enfoncée après un Flash offensif au lieu de la relâcher immédiatement.",
+   "observe": "Le mouvement de l'adversaire ou l'utilisation de son sort de fuite.",
+   "use": {
+    "when": "Tu tentes d'étourdir un adversaire qui possède un moyen de s'échapper (Ezreal E, Flash).",
+    "why": "Relâcher le Z immédiatement permet à l'adversaire de réagir et d'esquiver. En attendant, tu garantis l'impact après son déplacement.",
+    "who": "Joueurs de Viego",
+    "how": [
+     "Commence à charger le Z",
+     "Flash à portée de l'ennemi",
+     "Continue de marcher vers lui jusqu'à ce qu'il utilise son sort de fuite, puis relâche Z"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil mécanique fidèle et précis sur l'usage du Z et du Flash contre la mobilité."
+   },
+   "published": "2024-07-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-4uSpPbgW-E0-1",
+   "claim": "Selon perryjg : erreur fréquente en jungle : faire les krugs avant le buff rouge au premier clear, ce qui fait rater le timing du Scuttle Crab à 3:30. L'auteur conseille de faire le Red Buff puis les Krugs pour arriver à temps sur le crabe.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Faire un clear complet vers le bas"
+   ],
+   "limits": [
+    "Basé sur une analyse de partie en niveau Maître"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-4uSpPbgW-E0",
+     "locator": "06:00",
+     "lang": "en",
+     "passage": "So my question here is why are we going Krugs instead of Red Buff?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "340-400s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-4uSpPbgW-E0",
+     "locator": "07:12",
+     "lang": "en",
+     "passage": "So do Red Buff, then Krugs, and then go to the crab."
+    }
+   ],
+   "mentions": [],
+   "action": "Commence par le Red Buff puis enchaîne sur les Krugs lors de ton premier clear pour être à l'heure au Scuttle Crab à 3:30.",
+   "observe": "Ton arrivée au premier Scuttle Crab à la minute 3:30.",
+   "use": {
+    "when": "Ton premier clear de jungle en début de partie.",
+    "why": "Pour arriver à l'heure au Scuttle Crab qui apparaît à 3:30.",
+    "who": "Jungler",
+    "how": [
+     "Tue le Red Buff en premier.",
+     "Enchaîne avec les Krugs.",
+     "Rejoins le Scuttle Crab avant 3:30."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur l'ordre de clear de la jungle est précis, sourcé et fidèle aux citations de l'auteur."
+   },
+   "published": "2024-05-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-4uSpPbgW-E0-2",
+   "claim": "Selon perryjg : erreur consistant à utiliser Smite de manière hasardeuse lors d'un contest d'objectif sans supposer que l'ennemi a également son Smite. L'auteur conseille de toujours supposer que le jungler adverse possède son sort d'invocateur pour sécuriser ou contrer.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Kindred"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Affrontement sur un objectif ou un campeur neutre"
+   ],
+   "limits": [
+    "Basé sur une review de partie en bas de palier Master"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-4uSpPbgW-E0",
+     "locator": "14:34",
+     "lang": "en",
+     "passage": "You should always assume the enemy jungler has Smite when he's coming to interact with that, okay? You should always assume that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "854-914s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Partez du principe que le jungler adverse possède toujours son Châtiment lors des contestations.",
+   "observe": "L'utilisation de ton Châtiment par rapport à celui de l'adversaire sur les monstres épiques ou les camps disputés.",
+   "use": {
+    "when": "Tu t'apprêtes à utiliser Châtiment sur un monstre contesté par le jungler adverse.",
+    "why": "Pour éviter de donner l'objectif et l'avance d'XP à l'adversaire.",
+    "who": "Jungler",
+    "how": [
+     "Vérifie la présence du jungler adverse.",
+     "Estime son burst potentiel sur l'objectif.",
+     "Conserve ton Châtiment si le risque de vol est élevé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La consigne sur l'utilisation du Châtiment est claire et directement appuyée par la transcription."
+   },
+   "published": "2024-05-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-4uSpPbgW-E0-3",
+   "claim": "Selon perryjg : erreur consistant à se focaliser exclusivement sur les statistiques et le profil des coéquipiers via des applications tierces comme Porofessor. L'auteur recommande de supprimer ces outils pour se concentrer uniquement sur sa propre amélioration.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Utilisation d'overlays de statistiques en jeu"
+   ],
+   "limits": [
+    "Conseil psychologique et comportemental"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-4uSpPbgW-E0",
+     "locator": "03:41",
+     "lang": "en",
+     "passage": "What I recommend you do to help yourself is you should not look at Porofessor, you should not look at these stats like this. It doesn't help you.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "201-261s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Désinstalle ou désactive les applications de statistiques en temps réel comme Porofessor pendant tes parties.",
+   "observe": "Ton attention portée sur les performances et les notes de tes coéquipiers.",
+   "use": {
+    "when": "Avant ou pendant le lancement d'une partie classée.",
+    "why": "Ces statistiques ne t'aident pas à évaluer correctement la partie et nuisent à ta concentration.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Ferme l'application d'overlay avant de lancer LoL.",
+     "Concentre ton attention sur ta propre prise de décision."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'unité comporte le champion Viego dans son champ 'champions' alors que le conseil est un principe général d'état d'esprit qui ne dépend pas d'un champion."
+   },
+   "published": "2024-05-15",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
   }
  ],
- "updatedAt": "2026-12-22T14:51:21.889Z"
+ "updatedAt": "2026-12-22T23:34:49.723Z"
 }

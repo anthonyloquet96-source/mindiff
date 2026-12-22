@@ -135957,7 +135957,459 @@
    },
    "version": 1,
    "firstSeen": "2026-12-21"
+  },
+  {
+   "id": "u-ai-yt-sNx33S5qMpA-3",
+   "claim": "Selon perryjg : erreur fréquente en bas Elo : chercher à aider ses coéquipiers au détriment de sa progression. L'auteur conseille de farmer pour atteindre ses propres pics de puissance (niveau 6, premier objet) et d'utiliser la présence des alliés comme une ressource plutôt que d'intervenir pour les sauver.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode",
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Fer 4",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.11"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "En solo queue à bas rang (Fer)"
+   ],
+   "limits": [
+    "Approche individualiste recommandée spécifiquement pour le bas Elo"
+   ],
+   "nature": "opinion",
+   "levelContext": "fer",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-sNx33S5qMpA",
+     "locator": "[03:10]",
+     "lang": "en",
+     "passage": "Never. Your teammates are a plague, and you do not want to help them, ever.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-22",
+      "window": "170-230s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-sNx33S5qMpA",
+     "locator": "[03:22]",
+     "lang": "en",
+     "passage": "The way you want to frame it is when you're level six, when you have your item, when you're strong, you want to play the game."
+    },
+    {
+     "content": "c-yt-sNx33S5qMpA",
+     "locator": "[03:41]",
+     "lang": "en",
+     "passage": "It's not dependent on your teammates and you helping them, it's 'I'm using my teammates. Use them.'"
+    }
+   ],
+   "mentions": [
+    "Ornn (exemple)"
+   ],
+   "action": "Refuser les décalages de secours pour des alliés en difficulté avant d'avoir atteint le niveau 6 et ton premier objet terminé.",
+   "observe": "L'avance de ressources et de niveaux accumulée en vidant méthodiquement tes camps.",
+   "use": {
+    "when": "En début de partie en jungle à bas rang, lorsque tes coéquipiers perdent leur voie et réclament de l'aide.",
+    "why": "À ce niveau, chercher à sauver des coéquipiers en perdition gaspille ton temps et tes ressources ; tu dois d'abord devenir fort individuellement avant d'influencer la partie.",
+    "who": "Jungler en solo queue à bas rang (Fer/Bronze).",
+    "how": [
+     "Priorise le vidage complet et efficace de tes camps de jungle.",
+     "Atteins ton niveau 6 et ton premier objet majeur avant d'initier des actions proactives.",
+     "Utilise les points de vie et contrôles de tes alliés lors des combats pour faire tes dégâts sans t'exposer."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'unité est fidèle mais Ornn est listé dans 'mention_only_champions' sans être présent dans les extraits cités pour ce point précis (il est cité ailleurs dans la vidéo)."
+   },
+   "published": "2025-03-13",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-ZsvuxsZjBG4-5",
+   "claim": "Selon perryjg : erreur fréquente : utiliser son sort de mobilité pour finir un camp de jungle alors qu'un ennemi dangereux est visible à proximité sur la carte.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "survie",
+    "jungle"
+   ],
+   "matchup": {
+    "vs": "Akali"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Graves/E"
+   ],
+   "conditions": [
+    "Un ennemi capable de te tuer rapidement est proche"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-ZsvuxsZjBG4",
+     "locator": "18:01",
+     "lang": "en",
+     "passage": "And then you decide to E the crab! ... Because you don't You don't know Akali's coming! So when this Akali's here, you have no E. If If I'm If this is any high-elo Akali, Akali has first item here, you're one-shot.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "1061-1121s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Garde ton dash (E) quand tu termines le carapateur si tu n'as pas la vision complète sur les ennemis proches.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en train de sécuriser un carapateur dans la rivière et une Akali (ou un assassin) est signalée à proximité.",
+    "why": "Garder ton sort de mobilité est crucial pour esquiver un sort mortel ou mettre de la distance en cas d'agression soudaine.",
+    "who": "Joueurs de Graves ou champions avec un dash à long délai de récupération.",
+    "how": [
+     "Surveille la mini-carte pendant que tu tues le carapateur.",
+     "Économise ton sort de mobilité (E) pour la fuite ou l'esquive.",
+     "Utilise tes attaques de base uniquement pour finir le camp si un danger rôde."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Observation tirée d'une interaction spécifique (Graves vs Akali) lors de la session de coaching."
+   },
+   "published": "2025-02-11",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-ZsvuxsZjBG4-6",
+   "claim": "Selon perryjg : erreur fréquente : mourir avec son Flash disponible face à un assassin. Il faut utiliser le Flash de manière proactive pour esquiver les compétences clés (comme le E d'Akali).",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Akali"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Platine",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "spell:Saut éclair"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "platine",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-ZsvuxsZjBG4",
+     "locator": "10:15",
+     "lang": "en",
+     "passage": "You need to use your flash to dodge Akali E. You need to use your flash to dodge Akali Q. You need to use your flash to get out of there.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "595-655s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-ZsvuxsZjBG4",
+     "locator": "09:42",
+     "lang": "en",
+     "passage": "You've died twice to this Akali without ever trying to flash any of her spells."
+    }
+   ],
+   "mentions": [],
+   "action": "Utilise ton Flash dès que tu vois le projectile du E d'Akali foncer sur toi.",
+   "observe": "",
+   "use": {
+    "when": "Tu es pris à partie par un assassin avec des compétences de tir (skillshots) mortelles.",
+    "why": "Économiser son Flash et mourir est la pire issue possible. Le Flash doit servir à annuler la menace principale de l'adversaire.",
+    "who": "Tout joueur affrontant des assassins à burst.",
+    "how": [
+     "Identifie la compétence critique de l'adversaire (ex: E d'Akali).",
+     "Prépare mentalement ton doigt sur la touche Flash.",
+     "Réagis immédiatement dès le lancement de l'animation du sort adverse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Correction d'une erreur de réaction spécifique à l'élève face à un assassin durant la partie analysée."
+   },
+   "published": "2025-02-11",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-q-RmQnmz3tY-1",
+   "claim": "Selon perryjg : lorsque tu cherches à engager un combat, ne marche jamais dans une direction où tu ne bloques pas le chemin de fuite des adversaires. Contourne la zone pour arriver par leur dos ou leur issue, afin que leur première réaction soit de fuite immédiate ou de se retrouver piégés.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu t'apprêtes à engager ou à tendre une embuscade"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-q-RmQnmz3tY",
+     "locator": "01:29",
+     "lang": "en",
+     "passage": "Whenever we were looking to fight, I need you to never, ever, ever walk in a way where you're not blocking their exit path. If you don't block the exit path, you get nothing.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "69-129s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Jarvan IV (exemple)",
+    "Katarina (exemple)"
+   ],
+   "action": "Contourne la position ennemie par les chemins de traverse pour couper leur issue de secours avant d'apparaître.",
+   "observe": "Vérifie si tes ennemis ont un chemin libre pour s'enfuir lorsque tu arrives.",
+   "use": {
+    "when": "Tu te places pour initier un combat ou une embuscade avec ton équipe.",
+    "why": "Pour couper l'option de fuite directe de l'ennemi et le pousser à commettre une erreur en s'avançant.",
+    "who": "Junglers ou champions cherchant à faire des ganks et des flanks.",
+    "how": [
+     "Repère les voies de sortie ou de retraite de l'ennemi.",
+     "Marche tout autour par les sentiers non exposés ou dans un buisson pour arriver par leur dos.",
+     "Surprends-les en te plaçant entre eux et leur tourelle ou leur base."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité retranscrit fidèlement le conseil de positionnement et de flanc de l'auteur dans l'extrait vidéo, mais requiert une seconde lecture de confirmation pour stabiliser son statut."
+   },
+   "published": "2025-01-04",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-q-RmQnmz3tY-2",
+   "claim": "Selon perryjg : quand tu es largement en avance, tu peux t'affranchir de l'obligation absolue de compléter tes objets intermédiaires si tes coéquipiers ont déjà de bons objets terminés et que vous voulez jouer agressivement sur la carte ensemble.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "build",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tu as une avance importante en or",
+    "Tes coéquipiers ont déjà des objets complétés"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-q-RmQnmz3tY",
+     "locator": "06:28",
+     "lang": "en",
+     "passage": "Whenever you're ahead, you break the rules of we need our item. The thing is when you're even or behind, you absolutely need items to give yourself an edge.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-22",
+      "window": "368-428s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Mordekaiser (exemple)",
+    "Jarvan IV (exemple)"
+   ],
+   "action": "Regarde les objets de tes alliés avant de retourner à la boutique pour compléter un objet si tu es déjà en avance.",
+   "observe": "Vérifie l'inventaire de tes coéquipiers et ta propre avance en or.",
+   "use": {
+    "when": "Tu es en vie avec de l'or, tu disposes d'une avance globale et ton équipe veut forcer une action sur la carte.",
+    "why": "Parce que ton avance d'or et la force combinée de tes coéquipiers suffisent pour gagner les combats sans attendre le prochain objet complet.",
+    "who": "Tous les rôles en situation de large avance.",
+    "how": [
+     "Vérifie si tu es en avance par rapport à ton vis-à-vis.",
+     "Regarde si tes alliés clés possèdent déjà des objets terminés.",
+     "Rejoins ton équipe pour jouer la carte immédiatement au lieu de farm pour ton item."
+    ],
+    "notWhen": "Quand tu es à égalité ou derrière dans la partie."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité s'appuie correctement sur le passage concernant l'assouplissement des achats d'objets lorsqu'on est en avance, mais reste provisoire en l'absence de validation par une seconde lecture."
+   },
+   "published": "2025-01-04",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-22",
+   "validity": {
+    "checkedAt": "2026-12-22",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-22",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-22"
   }
  ],
- "updatedAt": "2026-12-21T15:57:19.525Z"
+ "updatedAt": "2026-12-22T01:05:54.946Z"
 }

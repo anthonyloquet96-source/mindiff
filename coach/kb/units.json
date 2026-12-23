@@ -138237,7 +138237,197 @@
    },
    "version": 1,
    "firstSeen": "2026-12-22"
+  },
+  {
+   "id": "u-ai-yt-Jtml1Onron0-1",
+   "claim": "Selon Sixen : erreur fréquente en début de partie : full clear sans plan d'invasion coordonné malgré une composition forte au niveau 1. Le coach conseille de faire une incursion à 5 joueurs au niveau 1 pour forcer des sorts d'invocateur.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "lane",
+    "macro"
+   ],
+   "synergy": {
+    "with": [
+     "Samira",
+     "Nautilus"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grand-Maître",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "systeme:invade-niveau-1"
+   ],
+   "conditions": [
+    "Avoir un plan de jeu axé sur la botlane",
+    "Avoir des champions forts au niveau 1 comme Ivern et Nocturne"
+   ],
+   "limits": [
+    "Basé sur une partie de niveau Master/Grand-Maître en SoloQ"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Jtml1Onron0",
+     "locator": "11:55",
+     "lang": "fr",
+     "passage": "Donc tu vois moi ce que j'aimerais que tu fasses dans ce genre de game, si ton gameplay c'est de jouer bot, bah tu fous ping une invite bot, tu coures à cinq niveau 1 et tu forces au moins un flash sur Jinx.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-23",
+      "window": "695-755s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Jinx (exemple)",
+    "Alistar (exemple)",
+    "Samira (exemple)",
+    "Nautilus (exemple)"
+   ],
+   "action": "Pinger une incursion à cinq joueurs vers la botlane dès le niveau 1 quand tu joues Ivern avec une composition agressive.",
+   "observe": "Le positionnement de l'équipe au niveau 1 pour réaliser une incursion coordonnée.",
+   "use": {
+    "when": "Au tout début de la partie (niveau 1), avant l'apparition des vagues de sbires, lorsque ton plan est de jouer autour de la botlane.",
+    "why": "Pour forcer des sorts d'invocateur ennemis et donner un avantage décisif à ta botlane dès les premières secondes.",
+    "who": "Jungler jouant Ivern avec un plan centré sur la botlane.",
+    "how": [
+     "Mettre un ping d'attaque vers la botlane avant 0:50.",
+     "Courir à 5 vers la zone ennemie ou placer ton personnage dans l'alcôve.",
+     "Forcer le flash de l'adversaire."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la transcription, son contexte d'usage est complet et repose sur un conseil d'expert précis."
+   },
+   "published": "2023-10-21",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Jtml1Onron0-2",
+   "claim": "Selon Sixen : quand tu envahis un camp ennemi en début de partie (comme les raptors), pense à le marquer (charmer) et à revenir le rejouer au moment de son réapparition pour ne pas prendre de retard face au jungler adverse.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Lee Sin"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grand-Maître",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Ivern/passive"
+   ],
+   "conditions": [
+    "Avoir réussi une invasion initiale sur un camp adverse"
+   ],
+   "limits": [
+    "Valable pour le kit d'Ivern et sa capacité à marquer les camps"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Jtml1Onron0",
+     "locator": "13:23",
+     "lang": "fr",
+     "passage": "Pense à charme les deux camps parce que ça fait que si le jungle ne vient pas bot du tout, bah tu as le deuxième camp instant tu vois.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-23",
+      "window": "783-843s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Marquer un camp ennemi lors d'une invasion et programmer mentalement ton retour pour le consommer dès son réapparition (2 minutes).",
+   "observe": "Le chronomètre du camp marqué pour être présent au moment du respawn.",
+   "use": {
+    "when": "Après avoir marqué et volé ou laissé un camp dans la jungle ennemie lors d'une invasion.",
+    "why": "Pour optimiser ton XP/gold et empêcher le jungler adverse de prendre l'avantage en reprenant ses propres camps.",
+    "who": "Joueur d'Ivern en jungle.",
+    "how": [
+     "Poser ton passif sur un camp ennemi lors d'une incursion.",
+     "Noter mentalement le timing de réapparition (environ 2 minutes).",
+     "Revenir sur la zone pour récupérer le camp à son respawn."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil correspond exactement aux instructions d'Ivern données dans l'extrait avec un contexte d'usage valide."
+   },
+   "published": "2023-10-21",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
   }
  ],
- "updatedAt": "2026-12-22T23:34:49.723Z"
+ "updatedAt": "2026-12-23T06:01:47.450Z"
 }

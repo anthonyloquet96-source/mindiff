@@ -138427,7 +138427,260 @@
    },
    "version": 1,
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-KkEPT7I2ZpU-1",
+   "claim": "Selon Shok : sur Viktor en phase de lane précoce, il faut économiser son mana et limiter l'utilisation du E jusqu'à y avoir placé deux points de compétence (niveau 3), moment où le sort devient nettement plus rentable en mana.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viktor/E"
+   ],
+   "conditions": [
+    "Aux niveaux 1 et 2 en lane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KkEPT7I2ZpU",
+     "locator": "[00:51]",
+     "lang": "en",
+     "passage": "A lot of the time on Viktor, you want to make sure you hold your E, or rather, hold your mana until you have two points in E, because at that point, you're going to be a lot more mana efficient.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-23",
+      "window": "31-91s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Aux niveaux 1 et 2, utiliser principalement les auto-attaques et le A (Q) pour farmer ou poke, et attendre d'avoir 2 points dans le E au niveau 3 pour l'utiliser régulièrement.",
+   "observe": "Maintien d'un niveau de mana suffisant avant le niveau 3 pour pouvoir menacer un kill.",
+   "use": {
+    "when": "Pendant la phase de lane aux niveaux 1 et 2 avant d'avoir mis 2 points dans le E.",
+    "why": "Le sort E consomme trop de mana par rapport aux dégâts infligés au rang 1. L'utiliser prématurément risque d'épuiser la réserve de mana sans pouvoir tuer l'adversaire.",
+    "who": "Joueur de Viktor mid",
+    "how": [
+     "Privilégier le poke et le farm avec les attaques auto et le A (Q) aux niveaux 1 et 2.",
+     "Conserver son mana en limitant le E à 1 ou 2 utilisations maximum.",
+     "Commencer à utiliser le E pour trade de manière plus agressive dès l'obtention du deuxième point dans la compétence au niveau 3."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidèle au passage cité et décrit clairement la situation d'usage, mais la source issue d'une relecture IA de vidéo sans patch précisé reste provisoire."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-KkEPT7I2ZpU-2",
+   "claim": "Selon Shok : autour de 2:55 de jeu, il existe un timing de gank très répandu en midlane où le jungler adverse enchaîne la prise du Carapateur puis tente immédiatement une agression sur le mid.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "jungle",
+    "survie",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Autour de 2:55 de jeu"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KkEPT7I2ZpU",
+     "locator": "[02:27]",
+     "lang": "en",
+     "passage": "This is a really common gank timer, like 255 scuttling to mid gank. So, we're going to be just a tiny bit careful.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-23",
+      "window": "127-187s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "À partir de 2:50, modérer son agressivité et ajuster son placement en midlane pour anticiper une venue du jungler adverse.",
+   "observe": "Survie assurée lors du timing du premier Carapateur.",
+   "use": {
+    "when": "En midlane vers 2:55 de jeu.",
+    "why": "Les junglers terminent fréquemment leur premier parcours sur le Carapateur à ce moment précis et cherchent une opportunité de gank immédiate au mid.",
+    "who": "Tout midlaner",
+    "how": [
+     "Surveiller l'horloge de partie à l'approche des 2:50.",
+     "Se rapprocher du côté où se situe son propre jungler pour pouvoir fuir vers lui si besoin.",
+     "Eviter de s'avancer sans vision au moment où le Carapateur tombe."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Les timings d'apparition des objectifs neutres comme le Carapateur et les routes de jungle associées varient selon les saisons et les patchs du système de jeu."
+   },
+   "published": null,
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-KkEPT7I2ZpU-3",
+   "claim": "Selon Shok : en midlane, il est généralement préférable de placer sa balise de contrôle (pink) et sa balise classique (ward) du même côté de la carte pour verrouiller totalement un flanc.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "survie",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-KkEPT7I2ZpU",
+     "locator": "[06:42]",
+     "lang": "en",
+     "passage": "Normally, you do want your pink and your wards to be on the same side of the map.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-23",
+      "window": "382-442s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Concentrer ses deux balises de vision sur un même côté (haut ou bas) et maintenir son placement de ce côté éclairé.",
+   "observe": "Immunité renforcée face aux ganks sur le flanc sécurisé.",
+   "use": {
+    "when": "Lors du contrôle de la vision en midlane pendant la phase de lane.",
+    "why": "Placer sa vision du même côté crée une zone de sécurité complète et continue, permettant au midlaner de s'y adosser (« hug ») tout en restant agressif sur sa lane.",
+    "who": "Tout midlaner",
+    "how": [
+     "Identifier le côté de la carte le plus stratégique à sécuriser (objectifs, position du jungler).",
+     "Poser sa pink ward dans le buisson et compléter avec la ward classique plus profondément sur ce même flanc.",
+     "Orienter son positionnement en lane vers ce côté sécurisé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de vision et de placement en midlane, fidèle au passage et complet quant à son contexte d'usage."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
   }
  ],
- "updatedAt": "2026-12-23T06:01:47.450Z"
+ "updatedAt": "2026-12-23T14:23:33.322Z"
 }

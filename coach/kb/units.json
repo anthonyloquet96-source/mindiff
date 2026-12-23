@@ -138680,7 +138680,1257 @@
    },
    "version": 1,
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-0-IIOC-3p1k-1",
+   "claim": "Selon タン教授のADC講座 : face à une botlane à longue portée et sans mobilité comme Jhin et Xerath, joue prudemment sans pousser la vague en début de partie, puis exploite leur absence d'échappatoire avec le Saut rocquette de Tristana.",
+   "champions": [
+    "Tristana"
+   ],
+   "roles": [
+    "bottom"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Xerath"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.9"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Tristana/W"
+   ],
+   "conditions": [
+    "Affronter une voie du bas adverse ayant l'avantage de portée mais dépourvue de mobilité"
+   ],
+   "limits": [
+    "Surveiller les sorts de contrôle clés (comme le E de Xerath) avant de s'engager"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[00:20] (parole)",
+     "lang": "ja",
+     "passage": "사려, 라인은 절대 밀지 마.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "0-60s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[00:23] (parole)",
+     "lang": "ja",
+     "passage": "사려줘도 돼요. 어차피 초반에 할 거 없음. 상대방이 사거리가 길어서."
+    },
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[00:54] (parole)",
+     "lang": "ja",
+     "passage": "제가 아까 말했죠, 쟤네 뚜벅이라 트타 점프에 약하다고."
+    }
+   ],
+   "mentions": [
+    "Jhin (exemple)",
+    "Miss Fortune (exemple)"
+   ],
+   "action": "Ne pousse pas la vague au niveau 1 et attends une opportunité pour engager au Saut rocquette sur une cible immobile sans Flash.",
+   "observe": "L'adversaire sans mobilité ne peut pas s'échapper une fois Tristana arrivée à portée de tir.",
+   "use": {
+    "when": "Sur la botlane en début de partie face à des adversaires à plus longue portée mais sans dash (Jhin et Xerath).",
+    "why": "En début de partie, l'adversaire a l'avantage de portée, mais leur manque total de mobilité les rend vulnérables à un engagement direct au saut.",
+    "who": "Joueur de Tristana au poste d'ADC.",
+    "how": [
+     "Joue en retrait sans pousser la vague durant les premiers niveaux.",
+     "Attends qu'un contrôle adverse soit évité ou utilisé à vide.",
+     "Engage au Saut rocquette (Z/W) sur la cible immobile pour lui appliquer le ralentissement et la burst."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'approche globale de la phase de voie est fidèle aux propos, mais la consigne d'attendre l'utilisation d'un contrôle adverse constitue une condition ajoutée absente des citations."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-0-IIOC-3p1k-2",
+   "claim": "Selon タン教授のADC講座 : avec Tristana, tu peux annuler la projection de l'ultime de Vi en déclenchant ton Saut rocquette au moment exact où Vi s'abat sur toi, et non à l'avance.",
+   "champions": [
+    "Tristana"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "survie",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Vi"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.9"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Tristana/W",
+    "Vi/R"
+   ],
+   "conditions": [
+    "Se faire cibler par la compétence ultime (R) de Vi"
+   ],
+   "limits": [
+    "Ne pas sauter trop tôt sous peine de subir la projection complète à l'atterrissage"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[06:30] (parole)",
+     "lang": "ja",
+     "passage": "바이 궁은 또 트타가 W로 씹을 수가 있어요.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "370-430s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur mentionne l'importance du timing pour annuler le sort mais n'explique pas le mécanisme technique de l'animation ni ne formule d'interdiction explicite."
+     }
+    },
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[08:26] (parole)",
+     "lang": "ja",
+     "passage": "방금 바이 궁은 이렇게 씹으시면 안 되고 바이가 이렇게 찍을 때 점프를 하셔야 돼요. 미리 점프하시면 안 돼요."
+    },
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[12:30] (parole)",
+     "lang": "ja",
+     "passage": "이렇게요, 보셨죠? 방금 이렇게 씹으시면 돼요. 바이고 맞으면서 점프한다 생각하시면 돼요."
+    }
+   ],
+   "mentions": [],
+   "action": "Attends le contact de l'ultime de Vi pour appuyer sur W et amortir le knock-up.",
+   "observe": "Tristana saute au moment du coup de poing de Vi et annule le repositionnement subi.",
+   "use": {
+    "when": "Lorsque Vi te verrouille avec son ultime Marteau-pilon et fonce sur toi.",
+    "why": "",
+    "who": "Joueur de Tristana (tous rôles).",
+    "how": [
+     "Garde ton calme pendant que Vi arrive sur toi sous son ultime.",
+     "Appuie sur Saut rocquette (Z/W) pile à l'instant où Vi s'abat sur toi.",
+     "Éloigne-toi vers une zone sûre pendant l'animation."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'interaction mécanique de temporisation de l'ultime de Vi avec le Saut roquette est fidèlement décrite et accompagnée du bon timing d'exécution."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-0-IIOC-3p1k-3",
+   "claim": "Selon タン教授のADC講座 : le délai de récupération du Saut rocquette de Tristana est réinitialisé lorsque tu obtiens une élimination ou lorsque tu déclenches une Charge explosive à son maximum de 4 effets.",
+   "champions": [
+    "Tristana"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.9"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Tristana/W",
+    "Tristana/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[07:07] (parole)",
+     "lang": "ja",
+     "passage": "트타가 킬을 따면 초기화가 되기 때문에 W가, 아니면 E 스킬 화약폭탄을 4스택을 쌓아도 초기화가 돼요.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "407-467s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Empile 4 attaques sur ta cible sous E pour réinitialiser immédiatement ton W afin de repositionner ton champion.",
+   "observe": "Le délai de récupération du Saut rocquette redevient immédiatement disponible à la quatrième attaque.",
+   "use": {
+    "when": "En escarmouche ou en combat d'équipe avec Tristana.",
+    "why": "Le kit de Tristana récompense la charge complète du E et les éliminations par une mobilité continue.",
+    "who": "Joueur de Tristana (tous rôles).",
+    "how": [
+     "Lance la Charge explosive (E) sur ta cible.",
+     "Enchaîne les attaques de base pour atteindre 4 charges.",
+     "Utilise le Saut rocquette (Z/W) dès sa réinitialisation pour poursuivre ou te replier."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La réinitialisation du délai du Saut roquette lors d'une élimination ou à 4 charges de bombe correspond exactement aux explications données et aux mécaniques du champion."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-0-IIOC-3p1k-4",
+   "claim": "Selon タン教授のADC講座 : la zone d'effet de l'explosion de la Charge explosive de Tristana est doublée lorsqu'elle est appliquée directement sur une tourelle.",
+   "champions": [
+    "Tristana"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.9"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Tristana/E"
+   ],
+   "conditions": [
+    "Appliquer la Charge explosive sur une tourelle ennemie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-0-IIOC-3p1k",
+     "locator": "[02:05] (parole)",
+     "lang": "ja",
+     "passage": "트타 E 스킬은 타워에 묻히면 두 배로 커집니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "105-165s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pose ton E sur la tour pendant un siège pour toucher les ennemis et sbires situés autour.",
+   "observe": "Le rayon du cercle d'explosion sous la tourelle est deux fois plus large qu'au sol.",
+   "use": {
+    "when": "Lors d'un siège de tourelle avec des champions adverses ou des sbires groupés sous la structure.",
+    "why": "Le sort E de Tristana possède une mécanique native qui double son rayon d'explosion sur les bâtiments.",
+    "who": "Joueur de Tristana.",
+    "how": [
+     "Cible la tourelle adverse avec la Charge explosive (E).",
+     "Attaque la tourelle pour charger les effets de la bombe.",
+     "Laisse l'explosion élargie infliger des dégâts de zone aux ennemis proches."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La propriété de doublement du rayon d'explosion de la Charge explosive lorsqu'elle est posée sur une tourelle est exacte et fidèlement retranscrite."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-1",
+   "claim": "Selon Mysteriaslol : viktor est un dominateur de voie qui doit chercher à gagner ses échanges (trades) pour s'imposer sur la midlane.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "S'applique contre la majorité des matchups de la midlane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[00:36]",
+     "lang": "en",
+     "passage": "Viktor is a lane bully. He wants to win the lane, and the way that he does that is by winning the trades.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "16-76s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prendre l'initiative des échanges de dégâts dès le niveau 1.",
+   "observe": "La barre de PV de l'adversaire qui diminue progressivement sous la pression.",
+   "use": {
+    "when": "En début de partie, dès l'arrivée de la première vague de sbires.",
+    "why": "Viktor possède un kit qui lui permet de punir la plupart des midlaners s'il joue de manière agressive.",
+    "who": "Joueur de Viktor midlane.",
+    "how": [
+     "Avancer vers l'adversaire pour prendre le contrôle de la zone.",
+     "Utiliser tes sorts pour grignoter les PV adverses.",
+     "Garder la priorité sur les sbires pour dicter le rythme."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle au passage cité et définit l'identité de jeu du champion en phase de voie."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-2",
+   "claim": "Selon Mysteriaslol : défends l'entrée de ta voie au niveau 1 pour empêcher l'adversaire de poser une balise de vision furtive.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir un matchup avantageux qui permet de contester la zone"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[00:45]",
+     "lang": "en",
+     "passage": "you kind of want to defend the level one ward. You don't want to make it easy for the enemy laner to come in and sneak a level one ward here.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "25-85s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Se positionner dans le couloir de la rivière avant l'apparition des sbires.",
+   "observe": "L'adversaire qui ne peut pas s'approcher pour poser sa ward sans prendre de dégâts.",
+   "use": {
+    "when": "Au tout début de la partie, avant 1:05.",
+    "why": "Empêcher l'adversaire d'avoir une vision gratuite sur tes mouvements ou ceux de ton jungler.",
+    "who": "Midlaner avec un avantage de duel au niveau 1.",
+    "how": [
+     "Te placer à l'entrée de la rivière côté midlane.",
+     "Surveiller l'arrivée du laner adverse.",
+     "Le repousser s'il tente de s'approcher des buissons."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil tactique précis et illustré par la source pour le début de partie."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-3",
+   "claim": "Selon Mysteriaslol : synchronise l'utilisation de ton Rayon de la mort (E) avec le moment où l'adversaire s'apprête à achever un sbire pour garantir de le toucher.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viktor/E"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[04:23]",
+     "lang": "en",
+     "passage": "One thing to do is to time your spells with enemy last hits. If you can do that, you're going to land a bunch more E's.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "243-303s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur explique que cela permet de toucher plus de sorts, mais ne mentionne pas explicitement le dilemme de l'adversaire."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E sur l'adversaire quand il lance son auto-attaque de last hit.",
+   "observe": "L'adversaire est immobilisé par son animation d'attaque et ne peut pas esquiver le laser.",
+   "use": {
+    "when": "Pendant la phase de lane, lorsqu'un de tes sbires est sur le point de mourir.",
+    "why": "",
+    "who": "Viktor midlane.",
+    "how": [
+     "Surveille les PV de tes propres sbires.",
+     "Anticipe le mouvement de l'adversaire vers le sbire mourant.",
+     "Lance ton Rayon de la mort (E) au moment précis de son attaque."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe mécanique intemporel lié au kit de Viktor et aux fenêtres d'opportunité universelles (last hit)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-5",
+   "claim": "Selon Mysteriaslol : évolue la compétence Siphon (A) en premier si tu peux dominer ton vis-à-vis en duel sans avoir besoin du waveclear supplémentaire du Rayon de la mort (E).",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viktor/A"
+   ],
+   "conditions": [
+    "Être capable de battre l'adversaire en 1v1",
+    "Pouvoir garder le contrôle de la lane sans l'évolution du E"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[07:06]",
+     "lang": "en",
+     "passage": "The time when you go for Q upgrade is when you are in a position where you can beat the enemy laner and still get lane control without the extra wave clear.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "406-466s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Choisir l'évolution du A lors du premier palier de fragments d'hexcore.",
+   "observe": "Une plus grande mobilité et un bouclier plus fort lors des échanges directs.",
+   "use": {
+    "when": "Lorsque tu as un avantage significatif sur ton adversaire direct.",
+    "why": "Cela renforce ton potentiel de duel et de harcèlement individuel.",
+    "who": "Viktor midlane en situation de domination.",
+    "how": [
+     "Évaluer si le waveclear du E est indispensable immédiatement.",
+     "Si tu gagnes les trades facilement, sélectionner l'amélioration du A.",
+     "Utiliser le bonus de vitesse du A amélioré pour dicter les échanges."
+    ],
+    "notWhen": "Si l'adversaire pousse trop fort et que tu as besoin de nettoyer les vagues rapidement."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La priorité d'évolution des sorts (A vs E) dépend des ratios et valeurs de dégâts du patch actuel."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-6",
+   "claim": "Selon Mysteriaslol : évite de chercher des escarmouches en 2v2 en début de partie avec Viktor ; concentre-toi sur ta propre progression.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "methode",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[03:33]",
+     "lang": "en",
+     "passage": "A big mistake that I see many Viktor players make is that they look for these early 2v2 skirmishes and shit like that. You want to be very careful with that."
+    }
+   ],
+   "mentions": [],
+   "action": "Refuser les combats risqués en rivière avec ton jungler avant d'avoir tes premiers objets ou évolutions.",
+   "observe": "Une montée en puissance plus stable sans donner de morts inutiles.",
+   "use": {
+    "when": "Début de partie (early game), lors des contestations de carapateurs ou d'invasions.",
+    "why": "Viktor n'est pas le champion le plus fort dans les petits combats désordonnés au tout début du jeu.",
+    "who": "Viktor midlane.",
+    "how": [
+     "Prioriser le farm et le poke sur ta lane.",
+     "Communiquer à ton jungler que tu ne peux pas forcément le suivre sur un combat risqué.",
+     "Ne s'engager que si la victoire est quasi certaine."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil cohérent avec le profil de scaling du champion, s'appuyant sur une erreur commune identifiée par l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-7",
+   "claim": "Selon Mysteriaslol : utilise ton Champ gravitationnel (Z) pour bloquer physiquement une vague de sbires adverse et maintenir un gel (freeze) devant ta tourelle.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viktor/Z"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[25:02]",
+     "lang": "en",
+     "passage": "I'm actually going to tank one tower shot, freeze the minions with my W, because now the wave actually hits turret, and that means that she's going to lose more",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "1482-1542s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Poser le Z sur le chemin des sbires adverses juste avant qu'ils n'entrent sous la tour.",
+   "observe": "Les sbires sont ralentis/étourdis hors de portée de la tour, permettant à ta propre vague d'arriver.",
+   "use": {
+    "when": "La vague adverse arrive vers ta tour et tu veux empêcher qu'elle ne s'écrase pour maintenir un freeze.",
+    "why": "Cela force l'adversaire à s'exposer pour farm et lui fait perdre des ressources si la tour ne tue pas les sbires.",
+    "who": "Viktor midlane.",
+    "how": [
+     "Attirer l'agression des sbires un court instant.",
+     "Placer le Champ gravitationnel (Z) pour les immobiliser.",
+     "Attendre que ta vague arrive pour stabiliser la position."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Utilisation ingénieuse d'une compétence pour la gestion de vague, bien documentée par le visuel et la parole."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Ucs2NfFH3-A-8",
+   "claim": "Selon Mysteriaslol : en milieu de partie, Viktor doit être le premier positionné sur les lieux de combat pour forcer les ennemis à avancer vers lui.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ucs2NfFH3-A",
+     "locator": "[15:54]",
+     "lang": "en",
+     "passage": "So right now in the mid game, Viktor wants to be first in place, let the enemies run towards him.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "934-994s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas de durée précise (30 à 45 secondes), de goulot d'étranglement, ni n'explicite que Viktor excelle dans le contrôle de zone."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Arriver sur les objectifs (Dragon, Nashor) avant l'équipe adverse.",
+   "observe": "L'adversaire est obligé de traverser tes zones de contrôle (Z, R, E) pour approcher.",
+   "use": {
+    "when": "Milieu de partie (mid game), lors de la préparation d'objectifs neutres.",
+    "why": "",
+    "who": "Viktor midlane.",
+    "how": [
+     "Anticiper les timers d'objectifs 30 à 45 secondes à l'avance.",
+     "Prendre position dans un goulot d'étranglement ou près de l'objectif.",
+     "Utiliser tes sorts pour punir toute tentative d'entrée ennemie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu fondamental pour les mages de contrôle comme Viktor."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Far6zFfrgIU-1",
+   "claim": "Selon 쭌베  : contre Sivir, utilise la carte rouge sur un sbire proche d'elle pour appliquer un ralentissement de zone qui contourne son bouclier antisort.",
+   "champions": [
+    "Twisted Fate"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Sivir"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.24"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Twisted Fate/W",
+    "Sivir/E"
+   ],
+   "conditions": [
+    "Sivir a son bouclier antisort (E) prêt"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Far6zFfrgIU",
+     "locator": "03:31",
+     "lang": "ko",
+     "passage": "상대가 시비르 같이 스펠 실드가 있는 챔피언이면 우리가 골카 던지면 이게 막히잖아요. 그때는 레드 카드 던지시면 이게 범위는 터져가지고 슬로우가 걸립니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-23",
+      "window": "191-251s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne précise pas explicitement de viser un sbire, il dit simplement de lancer la carte rouge pour que l'explosion de zone applique le ralentissement."
+     }
+    }
+   ],
+   "mentions": [
+    "Sivir (exemple)"
+   ],
+   "action": "Lancer une carte rouge au lieu d'une dorée contre le bouclier de Sivir.",
+   "observe": "",
+   "use": {
+    "when": "Tu affrontes une Sivir et tu veux l'empêcher de s'échapper malgré son bouclier.",
+    "why": "L'effet de zone de la carte rouge s'applique même si l'impact direct est bloqué par le bouclier antisort.",
+    "who": "Joueur de Twisted Fate",
+    "how": [
+     "Sélectionne la carte rouge avec ton Z (W).",
+     "Lance-la sur Sivir ou un sbire proche d'elle.",
+     "Le ralentissement de zone l'affectera malgré son bouclier."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant"
+    ],
+    "why": "La carte rouge doit cibler un sbire pour que le splash touche Sivir sous bouclier ; un impact direct serait totalement bloqué."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Far6zFfrgIU-2",
+   "claim": "Selon 쭌베  : le Canon ultrarapide (RFC) est un objet indispensable pour mettre la pression sur les carrys adverses en combat d'équipe grâce à l'augmentation de portée du Z.",
+   "champions": [
+    "Twisted Fate"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.24"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Canon ultrarapide",
+    "Twisted Fate/W"
+   ],
+   "conditions": [
+    "Avoir complété le Canon ultrarapide"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Far6zFfrgIU",
+     "locator": "04:14",
+     "lang": "ko",
+     "passage": "트페는 고연포가 뜨면 본대 플레이하면 좋을 거 같고 사거리가 또 길다 보니까 고연포가 안 뜨면 무조건 사이드 밀다가 상대가 받을 때 그때 궁 써가지고 이렇게 짜르시면 될 거 같습니다.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-23",
+      "window": "234-294s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser la portée bonus du Canon ultrarapide pour initier avec une carte dorée.",
+   "observe": "",
+   "use": {
+    "when": "Un combat d'équipe se prépare et tu possèdes le Canon ultrarapide.",
+    "why": "L'allonge supplémentaire permet de toucher les cibles fragiles à l'arrière sans s'exposer excessivement.",
+    "who": "Joueur de Twisted Fate mid",
+    "how": [
+     "Attends que le passif du Canon ultrarapide soit chargé.",
+     "Verrouille une carte dorée.",
+     "Utilise la portée accrue pour étourdir un carry adverse mal positionné."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'itemisation et son impact sur le style de jeu sont conformes à l'avis de l'auteur."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "u-ai-yt-Far6zFfrgIU-3",
+   "claim": "Selon 쭌베  : contre Sylas, utilise la rune Plaque d'os pour prendre l'avantage lors des échanges de dégâts.",
+   "champions": [
+    "Twisted Fate"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Sylas"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.24"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Plaque d'os"
+   ],
+   "conditions": [
+    "Matchup contre Sylas"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Far6zFfrgIU",
+     "locator": "19:55",
+     "lang": "ko",
+     "passage": "1렙에는 사일러스가 더 세다 보니까 와드는 박지 마시고요. [...] 방금은 뼈방패가 있기 때문에 맞으면 딜교 이득 봅니다.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-23",
+      "window": "1175-1235s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Sylas (exemple)"
+   ],
+   "action": "Jouer défensivement au niveau 1 et utiliser la Plaque d'os pour les échanges.",
+   "observe": "",
+   "use": {
+    "when": "Début de partie contre un Sylas au milieu.",
+    "why": "Sylas est plus puissant au niveau 1 ; la Plaque d'os permet d'absorber son burst lors des échanges forcés.",
+    "who": "Joueur de Twisted Fate mid",
+    "how": [
+     "Équipe la rune Plaque d'os dans l'arbre Volonté.",
+     "Reste en retrait au niveau 1 pour éviter son E ou son A.",
+     "Ne prends des échanges que lorsque ta Plaque d'os est disponible."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contradiction"
+    ],
+    "why": "L'auteur se contredit en disant que Sylas est plus fort au niveau 1 tout en affirmant gagner les échanges grâce à la Plaque d'os."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-23",
+   "validity": {
+    "checkedAt": "2026-12-23",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-23",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-23"
   }
  ],
- "updatedAt": "2026-12-23T14:23:33.322Z"
+ "updatedAt": "2026-12-23T23:27:31.426Z"
 }

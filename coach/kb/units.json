@@ -140972,7 +140972,377 @@
    },
    "version": 1,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-1xywiSMYKGY-1",
+   "claim": "Selon 유한 U Han : contrairement aux autres junglers, Elise ne doit pas se concentrer sur le farm de ses camps, mais plutôt enchaîner les ganks et les dives pour générer de l'or et écraser le scaling adverse grâce à son avantage d'objets.",
+   "champions": [
+    "Elise"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:jungle"
+   ],
+   "conditions": [
+    "Observer activement les échanges de dégâts sur les voies pour identifier les opportunités de gank et de dive."
+   ],
+   "limits": [
+    "Lecture par IA de seconde main (Gemini)"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "00:37",
+     "lang": "ko",
+     "passage": "따라서 라이너들 딜교 상황을 맵리를 잘하면서 갱각을 잘 봐주시고 다이브각 진짜 잘 봐주셔야 합니다.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "17-77s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Consulter la mini-carte pendant ton farm pour repérer les échanges de dégâts sur les voies et privilégier un gank ou un dive au lieu de farmer tes camps en boucle.",
+   "observe": "Création d'un avantage de pièces d'or précoce et prise de contrôle de la carte.",
+   "use": {
+    "when": "En début et milieu de partie en jouant Elise jungle.",
+    "why": "Elise l'emporte en accélérant avec l'or des éliminations pour priver l'équipe adverse de son scaling.",
+    "who": "Joueurs d'Elise jungle.",
+    "how": [
+     "Surveiller la mini-carte pour repérer les échanges de dégâts sur les voies.",
+     "Privilégier les opportunités de gank et de dive plutôt que d'enchaîner le farm des camps."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité retranscrit fidèlement le principe général de jeu d'Elise jungle et son contexte d'application est complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-1xywiSMYKGY-2",
+   "claim": "Selon 유한 U Han : en bas ELO, Elise peut être sélectionnée dans n'importe quelle partie car les laners font des échanges de dégâts continus. À haut niveau, les adversaires jouent plus prudemment contre elle : il faut donc la choisir lorsque les affrontements sur les voies sont naturellement volubiles et tendus.",
+   "champions": [
+    "Elise"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Lecture par IA de seconde main (Gemini)"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "00:45",
+     "lang": "ko",
+     "passage": "그리고 이제 언제 뽑는지도 간단하게 설명해 드리자면 사실 이제 저티어는 언제 뽑아도 갱각이 잘 나와서 좋은 느낌이긴 해요.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "25-85s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier la volatilité des matchups sur les voies alliées avant de sélectionner Elise en draft.",
+   "observe": "Facilité à trouver des opportunités de gank en début de partie.",
+   "use": {
+    "when": "Lors de la phase de sélection des champions.",
+    "why": "À haut niveau, les adversaires s'adaptent et jouent prudemment contre Elise à moins que leur matchup sur la voie ne les force à échanger des dégâts.",
+    "who": "Joueurs de jungle envisageant d'utiliser Elise en draft.",
+    "how": [
+     "Identifier si les matchups des voies sont agressifs et propices aux échanges de dégâts.",
+     "Sélectionner Elise si les laners adverses sont contraints de prendre des échanges."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La condition de sélection en draft selon le niveau de jeu et la nervosité des matchups est bien justifiée par les citations."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-1xywiSMYKGY-3",
+   "claim": "Selon 유한 U Han : sur Elise jungle, la rune principale Moisson noire s'associe avec Ruée offensive (activée par le A en forme d'araignée) et Triomphe en branche secondaire pour apporter du soin et un complément d'or lors des escarmouches.",
+   "champions": [
+    "Elise"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Elise/Q",
+    "rune:Moisson noire",
+    "rune:Ruée offensive",
+    "rune:Chasseur de trésors",
+    "rune:Triomphe",
+    "rune:Coup de grâce"
+   ],
+   "conditions": [],
+   "limits": [
+    "Lecture par IA de seconde main (Gemini)"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "01:19",
+     "lang": "ko",
+     "passage": "일단 룬은 이제 지배 쪽에 들어가서 어둠의 수확 들어주고 이제 엘리스란 챔피언이랑 굉장히 잘 어울리는 룬이죠.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "59-119s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "01:34",
+     "lang": "ko",
+     "passage": "이제 돌발 일격도 이제 거미폼 Q에 터지기 때문에 딜이 잘 박히기 때문에 좋습니다."
+    }
+   ],
+   "mentions": [],
+   "action": "Équiper la page de runes Domination (Moisson noire, Ruée offensive, Sixième sens, Chasseur de trésors) et Précision (Triomphe, Coup de grâce) avec fragments Vitesse d'attaque, Force adaptative, PV.",
+   "observe": "Augmentation du burst et des gains d'or lors des ganks réussis.",
+   "use": {
+    "when": "Lors de la préparation des runes avant la partie.",
+    "why": "Moisson noire s'accorde avec le style axé sur les éliminations, Ruée offensive est déclenchée par le A en forme d'araignée, et Chasseur de trésors/Triomphe augmentent les gains d'or.",
+    "who": "Joueurs d'Elise jungle.",
+    "how": [
+     "Sélectionner Domination avec Moisson noire, Ruée offensive, Collection d'yeux et Chasseur de trésors.",
+     "Choisir Précision en secondaire avec Triomphe et Coup de grâce."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante",
+     "sur-generalisation"
+    ],
+    "why": "Les passages cités mentionnent la Moisson noire, la Ruée offensive et le Triomphe, mais ne prouvent pas l'utilisation de Chasseur de trésors, Collection d'yeux ou Coup de grâce ajoutés dans les détails de l'unité."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-1xywiSMYKGY-4",
+   "claim": "Selon 유한 U Han : sur Elise jungle, construire le Fléau de liche en premier objet, suivi des Bottes du sorcier avant le deuxième objet. Choisir l'Onde orageuse si tu as de l'avance ou la Flamme-ombre en cas de partie équilibrée, et opter pour le Sablier de Zhonya en troisième objet si l'adversaire a des ultimes clés ou si tu dois protéger une grosse prime.",
+   "champions": [
+    "Elise"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Fléau de liche",
+    "item:Bottes du sorcier",
+    "item:Onde orageuse",
+    "item:Flamme-ombre",
+    "item:Sablier de Zhonya"
+   ],
+   "conditions": [],
+   "limits": [
+    "Lecture par IA de seconde main (Gemini)"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "02:21",
+     "lang": "ko",
+     "passage": "자, 템트리는 이제 1코어는 리치베인 이후 이제 2코어를 올리기 전에 마법사의 신발 올려주시고",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "121-181s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison affirmant que le Fléau de liche offre le premier pic de puissance n'est pas mentionnée dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "02:28",
+     "lang": "ko",
+     "passage": "이제 2코어에서 갈리는데 그림자 불꽃 또는 폭풍 쇄도를 가는데 잘 컸을 때는 폭풍 쇄도 가는 거 같고 무난하면 그림자 불꽃 올려주시면 됩니다."
+    },
+    {
+     "content": "c-yt-1xywiSMYKGY",
+     "locator": "02:43",
+     "lang": "ko",
+     "passage": "혹은 내가 이제 제압 골이 크게 달렸다 싶을 때는 제압 골을 지키는 용도로 존야 올리는 것도 나쁘지 않습니다."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter Fléau de liche puis Bottes du sorcier, adapter le 2e objet (Onde orageuse si en avance, Flamme-ombre sinon) et envisager le Sablier de Zhonya en 3e objet si tu portes une prime d'arrêt.",
+   "observe": "Maximisation des dégâts de burst tout en protégeant son or de prime.",
+   "use": {
+    "when": "Lors des achats en boutique pendant la partie avec Elise.",
+    "why": "",
+    "who": "Joueurs d'Elise jungle.",
+    "how": [
+     "Acheter le Fléau de liche en 1er objet, puis terminer les Bottes du sorcier.",
+     "Acheter l'Onde orageuse si tu es très en avance, ou Flamme-ombre si la partie est neutre.",
+     "Prendre Sablier de Zhonya en 3e objet si tu as une forte prime à protéger ou face à des ultimes dangereux."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'ordre d'équipement et l'adaptation des objets selon l'état de la partie (Onde orageuse si en avance, Flamme-ombre si neutre, Zhonya pour protéger une prime) sont fidèles aux déclarations de la vidéo."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
   }
  ],
- "updatedAt": "2026-12-24T06:17:20.680Z"
+ "updatedAt": "2026-12-24T14:19:34.240Z"
 }

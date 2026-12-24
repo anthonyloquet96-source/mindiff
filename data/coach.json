@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T23:27:33.461Z",
+ "generatedAt": "2026-12-24T06:17:46.518Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -670,29 +670,30 @@
    },
    "Evelynn": {
     "role": null,
-    "units": 8,
+    "units": 9,
     "themes": [
      "champion",
      "matchup",
      "jungle",
-     "vision"
+     "vision",
+     "macro"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 6,
-    "coaching": 2
+    "coaching": 3
    },
    "Ezreal": {
     "role": null,
-    "units": 8,
+    "units": 9,
     "themes": [
      "champion",
      "matchup",
      "lane",
      "macro"
     ],
-    "actions": 2,
+    "actions": 3,
     "official": 6,
-    "coaching": 2
+    "coaching": 3
    },
    "Fiora": {
     "role": null,
@@ -839,15 +840,15 @@
    },
    "Heimerdinger": {
     "role": null,
-    "units": 5,
+    "units": 6,
     "themes": [
      "champion",
      "matchup",
      "lane"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 4,
-    "coaching": 1
+    "coaching": 2
    },
    "Hwei": {
     "role": null,
@@ -1688,15 +1689,15 @@
    },
    "Sion": {
     "role": null,
-    "units": 7,
+    "units": 8,
     "themes": [
      "champion",
      "matchup",
      "lane"
     ],
-    "actions": 2,
+    "actions": 3,
     "official": 5,
-    "coaching": 2
+    "coaching": 3
    },
    "Sivir": {
     "role": null,
@@ -2129,7 +2130,7 @@
    },
    "Yasuo": {
     "role": null,
-    "units": 22,
+    "units": 27,
     "themes": [
      "champion",
      "matchup",
@@ -2142,9 +2143,9 @@
      "macro",
      "vision"
     ],
-    "actions": 15,
+    "actions": 20,
     "official": 7,
-    "coaching": 15
+    "coaching": 20
    },
    "Yorick": {
     "role": null,
@@ -2415,16 +2416,19 @@
    },
    "Vex": {
     "role": null,
-    "units": 2,
+    "units": 10,
     "themes": [
      "champion",
      "matchup",
-     "survie"
+     "survie",
+     "lane",
+     "vagues",
+     "macro",
+     "build"
     ],
-    "actions": 2,
+    "actions": 10,
     "official": 2,
-    "coaching": 0,
-    "officialOnly": true
+    "coaching": 8
    },
    "Zeri": {
     "role": null,
@@ -2588,16 +2592,16 @@
    }
   },
   "themes": {
-   "lane": 357,
-   "survie": 104,
+   "lane": 360,
+   "survie": 105,
    "teamfight": 76,
    "synergie": 15,
-   "matchup": 91,
+   "matchup": 96,
    "methode": 129,
-   "vagues": 180,
+   "vagues": 182,
    "vision": 72,
-   "macro": 307,
-   "jungle": 197
+   "macro": 311,
+   "jungle": 199
   },
   "partial": [
    "Ashe"
@@ -3572,7 +3576,8 @@
    "u-ai-yt-rTjbhsa6msw-5",
    "u-ai-yt-0-IIOC-3p1k-2",
    "u-ai-yt-0-IIOC-3p1k-3",
-   "u-ai-yt-0-IIOC-3p1k-4"
+   "u-ai-yt-0-IIOC-3p1k-4",
+   "u-ai-yt-Ve8Wf4Qj9rM-9"
   ]
  },
  "sources": [
@@ -28432,9 +28437,9 @@
    "retrievedAt": "2026-10-28",
    "patch": null,
    "views": 12242,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Écarté : contenu jugé de faible qualité (Le contenu est un format court publicitaire pour un bootcamp payant, ne contenant aucun conseil de jeu, mécanique ou stratégie analysable.).",
    "descriptionExcerpt": "https://kirei.gg/courses Jungle Courses with Permanent access and updates\nhttps://kirei.gg for personalized 1 on 1 sessions \n\nSign up on bootcamp how to play like a pro individually and how to play midgame - tinyurl.com/2f54hvb7\n\nFree course videos\nSpacing - https://kirei.gg/cour",
    "triage": {
     "score": 8,
@@ -28448,7 +28453,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
-   }
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "ae9996a8413941e6c99b8a1fb76526a464d6df6c55de7c463091fc6fdad786d9",
+    "segments": 7,
+    "observations": 8,
+    "duration": "00:22",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 3952
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "quality": {
+    "level": "faible",
+    "why": "Le contenu est un format court publicitaire pour un bootcamp payant, ne contenant aucun conseil de jeu, mécanique ou stratégie analysable."
+   },
+   "learn": null,
+   "rejectedForQuality": true
   },
   {
    "id": "c-yt-5y3JonvBwko",
@@ -28533,7 +28560,9 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
-   }
+   },
+   "videoSkipped": "environ 140 min : au-delà de 90 min (vidéo pédagogique trop longue)",
+   "videoAttempts": 3
   },
   {
    "id": "c-yt-VHupykugyYw",
@@ -29460,6 +29489,114 @@
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    }
+  },
+  {
+   "id": "c-yt-OWw12menXSc",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=OWw12menXSc",
+   "title": "THE BEST SION GAME IVE EVER HAD (10K HP, 400 AD)",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-29",
+   "retrievedAt": "2026-10-30",
+   "patch": null,
+   "views": 9600,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Sion",
+     "Twitch",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "ac1d671c93ccd73a6946376940959b495c7b2bb3e6e68e00a483ca261b3ab615",
+    "segments": 71,
+    "observations": 40,
+    "duration": "30:58",
+    "videoKind": "direct",
+    "gameplayShown": true,
+    "tokens": 175033
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 1,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "Le créateur utilise le terme 'Stormraider's Surge' pour désigner une rune de mobilité de type phase de rush ou similaire dans sa discussion, mais le contexte indique qu'il parle d'une rune inadaptée contre Sion."
+    }
+   ],
+   "learn": "Makkro montre comment jouer Sion en solo queue au niveau Master en s'adaptant aux matchups difficiles et en empilant des PV et des dégâts d'attaque avec des objets de tank.",
+   "quality": {
+    "level": "moyenne",
+    "why": "La vidéo contient quelques conseils pratiques sur des matchups précis (Heimerdinger, Yorick), mais beaucoup de séquences relèvent du divertissement ou de commentaires en partie sans explications détaillées."
+   }
+  },
+  {
+   "id": "c-yt-OojutAz56rk",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/OojutAz56rk",
+   "title": "AVERAGE YONE PLAYER BTW",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-29",
+   "retrievedAt": "2026-10-30",
+   "patch": null,
+   "views": 3685,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Écarté : contenu jugé de faible qualité (La vidéo est un extrait de divertissement et de stream humoristique sans explication pédagogique, analyse de matchup ou conseil actionnable.).",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Twitch",
+     "Yone",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.6-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "b079762c6b1b860fe81ad7f3605a818cbe82626d195ffc927e1bd56c761407e2",
+    "segments": 26,
+    "observations": 24,
+    "duration": "02:59",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 20738
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "quality": {
+    "level": "faible",
+    "why": "La vidéo est un extrait de divertissement et de stream humoristique sans explication pédagogique, analyse de matchup ou conseil actionnable."
+   },
+   "learn": null,
+   "rejectedForQuality": true
   },
   {
    "id": "c-yt-WcQWPUme4VQ",
@@ -31037,7 +31174,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 509,
+   "views": 510,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -31122,7 +31259,7 @@
    "ageMonths": 3,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 3400,
+   "views": 3500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39611,7 +39748,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 8400,
+   "views": 8500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39666,7 +39803,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 446,
+   "views": 448,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51977,7 +52114,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 40000,
+   "views": 41000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -53017,9 +53154,9 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-08",
    "patch": "inconnu",
-   "views": 4200,
+   "views": 4300,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.7-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 8,
@@ -53045,6 +53182,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 112820
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 10,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Ce contenu enseigne comment gérer la phase de lane de Vex contre Yasuo en utilisant le slow push et le tethering, ainsi que les principes de macro-jeu comme le 'shove and move' et la priorité de siège sur les voies latérales.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'auteur fournit des explications détaillées sur ses décisions de gestion de vague, son itemisation contextuelle et sa vision macro-économique tout au long de la partie."
    }
   },
   {
@@ -58395,7 +58542,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 6500,
+   "views": 6600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58825,7 +58972,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 6800,
+   "views": 6900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58928,7 +59075,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 5500,
+   "views": 5600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58983,7 +59130,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 8600,
+   "views": 8700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59167,7 +59314,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59272,7 +59419,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59300,7 +59447,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59552,7 +59699,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": "none",
-   "views": 9800,
+   "views": 9900,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.7-flash : transcription et 37 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -59707,7 +59854,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 2300,
+   "views": 2400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60014,7 +60161,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": "14.24",
-   "views": 23000,
+   "views": 24000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60176,7 +60323,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60203,7 +60350,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 4500,
+   "views": 5000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60230,7 +60377,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60310,7 +60457,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 9100,
+   "views": 9400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60365,7 +60512,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 5900,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60393,7 +60540,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60448,7 +60595,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 28000,
+   "views": 29000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60507,7 +60654,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 5900,
+   "views": 6300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60562,7 +60709,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60589,7 +60736,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 7500,
+   "views": 7700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60616,7 +60763,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 27000,
+   "views": 28000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60643,7 +60790,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 1,
+   "views": 2,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60672,7 +60819,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 1500,
+   "views": 1600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60699,9 +60846,9 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": "non mentionné",
-   "views": 3900,
+   "views": 4200,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 8,
@@ -60728,6 +60875,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 78587
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Comment envahir et tracker un jungler faible en début de partie avec Nidalee en Challenger.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'auteur explique clairement sa logique stratégique de tracking et d'invasion de niveau 1 appuyée par des images de gameplay en partie Challenger."
    }
   },
   {
@@ -60742,7 +60899,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60769,7 +60926,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 3900,
+   "views": 4600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60796,7 +60953,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 4700,
+   "views": 5100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60850,7 +61007,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 14000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60879,7 +61036,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 1500,
+   "views": 2500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60907,7 +61064,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 2100,
+   "views": 5500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60935,7 +61092,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 479,
+   "views": 757,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60962,7 +61119,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 1900,
+   "views": 2500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60991,7 +61148,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 13000,
+   "views": 19000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61000,6 +61157,62 @@
     "matched": [
      "Garen",
      "guide"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-Dnc0XAYsS94",
+   "sourceId": "yt-coach-kirei",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=Dnc0XAYsS94",
+   "title": "#1 Challenger Jungle Coaching - why EVERY game is winnable",
+   "author": "Coach Kirei",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-24",
+   "patch": null,
+   "views": 6600,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 3,
+    "matched": [
+     "jungle",
+     "coaching"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-CUxag4L6hx8",
+   "sourceId": "yt-o8todsm2gv",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=CUxag4L6hx8",
+   "title": "The Easiest OP Champ to Climb Solo Queue Right Now – Mid Lissandra Is Unstoppable!【Mid Guide】",
+   "author": "쭌베 ",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-24",
+   "patch": null,
+   "views": 629,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Lissandra",
+     "mid",
+     "guide",
+     "climb"
     ],
     "entertainment": [],
     "patchMentioned": null,
@@ -177656,6 +177869,927 @@
     {
      "code": "patch-incompatible",
      "why": "Dépend de la méta, patch 14.24 : 288 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-1",
+   "claim": "Selon Mysteriaslol : contre Yasuo, privilégie les échanges courts et explosifs (burst) pour éviter qu'il n'active Tempo mortel dans des combats prolongés.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Yasuo joue avec la rune Tempo mortel"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[00:25]",
+     "lang": "en",
+     "passage": "Versus Yasuo we want to be taking short bursty trades, and he wants to be taking extended trades with his Lethal Tempo.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "5-65s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lance un combo rapide puis recule immédiatement pour rompre le combat.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en phase de lane contre Yasuo au niveau 1-3.",
+    "why": "Yasuo gagne les combats longs grâce à sa rune, alors que Vex excelle sur des rafales de dégâts rapides.",
+    "who": "Vex mid contre Yasuo",
+    "how": [
+     "Lance tes sorts pour un burst rapide",
+     "Recule immédiatement après l'échange",
+     "Évite de rester au corps à corps"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-2",
+   "claim": "Selon Mysteriaslol : utilise le slow push contre Yasuo pour accumuler des sbires qui te protègent et limitent ses opportunités d'échanges.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "vagues"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[00:25]",
+     "lang": "en",
+     "passage": "the way that I'm going to lane is I'm going to look to slow push waves so that I have minions to defend myself",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "5-65s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur mentionne le slow push pour se protéger mais ne détaille pas les étapes spécifiques comme l'accumulation de deux à trois vagues ou le harcèlement sous tour."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ne donne que les derniers coups aux sbires pour accumuler une grosse vague.",
+   "observe": "",
+   "use": {
+    "when": "Début de la phase de lane contre Yasuo.",
+    "why": "Une grosse wave alliés décourage Yasuo de foncer sur toi car il subirait trop de dégâts de leur part.",
+    "who": "Vex mid",
+    "how": [
+     "Contente-toi de donner le last hit aux sbires au début",
+     "Accumule deux à trois waves avant de les envoyer sous sa tour",
+     "Harcèle-le pendant qu'il essaie de farmer sous pression"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-Ve8Wf4Qj9rM : l'extrait 5-65s ne dit pas exactement cela (L'auteur mentionne le slow push pour se protéger mais ne détaille pas les étapes spécifiques comme l'accumulation de deux à trois vagues ou le harcèlement sous tour.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-3",
+   "claim": "Selon Mysteriaslol : maintiens une distance de sécurité (tethering) pour ne jamais offrir à Yasuo une opportunité de foncer sur toi gratuitement avec son E.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[01:01]",
+     "lang": "en",
+     "passage": "And I'm also tethering his E. I'm never giving him a free E onto me. Going to keep auto attacking him",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "41-101s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Recule dès que Yasuo s'approche de tes sbires les plus proches de toi.",
+   "observe": "",
+   "use": {
+    "when": "Tu es sur la lane et Yasuo a tes sbires à disposition pour foncer sur toi.",
+    "why": "Yasuo utilise tes propres sbires pour réduire la distance ; rester loin des sbires l'empêche de t'atteindre sans prendre de risques.",
+    "who": "Vex mid",
+    "how": [
+     "Maintiens une distance de sécurité avec tes propres sbires",
+     "Ne reste pas aligné avec un sbire que Yasuo peut utiliser avec son E",
+     "Utilise tes attaques auto pour le poke à distance"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-4",
+   "claim": "Selon Mysteriaslol : garde ton passif de peur (Fear) pour interrompre les tentatives d'all-in de Yasuo et écourter les échanges défavorables.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[01:56]",
+     "lang": "en",
+     "passage": "prevent him from all-in-ing me if he tries to with of course using my passive auto attacks and then getting my fear back up, which is going to allow me to cut the trade.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "96-156s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Conserve ton passif chargé lorsque Yasuo s'approche agressivement.",
+   "observe": "",
+   "use": {
+    "when": "Yasuo tente de s'approcher ou d'engager un combat total (all-in).",
+    "why": "La peur interrompt ses animations et te permet de rompre le combat avant qu'il ne profite de ses attaques automatiques.",
+    "who": "Vex mid",
+    "how": [
+     "Garde ton passif chargé quand il s'approche",
+     "Utilise Lâchez-moi (W) pour déclencher la peur instantanément s'il est au corps à corps",
+     "Recule pendant qu'il est effrayé"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-5",
+   "claim": "Selon Mysteriaslol : une fois le seuil de waveclear atteint, Vex doit pousser sa wave et se déplacer (shove and move) pour créer des skirmishs avec son jungler.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir assez d'AP pour tuer les sbires rapidement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[00:06]",
+     "lang": "en",
+     "passage": "Vex is a champion that is incredibly good at shove and moving the moment she hits her wave clear break point.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "0-46s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pousse la vague mid et disparais immédiatement dans le brouillard de guerre.",
+   "observe": "",
+   "use": {
+    "when": "Tu as obtenu tes premiers items de puissance et tu peux tuer les sbires rapidement.",
+    "why": "Vex est excellente pour décaler et créer des supériorités numériques après avoir libéré sa lane.",
+    "who": "Vex mid",
+    "how": [
+     "Tue la wave instantanément avec tes sorts",
+     "Déplace-toi vers une autre lane ou rejoins ton jungler",
+     "Cherche un skirmish ou pose de la vision"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-6",
+   "claim": "Selon Mysteriaslol : la Torche noire (Blackfire Torch) est préférable au Compagnon de Luden contre des compositions avec des tanks (comme Mundo) ou des champions à boucliers (comme Yasuo) pour maximiser les dégâts sur la durée.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build"
+   ],
+   "matchup": {
+    "vs": "Yasuo"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Présence de tanks comme Mundo ou de boucliers comme Yasuo"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[08:52]",
+     "lang": "en",
+     "passage": "I think this is a game where Blackfire is a little bit better, due to the fact that we're playing into Yasuo, into Mundo. I think the Luden's value is just not that high.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "512-572s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Dr. Mundo (exemple)"
+   ],
+   "action": "Achète la Torche noire en premier objet au lieu du Luden.",
+   "observe": "",
+   "use": {
+    "when": "Tu affrontes une équipe avec des champions résistants ou des boucliers fréquents.",
+    "why": "La Torche noire offre plus de valeur sur la durée et contre les boucliers que le burst unique du Luden dans ces cas précis.",
+    "who": "Vex mid contre des tanks/boucliers",
+    "how": [
+     "Achète la Torche noire en premier item",
+     "Prends des Chaussures de sorcier pour la pénétration",
+     "Enchaîne sur la Flamme-ombre pour le burst"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : Mundo est un tank à PV, pas à boucliers ; la Torche Noire est efficace contre lui pour le passif de brûlure. L'équilibrage des objets est également très sensible au patch."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-7",
+   "claim": "Selon Mysteriaslol : n'utilise pas ton ult (R) au hasard ; attends que les ennemis soient déjà sous contrôle de foule (CC) pour garantir l'impact.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[10:17]",
+     "lang": "en",
+     "passage": "If you want to use your R, you don't want to like flip your R, you kind of want to just use it at times where the enemies are CC'd.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "597-657s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Attends qu'un allié immobilise une cible avant de lancer ton R.",
+   "observe": "",
+   "use": {
+    "when": "Tu es en teamfight ou en skirmish et tu as ton ult.",
+    "why": "Le projectile est lent et facile à esquiver à longue distance ; l'utiliser sur une cible déjà immobilisée garantit le hit.",
+    "who": "Vex mid",
+    "how": [
+     "Attends qu'un allié immobilise l'ennemi",
+     "Vérifie la portée pour ne pas être à l'extrême limite",
+     "Lance Déferlement d'ombre sur la cible CC"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-8",
+   "claim": "Selon Mysteriaslol : en milieu de partie, laisse la mid lane à ton ADC pour qu'il puisse farmer en sécurité, pendant que tu gères les waves des side lanes.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "synergy": {
+    "with": [
+     "Ezreal"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ton ADC est capable de siéger le mid"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[11:13]",
+     "lang": "en",
+     "passage": "get my Ezreal over into mid lane. First I'm just going to move to mid, catch the mid wave, and the moment he wants to swap that's when we can swap.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "653-713s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Cède la vague mid à ton ADC et déplace-toi sur une voie latérale.",
+   "observe": "",
+   "use": {
+    "when": "La phase de lane est terminée et ton ADC est prêt à décaler au mid.",
+    "why": "L'ADC a besoin de la sécurité du mid pour farmer, tandis que Vex peut gérer les waves des side lanes et décaler rapidement grâce à son kit.",
+    "who": "Vex mid avec un ADC fort",
+    "how": [
+     "Laisse la wave du milieu à ton ADC",
+     "Déplace-toi sur une side lane (side lane)",
+     "Pousse la wave latérale puis rejoins ton équipe"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-9",
+   "claim": "Selon Mysteriaslol : lors du siège des inhibiteurs, privilégie les side lanes plutôt que le mid car elles sont moins exposées aux flancs adverses.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[17:47]",
+     "lang": "en",
+     "passage": "You never want to siege mid tier three as first. You want to siege the side lane first if possible. And the reason why you want to push side is because you can only get flanked from one angle",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "1047-1107s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Dirige ton équipe vers une tour T3 latérale au lieu du mid.",
+   "observe": "",
+   "use": {
+    "when": "Ton équipe est prête à assiéger les tourelles d'inhibiteur (T3).",
+    "why": "Le mid est dangereux car on peut se faire contourner par deux côtés, alors que les côtés n'ont qu'un seul angle de flanc possible.",
+    "who": "Toute l'équipe en phase de siège",
+    "how": [
+     "Priorise le siège d'une tour T3 sur une side lane",
+     "Évite de forcer le mid en premier",
+     "Garde la vision sur l'unique angle de flanc possible"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Ve8Wf4Qj9rM-10",
+   "claim": "Selon Mysteriaslol : erreur fréquente : Contester le Scuttle de la rivière alors que ton midlaner est en train de back et que le support adverse est déjà sur place.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Ve8Wf4Qj9rM",
+     "locator": "[04:28]",
+     "lang": "en",
+     "passage": "He could have just not contested the crab, you know? Which would have been the best choice, especially with me basing, and Thresh being there",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "248-308s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Thresh (exemple)"
+   ],
+   "action": "Abandonne le carapateur si tes alliés proches ne sont pas en état de combattre.",
+   "observe": "",
+   "use": {
+    "when": "Le Scuttle apparaît alors que ton midlaner a peu de ressources et doit reset.",
+    "why": "Tu te retrouves en infériorité numérique immédiate sans soutien possible de ta lane, ce qui mène à une mort gratuite.",
+    "who": "Jungler",
+    "how": [
+     "Vérifie la position et l'état de ton midlaner avant d'engager",
+     "Cède le Scuttle si le support ennemi décale",
+     "Priorise ta survie au buff de vision"
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Ve8Wf4Qj9rM : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-WFS61vr0M7I-2",
+   "claim": "Selon 유한 U Han : après avoir posé une ward de vision au niveau 1 sur les Corbins ennemis, effectue ton premier clear de 3 camps de ton côté (en commençant par le rouge) pour déduire la trajectoire adverse selon la présence ou non du camp.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Evelynn"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir placé une balise de vision au niveau 1 chez l'adversaire"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-WFS61vr0M7I",
+     "locator": "[00:10]",
+     "lang": "ko",
+     "passage": "이제 이후 레드 쪽 3캠프를 돌면 초반에 박아둔 와드 기반으로 적 정글의 위치를 알 수 있겠죠.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "0-50s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Evelynn (exemple)"
+   ],
+   "action": "Enchaîne tes 3 premiers camps du côté rouge pendant que ta vision surveille l'ennemi.",
+   "observe": "L'apparition ou non de l'adversaire ou de ses sbires sur le camp surveillé.",
+   "use": {
+    "when": "Pendant ton premier clear de la jungle après le niveau 1.",
+    "why": "Cela permet de déduire le camp de départ de l'adversaire (par exemple s'il a commencé bleu si les Corbins sont intacts) et d'ajuster ta stratégie.",
+    "who": "Joueurs de Nidalee en jungle",
+    "how": [
+     "Effectuer le clear de trois camps du côté rouge.",
+     "Analyser la carte pour voir si les Corbins ennemis ont été faits ou non."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-WFS61vr0M7I : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-OWw12menXSc-1",
+   "claim": "Selon Makkro : makkro explique qu'en jouant Sion contre Heimerdinger, il ne faut pas prendre Grimoire Invocateur (Spellbook) ou Aery, mais plutôt jouer safe sous tourelle jusqu'au niveau 6 avant de chercher les all-ins.",
+   "champions": [
+    "Sion",
+    "Heimerdinger"
+   ],
+   "roles": [
+    "top",
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Heimerdinger"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Jouer Sion contre Heimerdinger"
+   ],
+   "limits": [
+    "Partie de niveau Master"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OWw12menXSc",
+     "locator": "04:10",
+     "lang": "en",
+     "passage": "You got any advice against Heimerdinger? Summon Aery, Bramble... I don't think you go Summon Aery into Heimer. You just want to play safe under your turret. You want to go Spellbook into him.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-24",
+      "window": "230-290s",
+      "said": true,
+      "supported": false,
+      "gap": "Le streamer conseille à la fin de prendre Grimoire Invocateur (Spellbook) contre Heimerdinger, contredisant le conseil de l'analyste."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Joue safe sous ta tourelle contre Heimerdinger jusqu'au niveau 6.",
+   "observe": "Le comportement de Heimerdinger sur sa lane avant le niveau 6.",
+   "use": {
+    "when": "Tu joues Sion et tu affrontes Heimerdinger sur ta lane.",
+    "why": "Tu ne peux pas le tuer facilement en début de partie et tu dois éviter ses tourelles.",
+    "who": "Sion",
+    "how": [
+     "Reste sous ta tourelle et joue prudemment",
+     "Attends d'atteindre le niveau 6 pour chercher un all-in"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-29",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-OWw12menXSc : l'extrait 230-290s ne dit pas exactement cela (Le streamer conseille à la fin de prendre Grimoire Invocateur (Spellbook) contre Heimerdinger, contredisant le conseil de l'analyste.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
     }
    ]
   }

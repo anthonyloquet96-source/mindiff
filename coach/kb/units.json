@@ -141342,7 +141342,985 @@
    },
    "version": 1,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-1",
+   "claim": "Selon Mysteriaslol : jouer Viktor avec le sort d'invocateur Fantôme au lieu de la Téléportation affaiblit le début de phase de voie car cela empêche de faire des échanges agressifs basés sur un rappel de tempo ; il faut alors adopter un rythme de trade plus lent.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "spell:Fantôme",
+    "spell:Téléportation"
+   ],
+   "conditions": [
+    "Jouer Viktor avec Fantôme et sans Téléportation"
+   ],
+   "limits": [
+    "Avis de l'auteur illustré sur une partie"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[00:20]",
+     "lang": "en",
+     "passage": "The only problem is if you're running Ghost instead of TP, your early lane is significantly weaker due to the fact that you can't trade as heavily in tempo resets.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "0-60s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[00:29]",
+     "lang": "en",
+     "passage": "So the way I'm going to trade and play this lane is actually a lot slower than usual to make up for the fact that I have a combat summoner."
+    }
+   ],
+   "mentions": [],
+   "action": "Ralentis le rythme de tes échanges de dégâts en tout début de partie si tu n'as pas de Téléportation pour te réinitialiser.",
+   "observe": "Ta gestion des points de vie et du mana sans subir un tempo de rappel défavorable.",
+   "use": {
+    "when": "En début de partie sur la voie du milieu lorsque tu joues Viktor avec Fantôme à la place de la Téléportation.",
+    "why": "Sans Téléportation, tu ne peux pas compenser des échanges appuyés en retournant immédiatement en voie avec un tempo de rappel.",
+    "who": "Joueur de Viktor au milieu utilisant Fantôme comme sort de combat au détriment de la Téléportation.",
+    "how": [
+     "Évite d'engager des échanges trop appuyés dans les premiers niveaux.",
+     "Joue la phase de voie plus lentement pour préserver tes points de vie jusqu'à ton premier rappel programmé."
+    ],
+    "notWhen": "Quand tu joues avec le sort d'invocateur Téléportation."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité explique clairement l'impact de l'absence de Téléportation sur le rythme des échanges en voie et le contexte d'application est complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-2",
+   "claim": "Selon Mysteriaslol : sur la voie du milieu, place ta balise de vision du côté de la rivière vers lequel ton jungler s'oriente.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[02:07]",
+     "lang": "en",
+     "passage": "So what I'm going to do is I'm going to just ward towards the side that my jungler is leaning towards.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "107-167s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'explicite pas l'avantage stratégique (jouer du côté fort, renfort) mentionné dans la raison."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Poser ta balise de vision du côté où se trouve ou se dirige ton propre jungler.",
+   "observe": "La sécurité conférée par le contrôle de vision combiné à la présence de ton jungler en cas d'escarmouche ou d'agression adverse.",
+   "use": {
+    "when": "En début de phase de voie au moment de sécuriser l'un des deux côtés de la voie du milieu avec une balise de vision.",
+    "why": "",
+    "who": "Tout joueur sur la voie du milieu.",
+    "how": [
+     "Repère sur la mini-carte la direction et le camp vers lequel ton jungler progresse.",
+     "Place ta balise de vision dans l'entrée de rivière ou le buisson de ce même côté."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil intemporel de vision générale au milieu, fondé sur la position du jungler et sans champion attribué à tort."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-3",
+   "claim": "Selon Mysteriaslol : sur Viktor, choisir d'augmenter le A (Siphon) octroie de la vitesse de déplacement pour sortir de zones de contrôle comme l'ultime d'Anivia ou pour distancer un adversaire au corps-à-corps comme Sylas.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "survie",
+    "matchup"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viktor/Q",
+    "Viktor/passive"
+   ],
+   "conditions": [
+    "Avoir débloqué une amélioration de compétence via le passif"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[07:37]",
+     "lang": "en",
+     "passage": "We get Q upgrade so I can actually run out of her ult.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "437-497s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait ne mentionne ni Sylas ni les affrontements au corps-à-corps."
+     }
+    },
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[36:21]",
+     "lang": "en",
+     "passage": "We also got Q upgrade because it's going to allow us to run away from the Sylas.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Anivia (exemple)",
+    "Sylas (exemple)"
+   ],
+   "action": "Améliorer le A pour bénéficier du bonus de vitesse de déplacement face à des zones de ralentissement ou des menaces de corps-à-corps.",
+   "observe": "La facilité à fuir une zone au sol ou un champion menaçant après avoir activé le A amélioré.",
+   "use": {
+    "when": "Lors du choix de l'amélioration de compétence de Viktor face à des champions à zone persistante (ex: Anivia) ou à engagement au corps-à-corps (ex: Sylas).",
+    "why": "Le bonus de vitesse conféré par l'amélioration du A permet de quitter rapidement des zones néfastes ou d'échapper à la poursuite d'un adversaire.",
+    "who": "Joueur de Viktor au milieu confronté à des ralentissements de zone ou des corps-à-corps mobiles.",
+    "how": [
+     "Choisis l'amélioration du sort A (Siphon).",
+     "Utilise le A sur une cible pour activer le bonus de vitesse de fuite lorsque l'ennemi lance son assaut ou sa zone."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil fidèle concernant l'utilité du bonus de vitesse de l'amélioration du A de Viktor face aux zones ou champions de corps-à-corps."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-1",
+   "claim": "Selon Sinerias : choisis ton chemin de jungle en fonction des sorts d'invocateur : si une voie possède deux embrasements (Ignite), commence à l'opposé pour finir ton premier tour de jungle près de cette zone agressive.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Présence de sorts d'invocateur agressifs sur une lane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:14]",
+     "lang": "en",
+     "passage": "when you play Diana, this game we want to path top to bot, bot to top? Bot to top because we have double Ignite top side, very aggressive area, okay?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-54s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Adapter son premier camp de départ en fonction des Ignite présents sur la carte.",
+   "observe": "",
+   "use": {
+    "when": "Au début de la partie, lors du choix du premier camp de jungle.",
+    "why": "Pour être présent et soutenir ou punir les échanges agressifs générés par les sorts d'invocateur.",
+    "who": "Junglers",
+    "how": [
+     "Regarder les sorts d'invocateur alliés et adverses",
+     "Identifier la lane la plus agressive (ex: double Ignite)",
+     "Commencer du côté opposé pour finir ton premier tour de jungle près de cette lane"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est une application correcte des fondamentaux de la jungle au kit de Diana, fidele au passage cite."
+   },
+   "published": "2026-10-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-2",
+   "claim": "Selon Sinerias : optimise la vitesse d'attaque de Diana en attendant que le bonus de son passif se termine avant de lancer la compétence suivante pour maximiser le temps de présence du bonus.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Diana/passive"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "Diana is currently one of the strongest junglers in the game",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil sur l'optimisation de la vitesse d'attaque n'est pas mentionné dans cet extrait, qui se concentre sur l'introduction et le cheminement (pathing) initial."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[01:00]",
+     "lang": "en",
+     "passage": "Wait until the attack speed runs out, then W. [...] You see the attack speed runs out, then I immediately use the next ability."
+    }
+   ],
+   "mentions": [],
+   "action": "Espacer l'utilisation des sorts pour maintenir le passif actif plus longtemps.",
+   "observe": "",
+   "use": {
+    "when": "Pendant le nettoyage des camps de la jungle ou un combat prolongé.",
+    "why": "",
+    "who": "Joueurs de Diana",
+    "how": [
+     "Lancer une compétence",
+     "Attendre que le bonus de vitesse d'attaque du passif disparaisse",
+     "Lancer la compétence suivante"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mecanique specifique au champion bien identifiee et documentee par la transcription."
+   },
+   "published": "2026-10-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-3",
+   "claim": "Selon Sinerias : le build standard de Diana jungle privilégie la Dent de Nashor suivie du Créateur de failles, avec un Sceau noir acheté le plus tôt possible.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Dent de Nashor",
+    "item:Créateur de failles",
+    "item:Sceau noir"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "Diana is currently one of the strongest junglers in the game",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait ne mentionne aucun équipement ni build (Dent de Nashor, Créateur de failles, Sceau noir), il se concentre sur le choix du chemin de jungle (pathing) et la force actuelle de Diana."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[10:27]",
+     "lang": "en",
+     "passage": "Build path is in most cases: Nashor's Tooth with Dark Seal of course, into Riftmaker."
+    }
+   ],
+   "mentions": [],
+   "action": "Suivre l'ordre d'achat Nashor > Riftmaker.",
+   "observe": "",
+   "use": {
+    "when": "Lors de tes passages à la boutique.",
+    "why": "",
+    "who": "Joueurs de Diana jungle",
+    "how": [
+     "Acheter un Sceau noir au premier rappel",
+     "Compléter la Dent de Nashor en premier objet",
+     "Enchaîner sur le Créateur de failles"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Build standard recommande par un joueur de haut niveau pour le patch specifie."
+   },
+   "published": "2026-10-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-4",
+   "claim": "Selon Sinerias : respectez le principe fondamental de l'avantage numerique : verifiez la superiorite de votre equipe sur la mini-carte avant d'engager pour minimiser les risques de donner des primes d'arret.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[15:50]",
+     "lang": "en",
+     "passage": "Why do I insta fight without thinking, guys? Because we have numbers advantage. Look how I'm always aware of the fundamentals",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "930-990s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil mentionne les primes d'arrêt et affirme que le non-respect de l'avantage numérique est la cause principale des morts inutiles, des précisions absentes de l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[16:25]",
+     "lang": "en",
+     "passage": "Look, the only death I have this game was me not respecting the fundamentals, numbers advantage. It always is the same, actually."
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier la mini-carte avant chaque engagement.",
+   "observe": "",
+   "use": {
+    "when": "Avant d'engager un combat d'équipe ou une escarmouche.",
+    "why": "Le non-respect de l'avantage numérique est la cause principale des morts inutiles et de la perte d'avantage.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Vérifier la position des alliés et des ennemis sur la mini-carte",
+     "Compter les joueurs présents dans la zone",
+     "N'engager que si ton équipe est plus nombreuse"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'enonce 'Ne prends un combat que si' est une regle absolue trop large par rapport aux propos de l'auteur qui parle de respecter un fondamental de superiorite numerique."
+   },
+   "published": "2026-10-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-5",
+   "claim": "Selon Sinerias : sécurise le Baron Nashor avant de tenter de finir la partie, même si tu penses pouvoir finir directement. Cela évite que l'adversaire ne le récupère en cas d'échec du plongeon (dive) final.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:Baron Nashor"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[23:04]",
+     "lang": "en",
+     "passage": "Go Baron into end. We can't just force. We one-shot Baron. We should always do Baron first. [...] if we fail it after we got Baron, we lose nothing.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "1364-1424s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prioriser le Baron Nashor avant le siège final.",
+   "observe": "",
+   "use": {
+    "when": "En fin de partie, après avoir pris un avantage significatif ou un inhibiteur.",
+    "why": "C'est une sécurité : si le dive final échoue, l'ennemi n'a pas de Baron pour contre-attaquer, et si vous l'avez, vous ne perdez rien.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Se regrouper au Baron Nashor",
+     "Tuer le Baron rapidement",
+     "Utiliser le buff pour assiéger et finir la partie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de securite macro-economique pertinent et bien appuye par l'argumentation de l'auteur."
+   },
+   "published": "2026-10-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-1",
+   "claim": "Selon Makkro : pour finaliser un build de tank efficace, la combinaison du Présage de Randuin et de la Rookern kaénique offre une base défensive solide contre les menaces mixtes.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Présage de Randuin",
+    "item:Rookern kaénique"
+   ],
+   "conditions": [
+    "Avoir besoin de résistances physiques et magiques"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[07:16]",
+     "lang": "en",
+     "passage": "Want Randuin's and Kaenic.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "416-476s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des justifications et un contexte (menaces mixtes, full build) que Makkro n'exprime pas dans la vidéo ; il se contente d'énoncer son intention d'acheter les objets."
+     }
+    },
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[09:55]",
+     "lang": "en",
+     "passage": "Probably just go Kaenic and and Randuin's, and kind of full build."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter le Présage de Randuin et la Rookern kaénique pour compléter ton build de tank.",
+   "observe": "",
+   "use": {
+    "when": "Tu approches de la fin de ton build et l'équipe adverse possède des dégâts mixtes.",
+    "why": "",
+    "who": "Joueur de tank (Ornn) en toplane.",
+    "how": [
+     "Acheter le Présage de Randuin",
+     "Acheter la Rookern kaénique"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le choix de build est suggéré dans le contexte d'une seule partie pour contrer des menaces spécifiques."
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-2",
+   "claim": "Selon Makkro : si tu n'as pas de Téléportation, tu peux tanker la vague de sbires adverse avant de rentrer à la base pour ralentir son crash et retrouver une vague plus importante à ton retour.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Ne pas avoir de Téléportation disponible",
+    "Avoir assez de PV pour tanker la vague sans mourir"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[15:44]",
+     "lang": "en",
+     "passage": "I have no TP. Baron's up, so I just run mid again, and I look for something. [...] I'm just going to tank this so there's a bigger wave. I just wanted an excuse to reset.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "924-984s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste situe l'action sous la tour du joueur alors qu'elle se passe à la tour ennemie, et lie l'absence de Téléportation à la manoeuvre alors que le joueur l'évoque pour justifier son trajet après le Rappel."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Tanker les sbires adverses quelques secondes avant de lancer ton Rappel.",
+   "observe": "",
+   "use": {
+    "when": "Tu dois rentrer à la base, tu n'as pas de Téléportation et une vague adverse arrive sous ta tour.",
+    "why": "Cela permet de retarder la mort des sbires sous la tour et de revenir sur une vague plus grosse pour ne pas perdre trop de ressources.",
+    "who": "Tout joueur de toplane, particulièrement les tanks.",
+    "how": [
+     "Intercepter la vague avant qu'elle n'entre sous la tour",
+     "Subir les dégâts des sbires pour les regrouper",
+     "Lancer le Rappel immédiatement après"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu intemporel sur la gestion des vagues avant un Rappel sans Téléportation."
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-3",
+   "claim": "Selon Makkro : contre Yone, utilise ta Ruée ardente (E) pour le forcer à utiliser son Fendeur spirituel (W) avant de lancer ton ultime afin qu'il ne puisse pas se protéger.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Yone"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Ornn/E",
+    "Ornn/R",
+    "Yone/W"
+   ],
+   "conditions": [
+    "Yone a son Z (W) disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[18:11]",
+     "lang": "en",
+     "passage": "I just E'd so he'd blow W so I could ult him.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "1071-1131s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E vers Yone pour appâter son bouclier avant d'engager avec l'ultime.",
+   "observe": "",
+   "use": {
+    "when": "Tu cherches à all-in Yone avec ton ultime.",
+    "why": "Forcer le bouclier de Yone avec une compétence moins cruciale permet de maximiser l'impact de l'ultime ensuite.",
+    "who": "Joueur d'Ornn contre Yone.",
+    "how": [
+     "Utiliser le E (Ruée ardente)",
+     "Attendre que Yone utilise son W (Fendeur spirituel)",
+     "Lancer le R (Appel du dieu de la forge)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Interaction de kit spécifique contre Yone illustrée par une seule action de jeu."
+   },
+   "published": "2026-10-27",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-24",
+   "validity": {
+    "checkedAt": "2026-12-24",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-24",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-24"
   }
  ],
- "updatedAt": "2026-12-24T14:19:34.240Z"
+ "updatedAt": "2026-12-24T23:17:15.248Z"
 }

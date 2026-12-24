@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:19:35.607Z",
+ "generatedAt": "2026-12-24T23:17:17.264Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -605,18 +605,20 @@
    },
    "Diana": {
     "role": null,
-    "units": 11,
+    "units": 14,
     "themes": [
      "champion",
      "matchup",
      "jungle",
      "macro",
      "lane",
-     "vagues"
+     "vagues",
+     "methode",
+     "build"
     ],
-    "actions": 5,
+    "actions": 8,
     "official": 6,
-    "coaching": 5
+    "coaching": 8
    },
    "Draven": {
     "role": null,
@@ -2042,7 +2044,7 @@
    },
    "Viktor": {
     "role": null,
-    "units": 27,
+    "units": 28,
     "themes": [
      "champion",
      "matchup",
@@ -2057,9 +2059,9 @@
      "methode",
      "jungle"
     ],
-    "actions": 22,
+    "actions": 23,
     "official": 4,
-    "coaching": 23
+    "coaching": 24
    },
    "Vladimir": {
     "role": null,
@@ -2299,17 +2301,18 @@
    },
    "Yone": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "vagues",
      "lane",
      "macro",
      "champion",
-     "build"
+     "build",
+     "matchup"
     ],
-    "actions": 6,
+    "actions": 7,
     "official": 2,
-    "coaching": 4
+    "coaching": 5
    },
    "Volibear": {
     "role": null,
@@ -2594,16 +2597,16 @@
    }
   },
   "themes": {
-   "lane": 360,
-   "survie": 105,
+   "lane": 362,
+   "survie": 107,
    "teamfight": 76,
    "synergie": 15,
-   "matchup": 96,
-   "methode": 129,
-   "vagues": 182,
-   "vision": 72,
-   "macro": 313,
-   "jungle": 200
+   "matchup": 97,
+   "methode": 130,
+   "vagues": 183,
+   "vision": 73,
+   "macro": 316,
+   "jungle": 202
   },
   "partial": [
    "Ashe"
@@ -3579,7 +3582,9 @@
    "u-ai-yt-0-IIOC-3p1k-2",
    "u-ai-yt-0-IIOC-3p1k-3",
    "u-ai-yt-0-IIOC-3p1k-4",
-   "u-ai-yt-Ve8Wf4Qj9rM-9"
+   "u-ai-yt-Ve8Wf4Qj9rM-9",
+   "u-ai-yt-SSouIWwze0E-4",
+   "u-ai-yt-SSouIWwze0E-5"
   ]
  },
  "sources": [
@@ -28633,11 +28638,11 @@
    "lang": "en",
    "published": "2026-10-26",
    "retrievedAt": "2026-10-28",
-   "patch": null,
+   "patch": "aucun",
    "views": 53000,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.8-flash : transcription et 13 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Get 1-on-1 coaching, champion guides and more: https://join.weteachleague.com/VBLBF0\n\nIt's the dream of many of us who play League of Legends to be well rounded players. In this video we break down what a well rounded league player looks like, and how to become one.\n\nTopics cover",
    "triage": {
     "score": 8,
@@ -28650,6 +28655,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "17b1878c08a7eca81911975749b67fa408b326cd83c4e601812ae61d1158550f",
+    "segments": 190,
+    "observations": 13,
+    "duration": "47:33",
+    "videoKind": "guide",
+    "gameplayShown": false,
+    "tokens": 279728
    }
   },
   {
@@ -28755,7 +28773,7 @@
    "patch": null,
    "views": 11000,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "CLIMB YOURSELF HERE https://sinerias.podia.com/the-complete-climbing-course\n► Training Academy here: https://sinerias.podia.com/the-sinerias-training-academy\n► I ALSO ACCEPT CRYPTO PAYMENTS ► DM me on Discord\n► SOLO COACHING - DM me on Discord\n► Discord - https://discord.gg/we-ar",
    "triage": {
@@ -28782,6 +28800,110 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 141467
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Optimiser le tempo de rappel, la gestion du passif de Diana et le respect de l'avantage numérique pour porter une partie en jungle.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration claire des concepts de macro-jeu Challenger appliqués en temps réel avec explications détaillées sur le 'pourquoi' des décisions."
+   }
+  },
+  {
+   "id": "c-yt-wtIt5JDa-TE",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=wtIt5JDa-TE",
+   "title": "MAY THE DESPAIR NEVER END FOR THIS CAMILLE",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-27",
+   "retrievedAt": "2026-10-28",
+   "patch": "none",
+   "views": 14000,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 27 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Camille",
+     "Twitch",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "a980ac795f88f40162c6e978804f41dc5762e6358224c37b41bc8dc5cc8c437d",
+    "segments": 88,
+    "observations": 27,
+    "duration": "21:44",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 127499
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "On peut apprendre à optimiser son build de tank avec le Présage de Randuin et la Rookern kaénique, ainsi qu'une technique de gestion de vague pour reset sans Téléportation.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'auteur est un expert reconnu sur Ornn, il analyse ses propres erreurs via le replay et explique ses choix d'objets et de macro de manière concrète."
+   }
+  },
+  {
+   "id": "c-yt-e9CNfoJ6Au0",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/e9CNfoJ6Au0",
+   "title": "INTING SION IS DISGUSTINGLY OP",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-27",
+   "retrievedAt": "2026-10-28",
+   "patch": null,
+   "views": 11731,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.8-flash : transcription et 20 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Sion",
+     "Twitch",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "5f79faa4ced4dd00736edd9024870515c8e4f908a6e7e51a4b42111b8b1107ee",
+    "segments": 14,
+    "observations": 20,
+    "duration": "02:24",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 15674
    }
   },
   {
@@ -28835,6 +28957,48 @@
    "quality": {
     "level": "moyenne",
     "why": "Le contenu est un format court de divertissement avec peu d'explications pédagogiques, mais il provient d'un expert reconnu (Makkro) dans un contexte de très haut niveau (2000 LP)."
+   }
+  },
+  {
+   "id": "c-yt-gaT81mQ9vm4",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=gaT81mQ9vm4",
+   "title": "PLATED STEELCAPS ORNN IS IMMORTAL!!!",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-26",
+   "retrievedAt": "2026-10-28",
+   "patch": "14.19",
+   "views": 15000,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.8-flash : transcription et 32 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Ornn",
+     "Twitch",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-24",
+    "sha256": "c099a799f25beed8c2055aa6fd6ee1ab264feb38ec9a5dcc7920a602143d6cbd",
+    "segments": 76,
+    "observations": 32,
+    "duration": "18:48",
+    "videoKind": "direct",
+    "gameplayShown": true,
+    "tokens": 110715
    }
   },
   {
@@ -31191,7 +31355,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 514,
+   "views": 517,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -31608,7 +31772,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 4300,
+   "views": 4400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -32630,7 +32794,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-02",
    "patch": null,
-   "views": 26000,
+   "views": 27000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39765,7 +39929,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -39820,7 +39984,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 448,
+   "views": 449,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -48729,7 +48893,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 34000,
+   "views": 35000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51413,7 +51577,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -51866,7 +52030,7 @@
    "patch": "14.1",
    "views": 9900,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 27 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 8,
@@ -51892,6 +52056,16 @@
     "videoKind": "analyse-de-partie",
     "gameplayShown": true,
     "tokens": 233948
+   },
+   "analyzedAt": "2026-12-24",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Adapter le rythme de ses échanges en voie en fonction de son sort d'invocateur (Fantôme exigeant un jeu plus patient sans Téléportation) et utiliser l'amélioration du A de Viktor pour sa mobilité défensive.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Commentaire pédagogique à la première personne fournissant des explications situationnelles claires, mais limité au déroulement de parties singulières sans données statistiques d'appui."
    }
   },
   {
@@ -52184,7 +52358,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 8100,
+   "views": 8200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52674,7 +52848,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 21000,
+   "views": 22000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58693,7 +58867,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 26000,
+   "views": 27000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59147,7 +59321,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 8800,
+   "views": 8900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59175,7 +59349,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 35000,
+   "views": 36000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59277,7 +59451,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 8400,
+   "views": 8500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59304,7 +59478,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 12000,
+   "views": 13000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59604,7 +59778,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 3200,
+   "views": 3300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59631,7 +59805,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60076,7 +60250,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60178,7 +60352,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": "14.24",
-   "views": 25000,
+   "views": 26000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60367,7 +60541,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 5100,
+   "views": 5600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60421,7 +60595,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": "aucun",
-   "views": 14000,
+   "views": 15000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 33 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60474,7 +60648,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 9500,
+   "views": 9700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60529,7 +60703,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 6000,
+   "views": 6100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60557,7 +60731,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 8700,
+   "views": 8800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60671,7 +60845,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 6500,
+   "views": 6700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60726,7 +60900,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 8600,
+   "views": 8700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60753,7 +60927,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 7800,
+   "views": 7900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60780,7 +60954,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 29000,
+   "views": 31000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60863,7 +61037,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": "non mentionné",
-   "views": 4700,
+   "views": 5500,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60943,7 +61117,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 5200,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60970,7 +61144,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 5500,
+   "views": 6500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60998,7 +61172,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 2800,
+   "views": 3000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61024,7 +61198,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 22000,
+   "views": 23000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61053,7 +61227,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 3000,
+   "views": 3300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61081,7 +61255,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 7500,
+   "views": 9600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61109,7 +61283,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 1300,
+   "views": 1700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61136,7 +61310,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 3000,
+   "views": 3500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61165,7 +61339,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 22000,
+   "views": 27000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61192,7 +61366,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 8100,
+   "views": 9400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61219,7 +61393,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 9700,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61248,7 +61422,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "non mentionné",
-   "views": 1400,
+   "views": 4100,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61287,6 +61461,33 @@
    "quality": {
     "level": "élevée",
     "why": "Le joueur Challenger U Han explique clairement la philosophie de jeu d'Elise, sa configuration de runes et ses choix d'objets situationnels avec des explications précises."
+   }
+  },
+  {
+   "id": "c-yt-ABd9MnEOkYo",
+   "sourceId": "yt-hybradge",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=ABd9MnEOkYo",
+   "title": "How to DOMINATE Challenger Games on BEL'VETH",
+   "author": "hybradge",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-24",
+   "patch": null,
+   "views": 1600,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 4,
+    "matched": [
+     "Bel'Veth",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    }
   }
  ],
@@ -179177,6 +179378,878 @@
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-1",
+   "claim": "Selon Mysteriaslol : jouer Viktor avec le summoner Fantôme au lieu de la Téléportation affaiblit le début de phase de lane car cela empêche de faire des échanges agressifs basés sur un back de tempo ; il faut alors adopter un rythme de trade plus lent.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Jouer Viktor avec Fantôme et sans Téléportation"
+   ],
+   "limits": [
+    "Avis de l'auteur illustré sur une partie"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[00:20]",
+     "lang": "en",
+     "passage": "The only problem is if you're running Ghost instead of TP, your early lane is significantly weaker due to the fact that you can't trade as heavily in tempo resets.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "0-60s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[00:29]",
+     "lang": "en",
+     "passage": "So the way I'm going to trade and play this lane is actually a lot slower than usual to make up for the fact that I have a combat summoner."
+    }
+   ],
+   "mentions": [],
+   "action": "Ralentis le rythme de tes échanges de dégâts en tout début de partie si tu n'as pas de Téléportation pour te réinitialiser.",
+   "observe": "Ta gestion des points de vie et du mana sans subir un tempo de rappel défavorable.",
+   "use": {
+    "when": "En début de partie sur la mid lane lorsque tu joues Viktor avec Fantôme à la place de la Téléportation.",
+    "why": "Sans Téléportation, tu ne peux pas compenser des échanges appuyés en retournant immédiatement en lane avec un tempo de back.",
+    "who": "Joueur de Viktor au milieu utilisant Fantôme comme sort de combat au détriment de la Téléportation.",
+    "how": [
+     "Évite d'engager des échanges trop appuyés dans les premiers niveaux.",
+     "Joue la phase de lane plus lentement pour préserver tes points de vie jusqu'à ton premier back programmé."
+    ],
+    "notWhen": "Quand tu joues avec le summoner Téléportation."
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.1) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-2",
+   "claim": "Selon Mysteriaslol : sur la mid lane, place ta ward de vision du côté de la rivière vers lequel ton jungler s'oriente.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[02:07]",
+     "lang": "en",
+     "passage": "So what I'm going to do is I'm going to just ward towards the side that my jungler is leaning towards.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "107-167s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'explicite pas l'avantage stratégique (jouer du côté fort, renfort) mentionné dans la raison."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Poser ta balise de vision du côté où se trouve ou se dirige ton propre jungler.",
+   "observe": "La sécurité conférée par le contrôle de vision combiné à la présence de ton jungler en cas d'escarmouche ou d'agression adverse.",
+   "use": {
+    "when": "En début de phase de lane au moment de sécuriser l'un des deux côtés de la mid lane avec une ward de vision.",
+    "why": "",
+    "who": "Tout joueur sur la mid lane.",
+    "how": [
+     "Repère sur la mini-carte la direction et le camp vers lequel ton jungler progresse.",
+     "Place ta ward de vision dans l'entrée de rivière ou le buisson de ce même côté."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt--nLg5IrpqIc : le vérificateur note un écart sur l'extrait 107-167s (L'auteur n'explicite pas l'avantage stratégique (jouer du côté fort, renfort) mentionné dans la raison.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--nLg5IrpqIc-3",
+   "claim": "Selon Mysteriaslol : sur Viktor, choisir d'augmenter le A (Siphon) octroie de la vitesse de déplacement pour sortir de zones de contrôle comme l'ult d'Anivia ou pour distancer un adversaire au corps-à-corps comme Sylas.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "survie",
+    "matchup"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir débloqué une amélioration de compétence via le passif"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[07:37]",
+     "lang": "en",
+     "passage": "We get Q upgrade so I can actually run out of her ult.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-24",
+      "window": "437-497s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait ne mentionne ni Sylas ni les affrontements au corps-à-corps."
+     }
+    },
+    {
+     "content": "c-yt--nLg5IrpqIc",
+     "locator": "[36:21]",
+     "lang": "en",
+     "passage": "We also got Q upgrade because it's going to allow us to run away from the Sylas.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Anivia (exemple)",
+    "Sylas (exemple)"
+   ],
+   "action": "Améliorer le A pour bénéficier du bonus de vitesse de déplacement face à des zones de ralentissement ou des menaces de corps-à-corps.",
+   "observe": "La facilité à fuir une zone au sol ou un champion menaçant après avoir activé le A amélioré.",
+   "use": {
+    "when": "Lors du choix de l'amélioration de compétence de Viktor face à des champions à zone persistante (ex: Anivia) ou à engagement au corps-à-corps (ex: Sylas).",
+    "why": "Le bonus de vitesse conféré par l'amélioration du A permet de quitter rapidement des zones néfastes ou d'échapper à la poursuite d'un adversaire.",
+    "who": "Joueur de Viktor au milieu confronté à des ralentissements de zone ou des corps-à-corps mobiles.",
+    "how": [
+     "Choisis l'amélioration du sort A (Siphon).",
+     "Utilise le A sur une cible pour activer le bonus de vitesse de fuite lorsque l'ennemi lance son assaut ou sa zone."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2026-12-24",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de date inconnue (patch 14.1) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt--nLg5IrpqIc : l'extrait 437-497s ne dit pas exactement cela (L'extrait ne mentionne ni Sylas ni les affrontements au corps-à-corps.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt--nLg5IrpqIc : lu par gemini-3.6-flash (1 image/s) ; passage à vérifier sur la vidéo ([36:21])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Viktor/Q modifié au patch 26.21, après 14.1."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-1",
+   "claim": "Selon Sinerias : choisis ton chemin de jungle en fonction des summoners : si une lane possède deux embrasements (Ignite), commence à l'opposé pour finir ton premier tour de jungle près de cette zone agressive.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Présence de sorts d'invocateur agressifs sur une lane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:14]",
+     "lang": "en",
+     "passage": "when you play Diana, this game we want to path top to bot, bot to top? Bot to top because we have double Ignite top side, very aggressive area, okay?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-54s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Adapter son premier camp de départ en fonction des Ignite présents sur la carte.",
+   "observe": "",
+   "use": {
+    "when": "Au début de la partie, lors du choix du premier camp de jungle.",
+    "why": "Pour être présent et soutenir ou punir les échanges agressifs générés par les summoners.",
+    "who": "Junglers",
+    "how": [
+     "Regarder les summoners alliés et adverses",
+     "Identifier la lane la plus agressive (ex: double Ignite)",
+     "Commencer du côté opposé pour finir ton premier tour de jungle près de cette lane"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-28",
+   "analyzedAt": "2026-12-24",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-2",
+   "claim": "Selon Sinerias : optimise la vitesse d'attaque de Diana en attendant que le bonus de son passif se termine avant de lancer la compétence suivante pour maximiser le temps de présence du bonus.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "Diana is currently one of the strongest junglers in the game",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil sur l'optimisation de la vitesse d'attaque n'est pas mentionné dans cet extrait, qui se concentre sur l'introduction et le cheminement (pathing) initial."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[01:00]",
+     "lang": "en",
+     "passage": "Wait until the attack speed runs out, then W. [...] You see the attack speed runs out, then I immediately use the next ability."
+    }
+   ],
+   "mentions": [],
+   "action": "Espacer l'utilisation des sorts pour maintenir le passif actif plus longtemps.",
+   "observe": "",
+   "use": {
+    "when": "Pendant le nettoyage des camps de la jungle ou un combat prolongé.",
+    "why": "",
+    "who": "Joueurs de Diana",
+    "how": [
+     "Lancer une compétence",
+     "Attendre que le bonus de vitesse d'attaque du passif disparaisse",
+     "Lancer la compétence suivante"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-28",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-SSouIWwze0E : l'extrait 0-40s ne dit pas exactement cela (Le conseil sur l'optimisation de la vitesse d'attaque n'est pas mentionné dans cet extrait, qui se concentre sur l'introduction et le cheminement (pathing) initial.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-SSouIWwze0E : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([01:00])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-3",
+   "claim": "Selon Sinerias : le build standard de Diana jungle privilégie la Dent de Nashor suivie du Créateur de failles, avec un Sceau noir acheté le plus tôt possible.",
+   "champions": [
+    "Diana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "Diana is currently one of the strongest junglers in the game",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "L'extrait ne mentionne aucun équipement ni build (Dent de Nashor, Créateur de failles, Sceau noir), il se concentre sur le choix du chemin de jungle (pathing) et la force actuelle de Diana."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[10:27]",
+     "lang": "en",
+     "passage": "Build path is in most cases: Nashor's Tooth with Dark Seal of course, into Riftmaker."
+    }
+   ],
+   "mentions": [],
+   "action": "Suivre l'ordre d'achat Nashor > Riftmaker.",
+   "observe": "",
+   "use": {
+    "when": "Lors de tes passages à la boutique.",
+    "why": "",
+    "who": "Joueurs de Diana jungle",
+    "how": [
+     "Acheter un Sceau noir au premier back",
+     "Compléter la Dent de Nashor en premier item",
+     "Enchaîner sur le Créateur de failles"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-28",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-SSouIWwze0E : l'extrait 0-40s ne dit pas exactement cela (L'extrait ne mentionne aucun équipement ni build (Dent de Nashor, Créateur de failles, Sceau noir), il se concentre sur le choix du chemin de jungle (pathing) et la force actuelle de Diana.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-SSouIWwze0E : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([10:27])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-4",
+   "claim": "Selon Sinerias : respectez le principe fondamental de l'avantage numerique : verifiez la superiorite de votre equipe sur la mini-carte avant d'engager pour minimiser les risques de donner des primes d'arret.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[15:50]",
+     "lang": "en",
+     "passage": "Why do I insta fight without thinking, guys? Because we have numbers advantage. Look how I'm always aware of the fundamentals",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "930-990s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil mentionne les primes d'arrêt et affirme que le non-respect de l'avantage numérique est la cause principale des morts inutiles, des précisions absentes de l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[16:25]",
+     "lang": "en",
+     "passage": "Look, the only death I have this game was me not respecting the fundamentals, numbers advantage. It always is the same, actually."
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifier la mini-carte avant chaque engagement.",
+   "observe": "",
+   "use": {
+    "when": "Avant d'engager un teamfight ou un skirmish.",
+    "why": "Le non-respect de l'avantage numérique est la cause principale des morts inutiles et de la perte d'avantage.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Vérifier la position des alliés et des ennemis sur la mini-carte",
+     "Compter les joueurs présents dans la zone",
+     "N'engager que si ton équipe est plus nombreuse"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-28",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-SSouIWwze0E : l'extrait 930-990s ne dit pas exactement cela (Le conseil mentionne les primes d'arrêt et affirme que le non-respect de l'avantage numérique est la cause principale des morts inutiles, des précisions absentes de l'extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-SSouIWwze0E : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([16:25])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : L'enonce 'Ne prends un combat que si' est une regle absolue trop large par rapport aux propos de l'auteur qui parle de respecter un fondamental de superiorite numerique."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-SSouIWwze0E-5",
+   "claim": "Selon Sinerias : sécurise le Baron Nashor avant de tenter de finir la partie, même si tu penses pouvoir finir directement. Cela évite que l'adversaire ne le récupère en cas d'échec du plongeon (dive) final.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamond/Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-SSouIWwze0E",
+     "locator": "[23:04]",
+     "lang": "en",
+     "passage": "Go Baron into end. We can't just force. We one-shot Baron. We should always do Baron first. [...] if we fail it after we got Baron, we lose nothing.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "1364-1424s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prioriser le Baron Nashor avant le siège final.",
+   "observe": "",
+   "use": {
+    "when": "En fin de partie, après avoir pris un avantage significatif ou un inhibiteur.",
+    "why": "C'est une sécurité : si le dive final échoue, l'ennemi n'a pas de Baron pour contre-attaquer, et si vous l'avez, vous ne perdez rien.",
+    "who": "Tous les joueurs",
+    "how": [
+     "Se regrouper au Baron Nashor",
+     "Tuer le Baron rapidement",
+     "Utiliser le buff pour assiéger et finir la partie"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-28",
+   "analyzedAt": "2026-12-24",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-1",
+   "claim": "Selon Makkro : pour finaliser un build de tank efficace, la combinaison du Présage de Randuin et de la Rookern kaénique offre une base défensive solide contre les menaces mixtes.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Avoir besoin de résistances physiques et magiques"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[07:16]",
+     "lang": "en",
+     "passage": "Want Randuin's and Kaenic.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "416-476s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des justifications et un contexte (menaces mixtes, full build) que Makkro n'exprime pas dans la vidéo ; il se contente d'énoncer son intention d'acheter les objets."
+     }
+    },
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[09:55]",
+     "lang": "en",
+     "passage": "Probably just go Kaenic and and Randuin's, and kind of full build."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter le Présage de Randuin et la Rookern kaénique pour compléter ton build de tank.",
+   "observe": "",
+   "use": {
+    "when": "Tu approches de la fin de ton build et l'équipe adverse possède des dégâts mixtes.",
+    "why": "",
+    "who": "Joueur de tank (Ornn) en toplane.",
+    "how": [
+     "Acheter le Présage de Randuin",
+     "Acheter la Rookern kaénique"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-wtIt5JDa-TE : l'extrait 416-476s ne dit pas exactement cela (Le conseil ajoute des justifications et un contexte (menaces mixtes, full build) que Makkro n'exprime pas dans la vidéo ; il se contente d'énoncer son intention d'acheter les objets.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-wtIt5JDa-TE : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([09:55])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-2",
+   "claim": "Selon Makkro : si tu n'as pas de Téléportation, tu peux tanker la wave adverse avant de back pour ralentir son crash et retrouver une wave plus importante à ton retour.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ne pas avoir de Téléportation disponible",
+    "Avoir assez de PV pour tanker la vague sans mourir"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[15:44]",
+     "lang": "en",
+     "passage": "I have no TP. Baron's up, so I just run mid again, and I look for something. [...] I'm just going to tank this so there's a bigger wave. I just wanted an excuse to reset.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "924-984s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste situe l'action sous la tour du joueur alors qu'elle se passe à la tour ennemie, et lie l'absence de Téléportation à la manoeuvre alors que le joueur l'évoque pour justifier son trajet après le Rappel."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Tanker les sbires adverses quelques secondes avant de lancer ton Rappel.",
+   "observe": "",
+   "use": {
+    "when": "Tu dois back, tu n'as pas de Téléportation et une wave adverse arrive sous ta tour.",
+    "why": "Cela permet de retarder la mort des sbires sous la tour et de revenir sur une wave plus grosse pour ne pas perdre trop de ressources.",
+    "who": "Tout joueur de toplane, particulièrement les tanks.",
+    "how": [
+     "Intercepter la wave avant qu'elle n'entre sous la tour",
+     "Subir les dégâts des sbires pour les regrouper",
+     "Lancer le Rappel immédiatement après"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-wtIt5JDa-TE : l'extrait 924-984s ne dit pas exactement cela (L'analyste situe l'action sous la tour du joueur alors qu'elle se passe à la tour ennemie, et lie l'absence de Téléportation à la manoeuvre alors que le joueur l'évoque pour justifier son trajet après le Rappel.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-wtIt5JDa-TE-3",
+   "claim": "Selon Makkro : contre Yone, utilise ta Ruée ardente (E) pour le forcer à utiliser son Fendeur spirituel (W) avant de lancer ton ult afin qu'il ne puisse pas se protéger.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Yone"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "diamant",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Yone a son Z (W) disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-wtIt5JDa-TE",
+     "locator": "[18:11]",
+     "lang": "en",
+     "passage": "I just E'd so he'd blow W so I could ult him.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-24",
+      "window": "1071-1131s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E vers Yone pour appâter son bouclier avant d'engager avec l'ultime.",
+   "observe": "",
+   "use": {
+    "when": "Tu cherches à all-in Yone avec ton ult.",
+    "why": "Forcer le bouclier de Yone avec une compétence moins cruciale permet de maximiser l'impact de l'ult ensuite.",
+    "who": "Joueur d'Ornn contre Yone.",
+    "how": [
+     "Utiliser le E (Ruée ardente)",
+     "Attendre que Yone utilise son W (Fendeur spirituel)",
+     "Lancer le R (Appel du dieu de la forge)"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2026-12-24",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
     }
    ]
   }

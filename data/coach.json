@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T14:18:14.416Z",
+ "generatedAt": "2026-12-25T23:08:21.297Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -882,16 +882,18 @@
    },
    "Irelia": {
     "role": null,
-    "units": 7,
+    "units": 8,
     "themes": [
      "champion",
      "matchup",
      "lane",
-     "vagues"
+     "vagues",
+     "jungle",
+     "methode"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 6,
-    "coaching": 1
+    "coaching": 2
    },
    "Ivern": {
     "role": null,
@@ -2274,7 +2276,7 @@
    },
    "Viego": {
     "role": null,
-    "units": 10,
+    "units": 12,
     "themes": [
      "jungle",
      "teamfight",
@@ -2283,11 +2285,12 @@
      "champion",
      "survie",
      "macro",
-     "matchup"
+     "matchup",
+     "methode"
     ],
-    "actions": 9,
+    "actions": 10,
     "official": 4,
-    "coaching": 6
+    "coaching": 8
    },
    "support": {
     "role": null,
@@ -2603,11 +2606,11 @@
    "teamfight": 77,
    "synergie": 15,
    "matchup": 98,
-   "methode": 136,
+   "methode": 138,
    "vagues": 183,
    "vision": 73,
    "macro": 318,
-   "jungle": 203
+   "jungle": 205
   },
   "partial": [
    "Ashe"
@@ -21449,7 +21452,7 @@
    "patch": "none",
    "views": 8900,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "📈If you want to speed up your climb and get coached by me: https://wtl.lol/mysterias \n✅Use code: TIM10 for $10 off (All Roles)\n\n\n \n\nMysterias Socials:\nTwitch ►     / https://www.twitch.tv/mysteriaslol\nX ►     / https://x.com/mysteriaslol  \nDiscord server ►    / https://discord.g",
    "triage": {
@@ -21476,6 +21479,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 92923
+   },
+   "analyzedAt": "2026-12-25",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "Guide de gameplay commenté en direct sur une seule partie. Les principes de gestion de vagues et d'utilisation des sorts sont clairs, mais le niveau exact de la partie n'est pas spécifié dans le texte."
    }
   },
   {
@@ -22100,6 +22113,48 @@
    },
    "learn": null,
    "rejectedForQuality": true
+  },
+  {
+   "id": "c-yt-dgU-0VEFP-w",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=dgU-0VEFP-w",
+   "title": "LOWEST CORTISOL ORNN GAMEPLAY EVER",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-17",
+   "retrievedAt": "2026-10-21",
+   "patch": "26.08",
+   "views": 14000,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.8-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Ornn",
+     "Twitch",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-25",
+    "sha256": "eb97e035d99974ae3ecf43bb53d9a0151ecc4136a817773503d3e91daa2d3293",
+    "segments": 45,
+    "observations": 39,
+    "duration": "16:07",
+    "videoKind": "direct",
+    "gameplayShown": true,
+    "tokens": 93244
+   }
   },
   {
    "id": "c-yt-GHfLOZVjGHo",
@@ -22989,7 +23044,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 806,
+   "views": 807,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -23871,7 +23926,7 @@
    "published": "2026-09-12",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 4600,
+   "views": 4700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -23977,7 +24032,7 @@
    "patch": "aucun",
    "views": 3283,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 8 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "dostlar ben krugz 5 yıldır euwestte challengerım jungle ve support rollerinde en üst seviyede oynuyorum öğretici videolar için takip etmeyi unutmayın. \ndiscord : https://discord.gg/EGrAFp7agD\n\n\n\n\n\n\n\n#leagueoflegends #lol #riotgames #riot #challenger #challenger #tierlist   #jungl",
    "triage": {
@@ -24005,6 +24060,131 @@
     "videoKind": "court",
     "gameplayShown": true,
     "tokens": 5279
+   },
+   "analyzedAt": "2026-12-25",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Il est possible de réaliser un premier parcours de jungle complet (full clear) avec Irelia en environ 2 min 49 s sans consommer de Châtiment en commençant au buff bleu.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Démonstration visuelle claire de la trajectoire de jungle d'Irelia, mais le format est très court, accéléré et issu d'une lecture par IA à 1 image/seconde sans explication orale du joueur."
+   }
+  },
+  {
+   "id": "c-yt-CtP6vrK38C4",
+   "sourceId": "yt-krugz",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/CtP6vrK38C4",
+   "title": "viego jungle clear 2.32",
+   "author": "KRUGZ",
+   "lang": "tr",
+   "published": "2026-10-18",
+   "retrievedAt": "2026-10-21",
+   "patch": "non mentionné",
+   "views": 6178,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 10 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "dostlar ben krugz 5 yıldır euwestte challengerım jungle ve support rollerinde en üst seviyede oynuyorum öğretici videolar için takip etmeyi unutmayın. \ndiscord : https://discord.gg/EGrAFp7agD\n\n\n\n\n\n\n\n#leagueoflegends #lol #riotgames #riot #challenger #challenger #tierlist   #jungl",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Vi",
+     "Viego",
+     "jungle",
+     "support",
+     "clear"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-25",
+    "sha256": "f0b19e696e467e561d99dd261b3d44c6c5ee140e1a3968a6466b39f486e92467",
+    "segments": 6,
+    "observations": 10,
+    "duration": "00:34",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 5170
+   },
+   "analyzedAt": "2026-12-25",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 2,
+   "unitsRejected": 0,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "Le texte turc 'tank jungle karakteri' désigne Viego comme un tank, ce qui est un choix de build spécifique non détaillé ici."
+    },
+    {
+     "code": "acces-partiel",
+     "detail": "La vidéo est un format court (Short) servant de teaser pour un tutoriel complet sur YouTube."
+    }
+   ],
+   "learn": "Comment optimiser le chemin de jungle de Viego pour finir ses 6 camps en un temps record de 2:32.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Démonstration visuelle claire du chemin de jungle, mais le format très court (34s) et l'absence de patch précis limitent la fiabilité du timing de 2:32."
+   }
+  },
+  {
+   "id": "c-yt-V2_ucoRXrq0",
+   "sourceId": "yt-krugz",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/V2_ucoRXrq0",
+   "title": "taliyah jungle clear 2.32 rekor",
+   "author": "KRUGZ",
+   "lang": "tr",
+   "published": "2026-10-17",
+   "retrievedAt": "2026-10-21",
+   "patch": "aucun",
+   "views": 2549,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 8 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "dostlar ben krugz 5 yıldır euwestte challengerım jungle ve support rollerinde en üst seviyede oynuyorum öğretici videolar için takip etmeyi unutmayın. \ndiscord : https://discord.gg/EGrAFp7agD\n\n\n\n\n\n\n\n#leagueoflegends #lol #riotgames #riot #challenger #challenger #tierlist   #jungl",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Taliyah",
+     "Vi",
+     "jungle",
+     "support",
+     "clear"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2026-12-25",
+    "sha256": "1e86534ce2ab408d9177f9d37f720df36130c4e2545a060162121d8a1189ed92",
+    "segments": 13,
+    "observations": 8,
+    "duration": "00:35",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 4929
+   },
+   "analyzedAt": "2026-12-25",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "La démonstration visuelle est claire sur la méthode, mais l'absence d'explications orales et le format très court limitent les détails techniques sur le placement exact."
    }
   },
   {
@@ -25487,7 +25667,7 @@
    "patch": "14.20",
    "views": 8100,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
    "triage": {
@@ -25514,6 +25694,16 @@
     "videoKind": "direct",
     "gameplayShown": true,
     "tokens": 154864
+   },
+   "analyzedAt": "2026-12-25",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 4,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Face à une voie atypique et agressive en toplane, la gestion du risque et l'adaptation spécifique du build (Cœur gelé contre Kalista, Rayonnement du vide contre les araignées d'Elise) priment sur les schémas d'objets rigides.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Commentaire de stream de haut niveau (Grandmaster EUW) avec justifications claires sur des choix d'objets précis, mais basé sur une situation de niche (Elise top atypique) et un format de direct non scripté."
    }
   },
   {
@@ -31542,7 +31732,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 520,
+   "views": 523,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40144,7 +40334,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 32000,
+   "views": 33000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40171,7 +40361,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 450,
+   "views": 453,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -40899,7 +41089,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-10",
    "patch": null,
-   "views": 9200,
+   "views": 9300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -42942,7 +43132,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": "none",
-   "views": 205000,
+   "views": 206000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -50914,7 +51104,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 80000,
+   "views": 81000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52293,7 +52483,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 8600,
+   "views": 8700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52349,7 +52539,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58837,7 +59027,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 7700,
+   "views": 7800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -58999,7 +59189,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 23000,
+   "views": 24000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59274,7 +59464,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-12",
    "patch": null,
-   "views": 5900,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59350,7 +59540,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 7000,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59453,7 +59643,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 5600,
+   "views": 5700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59508,7 +59698,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 9100,
+   "views": 9200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -59536,7 +59726,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 36000,
+   "views": 37000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60049,7 +60239,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60205,7 +60395,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 6000,
+   "views": 6100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60539,7 +60729,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": "14.24",
-   "views": 27000,
+   "views": 28000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60728,7 +60918,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 5900,
+   "views": 6000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60755,7 +60945,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 17000,
+   "views": 18000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60890,7 +61080,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 6200,
+   "views": 6300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60918,7 +61108,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 8900,
+   "views": 9000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61032,7 +61222,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 7100,
+   "views": 7600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61114,7 +61304,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 8100,
+   "views": 8300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61141,7 +61331,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 32000,
+   "views": 33000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61224,7 +61414,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": "non mentionné",
-   "views": 5700,
+   "views": 5800,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61304,7 +61494,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 9000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61331,7 +61521,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 7600,
+   "views": 8200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61359,7 +61549,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 3100,
+   "views": 3500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61385,7 +61575,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 24000,
+   "views": 25000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61414,7 +61604,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 3700,
+   "views": 3800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61442,7 +61632,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61470,7 +61660,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 2000,
+   "views": 3300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61497,7 +61687,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 3700,
+   "views": 3900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61526,7 +61716,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 30000,
+   "views": 32000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61580,7 +61770,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61609,7 +61799,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "non mentionné",
-   "views": 5000,
+   "views": 5300,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61662,7 +61852,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 3600,
+   "views": 4300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61689,7 +61879,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": "14.10",
-   "views": 6200,
+   "views": 9500,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61746,7 +61936,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": null,
-   "views": 142,
+   "views": 883,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61754,6 +61944,59 @@
     "score": 4,
     "matched": [
      "Katarina",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-RFJSZSLBrQA",
+   "sourceId": "yt-coach-kirei",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=RFJSZSLBrQA",
+   "title": "Coaching a Masters ADC Player (BREAKING BAD HABITS)",
+   "author": "Coach Kirei",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-25",
+   "patch": null,
+   "views": 2400,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 3,
+    "matched": [
+     "adc",
+     "coaching"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-o-Rvx-NhC-c",
+   "sourceId": "yt-krugz",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=o-Rvx-NhC-c",
+   "title": "HOW TO CARRY WHEN YOUR ENTIRE TEAM IS THROWING?",
+   "author": "KRUGZ",
+   "lang": "tr",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-25",
+   "patch": null,
+   "views": 1500,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 2,
+    "matched": [
      "how to"
     ],
     "entertainment": [],
@@ -99323,12 +99566,13 @@
      "lang": "en",
      "passage": "At the end of a clear, you will have something called spare tempo, meaning you have free time while you are waiting for your next cycle of camps to spawn, assuming we just full cleared.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "638-698s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     },
     {
      "content": "c-yt-zziK5rQefTc",
@@ -99352,20 +99596,12 @@
    },
    "published": null,
    "analyzedAt": "2026-10-26",
-   "status": "provisoire",
+   "status": "exploitable",
    "lifespan": "intemporel",
    "review": {
     "human": "en attente"
    },
    "flags": [
-    {
-     "code": "verification-legere",
-     "why": "c-yt-zziK5rQefTc : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
-    },
-    {
-     "code": "lecture-ia",
-     "why": "c-yt-zziK5rQefTc : lu par gemini-3.6-flash (1 image/s) ; passage à vérifier sur la vidéo ([11:48])."
-    },
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne : présenté comme tel."
@@ -99410,12 +99646,13 @@
      "lang": "en",
      "passage": "The answer is that you should actually always follow the crowd. Typically the team with more synergy will come out ahead of these chaotic situations.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "827-887s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     },
     {
      "content": "c-yt-zziK5rQefTc",
@@ -99440,20 +99677,12 @@
    },
    "published": null,
    "analyzedAt": "2026-10-26",
-   "status": "provisoire",
+   "status": "exploitable",
    "lifespan": "intemporel",
    "review": {
     "human": "en attente"
    },
    "flags": [
-    {
-     "code": "verification-legere",
-     "why": "c-yt-zziK5rQefTc : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
-    },
-    {
-     "code": "lecture-ia",
-     "why": "c-yt-zziK5rQefTc : lu par gemini-3.6-flash (1 image/s) ; passage à vérifier sur la vidéo ([14:26])."
-    },
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne : présenté comme tel."
@@ -99496,12 +99725,13 @@
      "lang": "en",
      "passage": "And you see the top crab? Don't go for that. If your regular camps are up, take your camps first. Why is that? It's for the following reason. 1: You have more tempo, which allows you to help your laners if they need help.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "177-237s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     }
    ],
    "mentions": [],
@@ -99519,16 +99749,12 @@
    },
    "published": null,
    "analyzedAt": "2026-10-26",
-   "status": "provisoire",
+   "status": "exploitable",
    "lifespan": "intemporel",
    "review": {
     "human": "en attente"
    },
    "flags": [
-    {
-     "code": "verification-legere",
-     "why": "c-yt-7ZZEBbT_qzQ : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
-    },
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne : présenté comme tel."
@@ -181281,6 +181507,619 @@
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-1",
+   "claim": "Selon Makkro : face à une lane atypique très agressive (cheese lane) comme Elise avec Attaque soutenue et Embrasement, il faut adopter une approche sans prise de risque en exploitant la régénération du Bouclier de Doran et de Second souffle, sans s'engager avant d'être certain d'obtenir l'élimination.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Elise"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Affronter une voie atypique à très gros burst et burst d'Embrasement"
+   ],
+   "limits": [
+    "Ralentit la prise d'initiative en phase de voie"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[02:28]",
+     "lang": "en",
+     "passage": "You saw I didn't commit super hard until I knew she would die to Ignite. I'm playing with my D-Shield and Second Wind super hard. I'm not risking Elise one-shotting me with PTA Ignite execute. Like this is a very against cheese lanes you have to take zero-risk plays, like a lot of a lot of build-up.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-25",
+      "window": "128-188s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyse ajoute des précisions non formulées par l'auteur, comme la mention des niveaux 1 à 3, le ciblage exclusif des tanks/bruisers et la gestion des vagues."
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)"
+   ],
+   "action": "En début de partie face à un matchup agressif inattendu, temporiser sous les régénérations de runes/objets et ne commit qu'avec un létal garanti.",
+   "observe": "La barre de vie adverse et les stacks de régénération avant tout trade prolongé.",
+   "use": {
+    "when": "En phase de lane sur le toplane face à un champion atypique agressif cherchant le all-in de niveau 1-3 avec Embrasement.",
+    "why": "L'adversaire possède un potentiel de kill instantané avec Attaque soutenue et Embrasement si tu prends des risques inutiles.",
+    "who": "Toplaners jouant tank ou bruiser résistant avec des outils de temporisation.",
+    "how": [
+     "Laisser venir les waves en évitant les échanges de coups prolongés.",
+     "Laisser agir la régénération du Bouclier de Doran et de Second souffle.",
+     "Ne t'engager pour le kill que si les dégâts de ton Embrasement ou de ton burst garantissent l'élimination."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-22",
+   "analyzedAt": "2026-12-25",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.20) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-tGS3ROD8YW4 : l'extrait 128-188s ne dit pas exactement cela (L'analyse ajoute des précisions non formulées par l'auteur, comme la mention des niveaux 1 à 3, le ciblage exclusif des tanks/bruisers et la gestion des vagues.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "traduction",
+     "why": "Terme à risque (shield) dans un passage en en sans note de traduction."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.20 : 292 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-2",
+   "claim": "Selon Makkro : sur Ornn, l'achat du Gantelet givrant est une option viable si tu es en avance et que ta composition ou ton plan de jeu réclame des dégâts supplémentaires et de la hâte de compétence.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Être en avance dans la partie",
+    "Avoir besoin de dégâts et d'accélération de compétence"
+   ],
+   "limits": [
+    "Moins défensif que les objets de tanking pur"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[03:59]",
+     "lang": "en",
+     "passage": "Is Iceborn Gauntlet good now? I built it twice, and saw other Ornns build it, seems pretty decent.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "219-279s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[04:06]",
+     "lang": "en",
+     "passage": "Well, if you're ahead and you need damage and haste, you can."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester le Gantelet givrant sur Ornn lorsque tu prends l'avantage sur ta voie.",
+   "observe": "L'impact sur tes délais de récupération et tes capacités d'escarmouche en avance de tempo.",
+   "use": {
+    "when": "En phase d'équipement sur Ornn après avoir pris un avantage de lane ou de golds.",
+    "why": "L'item apporte le compromis de dégâts et de hâte de compétence nécessaire pour appuyer un avantage pris.",
+    "who": "Ornn toplane lorsqu'il est en avance.",
+    "how": [
+     "Prendre l'avantage aux golds ou aux éliminations sur sa lane.",
+     "Orienter le build vers le Gantelet givrant pour capitaliser sur les dégâts et la hâte."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-22",
+   "analyzedAt": "2026-12-25",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.20) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.20 : 292 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-3",
+   "claim": "Selon Makkro : face à Kalista, faire un Cœur gelé est un contre indispensable pour réduire drastiquement son efficacité, même si l'équipe adverse comporte plusieurs sources de dégâts magiques qui devront être compensées par de la résistance magique plus tard.",
+   "champions": [],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "build",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Kalista"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Présence d'une Kalista adverse menaçante"
+   ],
+   "limits": [
+    "Nécessite d'acheter des composants de résistance magique (ex. Manteau de négatron) juste après si la majorité adverse est AP"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[20:36]",
+     "lang": "en",
+     "passage": "I mean, you always go Frozen Heart into Kalista, man. I can fix my MR problems with 800 gold, I just get a Negatron Cloak and another Negatron Cloak.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "1216-1276s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement les mécaniques de saut et d'attaque de Kalista dans son explication."
+     }
+    }
+   ],
+   "mentions": [
+    "Kalista (exemple)"
+   ],
+   "action": "Prioriser le Cœur gelé dès que Kalista est présente en face, en comblant le manque de résistance magique par de simples manteaux de négatron.",
+   "observe": "La réduction de mobilité et d'attaque speed de Kalista dans les escarmouches.",
+   "use": {
+    "when": "En cours de partie face à une composition intégrant Kalista, même si d'autres ennemis infligent des dégâts magiques.",
+    "why": "",
+    "who": "Tanks cherchant à neutraliser Kalista en teamfight ou skirmish.",
+    "how": [
+     "Acheter le Cœur gelé pour neutraliser Kalista.",
+     "Compenser le déficit d'armure magique en investissant 800 pièces d'or dans un Manteau de négatron."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-22",
+   "analyzedAt": "2026-12-25",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.20) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-tGS3ROD8YW4 : le vérificateur note un écart sur l'extrait 1216-1276s (L'auteur ne mentionne pas explicitement les mécaniques de saut et d'attaque de Kalista dans son explication.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : Présenter le Cœur gelé comme un achat indispensable pour tous les rôles sur-généralise un constat formulé par un toplayer tank."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.20 : 292 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-4",
+   "claim": "Selon Makkro : sur un champion tank affrontant Elise, le passif du Rayonnement du vide fait exploser ses petites araignées lorsqu'elles meurent à proximité.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Elise"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Affronter Elise en toplane en ayant pris de l'avance"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[17:00]",
+     "lang": "en",
+     "passage": "Lowkey do I go Hollow Radiance? I mean, I'm kind of ahead, why not? Wait, I explode her spiders actually, this is genius.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "1000-1060s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)"
+   ],
+   "action": "Acheter le Rayonnement du vide contre Elise pour déclencher les explosions sur les araignées de son passif.",
+   "observe": "L'effet de zone produit par la mort des petites araignées lors des vagues de sbires et des trades.",
+   "use": {
+    "when": "En phase de lane contre une Elise top lorsque le joueur tank est en avance.",
+    "why": "Le passif du Rayonnement du vide fait exploser les araignées invoquées par Elise, ce qui retourne ses invocations contre elle.",
+    "who": "Tanks affrontant Elise en toplane.",
+    "how": [
+     "Construire le Rayonnement du vide en item de résistance magique et de push.",
+     "Combattre Elise au milieu de ses invocations pour déclencher les explosions de zone sur ses araignées."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-22",
+   "analyzedAt": "2026-12-25",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.20) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : L'auteur découvre spontanément en partie que les araignées explosent sans formaliser de plan complet de tenue de voie ou de push."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Dépend de la méta, patch 14.20 : 292 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-MmGtlopRSOQ-1",
+   "claim": "Selon KRUGZ, Irelia peut accomplir un parcours complet de jungle sans utiliser Châtiment en environ 2 min 49 s en suivant l'itinéraire Buff bleu, Gromp, Loups, Corbins, Buff rouge puis Krugs pour atteindre le niveau 4.",
+   "champions": [
+    "Irelia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Réalisation du premier parcours complet de jungle sans utiliser de Châtiment"
+   ],
+   "limits": [
+    "Démonstration accélérée en vidéo courte sans commentaires explicatifs sur les mécaniques précises",
+    "Lecture visuelle par IA échantillonnée à 1 image par seconde"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:00",
+     "lang": "tr",
+     "passage": "[00:00] (image, sûr) Titre en incrustation : 'IRELIA JUNGLE CLEAR 2.49' avec lien 'kick.com/krugzlol'. Irelia attaque la Sentinelle bleue.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-25",
+      "window": "0-40s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:03",
+     "lang": "tr",
+     "passage": "[00:03] (image, sûr) Texte en bas à gauche : 'smitesiz oynadığım jungle rehber videosu şuan youtube krugz kanalında yayında!'. Irelia achève le buff bleu."
+    },
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:39",
+     "lang": "tr",
+     "passage": "[00:39] (image, sûr) Le camp des Krugs est éliminé, Irelia atteint le niveau 4 avec 817 pièces d'or."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester l'itinéraire de jungle d'Irelia (Bleu -> Gromp -> Loups -> Corbins -> Rouge -> Krugs) sans Châtiment pour évaluer le temps de parcours.",
+   "observe": "Temps d'exécution du clear et niveau atteint.",
+   "use": {
+    "when": "Au tout début de partie lors du premier clear en jungle au niveau 1, en démarrant par le buff bleu.",
+    "why": "Maximiser l'efficacité du premier parcours de jungle avec Irelia tout en conservant ses charges de Châtiment.",
+    "who": "Joueur jouant Irelia en jungle",
+    "how": [
+     "Commencer par la Sentinelle bleue, puis enchaîner le Gromp et les Loups en réinitialisant les attaques avec le A (Afflux de lames).",
+     "Utiliser le Z (Danse de défi) au camp des Corbins pour réduire les dégâts subis et éliminer les petits monstres.",
+     "Terminer par le Roncier rouge puis le camp des Krugs pour atteindre le niveau 4."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-20",
+   "analyzedAt": "2026-12-25",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : La lecture IA à 1 image par seconde d'une vidéo accélérée ne prouve pas les micro-décisions et gestes décrits dans comment_faire. De plus, le sort A d'Irelia s'appelle Rush fatal et non Afflux de lames. En l'absence de patch précis et s'agissant d'une lecture IA de vidéo, le statut doit être provisoire et la description limitée aux faits observés."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CtP6vrK38C4-1",
+   "claim": "Selon KRUGZ : viego peut effectuer un nettoyage complet de la jungle (6 camps) en environ 2 minutes 32 secondes en commençant par le Buff Bleu.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "Commencer au Buff Bleu"
+   ],
+   "limits": [
+    "Le timing de 2:32 est exceptionnellement rapide et peut dépendre d'une exécution parfaite ou d'un patch spécifique",
+    "La vidéo ne montre pas si une aide (leash) a été utilisée au départ"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:00] image",
+     "lang": "tr",
+     "passage": "VIEGO JUNGLE CLEAR 2.32",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
+      "window": "0-40s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison du nettoyage rapide (atteindre le niveau 4 pour le carapateur ou un gank) n'est pas explicitement formulée par l'auteur."
+     }
+    },
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:33] image",
+     "lang": "tr",
+     "passage": "Viego termine les Krugs et atteint le niveau 4."
+    }
+   ],
+   "mentions": [],
+   "action": "Pratiquer l'enchaînement des camps en mode entraînement pour descendre sous la barre des 3 minutes.",
+   "observe": "Le timing de fin du dernier camp (Krugs) par rapport au chronomètre de la partie.",
+   "use": {
+    "when": "Début de partie (niveau 1), tu souhaites optimiser ta vitesse de rotation en jungle.",
+    "why": "",
+    "who": "Viego jungle",
+    "how": [
+     "Kite la Sentinelle bleue vers le Gromp pour réduire le temps de trajet",
+     "Utilise Gueule des spectres (Z) et Lame du roi déchu (A) pour vider rapidement les Corbins",
+     "Achève le Roncier rouge avec le Châtiment tout en te déplaçant vers les Krugs"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-18",
+   "analyzedAt": "2026-12-25",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-CtP6vrK38C4 : le vérificateur note un écart sur l'extrait 0-40s (La raison du nettoyage rapide (atteindre le niveau 4 pour le carapateur ou un gank) n'est pas explicitement formulée par l'auteur.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-CtP6vrK38C4 : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([00:33] image)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-CtP6vrK38C4-2",
+   "claim": "Selon l'auteur KRUGZ, Viego joué avec un build tank est actuellement l'un des choix les plus puissants en jungle.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "build"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "limits": [
+    "L'auteur ne précise pas le build tank spécifique dans cet extrait court"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:02] image",
+     "lang": "tr",
+     "passage": "metanın en güçlü tank jungle karakteri full öğretici şuan youtube krugz kanalımda yayında",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
+      "window": "0-42s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "",
+    "why": "Non précisé dans cet extrait, l'auteur renvoie vers sa vidéo complète pour plus de détails.",
+    "who": "Viego jungle (build tank)",
+    "how": [],
+    "notWhen": ""
+   },
+   "published": "2026-10-18",
+   "analyzedAt": "2026-12-25",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "contexte-manquant",
+     "why": "Aucune situation de partie reconnaissable : ce n'est pas une consigne applicable."
+    },
+    {
+     "code": "contexte-manquant",
+     "why": "Contrôle critique : Viego est structurellement un escarmoucheur (skirmisher) et non un tank ; le qualifier de 'personnage tank' sans préciser qu'il s'agit d'un build spécifique est une sur-généralisation trompeuse."
     }
    ]
   }

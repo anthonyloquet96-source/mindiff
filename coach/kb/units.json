@@ -52656,12 +52656,13 @@
      "lang": "en",
      "passage": "At the end of a clear, you will have something called spare tempo, meaning you have free time while you are waiting for your next cycle of camps to spawn, assuming we just full cleared.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "638-698s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     },
     {
      "content": "c-yt-zziK5rQefTc",
@@ -52747,12 +52748,13 @@
      "lang": "en",
      "passage": "The answer is that you should actually always follow the crowd. Typically the team with more synergy will come out ahead of these chaotic situations.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "827-887s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     },
     {
      "content": "c-yt-zziK5rQefTc",
@@ -52837,12 +52839,13 @@
      "lang": "en",
      "passage": "And you see the top crab? Don't go for that. If your regular camps are up, take your camps first. Why is that? It's for the following reason. 1: You have more tempo, which allows you to help your laners if they need help.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
       "window": "177-237s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-25"
     }
    ],
    "mentions": [],
@@ -143180,7 +143183,686 @@
    },
    "version": 1,
    "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-1",
+   "claim": "Selon Makkro : face à une voie atypique très agressive (cheese lane) comme Elise avec Attaque soutenue et Embrasement, il faut adopter une approche sans prise de risque en exploitant la régénération du Bouclier de Doran et de Second souffle, sans s'engager avant d'être certain d'obtenir l'élimination.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Elise"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Bouclier de Doran",
+    "rune:Second souffle",
+    "rune:Attaque soutenue",
+    "spell:Embrasement"
+   ],
+   "conditions": [
+    "Affronter une voie atypique à très gros burst et burst d'Embrasement"
+   ],
+   "limits": [
+    "Ralentit la prise d'initiative en phase de voie"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[02:28]",
+     "lang": "en",
+     "passage": "You saw I didn't commit super hard until I knew she would die to Ignite. I'm playing with my D-Shield and Second Wind super hard. I'm not risking Elise one-shotting me with PTA Ignite execute. Like this is a very against cheese lanes you have to take zero-risk plays, like a lot of a lot of build-up.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-25",
+      "window": "128-188s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyse ajoute des précisions non formulées par l'auteur, comme la mention des niveaux 1 à 3, le ciblage exclusif des tanks/bruisers et la gestion des vagues."
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)"
+   ],
+   "action": "En début de partie face à un matchup agressif inattendu, temporiser sous les régénérations de runes/objets et ne commit qu'avec un létal garanti.",
+   "observe": "La barre de vie adverse et les stacks de régénération avant tout trade prolongé.",
+   "use": {
+    "when": "En phase de voie sur le toplane face à un champion atypique agressif cherchant le all-in de niveau 1-3 avec Embrasement.",
+    "why": "L'adversaire possède un potentiel de kill instantané avec Attaque soutenue et Embrasement si tu prends des risques inutiles.",
+    "who": "Toplaners jouant tank ou bruiser résistant avec des outils de temporisation.",
+    "how": [
+     "Laisser venir les vagues en évitant les échanges de coups prolongés.",
+     "Laisser agir la régénération du Bouclier de Doran et de Second souffle.",
+     "Ne t'engager pour le kill que si les dégâts de ton Embrasement ou de ton burst garantissent l'élimination."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le conseil de temporisation avec le Bouclier de Doran et Second souffle est pertinent face aux cheese lanes agressives, mais il est énoncé en direct au cours d'une seule partie."
+   },
+   "published": "2026-10-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-2",
+   "claim": "Selon Makkro : sur Ornn, l'achat du Gantelet givrant est une option viable si tu es en avance et que ta composition ou ton plan de jeu réclame des dégâts supplémentaires et de la hâte de compétence.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "champion:Ornn",
+    "item:Gantelet givrant"
+   ],
+   "conditions": [
+    "Être en avance dans la partie",
+    "Avoir besoin de dégâts et d'accélération de compétence"
+   ],
+   "limits": [
+    "Moins défensif que les objets de tanking pur"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[03:59]",
+     "lang": "en",
+     "passage": "Is Iceborn Gauntlet good now? I built it twice, and saw other Ornns build it, seems pretty decent.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "219-279s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[04:06]",
+     "lang": "en",
+     "passage": "Well, if you're ahead and you need damage and haste, you can."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester le Gantelet givrant sur Ornn lorsque tu prends l'avantage sur ta voie.",
+   "observe": "L'impact sur tes délais de récupération et tes capacités d'escarmouche en avance de tempo.",
+   "use": {
+    "when": "En phase d'équipement sur Ornn après avoir pris un avantage de voie ou de golds.",
+    "why": "L'objet apporte le compromis de dégâts et de hâte de compétence nécessaire pour appuyer un avantage pris.",
+    "who": "Ornn toplane lorsqu'il est en avance.",
+    "how": [
+     "Prendre l'avantage aux golds ou aux éliminations sur sa lane.",
+     "Orienter le build vers le Gantelet givrant pour capitaliser sur les dégâts et la hâte."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "petit-echantillon"
+    ],
+    "why": "L'avis repose sur deux parties d'expérimentation d'un objet dont l'état d'équilibrage sur le patch 14.20 est très éloigné du patch courant 26.24."
+   },
+   "published": "2026-10-22",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-3",
+   "claim": "Selon Makkro : face à Kalista, faire un Cœur gelé est un contre indispensable pour réduire drastiquement son efficacité, même si l'équipe adverse comporte plusieurs sources de dégâts magiques qui devront être compensées par de la résistance magique plus tard.",
+   "champions": [],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "build",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Kalista"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Cœur gelé",
+    "item:Manteau de négatron"
+   ],
+   "conditions": [
+    "Présence d'une Kalista adverse menaçante"
+   ],
+   "limits": [
+    "Nécessite d'acheter des composants de résistance magique (ex. Manteau de négatron) juste après si la majorité adverse est AP"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[20:36]",
+     "lang": "en",
+     "passage": "I mean, you always go Frozen Heart into Kalista, man. I can fix my MR problems with 800 gold, I just get a Negatron Cloak and another Negatron Cloak.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "1216-1276s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement les mécaniques de saut et d'attaque de Kalista dans son explication."
+     }
+    }
+   ],
+   "mentions": [
+    "Kalista (exemple)"
+   ],
+   "action": "Prioriser le Cœur gelé dès que Kalista est présente en face, en comblant le manque de résistance magique par de simples manteaux de négatron.",
+   "observe": "La réduction de mobilité et d'attaque speed de Kalista dans les escarmouches.",
+   "use": {
+    "when": "En cours de partie face à une composition intégrant Kalista, même si d'autres ennemis infligent des dégâts magiques.",
+    "why": "",
+    "who": "Tanks cherchant à neutraliser Kalista en teamfight ou escarmouche.",
+    "how": [
+     "Acheter le Cœur gelé pour neutraliser Kalista.",
+     "Compenser le déficit d'armure magique en investissant 800 pièces d'or dans un Manteau de négatron."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Présenter le Cœur gelé comme un achat indispensable pour tous les rôles sur-généralise un constat formulé par un toplayer tank."
+   },
+   "published": "2026-10-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-tGS3ROD8YW4-4",
+   "claim": "Selon Makkro : sur un champion tank affrontant Elise, le passif du Rayonnement du vide fait exploser ses petites araignées lorsqu'elles meurent à proximité.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Elise"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Rayonnement du vide"
+   ],
+   "conditions": [
+    "Affronter Elise en toplane en ayant pris de l'avance"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-tGS3ROD8YW4",
+     "locator": "[17:00]",
+     "lang": "en",
+     "passage": "Lowkey do I go Hollow Radiance? I mean, I'm kind of ahead, why not? Wait, I explode her spiders actually, this is genius.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-25",
+      "window": "1000-1060s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Elise (exemple)"
+   ],
+   "action": "Acheter le Rayonnement du vide contre Elise pour déclencher les explosions sur les araignées de son passif.",
+   "observe": "L'effet de zone produit par la mort des petites araignées lors des vagues de sbires et des trades.",
+   "use": {
+    "when": "En phase de voie contre une Elise top lorsque le joueur tank est en avance.",
+    "why": "Le passif du Rayonnement du vide fait exploser les araignées invoquées par Elise, ce qui retourne ses invocations contre elle.",
+    "who": "Tanks affrontant Elise en toplane.",
+    "how": [
+     "Construire le Rayonnement du vide en item de résistance magique et de push.",
+     "Combattre Elise au milieu de ses invocations pour déclencher les explosions de zone sur ses araignées."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "une-partie"
+    ],
+    "why": "L'auteur découvre spontanément en partie que les araignées explosent sans formaliser de plan complet de tenue de voie ou de push."
+   },
+   "published": "2026-10-22",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-MmGtlopRSOQ-1",
+   "claim": "Selon KRUGZ, Irelia peut accomplir un parcours complet de jungle sans utiliser Châtiment en environ 2 min 49 s en suivant l'itinéraire Buff bleu, Gromp, Loups, Corbins, Buff rouge puis Krugs pour atteindre le niveau 4.",
+   "champions": [
+    "Irelia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Irelia/Q",
+    "Irelia/W"
+   ],
+   "conditions": [
+    "Réalisation du premier parcours complet de jungle sans utiliser de Châtiment"
+   ],
+   "limits": [
+    "Démonstration accélérée en vidéo courte sans commentaires explicatifs sur les mécaniques précises",
+    "Lecture visuelle par IA échantillonnée à 1 image par seconde"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:00",
+     "lang": "tr",
+     "passage": "[00:00] (image, sûr) Titre en incrustation : 'IRELIA JUNGLE CLEAR 2.49' avec lien 'kick.com/krugzlol'. Irelia attaque la Sentinelle bleue.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-25",
+      "window": "0-40s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:03",
+     "lang": "tr",
+     "passage": "[00:03] (image, sûr) Texte en bas à gauche : 'smitesiz oynadığım jungle rehber videosu şuan youtube krugz kanalında yayında!'. Irelia achève le buff bleu."
+    },
+    {
+     "content": "c-yt-MmGtlopRSOQ",
+     "locator": "00:39",
+     "lang": "tr",
+     "passage": "[00:39] (image, sûr) Le camp des Krugs est éliminé, Irelia atteint le niveau 4 avec 817 pièces d'or."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester l'itinéraire de jungle d'Irelia (Bleu -> Gromp -> Loups -> Corbins -> Rouge -> Krugs) sans Châtiment pour évaluer le temps de parcours.",
+   "observe": "Temps d'exécution du clear et niveau atteint.",
+   "use": {
+    "when": "Au tout début de partie lors du premier clear en jungle au niveau 1, en démarrant par le buff bleu.",
+    "why": "Maximiser l'efficacité du premier parcours de jungle avec Irelia tout en conservant ses charges de Châtiment.",
+    "who": "Joueur jouant Irelia en jungle",
+    "how": [
+     "Commencer par la Sentinelle bleue, puis enchaîner le Gromp et les Loups en réinitialisant les attaques avec le A (Afflux de lames).",
+     "Utiliser le Z (Danse de défi) au camp des Corbins pour réduire les dégâts subis et éliminer les petits monstres.",
+     "Terminer par le Roncier rouge puis le camp des Krugs pour atteindre le niveau 4."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "citation-insuffisante",
+     "sur-generalisation",
+     "traduction"
+    ],
+    "why": "La lecture IA à 1 image par seconde d'une vidéo accélérée ne prouve pas les micro-décisions et gestes décrits dans comment_faire. De plus, le sort A d'Irelia s'appelle Rush fatal et non Afflux de lames. En l'absence de patch précis et s'agissant d'une lecture IA de vidéo, le statut doit être provisoire et la description limitée aux faits observés."
+   },
+   "published": "2026-10-20",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-CtP6vrK38C4-1",
+   "claim": "Selon KRUGZ : viego peut effectuer un nettoyage complet de la jungle (6 camps) en environ 2 minutes 32 secondes en commençant par le Buff Bleu.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viego/A",
+    "Viego/Z",
+    "spell:Châtiment"
+   ],
+   "conditions": [
+    "Commencer au Buff Bleu"
+   ],
+   "limits": [
+    "Le timing de 2:32 est exceptionnellement rapide et peut dépendre d'une exécution parfaite ou d'un patch spécifique",
+    "La vidéo ne montre pas si une aide (leash) a été utilisée au départ"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:00] image",
+     "lang": "tr",
+     "passage": "VIEGO JUNGLE CLEAR 2.32",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
+      "window": "0-40s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison du nettoyage rapide (atteindre le niveau 4 pour le carapateur ou un gank) n'est pas explicitement formulée par l'auteur."
+     }
+    },
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:33] image",
+     "lang": "tr",
+     "passage": "Viego termine les Krugs et atteint le niveau 4."
+    }
+   ],
+   "mentions": [],
+   "action": "Pratiquer l'enchaînement des camps en mode entraînement pour descendre sous la barre des 3 minutes.",
+   "observe": "Le timing de fin du dernier camp (Krugs) par rapport au chronomètre de la partie.",
+   "use": {
+    "when": "Début de partie (niveau 1), tu souhaites optimiser ta vitesse de rotation en jungle.",
+    "why": "",
+    "who": "Viego jungle",
+    "how": [
+     "Kite la Sentinelle bleue vers le Gromp pour réduire le temps de trajet",
+     "Utilise Gueule des spectres (Z) et Lame du roi déchu (A) pour vider rapidement les Corbins",
+     "Achève le Roncier rouge avec le Châtiment tout en te déplaçant vers les Krugs"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le timing de 2:32 est une performance de démonstration issue d'une seule séquence optimisée, ce qui rend la généralisation difficile pour un joueur moyen."
+   },
+   "published": "2026-10-18",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-CtP6vrK38C4-2",
+   "claim": "Selon l'auteur KRUGZ, Viego joué avec un build tank est actuellement l'un des choix les plus puissants en jungle.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "build"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Viego"
+   ],
+   "conditions": [],
+   "limits": [
+    "L'auteur ne précise pas le build tank spécifique dans cet extrait court"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CtP6vrK38C4",
+     "locator": "[00:02] image",
+     "lang": "tr",
+     "passage": "metanın en güçlü tank jungle karakteri full öğretici şuan youtube krugz kanalımda yayında",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-25",
+      "window": "0-42s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "",
+    "why": "Non précisé dans cet extrait, l'auteur renvoie vers sa vidéo complète pour plus de détails.",
+    "who": "Viego jungle (build tank)",
+    "how": [],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant",
+     "sur-generalisation"
+    ],
+    "why": "Viego est structurellement un escarmoucheur (skirmisher) et non un tank ; le qualifier de 'personnage tank' sans préciser qu'il s'agit d'un build spécifique est une sur-généralisation trompeuse."
+   },
+   "published": "2026-10-18",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-25",
+   "validity": {
+    "checkedAt": "2026-12-25",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-25",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-25"
   }
  ],
- "updatedAt": "2026-12-25T14:18:12.311Z"
+ "updatedAt": "2026-12-25T23:07:41.635Z"
 }

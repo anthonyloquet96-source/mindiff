@@ -144164,7 +144164,582 @@
    },
    "version": 1,
    "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-99dqW1l-Yg0-1",
+   "claim": "Selon Makkro : face à Gnar sur la voie du haut, l'auteur déconseille la rune Invocation d'Aery avec Ornn : même avec plusieurs éliminations d'avance, Mini Gnar reste intuable et ingérable en duel sur les voies latérales à cause de sa mobilité et de son équipement (Force de la trinité, Couperet noir).",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "build",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Gnar"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Maître",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1B"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Invocation d'Aery",
+    "item:Force de la trinité",
+    "item:Couperet noir"
+   ],
+   "conditions": [
+    "Matchup Ornn contre Gnar sur la voie du haut"
+   ],
+   "limits": [
+    "Valable tant que Gnar adopte une construction Force de la trinité et Couperet noir"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-99dqW1l-Yg0",
+     "locator": "[10:48] (parole)",
+     "lang": "en",
+     "passage": "Well, even if you kill Gnar five times, he will still end up beating you in side lane, because Mini Gnar just can't catch him. And even if you do, it takes forever for him to die, because he builds Triforce, Black Cleaver. It's not the best matchup. That's why I don't even bother going Aery into him.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "628-688s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ne pas choisir la rune Invocation d'Aery en préparant sa page de runes Ornn face à Gnar.",
+   "observe": "L'incapacité d'Ornn à attraper et tuer Mini Gnar en duel en phase de split push malgré un avantage en début de partie.",
+   "use": {
+    "when": "En phase de sélection des runes avant d'affronter un Gnar sur la voie du haut.",
+    "why": "Mini Gnar est trop fuyant pour être attrapé et son équipement le rend trop long à éliminer en duel pour que la rune apporte un avantage déterminant.",
+    "who": "Joueur d'Ornn sur la voie du haut contre Gnar.",
+    "how": [
+     "Renoncer à la rune Invocation d'Aery face à Gnar",
+     "Éviter de chercher les duels prolongés sur les voies latérales contre lui en milieu et fin de partie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le patch de la source (14.1B) est antérieur à la fenêtre autorisée par rapport au patch courant (26.24)."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-99dqW1l-Yg0-2",
+   "claim": "Selon Makkro : en jouant Ornn contre des adversaires à distance, l'auteur conseille d'opter pour le duo d'objets Plaque du mort et Gantelet givrant en cas d'avance, pour contrer la portée ennemie et profiter de l'amélioration d'accélération de compétence d'Ornn.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Maître",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1B"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Plaque du mort",
+    "item:Gantelet givrant",
+    "Ornn/passive"
+   ],
+   "conditions": [
+    "Avoir l'avantage en début/milieu de partie",
+    "Affronter des cibles à distance"
+   ],
+   "limits": [
+    "Ne pas faire si l'on est en retard ou si un besoin urgent de résistance magique se présente"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-99dqW1l-Yg0",
+     "locator": "[15:27] (parole)",
+     "lang": "en",
+     "passage": "This is like the anti-range setup: Dead Man's and Iceborn.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "907-967s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur mentionne uniquement que la combinaison Plaque du mort et Gantelet givrant est une configuration anti-distance, sans mentionner de conditions d'avance, d'amélioration du passif d'Ornn ou de contre-indications."
+     }
+    }
+   ],
+   "mentions": [
+    "Syndra (exemple)"
+   ],
+   "action": "Acheter le Gantelet givrant puis la Plaque du mort sur Ornn face à des compositions ou cibles à distance quand tu mènes ta partie.",
+   "observe": "L'efficacité de la vitesse de déplacement et du ralentissement pour combler la distance et le gain d'accélération de compétence sur l'objet amélioré.",
+   "use": {
+    "when": "Tu joues Ornn et tu possèdes une avance face à un vis-à-vis ou une composition orientée combat à distance.",
+    "why": "",
+    "who": "Joueur d'Ornn top ayant pris l'avantage contre des champions à distance.",
+    "how": [
+     "Acheter le Gantelet givrant en premier objet offensif/utilitaire face aux cibles à distance",
+     "Associer la Plaque du mort pour maximiser la vitesse de déplacement",
+     "Conserver le Gantelet givrant comme objet à améliorer avec le passif d'Ornn pour maximiser l'accélération de compétence"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le patch de la vidéo (14.1B) est très antérieur au patch courant (26.24) et les objets ainsi que le passif d'Ornn nécessitent une revalidation."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-FviXeRDaRHM-1",
+   "claim": "Selon Raiko - League of Legends : lors de la phase de laning, après avoir subi un mauvais échange de dégâts, il est recommandé d'effectuer son retour en base pendant une vague avec catapulte pour minimiser la perte d'expérience et de sbires.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir pris un mauvais échange sur la voie",
+    "Effectuer le retour en base pendant l'arrivée de la vague avec catapulte"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "03:32",
+     "lang": "es",
+     "passage": "Sur les catap, faut pas hésiter à back hein quand tu tu prends un mauvais trade ou quoi.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "192-252s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur explique seulement qu'on revient très vite grâce à la wave, sans mentionner explicitement le temps que met la tour à détruire le sbire canon."
+     }
+    },
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "03:37",
+     "lang": "es",
+     "passage": "Tu reviens très très vite grâce aux waves."
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser l'arrivée d'une vague avec catapulte pour effectuer son retour en base immédiatement après un mauvais échange de dégâts.",
+   "observe": "La quantité minimale d'expérience et de sbires perdus sous la tour.",
+   "use": {
+    "when": "Tu viens de subir un échange désavantageux sur la voie et une vague contenant un sbire canon (catapulte) arrive.",
+    "why": "",
+    "who": "Tous les laners.",
+    "how": [
+     "Déclencher le retour en base dès le mauvais échange pris sur la vague de catapulte.",
+     "Revenir immédiatement sur sa voie dès la réapparition."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe général de gestion des vagues intemporel et valide pour tous les laners, parfaitement appuyé par la citation."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-FviXeRDaRHM-2",
+   "claim": "Selon Raiko - League of Legends : en début de partie sur Katarina mid, la priorité est d'impacter d'abord son 1v1 avant d'envisager de décaler.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Katarina/passive"
+   ],
+   "conditions": [
+    "Phase de laning initiale sur Katarina mid (avant 11-12 minutes)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "12:11",
+     "lang": "es",
+     "passage": "Mais là pour l'instant c'était une grave erreur si j'avais fait des roams.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "711-771s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison donnée dans la rubrique « pourquoi » n'est pas énoncée explicitement par l'auteur dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "12:17",
+     "lang": "es",
+     "passage": "Le plus important c'est d'impacter d'abord son 1v1 et ensuite de roam."
+    }
+   ],
+   "mentions": [],
+   "action": "Rester concentré sur la domination de son 1v1 au mid et la gestion des vagues avant d'envisager des roams systématiques.",
+   "observe": "L'écart de pièces d'or et d'expérience accumulé par rapport au midlaner adverse.",
+   "use": {
+    "when": "Pendant les 10 à 12 premières minutes de jeu sur la voie du milieu.",
+    "why": "",
+    "who": "Joueurs de Katarina mid.",
+    "how": [
+     "Gérer sa voie et chercher à faire la différence sur son vis-à-vis direct.",
+     "Attendre d'avoir l'avantage ou d'atteindre 11-12 minutes pour initier des décalages réguliers."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "une-partie"
+    ],
+    "why": "L'affirmation considérant tout décalage précoce comme une erreur généralise abusivement une remarque de l'auteur liée au contexte spécifique de sa partie (12:11)."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-FviXeRDaRHM-3",
+   "claim": "Selon Raiko - League of Legends : en milieu et fin de partie, la gestion macro-jeu consiste à alterner entre la poussée des vagues sur les voies latérales et les regroupements avec l'équipe pour les combats ou objectifs.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "vagues",
+    "teamfight",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Milieu et fin de partie (après 12 minutes)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "16:40",
+     "lang": "es",
+     "passage": "Mais tu vois il faut vraiment même si tu vas fight, il faut toujours que à un moment donné tu reviennes à la case départ et que tu ailles push ces waves en side, c'est trop important.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "980-1040s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement que combattre en permanence fait perdre du farm et de l'expérience."
+     }
+    },
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "16:50",
+     "lang": "es",
+     "passage": "C'est pas juste du fight en permanence, c'est aussi aller push des waves et se dire OK là je groupe, là je side."
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser une vague latérale jusqu'à la tour avant de décaler vers un regroupement d'équipe.",
+   "observe": "La régularité de l'or généré et le niveau de pression exercé sur la carte tout au long du mid/late game.",
+   "use": {
+    "when": "En milieu/fin de partie après la destruction de la T1 mid.",
+    "why": "",
+    "who": "Joueurs de Katarina AP mid.",
+    "how": [
+     "Pousser la vague sur la voie latérale jusqu'à la tourelle adverse.",
+     "Regrouper avec l'équipe pour prendre un combat ou un objectif.",
+     "Retourner sur la voie latérale pour répéter le cycle après la fin de l'action."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Ce principe de macro-jeu et d'alternance side/regroupement est général et ne dépend pas du kit de Katarina ; le champ champions doit être vidé conformément aux règles v3."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-FviXeRDaRHM-4",
+   "claim": "Selon Raiko - League of Legends : sur Katarina AP, la combinaison d'objets Lich Bane et Stormsurge offre une synergie très puissante à bas coût en or, particulièrement efficace contre les compositions adverses peu résistantes.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.20"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Fléau de liche",
+    "item:Onde orageuse"
+   ],
+   "conditions": [
+    "Composition adverse comportant peu de points de vie / de champions tanks",
+    "Build AP sur Katarina"
+   ],
+   "limits": [
+    "Moins efficace face à des compositions avec beaucoup de points de vie"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "12:38",
+     "lang": "es",
+     "passage": "C'est ça qui est insane aussi avec Lich Bane Stormsurge, c'est que ça ne coûte absolument pas de gold.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "738-798s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas l'efficacité spécifique contre les compositions peu résistantes, ni de contre-indication si l'équipe adverse est très résistante."
+     }
+    },
+    {
+     "content": "c-yt-FviXeRDaRHM",
+     "locator": "12:44",
+     "lang": "es",
+     "passage": "Et ça ne sous-estimez pas des items qui coûtent très peu de gold comme ça. C'est broken ensemble."
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter Fléau de liche (Lich Bane) puis Onde orageuse (Stormsurge) en deux premiers objets.",
+   "observe": "L'ampleur du burst dégagé lors du ramassage d'une dague.",
+   "use": {
+    "when": "Lors du choix des deux premiers objets contre une composition adverse fragile.",
+    "why": "Ces deux objets ont un faible coût en or, procurent de la vitesse de déplacement et accumulent un burst très élevé.",
+    "who": "Joueurs de Katarina AP.",
+    "how": [
+     "Compléter le Fléau de liche en premier objet.",
+     "Enchaîner directement sur l'Onde orageuse en deuxième objet."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil d'optimisation de build dépend directement de l'équilibrage et de l'économie des objets du patch 14.20, ce qui nécessite une revalidation face au patch courant 26.24."
+   },
+   "published": "2026-10-16",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
   }
  ],
- "updatedAt": "2026-12-26T13:42:09.567Z"
+ "updatedAt": "2026-12-26T22:09:01.263Z"
 }

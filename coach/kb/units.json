@@ -52926,12 +52926,13 @@
      "lang": "en",
      "passage": "So, what should you never ever do? If let's say your laners are dead, you don't want to push a wave, okay? If you have your camps up, it's so much more important to retake your camps instead of taking minions.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-26",
       "window": "0-58s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-26"
     }
    ],
    "mentions": [],
@@ -53010,12 +53011,13 @@
      "lang": "en",
      "passage": "5:30, you should finish your Golems. Then you get upgraded Smite, the enemy jungle doesn't, and then you basically win a Drake fight or Scuttle and you get level 6 advantage.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-26",
       "window": "179-239s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-26"
     }
    ],
    "mentions": [],
@@ -53094,12 +53096,13 @@
      "lang": "en",
      "passage": "These champions have one thing in common. They need to gap close and get to the enemy team. And another thing, if they have tempo and they can clear faster or walk faster in bushes, they can basically make more sidelane picks.",
      "autoChecked": {
-      "by": "gemini-3.5-flash-lite",
-      "at": "2026-10-26",
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-26",
       "window": "501-561s",
       "said": true,
       "supported": true
-     }
+     },
+     "reverifiedAt": "2026-12-26"
     }
    ],
    "mentions": [
@@ -143862,7 +143865,119 @@
    },
    "version": 1,
    "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "u-ai-yt-qzdyEClbYgE-1",
+   "claim": "Selon Makkro, l'association de la Malédiction du saigneur et du Masque abyssal sur Ornn permet d'augmenter drastiquement les dégâts magiques du Z (Souffle de la fournaise), offrant une option offensive contre des tanks comme Dr. Mundo.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "synergie",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Dr. Mundo"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Malédiction du saigneur",
+    "item:Masque abyssal",
+    "Ornn/Z"
+   ],
+   "conditions": [
+    "Avoir besoin de dégâts magiques supplémentaires dans l'équipe"
+   ],
+   "limits": [
+    "Échantillon d'une seule partie montrée en highlight",
+    "L'auteur a pris une avance précoce (Premier Sang)"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-qzdyEClbYgE",
+     "locator": "00:12",
+     "lang": "en",
+     "passage": "I can't believe this guy picked Mundo when I'm doing this build. You will suffer.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-26",
+      "window": "0-52s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-qzdyEClbYgE",
+     "locator": "00:53",
+     "lang": "en",
+     "passage": "Yeah, I think I go Abyssal and Bloodletters."
+    },
+    {
+     "content": "c-yt-qzdyEClbYgE",
+     "locator": "01:56",
+     "lang": "en",
+     "passage": "Bro, look at my W damage, what the f-!"
+    }
+   ],
+   "mentions": [
+    "Braum (exemple)"
+   ],
+   "action": "Tester le build Malédiction du saigneur et Masque abyssal sur Ornn pour maximiser les dégâts du Z contre des tanks.",
+   "observe": "L'augmentation des dégâts magiques sur le tableau des scores en fin de partie.",
+   "use": {
+    "when": "Tu joues Ornn contre un champion résistant comme Dr. Mundo et tu as la possibilité de construire des objets de puissance et de réduction de résistance magique.",
+    "why": "L'auteur souligne l'efficacité surprenante des dégâts du Z (Souffle de la fournaise) avec ce build.",
+    "who": "Ornn au poste de Top lane, utilisant un build offensif basé sur la puissance et la réduction de résistance magique.",
+    "how": [
+     "Acheter la Malédiction du saigneur",
+     "Acheter le Masque abyssal",
+     "Utiliser le Z (Souffle de la fournaise) pour infliger des dégâts."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "une-partie",
+     "sur-generalisation"
+    ],
+    "why": "L'affirmation que le build neutralise totalement Mundo est une sur-généralisation tirée d'une seule partie de démonstration où l'auteur avait une avance précoce."
+   },
+   "published": "2026-10-15",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
   }
  ],
- "updatedAt": "2026-12-25T23:07:41.635Z"
+ "updatedAt": "2026-12-26T06:15:05.699Z"
 }

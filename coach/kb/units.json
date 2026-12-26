@@ -143977,7 +143977,194 @@
    },
    "version": 1,
    "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-dgU-0VEFP-w-1",
+   "claim": "Selon Makkro, Illaoi est le pire matchup au corps-à-corps pour Ornn sur la voie du haut, au point de mériter un bannissement systématique si elle était plus populaire.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "champion",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Illaoi"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.08"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Ornn",
+    "Illaoi"
+   ],
+   "conditions": [
+    "En affrontant des champions de mêlée sur la toplane"
+   ],
+   "limits": [
+    "Avis personnel de Makkro fondé sur son expérience de spécialiste d'Ornn"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-dgU-0VEFP-w",
+     "locator": "[00:35]",
+     "lang": "en",
+     "passage": "Like, I had to play the matchup for two years in a row without dodging or banning her to, you know, stop going 0 and 10 into Illaoi. Like, it's just a really, really bad matchup.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-26",
+      "window": "15-75s",
+      "said": true,
+      "supported": false,
+      "gap": "Makkro ne détaille ni les raisons mécaniques du kit d'Illaoi ni de consignes de jeu comme éviter les affrontements prolongés en phase de lane."
+     }
+    }
+   ],
+   "mentions": [
+    "Ambessa (exemple)"
+   ],
+   "action": "Envisager de bannir Illaoi ou d'adapter son plan de jeu si elle est sélectionnée face à Ornn.",
+   "observe": "La difficulté à contester la phase de lane et les échanges rapprochés contre les tentacules et l'épreuve de l'esprit d'Illaoi.",
+   "use": {
+    "when": "Lors de la phase de draft ou au début de la phase de lane face à Illaoi",
+    "why": "",
+    "who": "Joueurs d'Ornn en toplane",
+    "how": [
+     "Évaluer la popularité d'Illaoi dans la méta pour décider d'un éventuel ban",
+     "Jouer avec une prudence maximale et éviter les affrontements prolongés en phase de lane"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Avis attribué et fidèle aux propos de Makkro concernant la difficulté extrême du matchup face à Illaoi sur la voie du haut."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-dgU-0VEFP-w-2",
+   "claim": "Selon Makkro, un build tank sur Ornn permet d'infliger plus de dégâts qu'un build orienté dégâts qui le rendrait trop fragile en combat.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.08"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Ornn"
+   ],
+   "conditions": [
+    "Choix de la trajectoire d'équipement sur Ornn"
+   ],
+   "limits": [
+    "Avis de Makkro comparant les builds axés sur la résistance aux builds offensifs/hybrides"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-dgU-0VEFP-w",
+     "locator": "[10:09]",
+     "lang": "en",
+     "passage": "Yeah, you get 20% more damage and you're squishy as shit. That's why I say deal way more damage with a tanky Ornn build.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-26",
+      "window": "589-649s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Consacrer la totalité de ses objets à des statistiques défensives (armure, résistance magique, PV) plutôt qu'à des objets hybrides de dégâts.",
+   "observe": "L'augmentation du temps de présence en combat d'équipe permettant de déclencher plusieurs fois la Fragilité et les contrôles.",
+   "use": {
+    "when": "Au moment de planifier ou d'acheter ses objets sur Ornn en partie",
+    "why": "Un build offensif n'apporte qu'un léger gain de dégâts (+20 %) tout en privant Ornn de la résistance requise pour appliquer ses compétences au cœur de la mêlée.",
+    "who": "Joueurs d'Ornn tentés par des options de dégâts hybrides (type Liandry ou Shojin)",
+    "how": [
+     "Acheter exclusivement des objets défensifs de tanking",
+     "Exploiter la longévité en combat pour maximiser les procs de Fragilité passifs"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant",
+     "sur-generalisation"
+    ],
+    "why": "L'extrait n'explicite pas le build ou l'objet précis apportant 20 % de dégâts, et la fiche extrapole des exemples et mécaniques non mentionnés dans le passage."
+   },
+   "published": "2026-10-17",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-26",
+   "validity": {
+    "checkedAt": "2026-12-26",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-26",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-26"
   }
  ],
- "updatedAt": "2026-12-26T06:15:05.699Z"
+ "updatedAt": "2026-12-26T13:42:09.567Z"
 }

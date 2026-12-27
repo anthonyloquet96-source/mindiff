@@ -145886,7 +145886,920 @@
    },
    "version": 1,
    "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-OTibNKviq3g-1",
+   "claim": "Selon Mysteriaslol : face à Vladimir au mid avec Yone, dans un matchup axé sur la régénération, il est conseillé de démarrer avec un Bouclier de Doran au lieu d'une Lame de Doran et d'opter pour la Lame du roi déchu afin de tenir la guerre d'usure.",
+   "champions": [
+    "Yone"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "build",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Vladimir"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Bouclier de Doran",
+    "item:Lame du roi déchu"
+   ],
+   "conditions": [
+    "Jouer Yone au mid contre Vladimir"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "We're going to be versing up against Vladimir, which is a pretty awkward matchup",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "0-40s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas le build standard (Lame de Doran vers Arc-bouclier immortel) ni de prendre des échanges courts."
+     }
+    },
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[00:27]",
+     "lang": "en",
+     "passage": "So this is a game in which that I am actually going to run Blade of the Ruined King."
+    },
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[00:53]",
+     "lang": "en",
+     "passage": "But since this is a game in which that that actually is pretty hard to do, I'm actually going to opt in for the Doran's Shield start"
+    }
+   ],
+   "mentions": [],
+   "action": "Démarrer au Bouclier de Doran avec Yone contre Vladimir et viser la Lame du roi déchu.",
+   "observe": "Ta capacité à tenir les échanges de PV sur la durée face à la régénération de Vladimir.",
+   "use": {
+    "when": "Au début de la partie en jouant Yone au mid face à Vladimir.",
+    "why": "",
+    "who": "Joueur de Yone au mid opposé à Vladimir.",
+    "how": [
+     "Acheter le Bouclier de Doran au départ de la partie.",
+     "S'orienter vers l'achat de la Lame du roi déchu.",
+     "Prendre des échanges courts pour régénérer petit à petit tes PV."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le choix du starter Bouclier de Doran et de la Lame du roi déchu est contextualisé par l'auteur à une partie spécifique."
+   },
+   "published": "2026-10-05",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-OTibNKviq3g-2",
+   "claim": "Selon Mysteriaslol : lorsque tu engages avec Yone depuis le brouillard de guerre, initie l'attaque avec ton ultime (R) puis enchaîne avec la troisième attaque de A (Q3).",
+   "champions": [
+    "Yone"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Yone/R",
+    "Yone/Q"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[14:28]",
+     "lang": "en",
+     "passage": "So a couple of things to note there: R from the fog of war...",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "848-908s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas d'enchaîner avec le Q3, et dans la séquence montrée, il utilise son ultime sans avoir de charges de Q accumulées."
+     }
+    },
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[18:55]",
+     "lang": "en",
+     "passage": "So you always start with R, and then you do Q3."
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer l'ultime R de Yone depuis une zone non éclairée puis enchaîner avec Q3.",
+   "observe": "L'incapacité de l'adversaire à esquiver le contrôle dans le temps de réaction.",
+   "use": {
+    "when": "Pendant une embuscade ou un engagement depuis le brouillard de guerre.",
+    "why": "Lancer l'ultime depuis le brouillard de guerre surprend l'adversaire et garantit le combo avec Q3.",
+    "who": "Joueur de Yone.",
+    "how": [
+     "Te positionner hors de vue dans le brouillard de guerre.",
+     "Lancer ton ultime (R) sur l'ennemi.",
+     "Enchaîner immédiatement avec ton Q3 pour maintenir le contrôle."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le combo d'initiation depuis le brouillard de guerre est fidèle à la citation et fournit des consignes d'action claires."
+   },
+   "published": "2026-10-05",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-OTibNKviq3g-3",
+   "claim": "Selon Mysteriaslol : en milieu de partie, exercer une pression de push sur la voie du bas attire les adversaires et permet à son équipe de lancer le Baron Nashor.",
+   "champions": [
+    "Yone"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[18:11]",
+     "lang": "en",
+     "passage": "What we're going to do is we're going to push out bot and then we're going to tell my team to start Baron...",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "1071-1131s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-OTibNKviq3g",
+     "locator": "[18:25]",
+     "lang": "en",
+     "passage": "So I'm going to pressure bot, and we can then pressure Nash."
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser la botlane en mid game avec Yone et demander à ton équipe de démarrer le Nashor.",
+   "observe": "La réaction des adversaires qui doivent envoyer un joueur en défense pendant que ton équipe prend l'objectif.",
+   "use": {
+    "when": "En mid/late game lorsque le Baron Nashor est disponible.",
+    "why": "Créer de la pression sur la voie opposée force une réponse adverse et libère l'accès au Baron Nashor.",
+    "who": "Joueur de Yone en side lane.",
+    "how": [
+     "Pousser la vague de sbires loin sur la voie du bas.",
+     "Signaler à ton équipe de lancer le Baron Nashor dès la réaction adverse.",
+     "Temporiser sur la ligne pour fixer les ennemis attirés par ta pression."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le principe de créer de la pression sur la voie opposée au Baron Nashor est une règle générale de macro-jeu qui ne dépend pas du kit de Yone."
+   },
+   "published": "2026-10-05",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-2VobE-yvSsA-1",
+   "claim": "Selon Kyan : pour progresser efficacement, concentre-toi sur la correction de quelques erreurs cruciales plutôt que d'essayer de corriger chaque petite imperfection de ton jeu.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Dépend de la capacité du coach ou du joueur à identifier ce qui est réellement crucial."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2VobE-yvSsA",
+     "locator": "[05:29]",
+     "lang": "en",
+     "passage": "My goal as a coach and my vision for coaches other than me is that when you coach someone, you should analyze the crucial mistakes and not all the mistakes. You don't even have to say all the mistakes. You have to ignore all the mistakes, look at the crucial ones, and explain those to the player in question",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "309-369s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lors de ta prochaine analyse de replay, identifie seulement les 3 erreurs qui ont eu le plus d'impact négatif sur la partie et ignore le reste.",
+   "observe": "",
+   "use": {
+    "when": "lorsque tu analyses tes propres parties ou que tu reçois un coaching",
+    "why": "Vouloir tout corriger à la fois mène à une surcharge d'informations et à une démotivation, rendant l'apprentissage impossible.",
+    "who": "Tout joueur cherchant à s'améliorer sans se sentir submergé.",
+    "how": [
+     "Identifie les erreurs les plus graves de ta partie",
+     "Ignore les micro-erreurs sans impact majeur",
+     "Travaille uniquement sur ces points prioritaires lors de tes prochaines parties"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la méthodologie de coaching décrite par l'auteur pour éviter la surcharge cognitive."
+   },
+   "published": "2026-03-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-2VobE-yvSsA-3",
+   "claim": "Selon Kyan : assure-toi d'avoir accompli tes responsabilités quotidiennes (travail, sport, corvées) avant de jouer pour pouvoir te concentrer réellement sur ton amélioration sans être frustré par une défaite.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "tous",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2VobE-yvSsA",
+     "locator": "[14:45]",
+     "lang": "en",
+     "passage": "If you lose, you can learn more out of it than when you win a game. But if you're constantly like, oh, I need to win, I need to win, because otherwise my time is wasted, like if I postpone my homework or my gym session, I need to get LP.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "865-925s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Établis une liste de 2 ou 3 tâches prioritaires à accomplir avant de t'autoriser à lancer ta première partie de la journée.",
+   "observe": "",
+   "use": {
+    "when": "avant de lancer ta session de jeu",
+    "why": "Si tu reportes des tâches importantes, tu ressentiras le besoin absolu de gagner pour 'rentabiliser' ton temps, ce qui empêche d'apprendre sereinement de tes erreurs.",
+    "who": "Tout joueur sujet à la frustration ou au tilt lié à la sensation de perdre son temps.",
+    "how": [
+     "Termine tes devoirs ou tes tâches ménagères",
+     "Fais ta séance de sport si prévue",
+     "Lance League seulement une fois l'esprit libre"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil de préparation mentale est bien étayé par les propos de l'auteur sur la gestion de la frustration et l'apprentissage."
+   },
+   "published": "2026-03-28",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-lkyjEl_Kupk-1",
+   "claim": "Selon Kyan : en teamfight, ignore les cibles tanky comme Cho'Gath ou les supports comme Thresh si les menaces principales et les carrys adverses (Jhin, Vayne, Aatrox) sont à portée, afin d'optimiser tes dégâts et de neutraliser les sources de dégâts ennemis.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "teamfight",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "tu joues un champion infligeant de gros dégâts aux cibles fragiles",
+    "les carrys ennemis sont présents dans le combat"
+   ],
+   "limits": [
+    "les exemples sont basés sur le gameplay de Vladimir"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-lkyjEl_Kupk",
+     "locator": "[10:50]",
+     "lang": "en",
+     "passage": "What is my job? Is it to hit this Aatrox? No. My job is to, if I'm fat, to hit the strongest enemy team members, but first and foremost the backline. I'm very good at one-shotting squishies, right? So Jhin is just a free kill.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "630-690s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Vladimir (exemple)",
+    "Cho'Gath (exemple)",
+    "Aatrox (exemple)",
+    "Jhin (exemple)",
+    "Thresh (exemple)",
+    "Vayne (exemple)"
+   ],
+   "action": "Dans ton prochain teamfight, identifie les carrys adverses et ignore les tanks ou supports si les cibles prioritaires sont accessibles.",
+   "observe": "Observe si tu perds du temps à infliger des dégâts aux tanks au lieu d'éliminer les carrys.",
+   "use": {
+    "when": "un teamfight éclate et tu disposes de tes sorts pour cibler la backline ennemie",
+    "why": "Frapper les tanks ne suffit pas à gagner le combat si les carrys adverses éliminent ton équipe sans être inquiétés.",
+    "who": "tout joueur cherchant à optimiser ses choix de cibles en combat",
+    "how": [
+     "Identifie le carry ou la menace principale ennemie avant ou au début du combat",
+     "Ignore les tanks ou les champions de soutien résistants sauf s'ils bloquent directement l'accès",
+     "Utilise tes sorts de mobilité ou de burst pour éliminer rapidement les cibles prioritaires"
+    ],
+    "notWhen": "Ne fonce pas dans la backline si tes sorts sont en recharge ou si tu t'exposes à une mort instantanée sans soutien."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle au passage de la transcription, le contexte d'usage est complet et le conseil de ciblage en teamfight est un principe macro intemporel."
+   },
+   "published": "2026-03-20",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt--bjCJngt144-1",
+   "claim": "Le sort Q de Zaahen est un modificateur d'auto-attaque incancelable qui donne de la portée et dont la deuxième activation projette l'adversaire en l'air.",
+   "champions": [
+    "Zaahen"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "15.23"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Zaahen/Q"
+   ],
+   "conditions": [
+    "utiliser la compétence Q"
+   ],
+   "limits": [],
+   "nature": "officiel",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "01:19",
+     "lang": "pt",
+     "passage": "O que cê não sabe é que, como o Q é um modificador de autoataque, ele se torna incancelável, nem se o seu adversário flashar ele deixa de levar.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "59-119s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Camille (exemple)"
+   ],
+   "action": "Utilise ton Q pour toucher l'adversaire même s'il utilise son Flash grâce à sa propriété d'auto-attaque modifiée.",
+   "observe": "L'application des dégâts du Q malgré le déplacement de l'adversaire.",
+   "use": {
+    "when": "lorsque l'adversaire tente d'échapper au combat avec un Flash",
+    "why": "le Q est un modificateur d'auto-attaque incancelable",
+    "who": "Zaahen",
+    "how": [
+     "Active le Q de Zaahen",
+     "Lance l'attaque renforcée sur l'ennemi en fuite"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Unité correcte et bien appuyée par les citations concernant le sort Q."
+   },
+   "published": "2025-12-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt--bjCJngt144-2",
+   "claim": "Le sort E de Zaahen inflige plus de dégâts avec la pointe de sa lame et peut traverser certaines parois fines, mais il nécessite de lancer d'abord le Flash puis le E pour que la compétence fonctionne correctement.",
+   "champions": [
+    "Zaahen"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "15.23"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Zaahen/E",
+    "summoner:Flash"
+   ],
+   "conditions": [
+    "utiliser la compétence E"
+   ],
+   "limits": [],
+   "nature": "officiel",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "02:06",
+     "lang": "pt",
+     "passage": "O E faz ele dar um dash e girar a lança. E assim como o Q do Darius, ele dá mais dano na pontinha sem braba.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "106-166s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "02:48",
+     "lang": "pt",
+     "passage": "E se você for usar o Flash, tem que dar Flash primeiro e E depois, porque se você usar o E primeiro e depois Flash, a sua habilidade some. Não tem animação, não dá dano, ela simplesmente desaparece."
+    }
+   ],
+   "mentions": [
+    "Darius (exemple)"
+   ],
+   "action": "Flash d'abord puis utilise ton E pour éviter que la compétence ne disparaisse sans effet.",
+   "observe": "La disparition de l'animation du E si le Flash est utilisé après.",
+   "use": {
+    "when": "lorsque tu combines le Flash et le E pour surprendre un ennemi ou franchir un obstacle",
+    "why": "utiliser le E en premier fait disparaître la compétence",
+    "who": "Zaahen",
+    "how": [
+     "Utilise le sort d'invocateur Flash",
+     "Enchaîne immédiatement avec le E"
+    ],
+    "notWhen": "N'utilise jamais le E avant le Flash lors de cette association de sorts."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Unité précise sur l'utilisation du E et l'ordre d'association avec le Flash."
+   },
+   "published": "2025-12-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt--bjCJngt144-3",
+   "claim": "Pendant l'incantation de l'ultime de Zaahen, il est insensible aux contrôles de foule (CC) et bénéficie d'une réduction de dégâts, y compris ceux des tourelles.",
+   "champions": [
+    "Zaahen"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "15.23"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Zaahen/R"
+   ],
+   "conditions": [
+    "lancer l'ultime R"
+   ],
+   "limits": [],
+   "nature": "officiel",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "03:06",
+     "lang": "pt",
+     "passage": "Enquanto ele tá subindo, ele recebe só metade do dano. Quando ele cai, ele recupera a vida, então é uma habilidade muito poderosa pra você usar na TF.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "166-226s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "03:44",
+     "lang": "pt",
+     "passage": "Enquanto ele tá conjurando a ultimate, ele não toma CC, então o dragão não empurra ele. Adeus ultimate do Malphite.",
+     "mentionOnly": true
+    },
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "03:53",
+     "lang": "pt",
+     "passage": "E a ult tem redução de dano, até o dano da torre é reduzido."
+    }
+   ],
+   "mentions": [
+    "Malphite (exemple)"
+   ],
+   "action": "Utilise l'ultime de Zaahen pour esquiver les contrôles de foule et réduire les dégâts subis en combat d'équipe ou sous tourelle.",
+   "observe": "L'absence de déplacement ou de stun par les effets ennemis pendant l'ascension de l'ultime.",
+   "use": {
+    "when": "en combat d'équipe ou lors d'un échange sous tourelle où l'ennemi lance un contrôle de foule",
+    "why": "la compétence immunise contre les CC et réduit les dégâts de moitié pendant la montée",
+    "who": "Zaahen",
+    "how": [
+     "Appuie sur R pour lancer l'ultime face à un contrôle ennemi imminent"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Fidèle aux passages décrivant les propriétés défensives de l'ultime de Zaahen."
+   },
+   "published": "2025-12-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt--bjCJngt144-4",
+   "claim": "Selon QUE AULA! : la Force de la Trinité est un meilleur premier objet pour Zaahen que le Ciel Déchiré car elle offre plus de dégâts, de vitesse d'attaque, de mobilité et fluidifie les combos.",
+   "champions": [
+    "Zaahen"
+   ],
+   "roles": [
+    "top",
+    "all"
+   ],
+   "themes": [
+    "build"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "15.23"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Force de la Trinité",
+    "item:Ciel déchiré"
+   ],
+   "conditions": [
+    "acheter les objets de départ"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--bjCJngt144",
+     "locator": "04:28",
+     "lang": "pt",
+     "passage": "Se você builda Trindade, você dá mais dano, tem mais velocidade de ataque, tem mais mobilidade, tem praticamente o mesmo tanto de vida, o item custa quase a mesma coisa e olha o tanto que deixa seus combos mais fluidos. Então se for buildar ele, faça a Trindade primeiro e depois Céu Dividido.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "248-308s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Achète la Force de la Trinité en premier objet sur Zaahen au lieu du Ciel Déchiré.",
+   "observe": "La fluidité des combos et les statistiques de dégâts et de vitesse d'attaque.",
+   "use": {
+    "when": "lors de la phase d'achats des premiers composants d'objets",
+    "why": "la Trinité procure plus de dégâts, de vitesse d'attaque, de mobilité et de fluidité pour un coût équivalent",
+    "who": "Zaahen",
+    "how": [
+     "Achète la Force de la Trinité comme premier objet achevé",
+     "Enchaîne avec le Ciel Déchiré en second"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Avis présenté de manière claire et appuyé sur les arguments de l'auteur concernant les objets."
+   },
+   "published": "2025-12-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-27T06:12:14.375Z"
+ "updatedAt": "2026-12-27T22:30:40.686Z"
 }

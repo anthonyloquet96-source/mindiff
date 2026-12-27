@@ -144739,7 +144739,1154 @@
    },
    "version": 1,
    "firstSeen": "2026-12-26"
+  },
+  {
+   "id": "u-ai-yt-900qOkWTUKE-1",
+   "claim": "Selon Makkro : face à Tryndamere, rusher le Présage de Randuin est une option viable mais pas optimale (« best in slot ») s'il achète l'Hydre vorace en premier objet, car il ne dispose alors que des 50 % de coup critique de son passif.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Tryndamere"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Présage de Randuin",
+    "item:Hydre vorace",
+    "champion:Tryndamere"
+   ],
+   "conditions": [
+    "Tryndamere construit l'Hydre vorace en premier objet complet"
+   ],
+   "limits": [
+    "Avis émis en partie classée au patch 14.1, dépendant de l'équilibrage des objets de dégâts et d'armure de cette période."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-900qOkWTUKE",
+     "locator": "[01:52]",
+     "lang": "en",
+     "passage": "Randuin's is fine versus Trynda, but if he goes Ravinous Hydra for his first item, he'll only have 50% crit, so it's fine, but it's not, you know, best in slot. Like right now I don't know what the fuck he's building.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "92-152s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifie les composants achetés par Tryndamere lors de ses premiers retours en base avant de décider d'acheter le Présage de Randuin en premier objet.",
+   "observe": "L'équipement et les composants de Tryndamere dans le tableau des scores.",
+   "use": {
+    "when": "Sur la voie du haut en tank contre Tryndamere, au moment de décider de son premier objet d'armure complet.",
+    "why": "Si Tryndamere part sur l'Hydre vorace au lieu d'un objet de coup critique, il ne dispose que du taux de coup critique de sa jauge de fureur (50 %), ce qui limite la valeur relative de la réduction des critiques de Randuin.",
+    "who": "Joueur de tank sur la voie du haut affrontant Tryndamere.",
+    "how": [
+     "Consulte le tableau des scores pour repérer si Tryndamere prépare l'Hydre vorace.",
+     "Si l'Hydre vorace est commencée, retarde ou réévalue l'achat immédiat du Présage de Randuin par rapport à d'autres choix d'armure."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le raisonnement repose sur l'état des objets et l'équilibrage au patch 14.1, antérieur au patch courant 26.24."
+   },
+   "published": "2026-10-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-900qOkWTUKE-2",
+   "claim": "Selon Makkro, le Présage de Randuin offre une grande rentabilité défensive face à une composition adverse comportant deux utilisateurs de coups critiques.",
+   "champions": [],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Présage de Randuin"
+   ],
+   "conditions": [
+    "Présence d'au moins deux champions axés sur les coups critiques dans l'équipe ennemie"
+   ],
+   "limits": [
+    "Avis rétrospectif formulé en fin de partie après avoir encaissé 100k dégâts mitigés."
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-900qOkWTUKE",
+     "locator": "[11:26]",
+     "lang": "en",
+     "passage": "30k damage done, self-mitigated 100k, goddamn. Randuin's was so good here, man. Double crit, double crit, double crit. I probably should have gotten Kaenic a bit sooner, though.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "666-726s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Priorise l'achat du Présage de Randuin lorsque deux menaces adverses (ex: toplaner et carry AD) s'équipent d'objets de coup critique.",
+   "observe": "Le nombre de carrys adverses orientés coup critique dans la composition ennemie.",
+   "use": {
+    "when": "En phase de regroupement ou en mid game lorsque la composition adverse comporte au moins deux utilisateurs de coups critiques.",
+    "why": "La réduction des dégâts de coup critique apportée par le passif du Présage de Randuin s'applique contre de multiples sources de dégâts majeures dans les combats d'équipe.",
+    "who": "Joueur de tank sur la voie du haut.",
+    "how": [
+     "Identifie si au moins deux adversaires construisent des coups critiques.",
+     "Achète le Présage de Randuin pour maximiser les dégâts auto-mitigés en teamfight."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "une-partie",
+     "sur-generalisation"
+    ],
+    "why": "L'unité transforme une simple exclamation rétrospective sur les dégâts mitigés d'une seule partie au patch 14.1 en recommandation générale de build."
+   },
+   "published": "2026-10-15",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-kofGK1Z07k4-2",
+   "claim": "Selon Makkro : l'utilisation du sort d'invocateur Fatigue (Exhaust), bien que non standard sur Ornn top, permet de reduire le burst adverse au niveau 6 et de remporter des duels serres avec l'aide des Biscuits.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "spell:Fatigue",
+    "rune:Livraison de biscuits"
+   ],
+   "conditions": [
+    "Avoir Fatigue en sort d'invocateur",
+    "Avoir la rune Livraison de biscuits"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-kofGK1Z07k4",
+     "locator": "[15:29] (parole)",
+     "lang": "en",
+     "passage": "The Exhaust was so clutch. I mean, he was level 6 somehow. How the fuck is he level 6? That level 6 got a bit scary. Thankfully I had E and cookies.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "909-969s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement que le sort Fatigue est non standard sur Ornn top."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser Fatigue lors de l'engagement adverse au niveau 6 pour réduire son burst.",
+   "observe": "Le déclenchement du burst adverse.",
+   "use": {
+    "when": "L'adversaire passe niveau 6 et tente un All-in sur toi.",
+    "why": "La Fatigue réduit les dégâts subis pendant que les biscuits offrent une régénération immédiate nécessaire pour survivre au burst initial.",
+    "who": "Joueur d'Ornn utilisant un setup de sorts d'invocateur défensif.",
+    "how": [
+     "Lancer Fatigue sur l'adversaire dès son engagement",
+     "Consommer un biscuit si les PV sont bas",
+     "Répliquer avec le combo de sorts"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "contexte-manquant"
+    ],
+    "why": "L'unite omet de preciser que l'utilisation de Fatigue (Exhaust) est un choix de sort d'invocateur non standard et situationnel pour Ornn au top."
+   },
+   "published": "2026-10-14",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-kofGK1Z07k4-4",
+   "claim": "Selon Makkro : les champions infligeant d'importants dégâts bruts (true damage) sont les contres les plus efficaces contre Ornn.",
+   "champions": [
+    "Ornn"
+   ],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "matchup"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-kofGK1Z07k4",
+     "locator": "[00:00] (parole)",
+     "lang": "en",
+     "passage": "lot of true damage. This counters me, this counters me, this counters me.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "0-40s",
+      "said": true,
+      "supported": true,
+      "gap": "L'explication technique sur le fonctionnement des dégâts bruts par rapport aux statistiques d'Ornn n'est pas formulée par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "",
+    "why": "",
+    "who": "Tout joueur cherchant à comprendre les faiblesses structurelles d'Ornn.",
+    "how": [],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Principe structurel intemporel concernant la faiblesse naturelle des tanks face aux degats bruts, independant de l'equilibrage precis du patch."
+   },
+   "published": "2026-10-14",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-ZD8UBEmCYxs-1",
+   "claim": "Selon KRUGZ : zac peut effectuer un nettoyage complet de la jungle en environ 2 minutes 43 secondes en optimisant l'utilisation de ses compétences, notamment en regroupant le Blue buff et le Gromp avec son A.",
+   "champions": [
+    "Zac"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Zac/A",
+    "Zac/passive"
+   ],
+   "conditions": [
+    "Utilisation optimale des compétences",
+    "Ramassage systématique des fragments de matière"
+   ],
+   "limits": [
+    "Vidéo courte sans explications vocales",
+    "Basé sur une démonstration visuelle échantillonnée"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-ZD8UBEmCYxs",
+     "locator": "00:00",
+     "lang": "tr",
+     "passage": "ZAC JUNGLE CLEAR 2.43",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "0-40s",
+      "said": true,
+      "supported": true,
+      "gap": "La raison d'atteindre le niveau 4 pour un gank ou un objectif n'est pas explicitement formulée dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-ZD8UBEmCYxs",
+     "locator": "00:02 - 00:05",
+     "lang": "tr",
+     "passage": "Zac attaque le Blue buff. [...] commence à attirer le Gromp avec son A (Stretching Strikes)."
+    },
+    {
+     "content": "c-yt-ZD8UBEmCYxs",
+     "locator": "00:36",
+     "lang": "tr",
+     "passage": "Zac élimine le camp des Krugs et atteint le niveau 4 (LEVEL UP!)."
+    }
+   ],
+   "mentions": [],
+   "action": "Réaliser le clear complet de Zac en 2:43 en regroupant le Bleu et le Gromp avec le A.",
+   "observe": "",
+   "use": {
+    "when": "Premier nettoyage de la jungle dès l'apparition des monstres au niveau 1.",
+    "why": "",
+    "who": "Zac jungle",
+    "how": [
+     "Lier le Blue buff et le Gromp avec le A (Étirements) pour les combattre simultanément.",
+     "Ramasser les fragments de matière pour la régénération et la réduction des délais de récupération.",
+     "Se déplacer vers le camp suivant (Loups, Corbeaux, Rouge, Krugs) tout en achevant le camp actuel."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le timing de 2:43 est ambigu (durée totale ou temps en jeu) et provient d'une démonstration unique lue par IA sans confirmation humaine du chronomètre in-game."
+   },
+   "published": "2026-10-13",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-1",
+   "claim": "Selon Coach Kirei : si tu as la certitude que le jungler adverse commence au top et n'a pas de vision sur ton côté bas, tu peux faire tes Loups puis envahir directement son côté bas pour voler ses camps.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "matchup": {
+    "vs": "Lee Sin"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Certitude du start adverse au top",
+    "Absence de balises de vision adverse dans ta jungle bot"
+   ],
+   "limits": [
+    "Dépend de la capacité de ton champion à envahir tôt"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "00:43",
+     "lang": "en",
+     "passage": "So here, right? I'm going to do Wolves into his bot side. Because I do know for almost for sure, he's starting top side. And I think he didn't ward my bot side. And because he didn't ward my bot side, right? I can just invade it and take it.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "23-83s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Fais tes Loups puis fonce voler le Red ou les Krugs adverses si tu sais que le jungler est au Top.",
+   "observe": "Position de départ du jungler adverse",
+   "use": {
+    "when": "En début de partie, tu sais que l'adversaire a commencé à l'opposé et n'a pas de vision sur ton entrée de jungle.",
+    "why": "Cela crée un décalage de jungle (jungle gap) dès la première minute en privant l'adversaire de ses ressources.",
+    "who": "Jungler (Lillia ici) capable de vider les camps rapidement.",
+    "how": [
+     "Commence par tes Loups",
+     "Dirige-toi immédiatement dans la jungle bot adverse",
+     "Vole ses camps (Red, Krugs)"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Cette stratégie d'invasion spécifique repose sur une lecture précise de la position adverse dans cette partie unique."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-2",
+   "claim": "Selon Coach Kirei : il est souvent préférable de synchroniser le cycle de tes propres camps plutôt que de contester le Carapateur de 5:30, afin d'optimiser ton tempo pour les prochains objectifs.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "05:34",
+     "lang": "en",
+     "passage": "And you see the bot Crab? I don't really care about this Crab. And yes, I can get this Crab, but I don't care about it. Because I'd much rather recycle my own camps than do the Crab there and get a good base timer for the objective.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "314-374s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ignore le Carapateur si tes camps réapparaissent et que tu as besoin d'un timing de rappel pour un objectif.",
+   "observe": "Temps de réapparition de tes camps vs apparition du Carapateur",
+   "use": {
+    "when": "Tes camps sont disponibles ou vont réapparaître alors qu'un Carapateur est présent, et un objectif (Dragon/Hérault) arrive bientôt.",
+    "why": "Recycler tes camps immédiatement assure un meilleur tempo et un meilleur timing de rappel que de perdre du temps sur un Carapateur.",
+    "who": "Jungler orienté farm et tempo.",
+    "how": [
+     "Ignore le Carapateur",
+     "Vide tes propres camps en priorité",
+     "Prends ton rappel pour l'objectif suivant"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-gestion du tempo classique pour les junglers de farm, bien étayé par le passage."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-3",
+   "claim": "Selon Coach Kirei : avec Lillia, évite de chercher des combats si ton ultime n'est pas disponible, car elle dépend de ce sort pour sécuriser des kills ou survivre.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Lillia/R"
+   ],
+   "conditions": [
+    "Ultime en récupération"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "05:14",
+     "lang": "en",
+     "passage": "And because I don't have ultimate, right, I don't want to look for a fight here. It's that simple. No ult, no fight.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "294-354s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur n'explicite pas la raison de la dépendance à l'ultime et ne suggère pas de pinguer ses alliés."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Refuse les escarmouches et concentre-toi sur le farm quand ton R est en CD.",
+   "observe": "Délai de récupération de l'ultime",
+   "use": {
+    "when": "Ton ultime est en cours de rechargement et une opportunité de combat se présente.",
+    "why": "",
+    "who": "Joueur de Lillia",
+    "how": [
+     "Vérifie le CD de ton ultime",
+     "Ping tes alliés pour signaler que tu ne veux pas combattre",
+     "Continue de vider tes camps"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'auteur dit qu'il ne veut pas chercher de combat 'ici' (contexte précis), l'unité en fait une règle systématique trop rigide."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-4",
+   "claim": "Selon Coach Kirei : en tant que jungler, si tes alliés sont dans une situation perdante ou font une erreur de positionnement, laisse-les mourir plutôt que de mourir avec eux.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "survie",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "06:42",
+     "lang": "en",
+     "passage": "The thing is that as a jungler... if your support's top lane and your bot lane is losing like this, let them. Just don't die. The worst thing that can happen is that... you die together with your teammates. That is literally the worst thing that can happen. Just leave them be.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "382-442s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil ajoute des précisions sur les primes ou les stacks et sur les conséquences de la mort (ressources, tempo) qui ne sont pas mentionnées par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Abandonne un allié condamné pour préserver ton avantage.",
+   "observe": "Positionnement des alliés et nombre d'ennemis",
+   "use": {
+    "when": "Tes alliés sont mal positionnés ou engagés dans un combat perdu d'avance.",
+    "why": "",
+    "who": "Jungler (particulièrement si tu as une prime sur ta tête ou des stacks)",
+    "how": [
+     "Évalue les chances de survie",
+     "Si le combat est perdu, recule immédiatement",
+     "Ne tente pas un sauvetage désespéré"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil fondamental de survie en jungle pour éviter de transformer une erreur alliée en catastrophe d'équipe."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-5",
+   "claim": "Selon Coach Kirei : l'objet Torche noire est recommandé sur Lillia contre des compositions sans assassins, car il accélère le clean de la jungle grâce au mana et à la réduction de délai.",
+   "champions": [
+    "Lillia"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Torche noire"
+   ],
+   "conditions": [
+    "Absence d'assassin en face"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "08:09",
+     "lang": "en",
+     "passage": "And that's why I like Blackfire Torch against champs that don't have much threat, because I'm not playing against an assassin. And having more cooldown reduction and mana, it makes clearing a lot faster.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "469-529s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Achète la Torche noire en premier ou deuxième objet si l'équipe adverse n'a pas de gros burst.",
+   "observe": "Composition adverse (présence d'assassins ou non)",
+   "use": {
+    "when": "Tu joues Lillia et l'équipe adverse est composée de champions avec peu de menace de burst immédiat.",
+    "why": "Le mana et la CDR permettent de vider les camps beaucoup plus vite et d'avoir un meilleur tempo sur la carte.",
+    "who": "Lillia jungle",
+    "how": [
+     "Analyse la menace adverse au shop",
+     "Privilégie la Torche noire pour le farm et la CDR si possible"
+    ],
+    "notWhen": "Si tu joues contre des assassins qui peuvent te burst (ex: Kha'Zix, Zed)."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Logique d'optimisation du build cohérente avec les statistiques de l'objet et le kit de Lillia."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-6",
+   "claim": "Selon Coach Kirei : lors d'une invasion, il est parfois stratégique de laisser un camp adverse (comme les Krugs) pour forcer l'adversaire à avoir des temps de réapparition incohérents tout au long de la partie.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "11:39",
+     "lang": "en",
+     "passage": "And not taking his Golems actually has another benefit, which is that if he takes his Golems, his Raptors and Golems are going to be respawning at a very weird time the entire game, which is huge. So sometimes it's better to not take enemy camps to have that.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-27",
+      "window": "679-739s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisse un petit camp lors d'une invasion pour désynchroniser le pathing adverse.",
+   "observe": "Temps restant avant le prochain objectif",
+   "use": {
+    "when": "Tu as envahi la jungle adverse et volé plusieurs camps, mais tu dois partir pour un objectif ou un rappel.",
+    "why": "Cela crée un décalage dans les réapparitions des camps adverses, rendant son prochain passage en jungle inefficace.",
+    "who": "Jungler effectuant un counter-jungle.",
+    "how": [
+     "Prends les camps majeurs (Buff, Raptors)",
+     "Laisse les Krugs (Golems) intacts",
+     "Pars sécuriser un objectif ou défendre ta propre jungle"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique avancée de counter-jungle pour perturber le pathing adverse sur le long terme."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-7",
+   "claim": "Selon Coach Kirei : quand tes laners jouent de manière très agressive et avancée, privilégie le regroupement avec eux plutôt que de vider tes propres camps pour pouvoir intervenir immédiatement.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Laners en position de sur-extension agressive"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "14:38",
+     "lang": "en",
+     "passage": "Instead of taking my wolves, right, I'm going to go straight towards the enemy camps, because if there's any fight here and my laners are playing aggressive, I can join them. You don't want to take your own camps when your laners are playing this far up.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "858-918s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Déplace-toi vers tes alliés avancés au lieu de finir ton camp de jungle.",
+   "observe": "Position des alliés sur la minimap",
+   "use": {
+    "when": "Tes alliés poussent fort sous la tour adverse ou cherchent un combat alors que tu as des camps disponibles.",
+    "why": "Être présent pour transformer une agression en victoire ou sauver tes alliés est plus rentable que de finir un camp de Loups.",
+    "who": "Jungler",
+    "how": [
+     "Regarde la minimap",
+     "Si tes alliés sont très avancés, abandonne ton camp actuel",
+     "Dirige-toi vers la zone de combat potentiel pour faire du 'hovering'"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle de macro essentielle sur la priorité de l'assistance aux alliés agressifs par rapport au farm personnel."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-89VHUJT-p2Q-8",
+   "claim": "Selon Coach Kirei : dans certaines situations sous Baron, il peut être efficace que le jungler couvre le Mid pendant que l'ADC met la pression sur une lane latérale si cela permet de diviser la pression adverse.",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "bottom"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "synergy": {
+    "with": [
+     "Jinx"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:Baron Nashor"
+   ],
+   "conditions": [
+    "Possession du buff Baron Nashor"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-89VHUJT-p2Q",
+     "locator": "19:16",
+     "lang": "en",
+     "passage": "But me covering mid, Jinx pushing top lane, that's the best macro play you can do.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-27",
+      "window": "1136-1196s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Jinx (exemple)"
+   ],
+   "action": "Ping ton ADC pour qu'il aille sur une lane latérale pendant que tu gères le mid sous Baron.",
+   "observe": "Position des vagues de sbires",
+   "use": {
+    "when": "Votre équipe a le Baron et cherche à finir la partie.",
+    "why": "Cela permet de diviser la pression adverse et d'assurer que l'ADC est en sécurité tout en avançant les vagues.",
+    "who": "Jungler et ADC",
+    "how": [
+     "Envoie l'ADC sur la lane la plus sûre (souvent le Top)",
+     "Reste au Mid pour nettoyer les vagues et couvrir les rotations",
+     "Utilise le buff pour assiéger les tours"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation",
+     "contexte-manquant"
+    ],
+    "why": "L'envoi de l'ADC en side lane sous Baron est une exception (souvent l'inverse) liée ici à la sécurité de Jinx et la mobilité de Lillia."
+   },
+   "published": "2026-10-12",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-27",
+   "validity": {
+    "checkedAt": "2026-12-27",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-27",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-27"
   }
  ],
- "updatedAt": "2026-12-26T22:09:01.263Z"
+ "updatedAt": "2026-12-27T06:12:14.375Z"
 }

@@ -147702,7 +147702,298 @@
    },
    "version": 1,
    "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-2upb92ZmDZ8-1",
+   "claim": "Selon GameLeap LoL Challenger Guides : sur la toplane, Vayne punit les colosses et duellistes de mêlée grâce à sa portée, ses réinitialisations de distance avec Roulade et Condamnation, à condition de ne pas concéder de morts sur des ganks adverses.",
+   "champions": [
+    "Vayne"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.9"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Vayne/Q",
+    "Vayne/E"
+   ],
+   "conditions": [
+    "Jouer contre des champions de mêlée agressifs qui avancent en ligne droite",
+    "Ne pas mourir sur des ganks"
+   ],
+   "limits": [
+    "Dépend de la capacité du joueur à bien kiter et gérer son espacement"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2upb92ZmDZ8",
+     "locator": "[00:51]",
+     "lang": "en",
+     "passage": "The ability to create space with Condemn and Tumble in and out of fighting range is truly annoying for these toplane juggernauts to deal with. Vayne matches their strong early game by having a range advantage over them and also by outscaling them if played properly, which means not dying to ganks.",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-28",
+      "window": "31-91s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Darius (exemple)",
+    "Camille (exemple)",
+    "Mordekaiser (exemple)",
+    "Fiora (exemple)"
+   ],
+   "action": "En phase de lane contre un colosse de mêlée, garder Condamnation et Roulade pour briser ses tentatives de rapprochement tout en maintenant un harcèlement à distance.",
+   "observe": "L'adversaire ne parvient pas à atteindre le corps-à-corps sans gaspiller ses sorts d'invocateur.",
+   "use": {
+    "when": "Sur la toplane face à des colosses comme Darius, Camille, Mordekaiser ou Fiora qui cherchent à foncer au corps-à-corps.",
+    "why": "Vayne neutralise leur puissance de début de partie grâce à son avantage de portée et les surclasse au fil du temps si elle survit aux ganks.",
+    "who": "Toplaners jouant Vayne en contre-choix contre des colosses de mêlée.",
+    "how": [
+     "Exploiter l'avantage de portée dès les premiers niveaux pour harceler le vis-à-vis.",
+     "Utiliser Roulade pour reculer ou esquiver lorsqu'il tente d'avancer.",
+     "Repousser avec Condamnation dès qu'il tente de combler la distance."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "Le conseil dépend de l'équilibrage et de la méta du patch 14.9, antérieur à la version actuelle du jeu."
+   },
+   "published": "2024-05-10",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-2upb92ZmDZ8-2",
+   "claim": "Selon GameLeap LoL Challenger Guides : sur la toplane, Urgot retourne l'initiative des champions qui foncent sur lui en absorbant leur contrôle de foule ou en les projetant grâce au délai d'activation de son E (Mépris).",
+   "champions": [
+    "Urgot"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.9"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Urgot/E"
+   ],
+   "conditions": [
+    "L'adversaire engage avec un dash, Fantôme ou Saut éclair"
+   ],
+   "limits": [
+    "Repose sur le timing du joueur pour buffériser le contrôle de foule"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2upb92ZmDZ8",
+     "locator": "[01:21]",
+     "lang": "en",
+     "passage": "When the enemy Ghosts, Flashes, or dashes in, Urgot is ready to either buffer the CC with his E or dash right in to flip them and turn their engage onto its head. Yet again, being ranged is a key advantage to beating the toplane titans, but at the end of the day, it's all about individual player skill",
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2026-12-28",
+      "window": "61-121s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E (Mépris) au moment exact où l'ennemi enclenche son dash ou son sort de contrôle pour annuler son effet et le projeter en arrière.",
+   "observe": "L'engagement ennemi est interrompu et l'adversaire se retrouve retourné dans ta vague ou à portée de tes tirs passifs.",
+   "use": {
+    "when": "Sur la toplane lorsqu'un champion adverse utilise un dash, Fantôme ou Saut éclair pour te sauter dessus.",
+    "why": "Le délai d'incantation du E permet de buffériser les contrôles de foule et de renverser immédiatement le sens du duel.",
+    "who": "Joueurs d'Urgot toplane affrontant des champions à fort potentiel d'engagement.",
+    "how": [
+     "Anticiper l'utilisation d'un sort de déplacement ou d'accélération adverse.",
+     "Lancer Mépris (E) dès le déclenchement de l'engagement ennemi.",
+     "Profiter de la projection pour enchaîner le combat avec un avantage de positionnement."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "La mécanique de buffer d'Urgot et la méta des toplaners datent du patch 14.9 et doivent être révalidées sur le patch courant."
+   },
+   "published": "2024-05-10",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-2upb92ZmDZ8-3",
+   "claim": "Selon GameLeap LoL Challenger Guides : en midlane contre des mages de poussée rapide (Aurelion Sol, Twisted Fate), Tristana peut forcer des all-ins faciles dès qu'ils consomment leur sort principal de vague, en s'équipant d'un Sceptre vampirique pour régénérer sa vie.",
+   "champions": [
+    "Tristana"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane",
+    "build"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.9"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Tristana/W",
+    "item:Sceptre vampirique"
+   ],
+   "conditions": [
+    "Le mage adverse a utilisé sa compétence clé de waveclear (comme le Trou noir d'Aurelion Sol ou la carte rouge de Twisted Fate)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2upb92ZmDZ8",
+     "locator": "[02:24]",
+     "lang": "en",
+     "passage": "A simple but extremely effective tip for Tristana mid players is to simply buy Vamp Scepter just to get that little bit of lifesteal versus these waveclear mages, as you will need the healing to stay at high health, thus allowing you to keep on forcing all-ins.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-28",
+      "window": "124-184s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-2upb92ZmDZ8",
+     "locator": "[02:48]",
+     "lang": "en",
+     "passage": "Simply wait for the titan mid to use its waveclear ability, such as Aurelion Sol's E or Twisted Fate's red card, to jump in, and that ability being down for them means an easy trade pattern for you.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Aurelion Sol (exemple)",
+    "Twisted Fate (exemple)",
+    "Ahri (exemple)"
+   ],
+   "action": "Acheter un Sceptre vampirique en phase de lane et sauter avec le Z sur le mage dès qu'il lance son sort de push sur les sbires.",
+   "observe": "Le mage adverse n'a plus son outil principal pour répondre ou contrôler la vague et subit un échange à sens unique.",
+   "use": {
+    "when": "Sur la midlane dès que le mage adverse vient de lancer son sort principal de nettoyage de vague.",
+    "why": "Sans cette compétence clé en recharge, le mage ne peut pas rivaliser lors d'un échange direct, et le vol de vie te garde assez haut en PV pour répéter ces engagements.",
+    "who": "Joueurs de Tristana mid affrontant des mages orientés sur le waveclear et le décalage.",
+    "how": [
+     "Acheter un Sceptre vampirique pour maintenir des points de vie élevés face au poke.",
+     "Surveiller le temps de recharge du sort de vague adverse (E d'Aurelion Sol, carte rouge de Twisted Fate).",
+     "Sauter au combat avec le Saut roquette (W) dès que ce sort est en recharge."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'efficacité de Tristana mid avec un rush Sceptre vampirique dépend de la méta et des équilibrages du patch 14.9."
+   },
+   "published": "2024-05-10",
+   "proposedStatus": "a-revalider",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
   }
  ],
- "updatedAt": "2026-12-28T06:31:09.069Z"
+ "updatedAt": "2026-12-28T23:01:32.210Z"
 }

@@ -146799,7 +146799,910 @@
    },
    "version": 1,
    "firstSeen": "2026-12-27"
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-1",
+   "claim": "Selon Mysteriaslol : face à Zoe avec LeBlanc, avance avec ta Distorsion (Z) dès que Zoe utilise son premier A. Privée de son sort principal, elle ne peut pas répliquer efficacement à ton échange.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Zoe"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "LeBlanc/W",
+    "Zoe/Q"
+   ],
+   "conditions": [
+    "Zoe vient de lancer la première activation de son A"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[05:13]",
+     "lang": "en",
+     "passage": "So you always want to dash forward the moment Zoe actually uses her initial Q1. She can't really return trade at that point.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "293-353s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Dash vers l'avant avec le Z dès que Zoe lance son premier A pour engager le trade.",
+   "observe": "Zoe est incapable de riposter avec de gros dégâts pendant le temps de recharge de son A.",
+   "use": {
+    "when": "Zoe lance la première phase de son A (Astro-prodige) pour attaquer ou push la vague.",
+    "why": "Puisque son sort principal est en recharge, elle n'a plus la possibilité de répondre favorablement à l'échange de dégâts.",
+    "who": "LeBlanc mid face à Zoe.",
+    "how": [
+     "Attends que Zoe active son premier A.",
+     "Fonce immédiatement vers l'avant avec ta Rupture (Z).",
+     "Place ton burst d'échange court puis recule."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "traduction"
+    ],
+    "why": "Le nom de la compétence Z de LeBlanc est Distorsion (Rupture est le Q de Cho'Gath). Le patch 14.19 est trop ancien par rapport au patch 26.24 pour garantir que Zoe ne peut pas répliquer avec ses autres sorts ou auto-attaques."
+   },
+   "published": "2026-10-02",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-2",
+   "claim": "Selon Mysteriaslol : au niveau 6 avec LeBlanc, prépare ton ultime Imitation en Distorsion (R-Z) pour exécuter le combo R(Z)-A-Z dès que l'adversaire s'avance pour un sbire ou après qu'il a utilisé un sort.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Zoe"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "LeBlanc/R",
+    "LeBlanc/W",
+    "LeBlanc/Q"
+   ],
+   "conditions": [
+    "Ultime Imitation disponible et préparé sur la Rupture (Z)",
+    "Niveau 6 atteint"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[04:22]",
+     "lang": "en",
+     "passage": "Okay, we have our RW available, and this RW is going to allow us to take a really good trade around RW-Q-W. That's the type of trading pattern that I really like. Very unplayable for her to deal with that.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "242-302s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil nomme par erreur le sort Z « Rupture » au lieu de « Distorsion » et mentionne le gaspillage d'un sort adverse, ce qui n'est pas dit dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[05:35]",
+     "lang": "en",
+     "passage": "And once again we're going to prepare this RW so I can do RW-Q-W and I'm going to trade at a time whenever she's walking up after using Q or for a minion."
+    }
+   ],
+   "mentions": [],
+   "action": "Préparer le R sur le Z et exécuter la séquence R-A-Z sur l'ennemi qui s'avance.",
+   "observe": "L'adversaire subit de lourds dégâts à longue distance avec très peu d'options de contre-attaque.",
+   "use": {
+    "when": "L'adversaire s'avance pour frapper un sbire ou vient de gaspiller une compétence importante.",
+    "why": "Ce combo d'échange permet de couvrir une grande distance et d'infliger d'importants dégâts sans laisser de temps de réaction viable à l'adversaire.",
+    "who": "LeBlanc mid.",
+    "how": [
+     "Assure-toi d'avoir l'ultime prêt à copier la Rupture (R-Z).",
+     "Engage avec R vers l'avant à portée de cible.",
+     "Enchaîne avec A (Sceau de malveillance) puis réactive ou utilise Z pour compléter l'échange."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "traduction"
+    ],
+    "why": "La compétence Z de LeBlanc s'appelle Distorsion. L'ancienneté du patch (14.19) rend l'efficacité de ce combo de burst incertaine face aux statistiques de survie du patch 26.24."
+   },
+   "published": "2026-10-02",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-3",
+   "claim": "Selon Mysteriaslol : quand une vague de sbires pousse fortement vers toi sur LeBlanc, ne fonce pas vers l'avant avec ta Distorsion (Z) pour attaquer à travers les sbires ; tes longs délais de récupération te rendraient vulnérable et te feraient zoner.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "LeBlanc/W"
+   ],
+   "conditions": [
+    "Vague ennemie en surnombre poussant vers ta tourelle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[02:01]",
+     "lang": "en",
+     "passage": "This is a wave state where you can just get killed in trades because you can't extend the trades through the minions. You really want to not use your W forward and then use your spells as well, because off your long cooldowns you're going to get zoned off. So you just want to be very patient on wave states like these.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "101-161s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Conserver sa Rupture (Z) et attendre patiemment que la vague arrive sous tour sans tenter d'échange forcé à travers les sbires.",
+   "observe": "Évite de subir un trade perdant à cause des tirs de sbires et des délais de récupération en recharge.",
+   "use": {
+    "when": "Une vague de sbires ennemie volumineuse avance vers ta tourelle et ton vis-à-vis peut t'attendre derrière ses troupes.",
+    "why": "Tu ne peux pas prolonger un échange à travers une importante vague de sbires ennemis sans mourir, et les longs délais de récupération de LeBlanc te laissent complètement sans défense ensuite.",
+    "who": "LeBlanc mid en phase de lane.",
+    "how": [
+     "Garde ton Z en réserve pour ta sécurité ou l'esquive.",
+     "Patiente en restant à distance pour laisser la vague s'approcher.",
+     "N'essaie pas d'agresser vers l'avant à travers la ligne de sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "traduction"
+    ],
+    "why": "La compétence Z de LeBlanc s'appelle Distorsion. Le conseil reste exploitable car il s'agit d'un principe fondamental de gestion de vague et de punition sur cooldown, considéré comme intemporel."
+   },
+   "published": "2026-10-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-4",
+   "claim": "Selon Mysteriaslol : en milieu/fin de partie avec LeBlanc, utilise sans hésiter ton ultime pour nettoyer rapidement une vague de sbires avant un rappel, son délai de récupération étant très court.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "macro",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "LeBlanc/R"
+   ],
+   "conditions": [
+    "Milieu ou fin de partie",
+    "Besoin de push rapide pour reset"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[17:01]",
+     "lang": "en",
+     "passage": "Feel free to use your R for wave clear at this point in the game. Your cooldown's so short that it's pretty free. And we can just nicely base now.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "1001-1061s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer l'ultime sur la vague pour la dépiler instantanément avant de rentrer à la base.",
+   "observe": "La vague est détruite immédiatement et l'ultime est de nouveau prêt peu après le retour sur la carte.",
+   "use": {
+    "when": "En milieu/fin de partie, au moment où tu souhaites prendre un rappel (base) immédiat après avoir poussé la vague.",
+    "why": "Le délai de récupération de l'ultime de LeBlanc devient extrêmement court à ce stade, ce qui rend son utilisation pour dépiler une vague quasi gratuite.",
+    "who": "LeBlanc à partir du mid-game.",
+    "how": [
+     "Utilise ton combo de zone impliquant ton R pour raser les sbires.",
+     "Lance ton rappel immédiatement une fois la vague éliminée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro-jeu intemporel basé sur la conception du kit de LeBlanc (faible coût/cooldown de l'ultime au rang 3), indépendant des variations mineures de patch."
+   },
+   "published": "2026-10-02",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-1",
+   "claim": "Selon Curtis Morgan : erreur fréquente : utiliser son Téléportation de manière précoce et inefficace en début de partie alors qu'on a encore toutes ses ressources. L'auteur conseille de min-maxer ses ressources pour obtenir un premier rappel de haute qualité.",
+   "champions": [
+    "Kayle"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "summoner:Teleport",
+    "champion:Kayle"
+   ],
+   "conditions": [
+    "Avoir des ressources et des objets de sustain disponibles"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "03:33",
+     "lang": "en",
+     "passage": "Now, the first kind of moment that really struck me was his very odd base into TP in the early lane. So for context, one of the most important parts of Kayle's reference points in the early lane is to be able to kind of min-max your resources to be able to get the best quality first base, right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "193-253s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ziggs (exemple)"
+   ],
+   "action": "Conserver ton Téléportation en début de partie pour optimiser ton premier rappel selon l'état de ta vague et de tes ressources.",
+   "observe": "Le timing de ton premier rappel et l'usage de ton Téléportation en phase de laning.",
+   "use": {
+    "when": "tu es en début de partie sur ta lane avec encore des potions et des ressources disponibles",
+    "why": "pour eking out un rappel de haute qualité et ne pas gaspiller un sort d'invocateur à haute valeur",
+    "who": "joueurs de Kayle en solo queue",
+    "how": [
+     "Garde ton Téléportation en poche tant que tu disposes de points de vie et de mana suffisants.",
+     "Attends d'avoir un timing de vague et d'or optimal pour effectuer ton premier rappel sans utiliser le Téléportation si possible."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la transcription, son contexte d'usage est complet et décrit correctement l'erreur sur le TP précoce pour Kayle."
+   },
+   "published": "2026-05-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-2",
+   "claim": "Selon Curtis Morgan : erreur fréquente : effectuer des roams en début de partie alors qu'on est faible, sans ultime, et que la vague arrive sur sa propre tourelle. L'auteur conseille de respecter l'identité de champion de Kayle qui nécessite de farmer efficacement.",
+   "champions": [
+    "Kayle"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayle"
+   ],
+   "conditions": [
+    "Être un champion de scaling sans ultime et en retard d'or"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "06:02",
+     "lang": "en",
+     "passage": "Now, Kayle at this stage, we're still very very weak, right? So at this stage, just to kind of give some context, we don't have our ultimate, we're not even on our first item, there's a mid wave that is about to be meeting in mid right now, and we decide to kind of roam top side as soon as the wave is meeting in mid.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "342-402s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Sion (exemple)",
+    "Ziggs (exemple)"
+   ],
+   "action": "Reste sur ta lane pour farmer et attends tes pics de puissance avant de tenter des décalages aléatoires.",
+   "observe": "Ton niveau, ta possession de l'ultime et le nombre de sbires sacrifiés lors de tes mouvements.",
+   "use": {
+    "when": "une vague de sbires s'apprête à se rencontrer sur ta lane et tu n'as pas ton ultime",
+    "why": "parce que ce sont des actions à très faible pourcentage de réussite qui détruisent ton efficacité de farm",
+    "who": "joueurs de Kayle",
+    "how": [
+     "Concentre-toi sur la récupération des vagues de sbires au milieu.",
+     "Évite les décalages non préparés sur les autres lanes lorsque ton champion est faible."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est directement appuyé par l'extrait de la vidéo et respecte l'identité de scaling de Kayle."
+   },
+   "published": "2026-05-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-3",
+   "claim": "Selon Curtis Morgan : erreur fréquente : se positionner directement à côté des vagues de sbires face à des champions infligeant des dégâts de zone (AoE), ce qui permet à l'adversaire de toucher à la fois les sbires et le champion. L'auteur conseille de se placer hors de la vague pour forcer l'adversaire à choisir.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Brand"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Kayle"
+   ],
+   "conditions": [
+    "Affronter un champion avec des sorts de zone (AoE) en phase de laning"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "14:44",
+     "lang": "en",
+     "passage": "There's no way in a million years we should be getting hit by Ws like this, right? We should be standing outside the wave, making Brand make a choice between us and the wave, and then if we are going to get damaged, it's just going to be off the back of the spread from the E",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "864-924s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Brand (exemple)"
+   ],
+   "action": "Positionne-toi sur le côté de la vague de sbires et non au milieu pour éviter de cumuler les dégâts des sorts de zone.",
+   "observe": "Ton positionnement par rapport à tes propres sbires face aux compétences de zone ennemies.",
+   "use": {
+    "when": "tu affronte un mage infligeant des dégâts de zone et tu subis ses compétences en même temps que les sbires",
+    "why": "pour forcer l'adversaire à choisir entre toucher le champion ou toucher les sbires",
+    "who": "joueurs de Kayle en phase de laning",
+    "how": [
+     "Éloigne-toi de la ligne directe des sbires.",
+     "Excentre-toi sur les côtés pour ne pas prendre les dégâts AoE gratuitement."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité décrit précisément le positionnement à adopter face aux dégâts de zone (AoE) comme ceux de Brand, en accord parfait avec l'extrait."
+   },
+   "published": "2026-05-12",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-1",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : nocturne dispose d'un passif offrant des soins intégrés qui rendent son nettoyage de jungle extrêmement indulgent.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Nocturne/passive"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:18",
+     "lang": "en",
+     "passage": "His built-in lifesteal with his passive makes his clear extremely forgiving",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "0-58s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser les attaques renforcées du passif de Nocturne lors du nettoyage des camps pour récupérer des PV.",
+   "observe": "Le passif de Nocturne s'active pendant le nettoyage d'un camp.",
+   "use": {
+    "when": "Tu nettoies un camp de la jungle avec Nocturne.",
+    "why": "Le passif procure un vol de vie intégré.",
+    "who": "Nocturne jungle",
+    "how": [
+     "Activer et utiliser le passif de Nocturne sur les monstres des camps de jungle."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "traduction"
+    ],
+    "why": "Le terme 'lifesteal' (vol de vie) est impropre pour un passif qui confère des dégâts de zone et des soins bruts (soin à l'impact)."
+   },
+   "published": "2025-08-06",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-2",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : pour les runes de Nocturne, tu peux choisir Conquérant ou Tempo mortel avec Triomphe, Alacrité et Baroud d'honneur.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Conquérant",
+    "rune:Tempo mortel",
+    "rune:Triomphe",
+    "rune:Légende : Alacrité",
+    "rune:Baroud d'honneur"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:35",
+     "lang": "en",
+     "passage": "For runes, you can either go Conqueror or Lethal Tempo with Triumph, Alacrity, and Last Stand followed.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "15-75s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionner Conquérant ou Tempo mortel comme rune principale avec Triomphe, Alacrité et Baroud d'honneur sur Nocturne.",
+   "observe": "Les icônes des runes Conquérant, Tempo mortel, Triomphe, Légende : Alacrité et Baroud d'honneur sont affichées.",
+   "use": {
+    "when": "Tu configures tes pages de runes avant une partie avec Nocturne.",
+    "why": "",
+    "who": "Nocturne jungle",
+    "how": [
+     "Prendre Conquérant ou Tempo mortel.",
+     "Sélectionner Triomphe, Alacrité et Baroud d'honneur en runes secondaires de la branche."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur les choix de runes principales est clair, fidèle à la source et doté d'un contexte d'usage complet."
+   },
+   "published": "2025-08-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-3",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : il est recommandé de choisir la branche Domination en secondaire avec Impact soudain et Chasseur ultime pour réduire le délai de récupération de l'ultime de Nocturne.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Impact soudain",
+    "rune:Chasseur ultime"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:40",
+     "lang": "en",
+     "passage": "Making sure to pick up Domination secondary for Sudden Impact and Ultimate Hunter so our ultimate comes up as soon as possible.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "20-80s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Équiper Impact soudain et Chasseur ultime dans la branche Domination secondaire pour Nocturne.",
+   "observe": "Les icônes de la branche Domination, Impact soudain et Chasseur ultime sont affichées à l'écran.",
+   "use": {
+    "when": "Tu choisis tes runes secondaires pour Nocturne.",
+    "why": "Pour que l'ultime revienne le plus vite possible.",
+    "who": "Nocturne jungle",
+    "how": [
+     "Sélectionner la branche Domination.",
+     "Choisir Impact soudain et Chasseur ultime."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité détaille fidèlement les runes secondaires suggérées par l'auteur avec une situation et un objectif clairs."
+   },
+   "published": "2025-08-06",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-28",
+   "validity": {
+    "checkedAt": "2026-12-28",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-28",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-28"
   }
  ],
- "updatedAt": "2026-12-27T22:30:40.686Z"
+ "updatedAt": "2026-12-28T06:31:09.069Z"
 }

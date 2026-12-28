@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T22:30:42.843Z",
+ "generatedAt": "2026-12-28T06:31:10.751Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -496,15 +496,15 @@
    },
    "Brand": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "champion",
-     "matchup"
+     "matchup",
+     "lane"
     ],
-    "actions": 0,
+    "actions": 1,
     "official": 6,
-    "coaching": 0,
-    "officialOnly": true
+    "coaching": 1
    },
    "Braum": {
     "role": null,
@@ -1062,17 +1062,18 @@
    },
    "Kayle": {
     "role": null,
-    "units": 9,
+    "units": 11,
     "themes": [
      "champion",
      "matchup",
      "lane",
      "vagues",
-     "build"
+     "build",
+     "macro"
     ],
-    "actions": 3,
+    "actions": 5,
     "official": 6,
-    "coaching": 3
+    "coaching": 5
    },
    "Kayn": {
     "role": null,
@@ -1159,17 +1160,20 @@
    },
    "LeBlanc": {
     "role": null,
-    "units": 8,
+    "units": 11,
     "themes": [
      "champion",
      "matchup",
      "lane",
      "build",
-     "methode"
+     "methode",
+     "vagues",
+     "survie",
+     "macro"
     ],
-    "actions": 2,
+    "actions": 5,
     "official": 6,
-    "coaching": 2
+    "coaching": 5
    },
    "Lee Sin": {
     "role": null,
@@ -1408,17 +1412,19 @@
    },
    "Nocturne": {
     "role": null,
-    "units": 6,
+    "units": 9,
     "themes": [
      "champion",
      "matchup",
      "macro",
      "lane",
-     "vagues"
+     "vagues",
+     "jungle",
+     "build"
     ],
-    "actions": 1,
+    "actions": 4,
     "official": 5,
-    "coaching": 1
+    "coaching": 4
    },
    "Nunu et Willump": {
     "role": null,
@@ -2515,7 +2521,7 @@
    },
    "Zoe": {
     "role": null,
-    "units": 4,
+    "units": 5,
     "themes": [
      "champion",
      "vision",
@@ -2524,9 +2530,9 @@
      "build",
      "teamfight"
     ],
-    "actions": 4,
+    "actions": 5,
     "official": 0,
-    "coaching": 4
+    "coaching": 5
    },
    "Qiyana": {
     "role": null,
@@ -2609,16 +2615,16 @@
    }
   },
   "themes": {
-   "lane": 368,
-   "survie": 109,
+   "lane": 373,
+   "survie": 110,
    "teamfight": 80,
    "synergie": 16,
-   "matchup": 100,
+   "matchup": 101,
    "methode": 145,
-   "vagues": 185,
+   "vagues": 188,
    "vision": 73,
-   "macro": 325,
-   "jungle": 210
+   "macro": 327,
+   "jungle": 211
   },
   "partial": [
    "Ashe"
@@ -7732,7 +7738,7 @@
    "patch": null,
    "views": 16000,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Get coaching and climb solo queue: https://weteachleague.com\nJoin over 12,000 members in our free community: https://wtl.lol/skool\n\nI dive into a Silver Kayle mid main's solo queue journey, looking at 5 of his VODs to break down exactly what he needs to change to climb.\n\n00:00 - ",
    "triage": {
@@ -7760,6 +7766,17 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 313359
+   },
+   "partial": true,
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "En jouant des champions de scaling comme Kayle en Argent, il faut accepter les limites de son kit en début de partie, éviter de participer aux escarmouches perdues d'avance en communiquant par des pings, soigner son positionnement face aux dégâts de zone et optimiser ses rappels avec le Téléportation.",
+   "quality": {
+    "level": "élevée",
+    "why": "L'analyse de Coach Curtis décompose de manière méthodique cinq parties de bas niveau, met en lumière des erreurs récurrentes de mentalité, de positionnement et de gestion de macro, tout en fournissant des explications claires et structurées."
    }
   },
   {
@@ -21941,7 +21958,7 @@
    "patch": "14.19",
    "views": 6448,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "📈If you want to speed up your climb and get coached by me: https://wtl.lol/mysterias \n✅Use code: TIM10 for $10 off (All Roles)\n\n\n \n\nMysterias Socials:\nTwitch ►     / https://www.twitch.tv/mysteriaslol\nX ►     / https://x.com/mysteriaslol  \nDiscord server ►    / https://discord.g",
    "triage": {
@@ -21968,6 +21985,16 @@
     "videoKind": "analyse-de-partie",
     "gameplayShown": true,
     "tokens": 116450
+   },
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 4,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Exploiter les fenêtres de recharge des compétences ennemies et maîtriser les combos à longue portée comme R(Z)-A-Z permet à LeBlanc de dominer la voie et d'accélérer son jeu macro.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Commentaire instructif en direct expliquant les temps de recharge du matchup LeBlanc/Zoe et la gestion des vagues, bien qu'il s'agisse d'une partie commentée sans détails sur le rang précis des joueurs."
    }
   },
   {
@@ -23392,7 +23419,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 808,
+   "views": 810,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -24337,7 +24364,7 @@
    "published": "2026-09-13",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 144000,
+   "views": 145000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -25021,7 +25048,7 @@
    "patch": null,
    "views": 3421,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 9 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Perry is a former professional jungler who played in the NACL, peaked #33 on the Korean solo queue ladder and #2 in North America. \n\nHe's going to be showing you how to climb faster and smarter, just like he's done for hundreds of his students. \n\nJungler #3 Trundle!\n\n#leagueofleg",
    "triage": {
@@ -25049,6 +25076,180 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 8668
+   },
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 3,
+   "alertes": [],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "Le contenu présente rapidement les runes et les forces générales de Trundle en jungle sans entrer dans le détail des chemins de jungle ou des matchups spécifiques."
+   }
+  },
+  {
+   "id": "c-yt-7I3RMQ9ozNE",
+   "sourceId": "yt-proguides-challenger-league",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/7I3RMQ9ozNE",
+   "title": "Jungler #3 Diana!",
+   "author": "ProGuides Challenger League of Legends Guides",
+   "lang": "en",
+   "published": "2025-08-07",
+   "retrievedAt": "2026-10-21",
+   "patch": "aucun",
+   "views": 3073,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.5-flash : transcription et 6 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Perry is a former professional jungler who played in the NACL, peaked #33 on the Korean solo queue ladder and #2 in North America. \n\nHe's going to be showing you how to climb faster and smarter, just like he's done for hundreds of his students. \n\nJungler #3 Diana!\n\n#leagueoflegen",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Diana",
+     "jungle",
+     "jungler",
+     "how to",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash",
+    "fps": 1,
+    "at": "2026-12-28",
+    "sha256": "3208c4909d4a8ad1e562c1065157ebee196b8f3616187a78771f420abf01ff8d",
+    "segments": 21,
+    "observations": 6,
+    "duration": "01:23",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 10944
+   },
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "Guide court de présentation orienté pour les joueurs de niveau Gold, survolant les runes et les forces sans entrer dans le détail des matchups."
+   }
+  },
+  {
+   "id": "c-yt-OxtWwuepL18",
+   "sourceId": "yt-proguides-challenger-league",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/OxtWwuepL18",
+   "title": "Jungler #2 Nocturne!",
+   "author": "ProGuides Challenger League of Legends Guides",
+   "lang": "en",
+   "published": "2025-08-06",
+   "retrievedAt": "2026-10-21",
+   "patch": null,
+   "views": 7145,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3-flash-preview : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Perry is a former professional jungler who played in the NACL, peaked #33 on the Korean solo queue ladder and #2 in North America. \n\nHe's going to be showing you how to climb faster and smarter, just like he's done for hundreds of his students. \n\nNumber 2 is Nocturne!\n\n#leagueofl",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Nocturne",
+     "jungle",
+     "jungler",
+     "how to",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3-flash-preview",
+    "fps": 1,
+    "at": "2026-12-28",
+    "sha256": "7f95400adcf6a31bcf18c05d7636e6aac6936f696235c6bb08b1c710954fcfa1",
+    "segments": 10,
+    "observations": 15,
+    "duration": "00:50",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 7352
+   },
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Nocturne profite d'un nettoyage de jungle facilité par son passif et se joue avec des runes orientées sur les dégâts et la réduction de délai de son ultime.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Le contenu présente un aperçu rapide des compétences, du style de jeu et des runes de Nocturne mais renvoie vers une vidéo externe pour les objets."
+   }
+  },
+  {
+   "id": "c-yt-eR-Sp-OC8rk",
+   "sourceId": "yt-proguides-challenger-league",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/eR-Sp-OC8rk",
+   "title": "Jungler #1 - Warwick 🐺",
+   "author": "ProGuides Challenger League of Legends Guides",
+   "lang": "en",
+   "published": "2025-08-05",
+   "retrievedAt": "2026-10-21",
+   "patch": "aucun",
+   "views": 4129,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Perry is a former professional jungler who played in the NACL, peaked #33 on the Korean solo queue ladder and #2 in North America. \n\nHe's going to be showing you how to climb faster and smarter, just like he's done for hundreds of his students. \n\nFirst up is Warwick!\n\n#leagueofle",
+   "triage": {
+    "score": 8,
+    "matched": [
+     "Warwick",
+     "jungle",
+     "jungler",
+     "how to",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3-flash-preview",
+    "fps": 1,
+    "at": "2026-12-28",
+    "sha256": "200116d0fa4f15b0823bae811b432cd7204b5e5546720457f1fe1d123e92af08",
+    "segments": 11,
+    "observations": 21,
+    "duration": "01:09",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 11441
+   },
+   "analyzedAt": "2026-12-28",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "unitsRejected": 3,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "Le narrateur prononce un terme ressemblant à 'Atakan' à 00:45 qui a été retranscrit tel quel, probablement une coquille pour un objectif."
+    }
+   ],
+   "learn": null,
+   "quality": {
+    "level": "moyenne",
+    "why": "La vidéo est très courte (1 minute) et survole rapidement le sujet sans entrer dans les détails précis des matchups ou du cheminement de jungle."
    }
   },
   {
@@ -25061,11 +25262,11 @@
    "lang": "en",
    "published": "2025-07-16",
    "retrievedAt": "2026-10-21",
-   "patch": null,
+   "patch": "25.11",
    "views": 5000,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3-flash-preview : transcription et 8 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Perry is a former professional jungler who played in the NACL, peaked #33 on the Korean solo queue ladder and #2 in North America. \n\nHe's going to be showing you how to climb faster and smarter, just like he's done for hundreds of his students. \n\nHope you all tune in for the upco",
    "triage": {
     "score": 8,
@@ -25079,6 +25280,19 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3-flash-preview",
+    "fps": 1,
+    "at": "2026-12-28",
+    "sha256": "d9f226fbbff0234ffdfe3c82e3124da877b0716412f11e33ae890ed17819ae53",
+    "segments": 5,
+    "observations": 8,
+    "duration": "00:36",
+    "videoKind": "autre",
+    "gameplayShown": false,
+    "tokens": 5292
    }
   },
   {
@@ -30158,7 +30372,7 @@
    "published": "2026-10-27",
    "retrievedAt": "2026-10-28",
    "patch": null,
-   "views": 621,
+   "views": 623,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -32295,7 +32509,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": "null",
-   "views": 9600,
+   "views": 9700,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.5-flash-lite : transcription et 17 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -32501,7 +32715,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 528,
+   "views": 530,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -41075,7 +41289,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-09",
    "patch": null,
-   "views": 8900,
+   "views": 9000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -43901,7 +44115,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-15",
    "patch": "none",
-   "views": 209000,
+   "views": 210000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -51873,7 +52087,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 81000,
+   "views": 82000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52832,7 +53046,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-01",
    "patch": null,
-   "views": 1900,
+   "views": 2000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -53252,7 +53466,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 8700,
+   "views": 8800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -53775,7 +53989,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -54491,7 +54705,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-08",
    "patch": "inconnu",
-   "views": 4700,
+   "views": 4800,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.7-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -60233,7 +60447,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-12",
    "patch": null,
-   "views": 6000,
+   "views": 6100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60467,7 +60681,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 9600,
+   "views": 9800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60597,7 +60811,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 9000,
+   "views": 9100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60784,7 +60998,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61164,7 +61378,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 6500,
+   "views": 6600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61396,7 +61610,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-17",
    "patch": null,
-   "views": 17000,
+   "views": 18000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61498,7 +61712,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": "14.24",
-   "views": 31000,
+   "views": 32000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61633,7 +61847,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": null,
-   "views": 7300,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61741,7 +61955,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": "aucun",
-   "views": 16000,
+   "views": 17000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 33 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61849,7 +62063,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 6700,
+   "views": 6800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61877,7 +62091,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 9600,
+   "views": 9700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61932,7 +62146,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 35000,
+   "views": 36000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -62046,7 +62260,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 9000,
+   "views": 9100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62073,7 +62287,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 9100,
+   "views": 9200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62100,7 +62314,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 39000,
+   "views": 40000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62156,7 +62370,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 1900,
+   "views": 2000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62183,7 +62397,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": "non mentionné",
-   "views": 6400,
+   "views": 6600,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -62263,7 +62477,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62290,7 +62504,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 9600,
+   "views": 9700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62373,7 +62587,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 4300,
+   "views": 4400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62401,7 +62615,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62456,7 +62670,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 4800,
+   "views": 4900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62539,7 +62753,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 15000,
+   "views": 16000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62568,7 +62782,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "non mentionné",
-   "views": 6900,
+   "views": 7300,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -62621,7 +62835,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 7000,
+   "views": 7300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62705,7 +62919,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": null,
-   "views": 2000,
+   "views": 2200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62732,7 +62946,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": null,
-   "views": 6800,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62759,7 +62973,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": null,
-   "views": 3500,
+   "views": 3600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62785,7 +62999,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-26",
    "patch": null,
-   "views": 18000,
+   "views": 19000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62866,7 +63080,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-26",
    "patch": null,
-   "views": 4100,
+   "views": 4500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62893,7 +63107,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-27",
    "patch": null,
-   "views": 17000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62922,7 +63136,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-27",
    "patch": null,
-   "views": 5000,
+   "views": 8800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62932,6 +63146,35 @@
      "jungle",
      "guide",
      "fundamentals"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-4EbbuGCaZJw",
+   "sourceId": "yt-o8todsm2gv",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=4EbbuGCaZJw",
+   "title": "The Complete Mid Lane Guide Every Mid Laner MUST Watch! From Laning to Macro【LoL Guide】",
+   "author": "쭌베 ",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2026-12-28",
+   "patch": null,
+   "views": 621,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "mid",
+     "guide",
+     "macro",
+     "laning"
     ],
     "entertainment": [],
     "patchMentioned": null,
@@ -185736,6 +185979,802 @@
     {
      "code": "patch-incompatible",
      "why": "Dépend de la méta, patch 15.23 : 265 patchs de retard."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-1",
+   "claim": "Selon Mysteriaslol : face à Zoe avec LeBlanc, avance avec ta Distorsion (Z) dès que Zoe utilise son premier A. Privée de son sort principal, elle ne peut pas répliquer efficacement à ton échange.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Zoe"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Zoe vient de lancer la première activation de son A"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[05:13]",
+     "lang": "en",
+     "passage": "So you always want to dash forward the moment Zoe actually uses her initial Q1. She can't really return trade at that point.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "293-353s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Dash vers l'avant avec le Z dès que Zoe lance son premier A pour engager le trade.",
+   "observe": "Zoe est incapable de riposter avec de gros dégâts pendant le temps de recharge de son A.",
+   "use": {
+    "when": "Zoe lance la première phase de son A (Astro-prodige) pour attaquer ou push la wave.",
+    "why": "Puisque son sort principal est en recharge, elle n'a plus la possibilité de répondre favorablement à l'échange de dégâts.",
+    "who": "LeBlanc mid face à Zoe.",
+    "how": [
+     "Attends que Zoe active son premier A.",
+     "Fonce immédiatement vers l'avant avec ta Rupture (Z).",
+     "Place ton burst d'échange court puis recule."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-02",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.19) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-2",
+   "claim": "Selon Mysteriaslol : au niveau 6 avec LeBlanc, prépare ton ult Imitation en Distorsion (R-Z) pour exécuter le combo R(Z)-A-Z dès que l'adversaire s'avance pour un sbire ou après qu'il a utilisé un sort.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "matchup": {
+    "vs": "Zoe"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Ultime Imitation disponible et préparé sur la Rupture (Z)",
+    "Niveau 6 atteint"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[04:22]",
+     "lang": "en",
+     "passage": "Okay, we have our RW available, and this RW is going to allow us to take a really good trade around RW-Q-W. That's the type of trading pattern that I really like. Very unplayable for her to deal with that.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "242-302s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil nomme par erreur le sort Z « Rupture » au lieu de « Distorsion » et mentionne le gaspillage d'un sort adverse, ce qui n'est pas dit dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[05:35]",
+     "lang": "en",
+     "passage": "And once again we're going to prepare this RW so I can do RW-Q-W and I'm going to trade at a time whenever she's walking up after using Q or for a minion."
+    }
+   ],
+   "mentions": [],
+   "action": "Préparer le R sur le Z et exécuter la séquence R-A-Z sur l'ennemi qui s'avance.",
+   "observe": "L'adversaire subit de lourds dégâts à longue distance avec très peu d'options de contre-attaque.",
+   "use": {
+    "when": "L'adversaire s'avance pour frapper un sbire ou vient de gaspiller une compétence importante.",
+    "why": "Ce combo d'échange permet de couvrir une grande distance et d'infliger d'importants dégâts sans laisser de temps de réaction viable à l'adversaire.",
+    "who": "LeBlanc mid.",
+    "how": [
+     "Assure-toi d'avoir l'ult prêt à copier la Rupture (R-Z).",
+     "Engage avec R vers l'avant à portée de cible.",
+     "Enchaîne avec A (Sceau de malveillance) puis réactive ou utilise Z pour compléter l'échange."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-02",
+   "analyzedAt": "2026-12-28",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.19) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-Zbixq7Xgwk8 : l'extrait 242-302s ne dit pas exactement cela (Le conseil nomme par erreur le sort Z « Rupture » au lieu de « Distorsion » et mentionne le gaspillage d'un sort adverse, ce qui n'est pas dit dans l'extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-Zbixq7Xgwk8 : lu par gemini-3-flash-preview (1 image/s) ; passage à vérifier sur la vidéo ([05:35])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "LeBlanc/Q modifié au patch 26.23, après 14.19."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-3",
+   "claim": "Selon Mysteriaslol : quand une wave pousse fortement vers toi sur LeBlanc, ne fonce pas vers l'avant avec ta Distorsion (Z) pour attaquer à travers les sbires ; tes longs délais de récupération te rendraient vulnérable et te feraient zoner.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Vague ennemie en surnombre poussant vers ta tourelle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[02:01]",
+     "lang": "en",
+     "passage": "This is a wave state where you can just get killed in trades because you can't extend the trades through the minions. You really want to not use your W forward and then use your spells as well, because off your long cooldowns you're going to get zoned off. So you just want to be very patient on wave states like these.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "101-161s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Conserver sa Rupture (Z) et attendre patiemment que la vague arrive sous tour sans tenter d'échange forcé à travers les sbires.",
+   "observe": "Évite de subir un trade perdant à cause des tirs de sbires et des délais de récupération en recharge.",
+   "use": {
+    "when": "Une wave ennemie volumineuse avance vers ta tourelle et ton vis-à-vis peut t'attendre derrière ses troupes.",
+    "why": "Tu ne peux pas prolonger un échange à travers une importante wave ennemis sans mourir, et les longs délais de récupération de LeBlanc te laissent complètement sans défense ensuite.",
+    "who": "LeBlanc mid en phase de lane.",
+    "how": [
+     "Garde ton Z en réserve pour ta sécurité ou l'esquive.",
+     "Patiente en restant à distance pour laisser la wave s'approcher.",
+     "N'essaie pas d'agresser vers l'avant à travers la lane de sbires."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-02",
+   "analyzedAt": "2026-12-28",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.19) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Zbixq7Xgwk8-4",
+   "claim": "Selon Mysteriaslol : en milieu/fin de partie avec LeBlanc, utilise sans hésiter ton ult pour nettoyer rapidement une wave avant un back, son délai de récupération étant très court.",
+   "champions": [
+    "LeBlanc"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "macro",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.19"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Milieu ou fin de partie",
+    "Besoin de push rapide pour reset"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Zbixq7Xgwk8",
+     "locator": "[17:01]",
+     "lang": "en",
+     "passage": "Feel free to use your R for wave clear at this point in the game. Your cooldown's so short that it's pretty free. And we can just nicely base now.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-28",
+      "window": "1001-1061s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer l'ultime sur la vague pour la dépiler instantanément avant de rentrer à la base.",
+   "observe": "La vague est détruite immédiatement et l'ultime est de nouveau prêt peu après le retour sur la carte.",
+   "use": {
+    "when": "En milieu/fin de partie, au moment où tu souhaites prendre un back (base) immédiat après avoir poussé la wave.",
+    "why": "Le délai de récupération de l'ult de LeBlanc devient extrêmement court à ce stade, ce qui rend son utilisation pour dépiler une wave quasi gratuite.",
+    "who": "LeBlanc à partir du mid-game.",
+    "how": [
+     "Utilise ton combo de zone impliquant ton R pour raser les sbires.",
+     "Lance ton back immédiatement une fois la wave éliminée."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-02",
+   "analyzedAt": "2026-12-28",
+   "status": "exploitable",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 14.19) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-1",
+   "claim": "Selon Curtis Morgan : erreur fréquente : utiliser son Téléportation de manière précoce et inefficace en début de partie alors qu'on a encore toutes ses ressources. L'auteur conseille de min-maxer ses ressources pour obtenir un premier back de haute qualité.",
+   "champions": [
+    "Kayle"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Avoir des ressources et des objets de sustain disponibles"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "03:33",
+     "lang": "en",
+     "passage": "Now, the first kind of moment that really struck me was his very odd base into TP in the early lane. So for context, one of the most important parts of Kayle's reference points in the early lane is to be able to kind of min-max your resources to be able to get the best quality first base, right?",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "193-253s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Ziggs (exemple)"
+   ],
+   "action": "Conserver ton Téléportation en début de partie pour optimiser ton premier rappel selon l'état de ta vague et de tes ressources.",
+   "observe": "Le timing de ton premier rappel et l'usage de ton Téléportation en phase de laning.",
+   "use": {
+    "when": "tu es en début de partie sur ta lane avec encore des potions et des ressources disponibles",
+    "why": "pour eking out un back de haute qualité et ne pas gaspiller un summoner à haute valeur",
+    "who": "joueurs de Kayle en solo queue",
+    "how": [
+     "Garde ton Téléportation en poche tant que tu disposes de points de vie et de mana suffisants.",
+     "Attends d'avoir un timing de wave et d'or optimal pour effectuer ton premier back sans utiliser le Téléportation si possible."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-05-12",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Z57tMUTcvos : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-2",
+   "claim": "Selon Curtis Morgan : erreur fréquente : effectuer des roams en début de partie alors qu'on est faible, sans ultime, et que la wave arrive sur sa propre tourelle. L'auteur conseille de respecter l'identité de champion de Kayle qui nécessite de farmer efficacement.",
+   "champions": [
+    "Kayle"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Être un champion de scaling sans ultime et en retard d'or"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "06:02",
+     "lang": "en",
+     "passage": "Now, Kayle at this stage, we're still very very weak, right? So at this stage, just to kind of give some context, we don't have our ultimate, we're not even on our first item, there's a mid wave that is about to be meeting in mid right now, and we decide to kind of roam top side as soon as the wave is meeting in mid.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "342-402s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Sion (exemple)",
+    "Ziggs (exemple)"
+   ],
+   "action": "Reste sur ta lane pour farmer et attends tes pics de puissance avant de tenter des décalages aléatoires.",
+   "observe": "Ton niveau, ta possession de l'ultime et le nombre de sbires sacrifiés lors de tes mouvements.",
+   "use": {
+    "when": "une wave s'apprête à se rencontrer sur ta lane et tu n'as pas ton ult",
+    "why": "parce que ce sont des actions à très faible pourcentage de réussite qui détruisent ton efficacité de farm",
+    "who": "joueurs de Kayle",
+    "how": [
+     "Concentre-toi sur la récupération des waves au milieu.",
+     "Évite les décalages non préparés sur les autres lanes lorsque ton champion est faible."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-05-12",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Z57tMUTcvos : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-Z57tMUTcvos-3",
+   "claim": "Selon Curtis Morgan : erreur fréquente : se positionner directement à côté des waves face à des champions infligeant des dégâts de zone (AoE), ce qui permet à l'adversaire de toucher à la fois les sbires et le champion. L'auteur conseille de se placer hors de la wave pour forcer l'adversaire à choisir.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Brand"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Silver",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Affronter un champion avec des sorts de zone (AoE) en phase de laning"
+   ],
+   "limits": [
+    "Observé sur des parties de niveau Argent",
+    "Analyse d'un accès partiel au texte."
+   ],
+   "nature": "opinion",
+   "levelContext": "argent",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-Z57tMUTcvos",
+     "locator": "14:44",
+     "lang": "en",
+     "passage": "There's no way in a million years we should be getting hit by Ws like this, right? We should be standing outside the wave, making Brand make a choice between us and the wave, and then if we are going to get damaged, it's just going to be off the back of the spread from the E",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "864-924s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Brand (exemple)"
+   ],
+   "action": "Positionne-toi sur le côté de la vague de sbires et non au milieu pour éviter de cumuler les dégâts des sorts de zone.",
+   "observe": "Ton positionnement par rapport à tes propres sbires face aux compétences de zone ennemies.",
+   "use": {
+    "when": "tu affronte un mage infligeant des dégâts de zone et tu subis ses compétences en même temps que les sbires",
+    "why": "pour forcer l'adversaire à choisir entre toucher le champion ou toucher les sbires",
+    "who": "joueurs de Kayle en phase de laning",
+    "how": [
+     "Éloigne-toi de la lane directe des sbires.",
+     "Excentre-toi sur les côtés pour ne pas prendre les dégâts AoE gratuitement."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-05-12",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-Z57tMUTcvos : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-1",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : nocturne dispose d'un passif offrant des soins intégrés qui rendent son nettoyage de jungle extrêmement indulgent.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:18",
+     "lang": "en",
+     "passage": "His built-in lifesteal with his passive makes his clear extremely forgiving",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "0-58s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser les attaques renforcées du passif de Nocturne lors du nettoyage des camps pour récupérer des PV.",
+   "observe": "Le passif de Nocturne s'active pendant le nettoyage d'un camp.",
+   "use": {
+    "when": "Tu nettoies un camp de la jungle avec Nocturne.",
+    "why": "Le passif procure un vol de vie intégré.",
+    "who": "Nocturne jungle",
+    "how": [
+     "Activer et utiliser le passif de Nocturne sur les monstres des camps de jungle."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-08-06",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-OxtWwuepL18 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-OxtWwuepL18 publié le 2025-08-06 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-2",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : pour les runes de Nocturne, tu peux choisir Conquérant ou Tempo mortel avec Triomphe, Alacrité et Baroud d'honneur.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:35",
+     "lang": "en",
+     "passage": "For runes, you can either go Conqueror or Lethal Tempo with Triumph, Alacrity, and Last Stand followed.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "15-75s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sélectionner Conquérant ou Tempo mortel comme rune principale avec Triomphe, Alacrité et Baroud d'honneur sur Nocturne.",
+   "observe": "Les icônes des runes Conquérant, Tempo mortel, Triomphe, Légende : Alacrité et Baroud d'honneur sont affichées.",
+   "use": {
+    "when": "Tu configures tes pages de runes avant une partie avec Nocturne.",
+    "why": "",
+    "who": "Nocturne jungle",
+    "how": [
+     "Prendre Conquérant ou Tempo mortel.",
+     "Sélectionner Triomphe, Alacrité et Baroud d'honneur en runes secondaires de la branche."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-08-06",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-OxtWwuepL18 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-OxtWwuepL18 publié le 2025-08-06 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-OxtWwuepL18-3",
+   "claim": "Selon ProGuides Challenger League of Legends Guides : il est recommandé de choisir la branche Domination en secondaire avec Impact soudain et Chasseur ultime pour réduire le délai de récupération de l'ult de Nocturne.",
+   "champions": [
+    "Nocturne"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-OxtWwuepL18",
+     "locator": "00:40",
+     "lang": "en",
+     "passage": "Making sure to pick up Domination secondary for Sudden Impact and Ultimate Hunter so our ultimate comes up as soon as possible.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-28",
+      "window": "20-80s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Équiper Impact soudain et Chasseur ultime dans la branche Domination secondaire pour Nocturne.",
+   "observe": "Les icônes de la branche Domination, Impact soudain et Chasseur ultime sont affichées à l'écran.",
+   "use": {
+    "when": "Tu choisis tes runes secondaires pour Nocturne.",
+    "why": "Pour que l'ult revienne le plus vite possible.",
+    "who": "Nocturne jungle",
+    "how": [
+     "Sélectionner la branche Domination.",
+     "Choisir Impact soudain et Chasseur ultime."
+    ],
+    "notWhen": ""
+   },
+   "published": "2025-08-06",
+   "analyzedAt": "2026-12-28",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2025 : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "verification-legere",
+     "why": "c-yt-OxtWwuepL18 : extrait relu seulement par gemini-3.5-flash-lite ; à confirmer par un modèle complet."
+    },
+    {
+     "code": "contenu-ancien",
+     "why": "c-yt-OxtWwuepL18 publié le 2025-08-06 : à confirmer sur le kit et la méta actuels."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
     }
    ]
   }

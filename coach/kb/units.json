@@ -147993,7 +147993,463 @@
    },
    "version": 1,
    "firstSeen": "2026-12-28"
+  },
+  {
+   "id": "u-ai-yt-CHc5l_ta8Uc-1",
+   "claim": "Selon 쭌베  : avant de placer une balise de vision dans une zone d'ombre avec Orianna, envoie d'abord ta sphère avec le A pour vérifier qu'aucun ennemi ne s'y cache, le sort ayant une longue portée et un faible coût en mana.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "vision"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/Q"
+   ],
+   "conditions": [
+    "Avoir le sort A (Ordre : Attaque) disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[00:39]",
+     "lang": "ko",
+     "passage": "일단 오리아나는 Q 마나가 별로 안 달기 때문에 처음에 와드 넣으실 때 있잖아요 그때는 무조건 이런 데 암흑 시야 가가지고 이렇게 Q 넣어보시고 체크하시고 와드까지 넣는 걸로 하시면 좋습니다",
+     "autoChecked": {
+      "by": "gemini-3.5-flash",
+      "at": "2026-12-29",
+      "window": "19-79s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le A dans un buisson ou une zone sans vision avant d'avancer pour y placer une balise de vision.",
+   "observe": "Vérifie si un ennemi est révélé ou présent avant de t'engager dans la zone sombre.",
+   "use": {
+    "when": "Tu veux poser une balise de vision dans une zone où tu n'as aucune visibilité.",
+    "why": "Le A coûte très peu de mana et sa portée te permet de contrôler la zone sans risquer de te faire surprendre au corps-à-corps.",
+    "who": "Joueur d'Orianna mid.",
+    "how": [
+     "Avance vers la zone d'ombre en restant à distance.",
+     "Lance ton A au centre de la zone pour vérifier l'absence d'adversaire.",
+     "Avance poser ta balise une fois la zone sécurisée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est directement appuyé par la citation et fournit un contexte d'usage complet (vérifier la vision au A avant de poser la balise)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-29",
+   "validity": {
+    "checkedAt": "2026-12-29",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "u-ai-yt-CHc5l_ta8Uc-2",
+   "claim": "Selon 쭌베  : en phase de lane avantageuse avec Orianna, ne te place pas du même côté que ta sphère : positionne-toi à l'opposé pour prendre ton adversaire en étau et l'empêcher d'avancer.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/Q"
+   ],
+   "conditions": [
+    "Avoir l'avantage en phase de lane",
+    "Sphère posée au sol"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[02:52]",
+     "lang": "ko",
+     "passage": "오리아나는 무조건 공이 여기 있으면 상대방이 무조건 여기 무빙 치기 때문에 오리아나가 유리한 라인전 때는 여기서 있어줘야 됩니다 공과 같이 있으시면 안되고요 이렇게 있어야지 상대방이 나오기가 힘들어요 우리가 유리할 때 그래서 무조건 공 반대쪽에 있으면서 계속 이렇게 압박해주는 게 좋습니다",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-29",
+      "window": "152-212s",
+      "said": true,
+      "supported": true,
+      "gap": "L'analyste ajoute le risque de gank comme contre-indication, alors que l'auteur ne mentionne que la situation d'avantage."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Te positionner à l'opposé de ta sphère pour forcer l'adversaire à choisir entre s'approcher de toi ou de ta sphère.",
+   "observe": "L'adversaire est bloqué et hésite à s'approcher des sbires car chaque mouvement l'expose.",
+   "use": {
+    "when": "Tu domines la lane et ta sphère est posée au sol d'un côté de la voie.",
+    "why": "L'adversaire va naturellement chercher à esquiver la sphère en se déplaçant du côté opposé ; si tu es placé de ce côté opposé, il ne peut plus avancer sans s'exposer.",
+    "who": "Joueur d'Orianna en situation d'avantage sur sa lane.",
+    "how": [
+     "Pose la sphère d'un côté de la trajectoire adverse.",
+     "Positionne ton champion du côté opposé.",
+     "Maintiens la pression en l'empêchant d'accéder aux sbires."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le positionnement en étau à l'opposé de la sphère en lane avantageuse est fidèle aux propos de l'auteur et aux principes de zone de contrôle d'Orianna."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-29",
+   "validity": {
+    "checkedAt": "2026-12-29",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "u-ai-yt-CHc5l_ta8Uc-3",
+   "claim": "Selon 쭌베  : le Z d'Orianna augmente la vitesse de déplacement des sbires alliés : utilise-le sur ta vague lorsque tu veux push rapidement pour écraser tes sbires sous la tour ennemie avant de rentrer à la base.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "vagues"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/W"
+   ],
+   "conditions": [
+    "Vague alliée présente dans la zone du Z",
+    "Mana suffisant pour la rotation"
+   ],
+   "limits": [
+    "Attention à ne pas gaspiller son mana inutilement"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[03:30]",
+     "lang": "ko",
+     "passage": "오리아나는 잡기술 또 있는데 이렇게 미니언이 왔을 때 이 W가 미니언 이속이 증가가 됩니다 이래가지고 라인을 푸쉬하고 집을 갈 때도 W 쓰시고 집을 가면은 미니언 빨라져서 빨리 박히거든요 이것도 있고 빨리 W 쓰면서 라인 빠르게 오게 만든 다음에 빨리 미는 것도 있고요",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-29",
+      "window": "190-250s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[03:57]",
+     "lang": "ko",
+     "passage": "하지만 이거 막 쓰다가 마나 또 관리 못하실 수도 있으니까 마나 관리 잘 하셔야 되고요"
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le Z sur ta vague de sbires qui avance pour accélérer leur arrivée sous la tourelle adverse avant ton rappel.",
+   "observe": "Les sbires alliés se déplacent plus vite et s'écrasent rapidement sous la tourelle ennemie.",
+   "use": {
+    "when": "Tu viens de nettoyer les sbires ennemis et tu souhaites rappeler immédiatement en écrasant ta vague sous la tourelle adverse.",
+    "why": "Le Z confère un bonus de vitesse aux sbires alliés, ce qui permet à la vague de frapper la tourelle adverse plus vite et de t'accorder un meilleur timing de rappel.",
+    "who": "Joueur d'Orianna mid.",
+    "how": [
+     "Élimine les sbires ennemis.",
+     "Lance le Z au sol sur le chemin de tes propres sbires pour leur donner le bonus de vitesse.",
+     "Canalise directement ton rappel en base."
+    ],
+    "notWhen": "Si ton mana est bas et nécessite d'être conservé."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'utilisation du Z pour accélérer la vague de sbires avant un rappel est clairement explicitée et accompagnée des réserves de l'auteur sur la gestion du mana."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-29",
+   "validity": {
+    "checkedAt": "2026-12-29",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "u-ai-yt-CHc5l_ta8Uc-4",
+   "claim": "Selon 쭌베  : en synergie avec des junglers dotés d'un dash ou d'un engage (comme Vi ou Nocturne), place ton E sur eux et pré-lance ton R au moment où ils atteignent la portée limite pour faire exploser l'ultime à l'impact.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "synergie",
+    "teamfight"
+   ],
+   "synergy": {
+    "with": [
+     "Vi",
+     "Nocturne"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/E",
+    "Orianna/R"
+   ],
+   "conditions": [
+    "Allié équipé d'un sort d'engagement rapide ou ciblé",
+    "Surveillance attentive de la portée maximale du E"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[04:01]",
+     "lang": "ko",
+     "passage": "항상 우리가 아군한테 E 달아주고 QW 딜교하고 이렇게 궁 쓰거나 아니면 바이나 녹턴 같은 거면 E 달고 끝자락 때 궁 써주면 이게 터지거든요 그래서 바이 오리아나 녹턴 오리아나 나피리 조합 있잖아요 그거 잘 쓰는 꿀팁 같은 게 E 달아놓고 이 사거리 잘 봐야 돼 애가 우리 정글이 이게 나갈 때쯤 궁 써주면 이게 선입력 돼가지고 터지거든요 이걸 잘 쓰시면 좋을 거 같습니다",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-29",
+      "window": "221-281s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Naafiri (exemple)"
+   ],
+   "action": "Attacher la sphère avec le E à un allié qui fonce vers la cible et appuyer sur R juste avant qu'il ne quitte la portée maximale de la sphère pour pré-enregistrer l'ultime.",
+   "observe": "L'Onde de choc se déclenche au moment exact où l'allié heurte les cibles ennemies.",
+   "use": {
+    "when": "En escarmouche ou en teamfight avec un jungler qui possède un engage direct à longue portée (Vi, Nocturne).",
+    "why": "La pré-saisie du R juste avant la limite de portée assure que l'explosion part instantanément au moment où l'allié touche la cible sans que la sphère ne se décroche prématurément.",
+    "who": "Joueur d'Orianna en duo ou teamfight avec des initiateurs plongeurs.",
+    "how": [
+     "Place ton E sur ton engage allié avant qu'il ne fonce.",
+     "Surveille la portée maximale de la sphère pendant son déplacement.",
+     "Appuie sur R dès qu'il arrive sur le groupe ennemi ou à la limite de portée."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La mécanique de pré-saisie (buffer) du R sur un initiateur allié avec le E est correctement expliquée et illustrée avec les bons champions de synergie."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-29",
+   "validity": {
+    "checkedAt": "2026-12-29",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "u-ai-yt-CHc5l_ta8Uc-5",
+   "claim": "Selon 쭌베  : lorsque ton allié s'apprête à chevaucher le Héraut de la Faille, applique-lui le E au préalable : la sphère reste attachée pendant la charge et permet de déclencher l'ultime d'Orianna directement lors du choc contre la tourelle.",
+   "champions": [
+    "Orianna"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "macro"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Orianna/E",
+    "Orianna/R",
+    "system:heraut-de-la-faille"
+   ],
+   "conditions": [
+    "Un allié doit monter à bord du Héraut de la Faille",
+    "Appliquer le bouclier E avant que l'allié ne commence à piloter le Héraut"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-CHc5l_ta8Uc",
+     "locator": "[05:00]",
+     "lang": "ko",
+     "passage": "전령 먹었을 때 우리 팀이 전령 타잖아요 그때 우리 팀이 전령 타기 전에 E를 달아놓으면 같이 E가 타집니다 전령 안에 전령 박으면서 여기서 궁 쓰면 전령 궁도 가능하기 때문에 이런 잡기술도 있다는 거",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-29",
+      "window": "280-340s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer le E sur ton coéquipier avant qu'il n'entre dans le Héraut de la Faille pour conserver la sphère sur lui pendant la charge.",
+   "observe": "La sphère d'Orianna accompagne le Héraut chargé et permet de lancer le R au moment de l'impact.",
+   "use": {
+    "when": "Ton équipe a capturé le Héraut de la Faille et un allié va l'invoquer et le monter pour charger une tour défendue.",
+    "why": "Si le bouclier est appliqué avant que l'allié ne monte dans le Héraut, la sphère l'accompagne à l'intérieur et permet une onde de choc surprise.",
+    "who": "Joueur d'Orianna mid.",
+    "how": [
+     "Identifie l'allié qui s'apprête à piloter le Héraut de la Faille.",
+     "Lance ton E sur lui avant qu'il ne monte à bord.",
+     "Suis la trajectoire de la charge et lance ton R quand le Héraut percute la tourelle et les ennemis regroupés."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'interaction entre le E d'Orianna appliqué à un allié avant qu'il ne monte dans le Héraut et le R à l'impact est parfaitement conforme aux passages cités."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-29",
+   "validity": {
+    "checkedAt": "2026-12-29",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-29",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-29"
   }
  ],
- "updatedAt": "2026-12-28T23:01:32.210Z"
+ "updatedAt": "2026-12-29T07:37:20.298Z"
 }

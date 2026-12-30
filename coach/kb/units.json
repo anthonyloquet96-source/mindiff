@@ -148449,7 +148449,1843 @@
    },
    "version": 1,
    "firstSeen": "2026-12-29"
+  },
+  {
+   "id": "u-ai-yt-gcKH1SPFx7U-1",
+   "claim": "Selon Jankos : sur Viego jungle, le Tueur de krakens (Kraken Slayer) offre une vitesse de nettoyage des camps de la jungle nettement supérieure à des choix d'objets plus défensifs comme Bastion Breaker.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Tueur de kraken",
+    "Viego/passive"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-gcKH1SPFx7U",
+     "locator": "[10:17] (parole)",
+     "lang": "pl",
+     "passage": "That's why I really like about this build compared to Bastion Breaker as well. Like Kraken helps you with farming so much. If you go Bastion Breaker, hard to farm.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "597-657s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter le Tueur d'hurlants en premier objet sur Viego pour accélérer la vitesse de nettoyage de la jungle.",
+   "observe": "Le temps nécessaire pour vider les camps de jungle.",
+   "use": {
+    "when": "Au moment de choisir son premier objet majeur en jouant Viego jungle.",
+    "why": "Le Tueur d'hurlants accélère grandement le farming par rapport à des choix d'objets défensifs.",
+    "who": "Viego jungle",
+    "how": [
+     "Acheter le Tueur d'hurlants (Kraken Slayer) pour maintenir un rythme de farm élevé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "traduction"
+    ],
+    "why": "Le terme Kraken Slayer a été traduit par 'Tueur d'hurlants' au lieu de son nom officiel en français 'Tueur de krakens'."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-gcKH1SPFx7U-2",
+   "claim": "Selon Jankos : l'impact de Viego en escarmouche et en combat d'équipe repose quasi intégralement sur la réinitialisation de son passif ; sans ce reset, le champion manque grandement d'efficacité.",
+   "champions": [
+    "Viego"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Viego/passive"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-gcKH1SPFx7U",
+     "locator": "[14:18] (parole)",
+     "lang": "pl",
+     "passage": "Viego is really satisfying when you're having a good game. Just the fact that you just keep getting on resets, so much dopamine, the amount of damage you do as well. In a bad game, though, he feels awful. If you cannot get that reset, you are literally useless. You are like less than a minion.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "838-898s",
+      "said": true,
+      "supported": false,
+      "gap": "Les gestes conseillés (cibler l'adversaire le plus faible) sont une interprétation de l'analyste et ne sont pas explicitement formulés par Jankos."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Cibler en priorité l'ennemi le plus vulnérable dans un combat d'équipe pour déclencher la première possession.",
+   "observe": "L'obtention rapide de la première réinitialisation en combat.",
+   "use": {
+    "when": "Lors des escarmouches et combats d'équipe en jouant Viego.",
+    "why": "Sans l'obtention d'un premier reset, Viego ne peut pas libérer son potentiel de dégâts et de survie.",
+    "who": "Joueur de Viego",
+    "how": [
+     "Repérer l'adversaire ayant le moins de PV ou sans sort de défense.",
+     "Focaliser ses dégâts sur cette cible pour valider le premier reset."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil décrit fidèlement l'explication de l'auteur sur le rôle clé du passif de Viego et fournit un contexte d'application clair."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-gcKH1SPFx7U-3",
+   "claim": "Selon Jankos : en tout début de partie dans la jungle, le gain d'expérience (XP) a plus de valeur que le gain d'or pour prendre l'avantage sur le jungler adverse.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:jungle-xp"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-gcKH1SPFx7U",
+     "locator": "[03:06] (parole)",
+     "lang": "pl",
+     "passage": "He got double Scuttle, but I got his Gromp, so it's okay. I got more XP, he got a bit more gold. XP better in the early game.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "166-226s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur n'explique pas explicitement que l'expérience est préférable en raison des statistiques apportées par les niveaux."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Prioriser le vol d'un camp adverse lourd en expérience plutôt que la prise de carapateurs orientés or.",
+   "observe": "L'écart de niveau avec le jungler adverse en début de partie.",
+   "use": {
+    "when": "En début de partie lors de la contestation ou de l'échange de camps de jungle.",
+    "why": "",
+    "who": "Joueurs de jungle",
+    "how": [
+     "Privilégier l'invasion d'un camp lourd en XP (comme le Gromp) si l'adversaire prend les carapateurs."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "L'observation est issue d'une situation spécifique dans une seule partie et dépend de l'équilibrage du système d'XP de la jungle sans patch précisé."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-1",
+   "claim": "Selon 쿨쿨 : si l'invasion des Corbins adverses au niveau 1 semble incertaine ou risquée, préférez envahir leur buff bleu pour sécuriser un avantage initial.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:buff-bleu"
+   ],
+   "conditions": [
+    "Combat aux Corbins risqué au niveau 1"
+   ],
+   "limits": [
+    "Surveiller le décalage des laners ennemis"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "00:14",
+     "lang": "ko",
+     "passage": "1렙 칼부 싸움은 애매한 부분이 있어 상대 블루로 들어가 줍니다"
+    }
+   ],
+   "mentions": [],
+   "action": "Traverser la rivière vers le bleu adverse dès le début de la partie.",
+   "observe": "Position des laners ennemis sur la mini-carte.",
+   "use": {
+    "when": "Au début de la partie, avant l'apparition des camps, si tu ne veux pas risquer un duel sur tes Corbins.",
+    "why": "Pour sécuriser un avantage initial en volant des ressources à l'adversaire.",
+    "who": "Hecarim jungle",
+    "how": [
+     "Traverse la rivière vers le buff bleu ennemi",
+     "Active le Fantôme dès que tu vois le jungler adverse pour mettre la pression",
+     "Vérifie si les laners ennemis décalent avant de t'engager sur le buff"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible",
+     "une-partie",
+     "contexte-manquant"
+    ],
+    "why": "La citation porte sur le choix entre deux zones d'invasion (Corbins vs Bleu) et non sur la défense de ses propres camps ; le terme 'ambigu' suggère un risque lié à la position adverse."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-2",
+   "claim": "Selon 쿨쿨 : lors d'une invasion au bleu, si les laners ennemis décalent, abandonne le buff pour voler les Loups afin de rester en sécurité.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "survie"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:camp-loups"
+   ],
+   "conditions": [
+    "Invasion en cours",
+    "Laners ennemis qui décalent"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "00:39",
+     "lang": "ko",
+     "passage": "여기서 블루를 치면 상대 라이너 진영이라 상대방이 먼저 백업을 올 거기 때문에 블루를 치지 않고 상대방 늑대로 들어갑니다",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "19-79s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Se déplacer vers les Loups ennemis au lieu de finir le Bleu.",
+   "observe": "Mouvement des laners ennemis vers ta position.",
+   "use": {
+    "when": "Tu es dans la jungle bleue adverse et tu vois un laner ennemi arriver pour aider son jungler.",
+    "why": "Le bleu est trop proche des lanes ennemies, ce qui permet aux adversaires d'arriver plus vite que tes alliés.",
+    "who": "Hecarim jungle",
+    "how": [
+     "Arrête de frapper le buff bleu",
+     "Déplace-toi immédiatement vers le camp des Loups ennemis",
+     "Termine les Loups et prépare ta sortie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Conseil de sécurité logique lors d'une invasion, bien que dépendant d'une seule démonstration sur un patch ancien."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-3",
+   "claim": "Selon 쿨쿨 : après avoir volé le bleu adverse, saute ton propre buff rouge pour enchaîner tes camps de base et synchroniser leurs réapparitions.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:buff-rouge"
+   ],
+   "conditions": [
+    "Invasion réussie au bleu adverse"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "01:13",
+     "lang": "ko",
+     "passage": "아군 레드를 스킵을 하고 일반 캠프 칼부 늑대 두꺼비 순으로 리젠을 맞춰줍니다",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "53-113s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Ignorer le buff rouge allié pour faire les Corbins, Loups et Gromp.",
+   "observe": "Chronomètre de réapparition des camps.",
+   "use": {
+    "when": "Tu viens de terminer le vol du bleu adverse et tu retournes dans ta jungle.",
+    "why": "Pour optimiser le cycle de réapparition des camps normaux et maintenir un rythme de farm élevé.",
+    "who": "Hecarim jungle",
+    "how": [
+     "Ignore ton buff rouge",
+     "Enchaîne Corbins, Loups puis Gromp dans ta jungle",
+     "Prépare-toi à contester ton bleu si l'adversaire tente d'y entrer"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Cette optimisation de tempo pour synchroniser les réapparitions est très spécifique au patch 14.x et peut différer avec les timers actuels."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-4",
+   "claim": "Selon 쿨쿨 : utilise la mobilité de Hecarim via ses runes et son kit pour rester insaisissable lors des contre-jungles.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "build",
+    "survie",
+    "jungle"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Rush phasique",
+    "rune:Célérité",
+    "rune:Marche sur l'eau",
+    "Hecarim/E"
+   ],
+   "conditions": [
+    "Build avec Rush phasique et Célérité"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "02:44",
+     "lang": "ko",
+     "passage": "헤카림 정글의 장점은 기동력이 뛰어나기 때문에... 룬은 난입과 기민함, 물 위를 걷는 자를 들기 때문에 이런 카정 구도...에서 절대 죽지 않습니다",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "144-204s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter des bottes rapidement et utiliser le E pour s'échapper.",
+   "observe": "Disponibilité de tes sorts de mobilité.",
+   "use": {
+    "when": "Tu es poursuivi par le jungler ou les laners ennemis dans leur jungle.",
+    "why": "La survie est la condition sine qua non pour que le pick Hecarim et la stratégie de contre-jungle soient rentables.",
+    "who": "Hecarim jungle jouant avec les runes de mobilité",
+    "how": [
+     "Équipe les runes Rush phasique, Célérité et Marche sur l'eau",
+     "Achète tes bottes dès le premier rappel",
+     "Garde ton E pour t'enfuir si tu es repéré en contre-jungle"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Fidèle à l'explication de l'auteur sur la survie permise par le build de mobilité, bien que le patch soit ancien."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-5",
+   "claim": "Selon 쿨쿨 : contre un Yone mid au niveau 1, privilégie l'invasion au bleu adverse plutôt que de risquer tes propres Corbins à cause de son DPS élevé.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "matchup",
+    "jungle"
+   ],
+   "matchup": {
+    "vs": "Yone"
+   },
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Yone adverse sur la midlane"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "05:39",
+     "lang": "ko",
+     "passage": "상대방 미드가 1렙 요네로 DPS가 높은 챔피언이라 상대방 칼부 쪽으로 들어가지 않고 상대방 블루 쪽으로 들어간 모습입니다"
+    }
+   ],
+   "mentions": [
+    "Yone (exemple)"
+   ],
+   "action": "Choisir le chemin d'invasion vers le bleu adverse au lieu de rester près du mid.",
+   "observe": "Le champion adverse sur la midlane.",
+   "use": {
+    "when": "Au début de la partie, lors de la phase de planification du pathing.",
+    "why": "Yone possède un DPS trop important au niveau 1, ce qui rend les escarmouches près de sa lane dangereuses.",
+    "who": "Hecarim jungle",
+    "how": [
+     "Identifie Yone au mid",
+     "Évite d'initier un combat aux Corbins",
+     "Dirige-toi vers le buff bleu adverse pour l'invasion"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Analyse de matchup cohérente avec la logique d'évitement des champions à fort DPS au niveau 1 pour sécuriser l'invasion."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-sRT-rui4Wls-6",
+   "claim": "Selon 쿨쿨 : une alternative efficace à l'invasion du bleu est de voler les Loups, puis d'utiliser le Smite pour voler le Gromp pendant que l'adversaire le fait.",
+   "champions": [
+    "Hecarim"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.x"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:smite",
+    "system:gromp"
+   ],
+   "conditions": [
+    "L'adversaire a déjà commencé son bleu"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-sRT-rui4Wls",
+     "locator": "05:51",
+     "lang": "ko",
+     "passage": "블루를 주고 늑대를 먹고 스마를 쓴 상대방이 두꺼비를 치고 있을 때 그때 스마이트로 스틸을 하면서 교전을 보는 게 더 이상적이라",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "331-391s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisser le bleu, faire les loups, puis smite le Gromp adverse.",
+   "observe": "Utilisation du Smite par le jungler adverse sur son bleu.",
+   "use": {
+    "when": "Tu envahis mais le jungler adverse est déjà en train de sécuriser son bleu.",
+    "why": "C'est plus sûr que de tenter un 50/50 au Smite sur le bleu ; cela permet de voler un autre camp et de forcer un combat avantageux.",
+    "who": "Hecarim jungle",
+    "how": [
+     "Laisse le jungler adverse finir son bleu",
+     "Tue rapidement le camp des Loups",
+     "Attends que l'adversaire entame son Gromp et utilise ton Smite pour le lui voler"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "patch-incompatible",
+     "une-partie"
+    ],
+    "why": "Tactique de substitution valide pour minimiser les risques lors d'une invasion si le jungler adverse est déjà sur son buff."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-1",
+   "claim": "Selon Mysteriaslol : si tu prévois de perdre la priorité sur ta lane en début de partie, place une balise de vision (ward) très tôt pour compenser le manque de contrôle futur.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Perte de priorité (prio) prévue en début de partie"
+   ],
+   "limits": [
+    "Nécessite de connaître le matchup pour anticiper la perte de prio"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[00:32]",
+     "lang": "en",
+     "passage": "We're going to look to see if I can get a nice level 1 ward rolling simply because of the fact that we lose a little bit of lane prio in the early game.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "12-72s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Yone (exemple)"
+   ],
+   "action": "Placer une balise de vision à 0:35 si ton champion est plus faible que l'adversaire au niveau 1.",
+   "observe": "",
+   "use": {
+    "when": "le début de la partie commence et tu sais que tu vas être poussé sous ta tour",
+    "why": "il sera difficile de placer une vision de qualité plus tard si tu es coincé sous ta tour",
+    "who": "midlaner jouant un champion de mêlée ou à faible pression de début de partie",
+    "how": [
+     "1. Identifie que tu vas perdre la priorité",
+     "2. Avance vers un buisson de la rivière avant l'arrivée des sbires",
+     "3. Pose ta ward et reviens sur la lane"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de vision préventive pertinent pour les matchups défavorables."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-2",
+   "claim": "Selon Mysteriaslol : marche au milieu de tes propres sbires pour te protéger des sorts de zone ou des projectiles adverses et éviter de prendre des dégâts gratuits.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[00:46]",
+     "lang": "en",
+     "passage": "I don't want to get hit by him for free. I kind of just want to walk like this, walking together with the minions.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "26-86s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "Synchroniser tes déplacements avec ceux de tes sbires pour rester au cœur de la vague.",
+   "observe": "",
+   "use": {
+    "when": "tu es en phase de laning et l'adversaire cherche à te poker avec des sorts",
+    "why": "cela rend la visée plus difficile pour l'adversaire et peut forcer ses sorts à toucher les sbires, poussant la vague vers toi",
+    "who": "tout midlaner cherchant à minimiser les dégâts subis",
+    "how": [
+     "1. Identifie la trajectoire des sorts adverses",
+     "2. Positionne-toi à l'intérieur de ta vague de sbires",
+     "3. Déplace-toi en même temps qu'eux"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique de positionnement standard pour utiliser les sbires comme boucliers."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-3",
+   "claim": "Selon Mysteriaslol : attends que ton adversaire lance une attaque pour achever un sbire (last-hit) pour avancer et le punir sans qu'il puisse répliquer immédiatement.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "L'adversaire doit être à portée d'attaque"
+   ],
+   "limits": [
+    "Ne fonctionne pas si l'adversaire a des sorts instantanés disponibles"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[01:13]",
+     "lang": "en",
+     "passage": "I always make sure that he last-hit a minion. That's when it's... easy for me to walk up.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "53-113s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer une attaque ou un sort sur l'adversaire précisément au moment où son animation de last-hit commence.",
+   "observe": "",
+   "use": {
+    "when": "un de tes sbires est bas en PV et l'adversaire s'approche pour le tuer",
+    "why": "l'adversaire est bloqué dans son animation d'attaque et ne peut pas te répondre instantanément",
+    "who": "tout midlaner",
+    "how": [
+     "1. Surveille les PV de tes propres sbires",
+     "2. Avance quand l'un d'eux est sur le point de mourir",
+     "3. Attaque l'adversaire dès qu'il déclenche son coup"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe fondamental de punition sur le timing de l'attaque automatique adverse."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-4",
+   "claim": "Selon Mysteriaslol : si tu as encore beaucoup de ressources et ta Téléportation, prolonge ta présence sur la lane au lieu de rentrer en même temps que ton adversaire pour obtenir un avantage d'équipement plus important.",
+   "champions": [
+    "Yone"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "methode",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "spell:Teleportation"
+   ],
+   "conditions": [
+    "Posséder la Téléportation",
+    "Avoir encore des PV et du Mana"
+   ],
+   "limits": [
+    "Risque de dive si l'adversaire revient avec un avantage d'objet"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[03:36]",
+     "lang": "en",
+     "passage": "Normally as Yone, what you can do is you can also match the base here, but since I am so full resources, I'm just going to extend the reset since I got TP, and I'm going to get a way stronger spike than him.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "196-256s",
+      "said": true,
+      "supported": true,
+      "gap": "L'avertissement sur l'état des ressources est une déduction logique mais non formulée explicitement par l'auteur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Rester sur la lane pour farmer une ou deux vagues supplémentaires après le départ de l'adversaire.",
+   "observe": "",
+   "use": {
+    "when": "ton adversaire rentre à la base (reset) mais tu es encore en pleine forme",
+    "why": "cela permet d'accumuler plus d'or pour un premier achat massif (ex: BF Glaive) et de revenir avec la TP sans perdre de sbires",
+    "who": "joueurs de Yone ou champions utilisant la Téléportation",
+    "how": [
+     "1. Vérifie tes ressources actuelles",
+     "2. Pousse la vague sous la tour adverse",
+     "3. Rappelle-toi seulement quand tu as l'or pour ton objet majeur"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "La gestion du reset avec Téléportation est une règle de macro générale ; le champion Yone doit être déplacé en mention_only_champions."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-5",
+   "claim": "Selon Mysteriaslol : interromps le rappel (back) de ton adversaire s'il est dans une mauvaise situation pour le forcer à rester en lane sans ressources et creuser l'écart.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "L'adversaire n'a plus de mana ou de PV"
+   ],
+   "limits": [
+    "Ne pas mourir sous la tour ennemie pour l'interrompre"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[05:02]",
+     "lang": "en",
+     "passage": "Got the cannon and I cancelled his base, that's insane. Cancelling his base means that he's in a really cooked position right now.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "282-342s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Viktor (exemple)"
+   ],
+   "action": "Utiliser une compétence à distance pour stopper l'animation de rappel de l'adversaire.",
+   "observe": "",
+   "use": {
+    "when": "ton adversaire tente de rentrer à la base alors qu'il est à court de ressources",
+    "why": "cela le force à rester sur la lane dans une position vulnérable ('cooked') où il perdra du farm ou mourra",
+    "who": "tout midlaner avec du poke",
+    "how": [
+     "1. Surveille l'animation de rappel sous la tour adverse",
+     "2. Utilise un sort pour l'interrompre au dernier moment",
+     "3. Recule immédiatement pour éviter les tirs de tour"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Action de micro-lane efficace pour punir un mauvais timing de rappel adverse."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-6",
+   "claim": "Selon Mysteriaslol : contre des champions à fort contrôle de foule ou des menaces de skillshots, achetez rapidement les Sandales de Mercure pour faciliter l'esquive et réduire la durée des CC.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Syndra"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Sandales de Mercure"
+   ],
+   "conditions": [
+    "Présence de CC lourds en face (Blitzcrank, Syndra)"
+   ],
+   "limits": [
+    "Retarde l'achat de puissance pure"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[15:30]",
+     "lang": "en",
+     "passage": "I'm definitely going to rush Mercs. It's going to make it easier for me to dodge skillshots, and of course, anti-CC, it's just good.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "910-970s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Blitzcrank (exemple)"
+   ],
+   "action": "Acheter les Sandales de Mercure dès le premier ou deuxième rappel.",
+   "observe": "",
+   "use": {
+    "when": "tu joues contre une composition avec beaucoup de contrôles (CC) ou de burst magique",
+    "why": "la vitesse de déplacement aide à esquiver et la ténacité réduit l'impact des erreurs de positionnement",
+    "who": "Viktor ou mages immobiles",
+    "how": [
+     "1. Analyse les menaces de CC adverses",
+     "2. Priorise les bottes finies avant le premier objet complet",
+     "3. Utilise la vitesse supplémentaire pour jouer plus agressivement"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "patch-incompatible"
+    ],
+    "why": "L'itemisation est dépendante du patch ; de plus, c'est un conseil général qui ne devrait pas porter Viktor en champion principal."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-_lSCnpekr6E-7",
+   "claim": "Selon Mysteriaslol : attire l'agression des sbires adverses (drag) pour forcer ton adversaire à rester sur la lane et l'empêcher de prendre un rappel gratuit.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "GrandMaster / Challenger",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Vague de sbires adverse arrivant"
+   ],
+   "limits": [
+    "Prendre trop de dégâts des sbires"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-_lSCnpekr6E",
+     "locator": "[20:53]",
+     "lang": "en",
+     "passage": "dragging the minions like that kind of forces her to stay.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "1233-1293s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Syndra (exemple)"
+   ],
+   "action": "Marcher devant les sbires ennemis pour les regrouper et les déplacer avant qu'ils ne rencontrent tes propres sbires.",
+   "observe": "",
+   "use": {
+    "when": "tu veux contrôler la position de la vague ou empêcher l'adversaire de partir",
+    "why": "cela modifie le point de rencontre des vagues et force l'adversaire à rester pour ne pas perdre l'expérience",
+    "who": "tout midlaner",
+    "how": [
+     "1. Avance devant ta vague de sbires",
+     "2. Attire l'attention des sbires ennemis",
+     "3. Déplace-les vers un côté de la lane avant de relâcher l'agression"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique de manipulation de vague avancée pour contrôler le tempo de l'adversaire."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-TRAhjliPa50-1",
+   "claim": "Selon hybradge : lorsqu'un jungler adverse comme Nidalee envahit ta jungle en début de partie et que tu es en retard, tu peux opter pour un clear défensif sur ton côté opposé pour sécuriser tes camps et laisser ta situation se stabiliser.",
+   "champions": [
+    "Shyvana"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "matchup": {
+    "vs": "Nidalee"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "champion:Shyvana",
+    "system:jungle"
+   ],
+   "conditions": [
+    "L'adversaire envahit ta jungle en début de partie"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-TRAhjliPa50",
+     "locator": "01:37",
+     "lang": "en",
+     "passage": "So I'm just going to, like, play a defensive clear here and then hopefully we're going to be fine.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "77-137s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Nidalee (exemple)",
+    "Aurora (exemple)",
+    "Olaf (exemple)",
+    "Tristana (exemple)"
+   ],
+   "action": "Joue un clear défensif sur tes camps restants et ping l'emplacement probable du jungler ennemi.",
+   "observe": "Le jungler ennemi envahit et tu sécurises tes camps du côté opposé.",
+   "use": {
+    "when": "Ton adversaire direct t'envahit en début de partie et tu te retrouves en retard ou en difficulté.",
+    "why": "Cela permet de défendre tes camps en toute sécurité sans donner d'avantages supplémentaires à l'ennemi.",
+    "who": "Joueur de Shyvana ou junglers en difficulté en début de partie.",
+    "how": [
+     "Défends tes camps du côté opposé de l'invasion.",
+     "Ping l'emplacement probable du jungler ennemi pour ton équipe."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la transcription et apporte un conseil contextuel clair de gestion de jungle face à une invasion."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4lube1tall8-1",
+   "claim": "Selon Coach Leo : en jungle, pour suivre les déplacements de l'adversaire et optimiser son propre temps, la meilleure méthode de tracking consiste à faire du camp mirroring, c'est-à-dire à faire correspondre tes camps aux siens par symétrie.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "tu souhaites tracker le jungler ennemie efficacement",
+    "le match s'y prête"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4lube1tall8",
+     "locator": "04:16",
+     "lang": "en",
+     "passage": "Best way to jungle track guys, just mirror. Camp mirroring is all I like to call it.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "236-296s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Nidalee (exemple)",
+    "Jarvan IV (exemple)"
+   ],
+   "action": "Mire les camps de ton vis-à-vis en fonction des tiens pour déduire sa position probable sur la carte.",
+   "observe": "Observe la position des camps de ton propre clear pour deviner où se trouve le jungler adverse.",
+   "use": {
+    "when": "tu es en train de clear tes camps au début de la partie et tu cherches à savoir où est le jungler adverse",
+    "why": "pour savoir où se trouve l'adversaire et anticiper ses mouvements",
+    "who": "les junglers",
+    "how": [
+     "observe tes propres chronomètres de camps",
+     "déduis que le jungler ennemi fait les camps symétriques au même moment"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle aux passages cités, présente un concept macro intemporel de jungle et son contexte d'usage est complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4lube1tall8-2",
+   "claim": "Selon Coach Leo : être « on tempo » en jungle signifie être exactement sur ses chronomètres de réapparition de camps, à moins de sécuriser une action garantie (kill, objectif ou camp adverse).",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "tu joues en jungle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4lube1tall8",
+     "locator": "06:54",
+     "lang": "en",
+     "passage": "And you being on your camp spawn timers is is what's called being on tempo guys. Like being on your camp spawn timers is being on tempo and you should always be on tempo unless you're getting something guaranteed.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "394-454s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Vérifie tes timers de camps et assure-toi de les clear dès qu'ils réapparaissent sauf si tu gagnes un objectif ou un kill garanti.",
+   "observe": "Observe le moment exact où tes camps réapparaissent par rapport à tes déplacements.",
+   "use": {
+    "when": "tes camps de jungle sont sur le point de réapparaître ou viennent de pop",
+    "why": "pour ne pas perdre en efficacité et maintenir un flux d'or et d'XP optimal",
+    "who": "les junglers",
+    "how": [
+     "termine ton action en cours rapidement",
+     "reviens sur tes camps dès leur réapparition"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est directement appuyé par la citation, clair et applicable sans dépendance à un patch obsolète."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4lube1tall8-3",
+   "claim": "Selon Coach Leo : en mid-game, l'enchaînement des combats sans répit (« uptime » permanent) sans synchronisation avec l'équipe ou sans phase de « downtime » conduit à des défaites en chaîne et du « chain inting ».",
+   "champions": [],
+   "roles": [
+    "jungle",
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "la partie est en mid-game",
+    "les membres de l'équipe meurent successivement"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4lube1tall8",
+     "locator": "24:20",
+     "lang": "en",
+     "passage": "Some guy dies and then you guys like try and and then one team like for example like blue team here tries to play uptime when Sylas is dead and they lose a fight and then it's just like chain inting. It's like two people die, then three people die on the next two people die and then it's just like ongoing.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "1440-1500s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Sylas (exemple)"
+   ],
+   "action": "Fais un reset et attends que ton équipe soit de nouveau groupée après un fight au lieu de continuer à se battre en infériorité.",
+   "observe": "Regarde si ton équipe est vivante et présente sur la carte avant d'engager un combat.",
+   "use": {
+    "when": "plusieurs membres de ton équipe viennent de mourir et le jeu est en mid-game",
+    "why": "pour éviter de nourrir l'adversaire en boucle et de perdre la partie sur une série de morts évitables",
+    "who": "tous les postes",
+    "how": [
+     "retourne à la base pour acheter tes objets",
+     "attends le respawn complet de tes alliés avant de reprendre la carte"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité formalise correctement un principe général de gestion du mid-game et du rythme d'équipe étayé par la source."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-d6kv3f7X1yY-3",
+   "claim": "Selon Veigar v2 : erreur fréquente : paniquer et réagir au lieu d'anticiper le sort de l'adversaire, ce qui conduit à esquiver en retournant au point de départ du projectile. Veigar v2 conseille d'anticiper et d'utiliser sa position pour esquiver correctement selon le type de projectile (par exemple, ne pas esquiver vers l'avant contre Orianna).",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Orianna"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Maître",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "En phase de lane face à un mage possédant des compétences de type skillshot"
+   ],
+   "limits": [
+    "Source unique (vidéo de coaching de Veigar v2)"
+   ],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-d6kv3f7X1yY",
+     "locator": "[10:28]",
+     "lang": "en",
+     "passage": "Instead you panic and you have no plan on how I'm going to dodge.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "608-668s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-d6kv3f7X1yY",
+     "locator": "[09:31]",
+     "lang": "en",
+     "passage": "Orianna Q is like Nidalee spear right? It travels like this so I can't dodge into her right? I don't have four options to dodge right? I have three main ones.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Orianna (exemple)"
+   ],
+   "action": "Anticipe le moment où l'adversaire va lancer son sort en fonction de ses temps de recharge et choisis une direction d'esquive latérale ou en reculant au lieu de foncer dans la trajectoire.",
+   "observe": "Regarde si tes clics de déplacement te remettent dans la trajectoire initiale du sort ennemi.",
+   "use": {
+    "when": "Tu es sur la midlane et l'adversaire vient de voir que tes sorts sont en récupération, ce qui l'incite à lancer son attaque.",
+    "why": "L'adversaire vise là où tu te trouves ou anticipe tes mouvements de panique.",
+    "who": "Joueurs de midlane",
+    "how": [
+     "Identifie le moment où tu es en temps de recharge (cooldown).",
+     "Avance ou positionne-toi pour appâter le sort ennemi en ayant prévu à l'avance ta direction d'esquive.",
+     "Esquive latéralement ou en sortant de la portée, sans revenir sur la trajectoire du projectile."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil sur l'anticipation des esquives est général, pertinent et pleinement justifié par les éléments de la transcription."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-29T20:23:06.478Z"
+ "updatedAt": "2026-12-30T06:50:19.429Z"
 }

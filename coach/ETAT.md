@@ -11,7 +11,7 @@ Ce fichier dit ce qui est fait et ce qui reste à faire, pour Anthony comme pour
 ## Vérifié automatiquement
 
 <!-- AUTO:début -->
-_Vérifié automatiquement le 27/12/2026 13:09:12 par `coach/etat.mjs`._
+_Vérifié automatiquement le 30/12/2026 14:30:29 par `coach/etat.mjs`._
 
 | | Point | Constat |
 |---|---|---|
@@ -20,7 +20,7 @@ _Vérifié automatiquement le 27/12/2026 13:09:12 par `coach/etat.mjs`._
 | ✅ | Service en ligne (Worker) | répond ; secrets posés : Riot oui, Supabase oui |
 | ✅ | Testeurs inscrits | 1 actif(s), 0 parti(s) |
 | ⚠️ | Cycles d'objectif terminés | 0 terminé(s) ; en cours : 1 ; proposés pas encore commencés : 2 |
-| ✅ | Clé Riot du Worker (preuve par l'usage) | dernière partie récupérée chez Riot : 26/12 00:23 |
+| ⚠️ | Clé Riot du Worker (preuve par l'usage) | dernière partie récupérée chez Riot : 26/12 00:23 |
 | ✅ | Dernière partie évaluée pour un objectif | 26/12 00:23 |
 | ✅ | Code publié | tout est sur main |
 <!-- AUTO:fin -->

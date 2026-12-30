@@ -2,6 +2,16 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-30 — passage de la veille relancé à la main
+
+Demandé par Anthony. Passage GitHub 52748073532, terminé sans erreur.
+
+- 1 vidéo lue par Gemini (c-yt-h8fKmKxHVOY, guide de 14 min, 21 observations), puis temps du passage écoulé.
+- 3 conseils acceptés (c-yt-ZCcCa5_mFRc), 0 rejeté par le contrôle critique.
+- Coach publié : 2 006 conseils (1 039 exploitables, 805 provisoires, 145 à revalider), patch 26.24. Il en avait 1 954 le 27/12 (passages automatiques entre-temps).
+- 3 326 vidéos encore en file d’attente (métadonnées seules).
+- `etat.mjs` : alerte « aucune partie récupérée chez Riot depuis le 26/12 ». Le Worker répond et ses secrets sont posés : l’alerte veut seulement dire qu’aucune partie n’a été jouée par le testeur depuis 48 h. À revoir si une partie est jouée et n’arrive pas.
+
 ## 2026-12-22 — ticket envoyé au support Riot (clé de production)
 
 Demandé par Anthony le 21/12, confirmé le 22/12 (« tout refaire et finaliser, pas besoin de mon autorisation ») ; Anthony s'est connecté lui-même.

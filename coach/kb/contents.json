@@ -102615,7 +102615,7 @@
    "patch": "14.10",
    "views": 18000,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 28 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 7,
@@ -102641,6 +102641,16 @@
     "videoKind": "analyse-de-partie",
     "gameplayShown": true,
     "tokens": 129109
+   },
+   "analyzedAt": "2026-12-30",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 2,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Ce contenu enseigne comment punir les erreurs de niveau 1 en match-up mid, maintenir un freeze rigoureux et appliquer une pression constante en lane secondaire pour renverser une partie compromise.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration pédagogique et détaillée appuyée par du gameplay et un raisonnement clair sur les fondamentaux du contrôle de vague et de la macro."
    }
   },
   {
@@ -108504,7 +108514,7 @@
    "patch": "14.1",
    "views": 12000,
    "access": "transcription+visuel",
-   "analysis": "en-attente",
+   "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 7,
@@ -108530,6 +108540,16 @@
     "videoKind": "guide",
     "gameplayShown": true,
     "tokens": 187254
+   },
+   "analyzedAt": "2026-12-30",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 1,
+   "alertes": [],
+   "learn": "Ce guide enseigne les 14 fondamentaux du rôle de jungler basés sur l'analyse de données de coaching, couvrant la gestion du tempo, la prise de décision stratégique (Match/Trade/Minimize) et l'optimisation des ganks.",
+   "quality": {
+    "level": "élevée",
+    "why": "Le contenu est structuré, basé sur une analyse de données réelles de coaching par un ancien pro Challenger, et fournit des concepts actionnables avec des exemples clairs."
    }
   },
   {
@@ -110829,9 +110849,9 @@
    "retrievedAt": "2026-12-04",
    "patch": null,
    "views": 49000,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.5-flash : transcription et 38 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "triage": {
     "score": 7,
     "matched": [
@@ -110843,6 +110863,42 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.5-flash",
+    "fps": 1,
+    "at": "2026-12-30",
+    "sha256": "069014f61b92b7a6798be45a8c890b8ae6f5ca7b201b8b464129aad7da585fce",
+    "segments": 251,
+    "observations": 38,
+    "duration": "57:37",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 342861
+   },
+   "analyzedAt": "2026-12-30",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 5,
+   "unitsRejected": 1,
+   "alertes": [
+    {
+     "code": "traduction",
+     "detail": "L'objet 'Gunblade' mentionné à [10:17] fait référence à la Pistolame Hextech, un objet retiré ou modifié selon les versions."
+    },
+    {
+     "code": "autre",
+     "detail": "Environ 70% de la vidéo est un unboxing de cartes Magic: The Gathering (MTG), totalement hors-sujet pour le coaching LoL."
+    },
+    {
+     "code": "traduction",
+     "detail": "Les touches W et E mentionnées pour Ezreal correspondent aux sorts Z (Flux essentiel) et E (Transfert arcanique) en français."
+    }
+   ],
+   "learn": "Apprends à contrer Ezreal AP au mid en exploitant sa faiblesse de push et en esquivant son Z, tout en utilisant la vision pour sécuriser tes rotations.",
+   "quality": {
+    "level": "moyenne",
+    "why": "La partie LoL fournit des conseils de matchup pertinents, mais le contenu est majoritairement composé d'un déballage de cartes Magic: The Gathering sans rapport avec le jeu."
    }
   },
   {

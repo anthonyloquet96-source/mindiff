@@ -150546,7 +150546,1017 @@
    },
    "version": 1,
    "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-ueIsPs8onxI-2",
+   "claim": "Selon Mysteriaslol : pour maintenir un gel de vague (freeze) devant sa tourelle sans que les sbires ennemis n'y meurent, conservez 2 à 3 sbires ennemis en vie tout en restant hors de portée de tir de la tour.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Vague ennemie supérieure en nombre",
+    "Positionnement de la vague proche de sa propre tourelle"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-ueIsPs8onxI",
+     "locator": "[02:54]",
+     "lang": "en",
+     "passage": "We're not gonna walk back because then these minions are gonna kill themselves into the turret. Not something we want. Denied him the creep there. Keep three minions alive here.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "154-214s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Bloquer 2 à 3 sbires ennemis hors de portée de la tourelle pour stabiliser le freeze.",
+   "observe": "Observer la trajectoire des sbires ennemis et s'assurer qu'ils ne touchent pas le périmètre de la tour.",
+   "use": {
+    "when": "Lorsque vous voulez geler la ligne près de votre tour pour priver l'adversaire de farm.",
+    "why": "Éviter que les sbires ennemis n'entrent sous la tourelle et se tuent, ce qui briserait le freeze.",
+    "who": "Tout laner (mid/top) cherchant à contrôler sa vague.",
+    "how": [
+     "Ne pas reculer sous la tourelle immédiatement.",
+     "Conserver entre 2 et 3 sbires ennemis vivants pour maintenir la vague bloquée hors portée de tour."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Il s'agit d'un principe fondamental de gestion de vague (wave management) qui est intemporel et ne dépend pas des statistiques de patch ou de champions spécifiques."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-ueIsPs8onxI-3",
+   "claim": "Selon Mysteriaslol : lorsque l'équipe adverse est repérée ou regroupée de l'autre côté de la carte, continuez d'exercer de la pression sur votre voie latérale : vous récolterez des ressources gratuitement ou forcerez un effondrement adverse créant un objectif neutre pour vos alliés.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisée"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.10"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Information de vision confirmant l'ennemi groupé ailleurs"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-ueIsPs8onxI",
+     "locator": "[13:33]",
+     "lang": "en",
+     "passage": "Because if the enemy's trapped top, I can actually get something in return. And if they collapse on me, it's good for the team as well. In that case you just get a good death like Baus would say.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "793-853s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser la voie opposée quand l'équipe adverse est occupée sur l'autre côté de la carte.",
+   "observe": "Vérifier si l'équipe alliée sécurise un objectif de l'autre côté en réponse à la pression ou à votre mort.",
+   "use": {
+    "when": "Lorsque les adversaires sont vus regroupés ou en train d'embusquer sur la voie opposée.",
+    "why": "Forcer l'adversaire à concéder des tours/ressources ou à se déplacer, laissant un objectif gratuit au reste de votre équipe.",
+    "who": "Tout joueur en situation de split push ou d'occupation d'une lane secondaire.",
+    "how": [
+     "Continuer à pousser la vague et avancer sur la voie.",
+     "Prendre les ressources ou fixer l'attention ennemie pendant que l'équipe prend un objectif."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro-jeu fondamental sur la pression opposée (split push) qui reste valide indépendamment de la méta ou du patch."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-1",
+   "claim": "Selon Coach Leo : en début de partie, adapte ton agressivité à l'état de tes camps : ne tente que des actions sûres à 90-100% si tes camps sont debout, et utilise ton temps libre pour ganker ou prendre la vision s'ils sont déjà vidés.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "S'applique à la phase de laning (early game)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-h8fKmKxHVOY",
+     "locator": "03:46",
+     "lang": "en",
+     "passage": "With camps up we only taking the 90 to 100% plays... With camps down we have free time to gank, sweep vision, check camps, basically free time jobs.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "206-266s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Jarvan IV (exemple)"
+   ],
+   "action": "Vérifie l'état de tes camps avant de tenter un gank risqué.",
+   "observe": "",
+   "use": {
+    "when": "En début de partie, lors de tes rotations de jungle.",
+    "why": "Optimiser la gestion du temps et éviter de prendre du retard en XP/Or sur des actions incertaines (flippy ganks).",
+    "who": "Junglers ayant du mal à équilibrer farm et ganks en début de partie.",
+    "how": [
+     "Priorise le farm si tes camps sont disponibles, sauf opportunité de kill garantie.",
+     "Utilise les fenêtres où tes camps sont en cours de réapparition pour ganker ou poser de la vision.",
+     "Assure-toi de revenir à ton premier camp dès qu'il réapparaît pour maintenir ton tempo."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Règle de base de l'efficacité en jungle (risk/reward lié aux camps) qui reste valide indépendamment de la méta."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-2",
+   "claim": "Selon Coach Leo : utilise les moments de calme (dernier camp d'une rotation, prise d'objectif, retour de la base) pour planifier tes 10 à 15 prochaines secondes de jeu.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "methode",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Il est difficile de planifier au-delà de 15 secondes car le jeu évolue trop vite."
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-h8fKmKxHVOY",
+     "locator": "04:51",
+     "lang": "en",
+     "passage": "Planning in your lull state is essentially the idea of having a good idea of what you're going to be doing within the next like 10 to 15 seconds... you want to plan on your last camp while on objective or running out of base.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "271-331s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne mentionne pas le rang Maître ni la libération de la charge mentale comme raison explicite."
+     }
+    }
+   ],
+   "mentions": [
+    "Vi (exemple)"
+   ],
+   "action": "Énonce à voix haute ton prochain mouvement pendant que tu termines ton dernier camp.",
+   "observe": "",
+   "use": {
+    "when": "Pendant que tu tues ton dernier camp de jungle, que tu prends un objectif ou que tu sors de la fontaine.",
+    "why": "",
+    "who": "Tous les junglers, particulièrement sous le rang Maître.",
+    "how": [
+     "Identifie tes moments de 'lull state' (temps mort) où tu n'as pas besoin de micro-gestion.",
+     "Définis un plan par défaut (ex: gank bot après ce camp).",
+     "Adapte ce plan immédiatement si une nouvelle information apparaît (ex: mort d'un allié)."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de méthode sur la gestion de la charge mentale, applicable à tous les niveaux et toutes les versions du jeu."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-3",
+   "claim": "Selon Coach Leo : pour maximiser ton impact, vide rapidement tes camps du côté 'faible' (weakside) pour passer le plus de temps possible dans la 'bulle' de ton côté 'fort' (strongside).",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-h8fKmKxHVOY",
+     "locator": "07:25",
+     "lang": "en",
+     "passage": "weakside camps first then maximizing time on the strongside... clearing the side that you'll play away from and then spending as much of that free time as possible in your strongside bubble.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "425-485s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Wukong (exemple)",
+    "Nocturne (exemple)"
+   ],
+   "action": "Saute certains camps de ton côté fort pour rester disponible près de ta lane gagnante.",
+   "observe": "",
+   "use": {
+    "when": "Lors de tes rotations de jungle, quand une de tes lanes est nettement en avance ou plus facile à aider.",
+    "why": "Investir ton temps là où il a le plus de chances de générer un avantage ou de sécuriser la partie.",
+    "who": "Junglers jouant des champions structurés ou cherchant à snowball une lane précise.",
+    "how": [
+     "Identifie ta lane 'strongside' (celle qui gagne ou qui a le plus de potentiel).",
+     "Commence ton cycle de farm par le côté opposé (weakside).",
+     "Reste à proximité de ta strongside une fois tes camps vidés pour punir l'adversaire ou protéger ton allié."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Concept fondamental de pathing (Strongside/Weakside) qui définit la macro du jungler moderne."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-4",
+   "claim": "Selon Coach Leo : dès que le jungler adverse apparaît, analyse ses buffs et son farm pour déduire son point de départ et prédire sa prochaine destination.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "vision"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-h8fKmKxHVOY",
+     "locator": "11:45",
+     "lang": "en",
+     "passage": "Whenever he shows we want to work out what he did and where we think he's going to go next... What buff does he have? Does he have red buff? Alright he started on this side.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "685-745s",
+      "said": true,
+      "supported": true,
+      "gap": "La section 'Pourquoi' énumère des avantages précis (voler des camps, sécuriser des objectifs) qui ne sont pas formulés ainsi par l'auteur dans cet extrait."
+     }
+    }
+   ],
+   "mentions": [
+    "Nidalee (exemple)",
+    "Shyvana (exemple)"
+   ],
+   "action": "Déplace ta caméra sur le jungler ennemi dès qu'il apparaît pour vérifier ses buffs.",
+   "observe": "",
+   "use": {
+    "when": "Dès que le jungler ennemi est visible sur la carte.",
+    "why": "",
+    "who": "Junglers souhaitant améliorer leur lecture de jeu (jungle tracking).",
+    "how": [
+     "Vérifie quel buff l'ennemi possède pour savoir de quel côté il a commencé.",
+     "Regarde son nombre de CS pour estimer combien de camps il a vidé.",
+     "Ping sa position probable à tes alliés en fonction de sa direction de sortie."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Technique de tracking fondamentale basée sur les informations visuelles (buffs/CS) qui ne change pas avec les patchs."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-5",
+   "claim": "Selon Coach Leo : lors d'un gank, commence par couper la trajectoire de retraite de l'ennemi en marchant avant d'utiliser tes compétences, en gardant tes sorts de mobilité ou de CC pour répondre à ses propres sorts.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.1"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-h8fKmKxHVOY",
+     "locator": "12:53",
+     "lang": "en",
+     "passage": "cut off first then use ability by priority... holding ult and key abilities until needed... such as off CC... over walls, from fog... only use flash with correct info.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "753-813s",
+      "said": true,
+      "supported": false,
+      "gap": "Le conseil détaille des gestes techniques et une raison qui ne sont pas explicitement mentionnés dans le texte à l'écran ou par le coach."
+     }
+    }
+   ],
+   "mentions": [
+    "Wukong (exemple)",
+    "Jarvan IV (exemple)",
+    "Lee Sin (exemple)",
+    "Shyvana (exemple)"
+   ],
+   "action": "Marche vers l'ennemi pour le forcer à utiliser son dash avant de lancer ton propre sort de gap-close.",
+   "observe": "",
+   "use": {
+    "when": "Pendant l'approche d'un gank sur une lane.",
+    "why": "",
+    "who": "Tous les junglers, particulièrement ceux avec des CC ou des dashs importants.",
+    "how": [
+     "Prends un angle large pour couper la route vers la tourelle adverse.",
+     "Attends d'être à portée d'attaque automatique avant d'utiliser tes sorts si possible.",
+     "Utilise tes compétences en priorité sur un ennemi déjà contrôlé par ton allié."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique de gank universelle (couper la route avant d'utiliser les sorts) pour maximiser les chances de succès."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-1",
+   "claim": "Selon JapaneseKoreanUG : ezreal est particulièrement puissant au niveau 1 s'il parvient à maintenir son passif chargé ; il faut être vigilant lors des premiers échanges.",
+   "champions": [
+    "Ezreal"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant IV",
+    "region": "Japon"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Ezreal/passive"
+   ],
+   "conditions": [
+    "Passif d'Ezreal chargé"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-yy2TtgMMR2U",
+     "locator": "[00:23]",
+     "lang": "ja",
+     "passage": "一応あいつパッシブ溜まってると強いんだよね。",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "3-63s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas explicitement que le passif augmente la vitesse d'attaque, il dit seulement qu'Ezreal est fort quand son passif est chargé."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Observe les charges du passif d'Ezreal au niveau 1 avant de tenter un trade.",
+   "observe": "",
+   "use": {
+    "when": "En début de partie sur la lane contre Ezreal.",
+    "why": "",
+    "who": "Tout midlaner affrontant Ezreal.",
+    "how": [
+     "Surveille l'animation ou l'icône de passif d'Ezreal.",
+     "Évite l'affrontement prolongé s'il a ses 5 charges."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est fidele a la source et s'appuie sur une mecanique de base du kit d'Ezreal qui reste constante."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-2",
+   "claim": "Selon JapaneseKoreanUG : contre un Ezreal AP, il est impératif d'esquiver son Z (Flux essentiel) car il traverse les sbires et permet de déclencher un combo puissant avec son E (Transfert arcanique).",
+   "champions": [
+    "Ezreal"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Ezreal"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant IV",
+    "region": "Japon"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Ezreal/W",
+    "Ezreal/E"
+   ],
+   "conditions": [
+    "Ezreal joue un build AP"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-yy2TtgMMR2U",
+     "locator": "[02:18]",
+     "lang": "ja",
+     "passage": "W当ててEを当てるみたいな、ミニオンを貫通してやってくるからW避けないとな。",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2026-12-30",
+      "window": "118-178s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Reste en mouvement constant pour esquiver le Z d'Ezreal même derrière tes sbires.",
+   "observe": "",
+   "use": {
+    "when": "Phase de lane contre Ezreal AP.",
+    "why": "Le Z d'Ezreal n'est pas bloqué par les sbires et augmente considérablement les dégâts de sa prochaine compétence sur toi.",
+    "who": "Midlaner contre Ezreal AP.",
+    "how": [
+     "Ne te sens pas en sécurité derrière tes sbires contre son Z.",
+     "Esquive latéralement dès que l'animation du Z commence."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unite identifie correctement la specificite du Z d'Ezreal (traverse les sbires) et son importance dans le build AP."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-3",
+   "claim": "Selon JapaneseKoreanUG : le point faible majeur d'Ezreal AP au milieu est sa faible capacité de push, ce qui permet de prendre la priorité sur la lane.",
+   "champions": [
+    "Ezreal"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "matchup": {
+    "vs": "Ezreal"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant IV",
+    "region": "Japon"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Ezreal joue AP"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-yy2TtgMMR2U",
+     "locator": "[03:24]",
+     "lang": "ja",
+     "passage": "まぁAPエズリアル結局プッシュが弱いわけだから"
+    }
+   ],
+   "mentions": [],
+   "action": "Pousse la vague de sbires agressivement pour forcer Ezreal sous sa tour.",
+   "observe": "",
+   "use": {
+    "when": "Phase de lane contre Ezreal AP.",
+    "why": "Ezreal AP manque de dégâts de zone pour nettoyer les vagues rapidement, le forçant à utiliser son mana ou à perdre des sbires sous tour.",
+    "who": "Midlaner avec un bon waveclear.",
+    "how": [
+     "Utilise tes sorts de zone sur la vague dès que possible.",
+     "Profite de son retard de push pour décaler (roam) ou poser de la vision."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "La faiblesse de depouch d'Ezreal AP est un fait strategique valide par l'auteur et coherent avec le kit du champion."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-4",
+   "claim": "Selon JapaneseKoreanUG : ezreal mid est un choix qui nécessite de prendre l'avantage tôt dans la partie ; s'il prend du retard, il devient inefficace à cause de son manque de contrôle de vague.",
+   "champions": [
+    "Ezreal"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant IV",
+    "region": "Japon"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [
+    "Basé sur un taux de victoire cité de 43%"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-yy2TtgMMR2U",
+     "locator": "[07:39]",
+     "lang": "ja",
+     "passage": "レーン戦でマジで有利取らないといけないピックなんだろうな。序盤の強さとか使ってパッシブとか本当にレベル1が強いから。",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "439-499s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "use": {
+    "when": "Analyse de la viabilité d'Ezreal mid.",
+    "why": "Sans avantage initial, Ezreal ne peut pas compenser sa faiblesse en push et perd l'initiative sur la carte.",
+    "who": "Joueurs d'Ezreal mid ou ses adversaires.",
+    "how": [],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'affirmation sur l'inefficacite totale en cas de retard est une conclusion forte tiree d'un commentaire ponctuel sur le winrate."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-5",
+   "claim": "Selon JapaneseKoreanUG : utilisez une balise de controle pour supprimer la vision adverse sur les cotes de la lane afin d'escorter votre vague de sbires jusqu'a la tour sans etre intercepte.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "vagues",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Diamant IV",
+    "region": "Japon"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-yy2TtgMMR2U",
+     "locator": "[18:08]",
+     "lang": "ja",
+     "passage": "ここにワード置かれるからここにピンクワード置いて、このミニオンは運ぶ。これが大事。",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "1068-1128s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Place une balise de contrôle dans les buissons latéraux pour escorter ta vague de sbires.",
+   "observe": "",
+   "use": {
+    "when": "Lorsque tu as la priorité de push et que tu veux avancer ou décaler.",
+    "why": "Cela empêche l'adversaire d'avoir la vision sur tes mouvements et sécurise la progression de tes sbires.",
+    "who": "Tous les midlaners.",
+    "how": [
+     "Identifie où l'adversaire a placé sa vision.",
+     "Pose une balise de contrôle pour annuler cette vision.",
+     "Accompagne ta vague vers la tour adverse."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant"
+    ],
+    "why": "Le passage lie specifiquement la balise de controle a la suppression d'une balise adverse pour permettre l'escorte de la vague (slow push/crash)."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T13:29:07.713Z"
+ "updatedAt": "2026-12-30T15:01:17.307Z"
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T13:29:09.335Z",
+ "generatedAt": "2026-12-30T15:01:19.578Z",
  "rulesLock": {
   "ok": true,
   "changed": [],
@@ -554,7 +554,7 @@
    "lastCount": 15
   }
  },
- "lastDiscovery": "2026-12-30T12:17:00.420Z",
+ "lastDiscovery": "2026-12-30T14:24:36.380Z",
  "failures": [],
  "quarantine": [
   {
@@ -587,39 +587,6 @@
   }
  ],
  "rejected": [
-  {
-   "id": "u-ai-yt-P5qasil_au4-2",
-   "reasons": [
-    {
-     "code": "citation-insuffisante",
-     "why": "Aucun passage ne porte sur Jarvan IV."
-    }
-   ],
-   "at": "2026-11-24",
-   "origin": "analyse-automatique"
-  },
-  {
-   "id": "u-ai-yt-d9nTEJ770iE-1",
-   "reasons": [
-    {
-     "code": "rang-sous-reference",
-     "why": "Contenu tiré de parties de niveau platine : utilisable seulement comme erreur à corriger, pas comme référence."
-    }
-   ],
-   "at": "2026-11-24",
-   "origin": "analyse-automatique"
-  },
-  {
-   "id": "u-ai-yt-d9nTEJ770iE-2",
-   "reasons": [
-    {
-     "code": "rang-sous-reference",
-     "why": "Contenu tiré de parties de niveau platine : utilisable seulement comme erreur à corriger, pas comme référence."
-    }
-   ],
-   "at": "2026-11-24",
-   "origin": "analyse-automatique"
-  },
   {
    "id": "u-ai-yt-d9nTEJ770iE-3",
    "reasons": [
@@ -2914,12 +2881,42 @@
    ],
    "at": "2026-12-30",
    "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-ueIsPs8onxI-1",
+   "reasons": [
+    {
+     "code": "citation-insuffisante",
+     "why": "Aucun passage ne porte sur Viktor."
+    }
+   ],
+   "at": "2026-12-30",
+   "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-h8fKmKxHVOY-6",
+   "reasons": [
+    {
+     "code": "citation-non-entendue",
+     "why": "c-yt-h8fKmKxHVOY : passage absent de l'extrait 840-900s relu par gemini-3-flash-preview."
+    }
+   ],
+   "at": "2026-12-30",
+   "origin": "analyse-automatique"
+  },
+  {
+   "id": "u-ai-yt-yy2TtgMMR2U-6",
+   "reasons": [
+    {
+     "code": "citation-insuffisante",
+     "why": "Aucun passage ne porte sur Jayce."
+    }
+   ],
+   "at": "2026-12-30",
+   "origin": "analyse-automatique"
   }
  ],
- "pending": [
-  "c-yt-ueIsPs8onxI",
-  "c-yt-h8fKmKxHVOY"
- ],
+ "pending": [],
  "review": [
   "u-lucian-2620-ad",
   "u-lucian-2619-vigilance",
@@ -4910,7 +4907,19 @@
   "u-ai-yt-d6kv3f7X1yY-3",
   "u-ai-yt-ZCcCa5_mFRc-1",
   "u-ai-yt-ZCcCa5_mFRc-2",
-  "u-ai-yt-ZCcCa5_mFRc-3"
+  "u-ai-yt-ZCcCa5_mFRc-3",
+  "u-ai-yt-ueIsPs8onxI-2",
+  "u-ai-yt-ueIsPs8onxI-3",
+  "u-ai-yt-h8fKmKxHVOY-1",
+  "u-ai-yt-h8fKmKxHVOY-2",
+  "u-ai-yt-h8fKmKxHVOY-3",
+  "u-ai-yt-h8fKmKxHVOY-4",
+  "u-ai-yt-h8fKmKxHVOY-5",
+  "u-ai-yt-yy2TtgMMR2U-1",
+  "u-ai-yt-yy2TtgMMR2U-2",
+  "u-ai-yt-yy2TtgMMR2U-3",
+  "u-ai-yt-yy2TtgMMR2U-4",
+  "u-ai-yt-yy2TtgMMR2U-5"
  ],
  "contested": [],
  "retired": [
@@ -8009,179 +8018,6 @@
   "month": 0,
   "calls": [
    {
-    "at": "2026-12-29T07:37:13.835Z",
-    "content": "c-yt-P7VWvuf46HE",
-    "model": "gemini-3.5-flash-lite",
-    "input": 5853,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-29T20:05:07.333Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.6-flash",
-    "input": 10590,
-    "output": 8320,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-29T20:05:46.981Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.8-flash",
-    "input": 7687,
-    "output": 3523,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-29T20:12:22.894Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.6-flash",
-    "input": 5839,
-    "output": 71,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-29T20:14:00.563Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.8-flash",
-    "input": 5854,
-    "output": 65,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-29T20:20:30.482Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.7-flash",
-    "input": 5903,
-    "output": 46,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-29T20:22:37.625Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.6-flash",
-    "input": 5863,
-    "output": 76,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-29T20:23:00.174Z",
-    "content": "c-yt-ar3wlpq3pok",
-    "model": "gemini-3.6-flash",
-    "input": 5824,
-    "output": 71,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:37:10.709Z",
-    "content": "c-yt-gcKH1SPFx7U",
-    "model": "gemini-3.6-flash",
-    "input": 9110,
-    "output": 5614,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-30T06:38:36.645Z",
-    "content": "c-yt-gcKH1SPFx7U",
-    "model": "gemini-3.5-flash",
-    "input": 6749,
-    "output": 2966,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-30T06:38:55.085Z",
-    "content": "c-yt-gcKH1SPFx7U",
-    "model": "gemini-3-flash-preview",
-    "input": 5841,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:39:09.303Z",
-    "content": "c-yt-gcKH1SPFx7U",
-    "model": "gemini-3-flash-preview",
-    "input": 5883,
-    "output": 67,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:39:25.794Z",
-    "content": "c-yt-gcKH1SPFx7U",
-    "model": "gemini-3-flash-preview",
-    "input": 5844,
-    "output": 54,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:39:50.878Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 6353,
-    "output": 4749,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-30T06:40:17.677Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 8470,
-    "output": 4641,
-    "usd": 0
-   },
-   {
-    "at": "2026-12-30T06:40:43.474Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 5840,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:40:55.250Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 5826,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:41:07.295Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 5871,
-    "output": 30,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:41:30.002Z",
-    "content": "c-yt-sRT-rui4Wls",
-    "model": "gemini-3-flash-preview",
-    "input": 5868,
-    "output": 33,
-    "usd": 0,
-    "kind": "verification-extrait"
-   },
-   {
-    "at": "2026-12-30T06:43:54.649Z",
-    "content": "c-yt-_lSCnpekr6E",
-    "model": "gemini-3-flash-preview",
-    "input": 14278,
-    "output": 11849,
-    "usd": 0
-   },
-   {
     "at": "2026-12-30T06:45:33.968Z",
     "content": "c-yt-_lSCnpekr6E",
     "model": "gemini-3-flash-preview",
@@ -8438,6 +8274,180 @@
     "content": "c-yt-ZCcCa5_mFRc",
     "model": "gemini-3.6-flash",
     "input": 5837,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:53:18.963Z",
+    "content": "c-yt-ueIsPs8onxI",
+    "model": "gemini-3.5-flash",
+    "input": 8225,
+    "output": 4829,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T14:56:03.717Z",
+    "content": "c-yt-ueIsPs8onxI",
+    "model": "gemini-3-flash-preview",
+    "input": 6941,
+    "output": 325,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T14:56:16.408Z",
+    "content": "c-yt-ueIsPs8onxI",
+    "model": "gemini-3-flash-preview",
+    "input": 5893,
+    "output": 68,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:56:27.930Z",
+    "content": "c-yt-ueIsPs8onxI",
+    "model": "gemini-3-flash-preview",
+    "input": 5870,
+    "output": 30,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:56:41.359Z",
+    "content": "c-yt-ueIsPs8onxI",
+    "model": "gemini-3-flash-preview",
+    "input": 5899,
+    "output": 30,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:57:17.674Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 13477,
+    "output": 7603,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T14:57:38.640Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 10474,
+    "output": 3542,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T14:57:52.220Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5910,
+    "output": 30,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:58:08.075Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5908,
+    "output": 58,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:58:20.385Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5898,
+    "output": 30,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:58:36.511Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5865,
+    "output": 66,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:58:52.236Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5883,
+    "output": 77,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:59:05.303Z",
+    "content": "c-yt-h8fKmKxHVOY",
+    "model": "gemini-3-flash-preview",
+    "input": 5876,
+    "output": 80,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T14:59:33.020Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3-flash-preview",
+    "input": 18018,
+    "output": 5142,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T14:59:53.221Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3-flash-preview",
+    "input": 7585,
+    "output": 3075,
+    "usd": 0
+   },
+   {
+    "at": "2026-12-30T15:00:05.317Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3-flash-preview",
+    "input": 5825,
+    "output": 65,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T15:00:18.967Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3-flash-preview",
+    "input": 5843,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T15:00:42.933Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3.5-flash-lite",
+    "input": 5823,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T15:01:02.541Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3.5-flash-lite",
+    "input": 5845,
+    "output": 46,
+    "usd": 0,
+    "kind": "verification-extrait"
+   },
+   {
+    "at": "2026-12-30T15:01:10.810Z",
+    "content": "c-yt-yy2TtgMMR2U",
+    "model": "gemini-3.5-flash-lite",
+    "input": 5783,
     "output": 46,
     "usd": 0,
     "kind": "verification-extrait"

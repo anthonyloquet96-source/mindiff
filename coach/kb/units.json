@@ -151556,7 +151556,435 @@
    },
    "version": 1,
    "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-jC-v2A_apYI-1",
+   "claim": "Selon Raiko - League of Legends : en jeu en side lane au mid game, regarde constamment ta mini-carte pour vérifier la position des ennemis visibles et sécuriser ton farm et tes ressources sans te faire attraper.",
+   "champions": [
+    "Katarina"
+   ],
+   "roles": [
+    "mid",
+    "top"
+   ],
+   "themes": [
+    "macro",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Challenger",
+    "region": "EUW"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "tu joues en side lane pendant le mid game"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-jC-v2A_apYI",
+     "locator": "18:45",
+     "lang": "es",
+     "passage": "Il faut regarder sa map en permanence et c'est comme ça que tu te fais pas catch et que tu prends full ressources.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "1105-1165s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-jC-v2A_apYI",
+     "locator": "25:06",
+     "lang": "es",
+     "passage": "C'était une game plutôt éducative en vrai, par rapport au mid game : comment jouer les sides, regarder sa map, etc."
+    }
+   ],
+   "mentions": [
+    "Neeko (exemple)",
+    "Aurora (exemple)",
+    "Wukong (exemple)"
+   ],
+   "action": "Regarde ta mini-carte toutes les quelques secondes avant d'avancer pour pousser une vague en side lane.",
+   "observe": "Regarder si le joueur surveille la mini-carte avant de s'engager en side lane.",
+   "use": {
+    "when": "tu te trouves en side lane au mid game pour farmer et tu souhaites avancer sur ta vague",
+    "why": "pour ne pas se faire surprendre et attraper par les ennemis tout en récupérant un maximum de ressources",
+    "who": "tout joueur de lane en milieu de partie",
+    "how": [
+     "Vérifie la mini-carte pour localiser les ennemis",
+     "Assure-toi qu'aucun ennemi menaçant n'est manquant ou positionné pour te surprendre",
+     "Pousse la vague et récupère les ressources en toute sécurité"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil est un principe intemporel de gestion des vagues et de vision en side lane, parfaitement appuyé par les passages cités de la source."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-Kjk6NrwgdNc-2",
+   "claim": "Selon Coach Leo : lorsque ta voie du bas est en position de force et prend l'avantage (par exemple avec un Lucian fed et un Nautilus), ton plan de jeu par défaut en tant que jungler doit être de faire le tour par le bas, de réinitialiser tes camps vers le bas pour envahir et plonger la tourelle ennemie en boucle.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "lane"
+   ],
+   "synergy": {
+    "with": [
+     "Lucian",
+     "Nautilus"
+    ],
+    "kind": "avis"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.4"
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Avoir une bot lane forte et un carry en avance"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Kjk6NrwgdNc",
+     "locator": "04:54",
+     "lang": "en",
+     "passage": "Go to bot, regank, redive, take drake. Good.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "274-334s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Kai'Sa (exemple)",
+    "Sejuani (exemple)"
+   ],
+   "action": "Oriente ton cheminement de jungle vers le bas dès que ta bot lane est gagnante pour organiser des dives et contrôler la rivière inférieure.",
+   "observe": "Le positionnement continuel du jungler vers la voie du bas lorsque celle-ci domine.",
+   "use": {
+    "when": "ta voie du bas dispose d'un avantage net en objets et en éliminations",
+    "why": "pour faire boule de neige à partir de l'avantage de ta bot lane et étouffer l'adversaire",
+    "who": "jungler jouant autour de ses carries",
+    "how": [
+     "Fais un cheminement de jungle orienté vers le bas",
+     "Planifie des dives sous tourelle avec ton support",
+     "Envahis la partie basse ennemie"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Le conseil correspond bien à la macro-stratégie de pivot vers une voie du bas dominante pour enchaîner les dives et sécuriser les objectifs."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.5-flash-lite",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4jjxwOdqDCE-1",
+   "claim": "Selon Coach Leo : ping les sorts d'invocateur que tu vois dès le début de la partie pour pouvoir y penser et adapter tes décisions en jouant.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master lobby",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4jjxwOdqDCE",
+     "locator": "01:21",
+     "lang": "en",
+     "passage": "Anyway, something important there as well is to just ping summoners that you see so you can think about them as you play because they will affect some decisions that you make.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "61-121s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pinguer les sorts d'invocateur aperçus au début de la partie pour les garder en tête lors des décisions.",
+   "observe": "",
+   "use": {
+    "when": "pendant le début de la partie ou lors des phases de repérage des adversaires",
+    "why": "ils vont affecter certaines décisions que tu prends",
+    "who": "rôle jungle ou tout joueur souhaitant améliorer sa vision globale",
+    "how": [
+     "Repérer les sorts d'invocateur ennemis",
+     "Les pinguer sur la carte ou le tchat pour les garder en mémoire"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro intemporel parfaitement appuyé par la transcription et doté d'un contexte d'usage complet."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4jjxwOdqDCE-2",
+   "claim": "Selon Coach Leo : construis des plans de jeu constants en adaptant ta trajectoire de jungle (par exemple du haut vers le bas) pour jouer autour des objectifs majeurs comme le dragon.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master lobby",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4jjxwOdqDCE",
+     "locator": "08:15",
+     "lang": "en",
+     "passage": "We want to have come up with like a default game plan here. Okay, I'm going to clear top to bot as my default. I want to play around bot side. I don't want to play around top side, right? I want to play around Drake, I want to play around bot scuttle.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "475-535s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Définir une direction de clear par défaut axée sur l'objectif fort de la carte.",
+   "observe": "",
+   "use": {
+    "when": "en préparant ton plan de clear après un retour à la base",
+    "why": "pour privilégier le contrôle des objectifs bot side comme le dragon",
+    "who": "rôle jungle",
+    "how": [
+     "Choisir un sens de clear par défaut (haut vers bas)",
+     "Orienter ses ganks et ses timings autour du côté bot"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de trajectoire en jungle fidèle au passage cité et directement applicable par les joueurs du rôle."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-4jjxwOdqDCE-3",
+   "claim": "Selon Coach Leo : fonde ton gameplay sur les objectifs et les actions utiles plutôt que de courir après les kills comme objectif principal, les kills devant être un sous-produit.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master lobby",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.18"
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-4jjxwOdqDCE",
+     "locator": "29:52",
+     "lang": "en",
+     "passage": "Very, very objective-driven focus game guys, always. Always, always, always. If you want to be consistent. Too many people that I coach just play too much for kills. Like kills should be a byproduct of playing for something.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-30",
+      "window": "1772-1832s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Jouer en priorité pour les objectifs de la carte plutôt que de chercher uniquement les éliminations.",
+   "observe": "",
+   "use": {
+    "when": "tout au long de la partie lors de la prise de décision macro",
+    "why": "pour garantir la régularité et éviter de courir partout sans but",
+    "who": "tous les joueurs",
+    "how": [
+     "Se concentrer sur les objectifs (dragons, tours, vagues, camps)",
+     "Considérer les combats et les kills comme une conséquence d'un plan d'objectif"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe macro général et intemporel solidement étayé par la source sans aucune sur-généralisation."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-30",
+   "validity": {
+    "checkedAt": "2026-12-30",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-30",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-30"
   }
  ],
- "updatedAt": "2026-12-30T15:01:17.307Z"
+ "updatedAt": "2026-12-30T23:46:12.864Z"
 }

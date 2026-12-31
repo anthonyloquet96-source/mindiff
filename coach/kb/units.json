@@ -151984,7 +151984,204 @@
    },
    "version": 1,
    "firstSeen": "2026-12-30"
+  },
+  {
+   "id": "u-ai-yt-j1Y7pcDheUc-1",
+   "claim": "Selon 유한 U Han : en jouant Lee Sin en jungle, démarrer par le camp des Corbins en concentrant tes attaques sur le grand Corbin, en le tirant vers le haut et en alternant deux attaques auto par compétence permet de terminer le clear des 3 camps du côté rouge en 1:43.",
+   "champions": [
+    "Lee Sin"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.24"
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Lee Sin/passive"
+   ],
+   "conditions": [
+    "Démarrage par le camp des Corbins (Raptors)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j1Y7pcDheUc",
+     "locator": "[00:21] (parole)",
+     "lang": "ko",
+     "passage": "리신은 제가 샤벨님 개인화면 보면서 공부를 많이 했는데 리신하면 그냥 무조건 칼부선 하더라구요.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-31",
+      "window": "1-61s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-j1Y7pcDheUc",
+     "locator": "[00:32] (parole)",
+     "lang": "ko",
+     "passage": "칼부는 큰 몸만 치면서 위로 끌어주세요. 패시브는 2댓씩 돌려주기!"
+    },
+    {
+     "content": "c-yt-j1Y7pcDheUc",
+     "locator": "[01:26] (parole)",
+     "lang": "ko",
+     "passage": "자 레드 3캠까지가 1:43초입니다. (여기까지 끊어서 연습하고 블루진형 가세요!)"
+    }
+   ],
+   "mentions": [],
+   "action": "Tester le démarrage aux Corbins avec Lee Sin en tapant uniquement le grand monster et en kitant vers le haut tout en consommant le passif (2 autos par sort).",
+   "observe": "Chronométrer la fin du 3ème camp (Buff Rouge) pour viser 1:43.",
+   "use": {
+    "when": "Au début de la partie lors du premier clear de jungle côté rouge.",
+    "why": "Maximiser la vitesse de clear en utilisant le passif d'accélération d'attaque et le placement optimal des monstres.",
+    "who": "Joueur de Lee Sin en jungle.",
+    "how": [
+     "Attaquer le grand Corbin et tirer le camp vers le haut.",
+     "Consommer 2 attaques auto après chaque compétence pour rentabiliser le passif.",
+     "Achever les Corbins avec le E tout en se dirigeant vers le Buff Rouge."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "une-partie"
+    ],
+    "why": "Le geste d'achever les Corbins avec le E dans 'comment_faire' n'est pas mentionné dans les passages cités et le timing de 1:43 provient d'une démonstration unique."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-Ca_gdJl49YQ-1",
+   "claim": "Selon Dishake : le choix d'acheter la Placa del Hombre Muerto dépend de la composition ennemie et du nombre de champions à distance capables de fuir, plutôt que d'un affrontement précis.",
+   "champions": [
+    "Darius",
+    "Garen"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "build",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Placa del Hombre Muerto"
+   ],
+   "conditions": [
+    "Face à des champions ennemis dotés de portée qui peuvent s'éloigner"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-Ca_gdJl49YQ",
+     "locator": "[00:00]",
+     "lang": "es",
+     "passage": "Ahora, no es lo mismo ser Darius contra Quinn, que la tenés que alcanzar para matarla, que ser Darius contra Xin Zhao, que sí o sí tarde o temprano se tiene que tirar arriba tuyo.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2026-12-31",
+      "window": "0-40s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-Ca_gdJl49YQ",
+     "locator": "[00:00]",
+     "lang": "es",
+     "passage": "Entonces eso es lo que determina qué tan prioritario es el ítem. Cuántos rangos hay en el equipo enemigo que vayan a correr de vos."
+    }
+   ],
+   "mentions": [
+    "Quinn (exemple)",
+    "Xin Zhao (exemple)"
+   ],
+   "action": "Évalue le nombre de champions à distance dans l'équipe ennemie avant d'acheter la Placa del Hombre Muerto.",
+   "observe": "Le nombre de cibles à distance dans l'équipe ennemie.",
+   "use": {
+    "when": "Tu joues un champion comme Darius ou Garen sur la voie du haut et tu dois choisir tes objets face à une composition ennemie mobile.",
+    "why": "La priorité de l'objet dépend du nombre de champions à distance qui peuvent t'empêcher de les atteindre.",
+    "who": "Pour les champions de type Juggernaut comme Darius ou Garen qui ont besoin de vitesse de mouvement.",
+    "how": [
+     "Compte les champions ennemis capables de s'éloigner de toi.",
+     "Achète la Placa del Hombre Muerto si tu as besoin de rattraper plusieurs cibles à distance."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité est fidèle à la transcription et apporte un contexte d'usage complet et cohérent."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3-flash-preview",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-30T23:46:12.864Z"
+ "updatedAt": "2026-12-31T06:23:05.299Z"
 }

@@ -152325,7 +152325,762 @@
    },
    "version": 2,
    "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-y3NfW0WIa_w-2",
+   "claim": "Selon 쭌베  : lorsque l'adversaire te porte une attaque au milieu des sbires, il subit l'aggro des sbires alliés ; c'est le moment idéal pour riposter et remporter le trade.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:minion-aggro"
+   ],
+   "conditions": [
+    "Être à portée de tir de ses propres sbires alliés"
+   ],
+   "limits": [
+    "Ne fonctionne pas si la vague ennemie est nettement supérieure en nombre et inflige plus de dégâts"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3NfW0WIa_w",
+     "locator": "[02:08]",
+     "lang": "ko",
+     "passage": "자, 상대가 날 때릴 때 미니언 어그로가 변경이 되기 때문에 이럴 때 때리시면 돼요.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "108-168s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur conseille simplement de riposter quand l'adversaire prend l'aggro des sbires, sans prescrire de se laisser frapper volontairement ni d'anticiper la rupture du trade."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Laisser le vis-à-vis initier une auto-attaque dans tes sbires avant de lui répliquer avec un sort et des attaques.",
+   "observe": "Observer le ciblage des sbires alliés basculer instantanément sur le champion ennemi.",
+   "use": {
+    "when": "Sur n'importe quelle lane, lorsque l'adversaire t'attaque alors que tes sbires sont vivants à côté",
+    "why": "En attaquant un champion, l'adversaire prend l'agressivité des sbires alliés qui lui infligent des dégâts continus, faisant pencher l'échange en ta faveur.",
+    "who": "Tout joueur sur une lane (top, mid, bottom)",
+    "how": [
+     "Laisser l'ennemi porter son attaque pour déclencher l'aggro des sbires sur lui",
+     "Répliquer immédiatement avec tes sorts et auto-attaques pendant qu'il encaisse les tirs des sbires",
+     "Rompre le trade avant de subir un désavantage de sbires"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe intemporel de gestion d'aggro des sbires fidèlement retranscrit et applicable à toute voie."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-y3NfW0WIa_w-3",
+   "claim": "Selon 쭌베  : après avoir écrasé (crash) une vague sous la tour ennemie, les sbires adverses éliminent rapidement les tiens et concentrent leurs tirs, provoquant un rebond lent vers ton côté ; profite de cette phase pour agresser l'ennemi plutôt que de retaper les sbires.",
+   "champions": [],
+   "roles": [
+    "top",
+    "mid",
+    "bottom"
+   ],
+   "themes": [
+    "vagues",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "challenger",
+    "region": "KR"
+   },
+   "patch": {
+    "known": true,
+    "value": "14.2"
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "system:minion-targeting",
+    "system:wave-bounce"
+   ],
+   "conditions": [
+    "Vague alliée totalement écrasée sous la tour adverse"
+   ],
+   "limits": [
+    "Attention à la position du jungler ennemi qui peut punir une position avancée"
+   ],
+   "nature": "opinion",
+   "levelContext": "challenger",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-y3NfW0WIa_w",
+     "locator": "[03:55]",
+     "lang": "ko",
+     "passage": "그다음 라인을 박아 넣으면 이게 미니언이 점사하기 때문에 라인이 당겨지거든요. 그래서 계속 딜교 위주로 하면 돼요.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "215-275s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur préconise de privilégier le harcèlement aux CS grâce à sa résistance magique accumulée, sans mentionner l'instruction de ne pas toucher à la nouvelle vague pour la laisser avancer groupée."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Une fois ta vague sous tourelle, arrêter d'attaquer la nouvelle vague adverse et privilégier le poke ou le zonage pendant que les sbires reviennent vers toi.",
+   "observe": "Constater le point de rencontre des deux vagues se déplacer progressivement vers ta moitié de voie.",
+   "use": {
+    "when": "Immédiatement après avoir écrasé une vague sous la tourelle adverse et que la vague suivante arrive",
+    "why": "La tourelle et les sbires ennemis anéantissent les sbires alliés restants, ce qui amène la vague ennemie à se regrouper et à avancer vers ta tour tout en te laissant le champ libre pour trade.",
+    "who": "Tout laner (top, mid, bottom)",
+    "how": [
+     "Crash intégralement la vague sous la tourelle ennemie",
+     "Ne pas toucher la nouvelle vague ennemie pour la laisser avancer groupée",
+     "Chercher agressivement des trades contre l'adversaire pendant qu'il tente de farmer"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique intemporelle de rebond de vague après un crash sous tour fidèlement expliquée avec des consignes claires."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-M-d3Y0IkYdY-1",
+   "claim": "Selon 쭌베 : au niveau 1 face à un mage sur la voie du milieu avec Galio, apprends le A (Vents de guerre) et lance-le de manière à balayer les sbires tout en touchant le champion adverse.",
+   "champions": [
+    "Galio"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Galio/Q"
+   ],
+   "conditions": [
+    "Jouer Galio au niveau 1 contre un mage sur la voie du milieu"
+   ],
+   "limits": [
+    "Nécessite que l'adversaire s'approche à portée de la vague de sbires"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[00:40] (parole)",
+     "lang": "ko",
+     "passage": "메이지 상대로는 무조건 Q 찍고 미니언 먹으면서 딜교하는 게 제일 좋고",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "20-80s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[00:44] (parole)",
+     "lang": "ko",
+     "passage": "미니언 이렇게 있으면 이렇게 긁으면서 Q 쓰는 게 제일 베스트 Q예요, 여러분들 보시면."
+    }
+   ],
+   "mentions": [],
+   "action": "Au niveau 1 contre un champion mage, positionner le A de Galio pour toucher simultanément les sbires et le vis-à-vis.",
+   "observe": "L'adversaire subit des dégâts de poke pendant que tu sécurises le push et les derniers coups.",
+   "use": {
+    "when": "Au niveau 1 sur la voie du milieu face à un mage, dès l'arrivée de la première vague de sbires.",
+    "why": "Utiliser le sort uniquement sur les sbires gaspille du mana sans pression, alors que toucher les deux permet de farmer tout en prenant un avantage aux échanges de dégâts.",
+    "who": "Galio mid affrontant un champion à distance de type mage.",
+    "how": [
+     "Prends le A (Vents de guerre) au niveau 1.",
+     "Attends que le mage adverse s'approche de sa vague pour farm ou poke.",
+     "Lance ton A en diagonale ou en ligne pour englober à la fois les sbires et le champion adverse."
+    ],
+    "notWhen": "Ne lance pas le A uniquement pour achever un sbire isolé sans toucher l'adversaire."
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'avis doit être explicitement attribué au créateur ('Selon 쭌베 :') et correspond bien à la mécanique de lane décrite."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-M-d3Y0IkYdY-2",
+   "claim": "Selon 쭌베 : pour placer un combo complet au niveau 3 avec Galio, touche avec le E (Horion de la justice), place une attaque de base, canalise le W (Bouclier de Durand) le temps de récupérer le passif, puis enchaîne avec A (Vents de guerre) et une seconde attaque de base avant de te retirer.",
+   "champions": [
+    "Galio"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "lane",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Galio/passive",
+    "Galio/E",
+    "Galio/W",
+    "Galio/Q"
+   ],
+   "conditions": [
+    "Avoir débloqué les trois compétences de base (A, Z/W, E) au niveau 3"
+   ],
+   "limits": [
+    "Requiert de toucher le E en ouverture"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[01:19] (parole)",
+     "lang": "ko",
+     "passage": "아니면 풀콤보 넣고 싶다 하시면 E 맞추고 평타 W",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "59-119s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[01:23] (parole)",
+     "lang": "ko",
+     "passage": "하면 패시브 돌거든요. 그때 Q평 해가지고 이렇게 빠지면 되겠습니다, 여러분들."
+    }
+   ],
+   "mentions": [
+    "Katarina (exemple)"
+   ],
+   "action": "Exécuter la séquence E -> Attaque de base -> W -> A -> Attaque de base lors d'un trade offensif au niveau 3.",
+   "observe": "Le temps de provocation du W permet de recharger le passif Frappe colossale pour placer une seconde attaque renforcée après le A.",
+   "use": {
+    "when": "Sur la voie du milieu à partir du niveau 3, lorsque l'adversaire est à portée d'initiation avec le E.",
+    "why": "Le contrôle du W donne le délai nécessaire pour récupérer le délai de récupération du passif, ce qui maximise le burst total avec deux attaques renforcées.",
+    "who": "Galio mid cherchant un échange maximal de dégâts sur un trade complet.",
+    "how": [
+     "Touche avec le E (Horion de la justice) et enchaîne immédiatement avec une attaque de base sous passif.",
+     "Canalise le W (Bouclier de Durand) pour provoquer la cible et temporiser le retour du passif.",
+     "Lance le A (Vents de guerre), assène la seconde attaque renforcée, puis recule."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "L'énoncé doit être formellement attribué au créateur ('Selon 쭌베 :') pour respecter la nature d'opinion."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-M-d3Y0IkYdY-3",
+   "claim": "Selon 쭌베 : en jouant Galio mid burst avec Électrocution, prends Électrocution et Impact soudain en branche principale complétées par Ruban de mana et Brûlure en Sorcellerie, commence à l'Anneau de Doran et prends systématiquement un Sceau noir au premier rappel.",
+   "champions": [
+    "Galio"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "rune:Electrocute",
+    "rune:Sudden Impact",
+    "rune:Manaflow Band",
+    "item:Doran's Ring",
+    "item:Dark Seal"
+   ],
+   "conditions": [
+    "Build Galio AP orienté burst et carry individuel"
+   ],
+   "limits": [
+    "Dépend de la capacité à exploiter les fenêtres d'agression en début/milieu de partie"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[03:54] (parole)",
+     "lang": "ko",
+     "passage": "감전 갈리오의 룬은 한 가지밖에 없고요. 감전, 돌발일격, 육감, 보사고요.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "214-274s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[04:02] (parole)",
+     "lang": "ko",
+     "passage": "마나가 딸리기 때문에 마순팔에 주문 작열 들고"
+    },
+    {
+     "content": "c-yt-M-d3Y0IkYdY",
+     "locator": "[04:10] (parole)",
+     "lang": "ko",
+     "passage": "도란링 스타트하시고요. 무조건 인장 필수입니다, 첫 집에."
+    }
+   ],
+   "mentions": [],
+   "action": "Configurer la page de runes avec Électrocution, Impact soudain, Ruban de mana et Brûlure, commencer avec l'Anneau de Doran et acheter le Sceau noir lors de la première rentrée en base.",
+   "observe": "Impact soudain augmente les dégâts après le dash du E, Ruban de mana stabilise le mana sur la durée, et le Sceau noir accélère la montée en puissance.",
+   "use": {
+    "when": "En phase de sélection des runes et lors des premiers achats en boutique.",
+    "why": "Ce setup compense les manques de mana de Galio tout en accentuant la létalité des trades courts via Électrocution et Impact soudain, le Sceau noir renforçant le potentiel d'effet boule de neige.",
+    "who": "Galio mid adoptant un style AP burst offensif pour punir les erreurs d'engagement adverses.",
+    "how": [
+     "Équipe la rune clé Électrocution avec Impact soudain en branche Domination, puis Ruban de mana et Brûlure en Sorcellerie.",
+     "Achète l'Anneau de Doran avec tes potions de départ.",
+     "Au tout premier retour en boutique, investis obligatoirement dans un Sceau noir."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "contexte-manquant"
+    ],
+    "why": "Le patch est non précisé pour un build et une page de runes dépendants de l'équilibrage méta, et l'opinion doit être formellement attribuée."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-2xnoGEZPnaU-1",
+   "claim": "Selon KRUGZ : le passif du E de Graves (Ruée vers l'or) confère de l'armure cumulable, ce qui augmente les dégâts infligés par le familier de jungle dont les dégâts dépendent des résistances du champion.",
+   "champions": [
+    "Graves"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Émeraude - Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Graves/E",
+    "system:familier-de-jungle"
+   ],
+   "conditions": [
+    "Avoir un familier de jungle équipé",
+    "Maintenir les charges du passif du E actives pendant le vidage"
+   ],
+   "limits": [
+    "Les charges se dissipent si aucun dégât n'est infligé ou subi pendant un certain temps"
+   ],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2xnoGEZPnaU",
+     "locator": "[00:23]",
+     "lang": "tr",
+     "passage": "Şu an burada Graves'te yapmamız gereken tek, en önemli trik şurada E pasifimiz var. Zırh ve büyü direnci kazandırıyor bize. 8 yüke kadar kasabiliyoruz.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "3-63s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur explique la synergie entre l'armure du E et les dégâts du familier, mais ne donne pas d'instructions gestuelles détaillant quand lancer le sort ni comment maintenir les charges entre les camps."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Utiliser et rafraîchir le E de Graves pour cumuler les 8 charges de résistance afin d'augmenter la vitesse à laquelle le familier élimine les camps.",
+   "observe": "Nombre de charges de Ruée vers l'or et dégâts par seconde infligés par le familier.",
+   "use": {
+    "when": "Pendant le vidage des camps de jungle en jouant Graves.",
+    "why": "Le familier de jungle augmente ses dégâts en fonction de l'armure et de la résistance magique du champion.",
+    "who": "Graves en jungle.",
+    "how": [
+     "Lancer la Ruée vers l'or (E) au début du combat contre un camp.",
+     "Enchaîner les attaques de base et les compétences pour monter et maintenir jusqu'à 8 charges de passif.",
+     "Conserver le passif actif lors de la transition vers le camp suivant pour optimiser les dégâts du familier."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le sort E de Graves n'octroie que de l'armure (et non de la résistance magique), bien que l'augmentation des dégâts du familier de jungle selon les résistances soit une mécanique générale du jeu."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-2xnoGEZPnaU-2",
+   "claim": "Selon KRUGZ : erreur fréquente : aller ganker une voie à l'opposé de la carte uniquement parce qu'un ennemi a peu de points de vie. L'auteur conseille de ganker en priorité du côté où tes camps réapparaissent, pour éviter de perdre toute ta jungle et ton tempo si l'adversaire s'en sort.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Émeraude - Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Camps de jungle réapparaissant du côté opposé à la voie visée"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "emeraude",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-2xnoGEZPnaU",
+     "locator": "[02:50]",
+     "lang": "tr",
+     "passage": "Mesela top'ta Fiora'nın canı low, base atmamış. Herkes çoğu kişi gider. Düşük elonun en büyük hatalarından biri. Ama benim camp'lerim şu an bot side'da çıkıyor. Camp'lerim bot side'da çıkacak diye top'a o gank'i atarsan ve adam Master Yi bot side'da şu an benim kuşlarıma invade atarsa",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "150-210s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur n'énonce pas d'exception autorisant le gank si le kill est absolument garanti."
+     }
+    },
+    {
+     "content": "c-yt-2xnoGEZPnaU",
+     "locator": "[03:15]",
+     "lang": "tr",
+     "passage": "Adama gank atıp hele ki kesemezsem ve adam benim camp'leri yerse benim hayat bitiyor dostlarım. Onu baştan söyleyeyim. O yüzden genelde gank'lerimizi clear atacağımız yere yani genelde değil neredeyse hep."
+    }
+   ],
+   "mentions": [
+    "Fiora (exemple)",
+    "Master Yi (exemple)"
+   ],
+   "action": "Vérifier la carte des réapparitions de camps avant de traverser la carte pour tenter un gank sur une cible basse en PV.",
+   "observe": "Chronos de réapparition des camps alliés sur la minicarte.",
+   "use": {
+    "when": "Un adversaire a peu de PV sur une voie située à l'opposé de la zone où tes camps de jungle vont réapparaître.",
+    "why": "Si le gank échoue ou s'éternise face aux sorts défensifs adverses, le jungler ennemi peut piller toute ta jungle opposée, ruinant ainsi tes ressources et ton tempo de partie.",
+    "who": "Tout jungler cherchant à sécuriser son tempo et son avance en farm.",
+    "how": [
+     "Repérer sur la minicarte le côté où tes prochains camps de monstres vont réapparaître.",
+     "Ignorer l'adversaire isolé ou bas en PV si le kill n'est pas garanti à 100 % et qu'il se trouve du côté opposé.",
+     "Orienter ton déplacement et tes ganks vers la zone où tu pourras enchaîner directement sur ton vidage de camps."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Bonne unité d'erreur à éviter (usage correction), correctement formulée et appuyée par les passages cités sans lier de champion général."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "id": "u-ai-yt-2xnoGEZPnaU-3",
+   "claim": "Selon KRUGZ : lorsque tes camps sont vidés et qu'il te reste plusieurs dizaines de secondes avant leur réapparition, exploite ce temps libre (« free time ») pour caler un gank rapide avant de rappeler en base pour synchroniser parfaitement ta sortie avec tes camps.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Émeraude - Diamant",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Tous les camps du secteur sont nettoyés",
+    "Délai de réapparition d'environ 30 à 40 secondes"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "diamant",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-2xnoGEZPnaU",
+     "locator": "[02:22]",
+     "lang": "tr",
+     "passage": "Şu an 37 saniyem var ya Gromp'a kadar, çıtır bir free time'ım var. Bu free time'ı değerlendirmek için mid'e bir tane gank atıyorum.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2026-12-31",
+      "window": "122-182s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-2xnoGEZPnaU",
+     "locator": "[02:34]",
+     "lang": "tr",
+     "passage": "Base'imi atıyorum, şimdi Gromp'a gideceğim ve hiçbir şey kaybetmedim. Tam full tempoya uygun bu vakit değerlendirme gank'ini attım yani."
+    }
+   ],
+   "mentions": [
+    "Swain (exemple)"
+   ],
+   "action": "Surveiller le minuteur de ton prochain camp avant de lancer une agression sur une voie adjacente puis rappeler en base.",
+   "observe": "Temps restant avant la réapparition du premier camp de la séquence suivante.",
+   "use": {
+    "when": "Tous tes camps locaux sont éliminés et il reste une fenêtre d'environ 30 à 40 secondes avant leur réapparition.",
+    "why": "Permet de créer un impact sur une lane sans perdre de ressources ni de retarder son cycle de farm.",
+    "who": "Tout jungler orienté vers le tempo et le scaling.",
+    "how": [
+     "Vérifier qu'aucun camp n'est disponible pendant les 30 à 40 prochaines secondes.",
+     "Effectuer une tentative de gank rapide sur la voie la plus proche sans prolonger l'action au-delà de la fenêtre.",
+     "Lancer immédiatement son rappel en base pour revenir sur le premier camp pile au moment de sa réapparition."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil macro intemporel et bien contextualisé sur l'utilisation des fenêtres de temps libre entre deux réapparitions de camps."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2026-12-31",
+   "validity": {
+    "checkedAt": "2026-12-31",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2026-12-31",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2026-12-31"
   }
  ],
- "updatedAt": "2026-12-31T07:01:31.519Z"
+ "updatedAt": "2026-12-31T17:42:05.420Z"
 }

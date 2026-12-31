@@ -1,4 +1,4 @@
-# Veille du coach, toutes les 6 heures (fonctionne ordinateur éteint) :
+# Veille du coach, toutes les 3 heures depuis le 31/12 (avant : 6 h ; minutes GitHub gratuites, dépôt public) (fonctionne ordinateur éteint) :
 # découverte des nouveaux contenus, lecture des notes de patch, analyse (seulement si une clé est configurée),
 # recalcul des statuts, tests, puis enregistrement de la base dans le dépôt.
 # La publication sur GitHub Pages est faite par « Collecte et publication » (toutes les 30 min).
@@ -6,7 +6,7 @@ name: Veille du coach
 
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:

@@ -11,7 +11,7 @@ Ce fichier dit ce qui est fait et ce qui reste à faire, pour Anthony comme pour
 ## Vérifié automatiquement
 
 <!-- AUTO:début -->
-_Vérifié automatiquement le 30/12/2026 14:30:29 par `coach/etat.mjs`._
+_Vérifié automatiquement le 31/12/2026 08:02:17 par `coach/etat.mjs`._
 
 | | Point | Constat |
 |---|---|---|
@@ -56,6 +56,7 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | Fait le 08/11 et le 10/11 : tour complet du site public (français et anglais), 4 bugs corrigés ; puis l'ancienne adresse des stratégies LoL renvoyée au nouveau coach. Pas vérifié : affichage sur téléphone, espace testeur connecté | 10/11 | JOURNAL 08/11 et 10/11 |
 | Fait le 20/12 : batterie de simulation `coach/simulate.mjs` (800 joueurs inventés, 12 cycles). Défaut corrigé : après un échec ou une alerte, un Top ou un ADC ne recevait plus jamais d'objectif ; la mise de côté dure maintenant 10 parties au poste. | 20/12 | JOURNAL 20/12 (soir) |
 | Fait le 20/12 : séance avec ChatGPT (brief + 839 conseils). 9 conseils corrigés et 1 retiré après relecture des sources ; sous un objectif, conseils classés par qualité et jamais remontrés tant qu'il en reste de nouveaux (simulation : 2 conseils déjà vus 33 % → 2 %). Pas vérifié : l'affichage dans l'espace connecté. Propositions design, produit et Riot de ChatGPT : à décider avec Anthony | 20/12 | JOURNAL 20/12 (nuit) |
+| Fait le 31/12 : « wards adverses détruites » ne montre plus que des conseils sur la destruction de wards (3 dans la base au lieu de 68 sur la pose) ; ambition « champion » et « Apprendre sur 10 parties » réunies (choisir l'un lance l'autre) ; bouton « ? » rangé dans la barre du haut (il recouvrait « Tout voir ») ; page de confidentialité complétée (ambition, apprentissage) ; veille : vérifications d'une même vidéo groupées en une demande Gemini, passage toutes les 3 h au lieu de 6 h ; 2 conseils sourcés sur le farm entre 15 et 25 min. Vu en mode démo, pas avec un vrai compte | 31/12 | JOURNAL 31/12 |
 | Fait le 20/12 : collecte Diamant+ 26.24 terminée (18 500 parties en cache), builds, fiches champions et repères sur le patch 16.24, envoyés au service. Texte de la clé personnelle mis à jour sur le portail Riot et relu après enregistrement | 20/12 | JOURNAL 20/12 (fin) |
 
 ## Ce qui attend Anthony
@@ -83,6 +84,5 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | À chaque nouveau patch : relancer la collecte Diamant+ (`coach/timelines.mjs`, environ 4 h) puis la chaîne de recalcul, et mettre à jour le texte Riot si le total change | 10/11 | JOURNAL 10/11 (soir) |
 | ✅ Fait le 20/12 : coach en tête de l'accueil, symbole et animations du coach (fluidité à voir sur un vrai téléphone) ; plan de pub écrit dans docs/PLAN-PUB.md, rien de produit | 20/12 | JOURNAL 20/12 (le coach en tête) |
 | ✅ Fait le 20/12 : ambition du joueur, mode Découverte, suivi après chaque partie (pas encore vu avec un vrai compte connecté) | 20/12 | JOURNAL 20/12 (ambition) |
-| Constat « wards adverses détruites » : vérifier que les conseils affichés parlent bien de détruire, pas de poser ; unifier l'ambition champion avec « Apprendre sur 10 parties » | 20/12 | JOURNAL 20/12 (ambition) |
-| Conseils : trouver une source pour le farm entre 15 et 25 min (la rotation des conseils affichés est faite le 23/11) | 23/11 | JOURNAL 10/11 et 23/11 |
+| Farm entre 15 et 25 min : 2 conseils ajoutés le 31/12, mais aucune source solide sur le farm des camps par un ADC ni sur « ne pas perdre de farm en groupant ». Chercher une source de coach récente | 31/12 | JOURNAL 31/12 |
 | Après les premiers cycles terminés : bilan chiffré « le coach aide-t-il à progresser ? » (critère de Riot : aider les joueurs de façon mesurable) | 05/11 | developer.riotgames.com/docs/portal |

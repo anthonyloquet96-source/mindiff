@@ -126,7 +126,8 @@ export const CATALOG = {
   ward_kills_20: {
     label: "Wards adverses détruites avant 20 min", family: "vision-adverse", unit: "wards", direction: "higher", roles: ["UTILITY", "JUNGLE", "MIDDLE", "BOTTOM"], trainable: true, impact: 0.5, actionability: 0.8,
     autoPropose: false, autoReason: "nouvel objectif en attente de validation", pedagogical: { UTILITY: 5, JUNGLE: 2, MIDDLE: 1, BOTTOM: 2 }, decimals: 0, kbThemes: ["vision", "methode"],
-    kbMatch: /\bwards?\b|vision|balise|trinket|oracle|lentille|sweep|contr[ôo]le/i,
+    // Conseils sur la destruction des wards adverses seulement (31/12) : le motif précédent ramenait surtout des conseils sur la pose.
+    kbMatch: /nettoy\w* (la |les |des )?(vision|wards?)|d[ée]trui\w* (la |les |des |ses )?(wards?|vision)|d[ée]-?ward\w*|\bsweep\w*|brouilleur|lentille|oracle|supprim\w* (la |les )?(vision|wards?)|casse\w* (la |les |des |ses )?wards?|clear (la |de la )?vision/i,
     exercise: (t, role) => `Vise ${t} ward${t > 1 ? "s" : ""} adverse${t > 1 ? "s" : ""} détruite${t > 1 ? "s" : ""} avant 20:00 : ${role === "UTILITY" ? "passe ta lentille (trinket rouge) dans les buissons de la rivière et le tri-bush à chaque passage avec ton ADC, et casse les wards que tu vois poser."
       : role === "JUNGLE" ? "prends la lentille dès ton premier back et balaie les entrées de ta jungle et les buissons de rivière sur ton chemin."
       : "quand tu vas vers la rivière avec ta lentille, balaie le buisson avant d'y poser ta ward."}`,

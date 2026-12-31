@@ -1604,6 +1604,8 @@ button.gl:hover, button.gl:focus-visible { background: rgba(var(--accent-rgb), .
 .gd-help:hover, .gd-help:focus-visible { color: var(--accent-text); transform: scale(1.06); outline: none; }
 .gd-help:active { transform: scale(.92); }
 body:not(.has-nav) .gd-help { bottom: 20px; }
+.help-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.help-acts .btn .ic { width: 16px; height: 16px; }
 
 /* Stories */
 .gd-stories { position: fixed; inset: 0; z-index: 1003; display: grid; place-items: center; padding: 24px 16px; color: #fff;

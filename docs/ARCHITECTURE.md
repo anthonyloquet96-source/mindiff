@@ -4,7 +4,7 @@
 | Couche | Quoi | Où ça tourne | Comment ça se met à jour |
 |---|---|---|---|
 | Site | `index.html`, `app.js` (esport, méta, actus, navigation), `coach2.js` (coach V1), `coach.js` (base de conseils, stratégies, carte d'accueil : pas l'ancien écran, retiré du parcours), `coach-select.js`, `i18n.js`, `story.mjs`, `notif-events.mjs`, `sw.js` | GitHub Pages | `collecte.yml` publie à chaque push sur `main` et toutes les 30 min |
-| Données publiées | `data/auto.json` (esport), `data/news.js`, `data/esport.js`, `data/meta.js`, `data/coach.json` | GitHub Pages | collecte (`collector/`), veille (`veille.yml`, toutes les 6 h, Gemini gratuit, contenus publics) |
+| Données publiées | `data/auto.json` (esport), `data/news.js`, `data/esport.js`, `data/meta.js`, `data/coach.json` | GitHub Pages | collecte (`collector/`), veille (`veille.yml`, toutes les 3 h, Gemini gratuit, contenus publics) |
 | Serveur du coach | `worker/` : Cloudflare Worker `mindiff-coach` (`index.mjs` → `/api/coach`, `/api/push`, `/api/v1`), `v1.mjs` (jeton, test privé, quotas), `push.mjs` | Cloudflare (offre gratuite) | `deploy-worker.yml` à chaque push sur `main` (tests, puis déploiement ; jeton Cloudflare dans les secrets GitHub depuis le 01/11). Déclencheurs du Worker : chaque minute (notifications des matchs en direct), `0 17 * * *` (rappel du coach), chaque heure à la minute 23 (`autoSync` : parties des testeurs dont l'objectif est démarré) |
 | Base | Supabase (UE) : `players`, `matches`, `match_metrics`, `coaching_goals`, `goal_evaluations`, `pilot_testers`, `pilot_feedback`, `metric_references`, `sync_jobs`, `push_*` ; buckets privés `riot-raw` (JSON bruts) et `coach-data` (repères, builds, statistiques) | Supabase | migrations `supabase/migrations/*.sql` appliquées à la main dans l'éditeur SQL ; `worker/put-data.mjs` pour `coach-data` |
 | Moteur du coach | `coach/normalize.mjs` → `metrics.mjs` → `goals.mjs` ; `review.mjs`, `tactics.mjs` (bilan et replay) ; `coach/v1/` (API, synchronisation, stockage) | partagé : Worker, serveur local (`server/server.mjs`), scripts | avec le site |
@@ -24,7 +24,7 @@ Depuis le 03/11, tout ce qui est servi aux testeurs vient de la clé personnelle
 ## Base de conseils
 `coach/kb/units.json` (conseils), `contents.json` (sources lues), `corrections.json` (corrections historisées, jamais d'édition directe d'un conseil), `changes.json` (ce que chaque patch modifie). `coach/critic.mjs` calcule le statut de chaque conseil selon `coach/rules/FIABILITE.md`. `coach/build.mjs` publie `data/coach.json`.
 
-La veille (`veille.yml`, toutes les 6 h) écrit la base sur `main`, pas sur `coach-v1` : fusionner `origin/main` avant de compter ou de corriger des conseils.
+La veille (`veille.yml`, toutes les 3 h) écrit la base sur `main`, pas sur `coach-v1` : fusionner `origin/main` avant de compter ou de corriger des conseils.
 
 ## État du projet
 `coach/ETAT.md` est le registre de ce qui est fait et de ce qui reste. `node --env-file=.env coach/etat.mjs` vérifie en direct les secrets (noms seulement), la clé Riot, le service, les testeurs, les cycles et le code publié.
@@ -33,7 +33,7 @@ La veille (`veille.yml`, toutes les 6 h) écrit la base sur `main`, pas sur `coa
 | Fichier | Quand | Quoi |
 |---|---|---|
 | `collecte.yml` | à chaque push sur `main` et toutes les 30 min | collecte esport et actus, publication du site |
-| `veille.yml` | toutes les 6 h | découverte et lecture des sources, revalidation après patch, base de conseils |
+| `veille.yml` | toutes les 3 h | découverte et lecture des sources, revalidation après patch, base de conseils |
 | `tests.yml` | à chaque push sur `main` et `coach-v1` | `coach/tests/run.mjs` |
 | `deploy-worker.yml` | à chaque push sur `main` | tests, puis déploiement du Worker |
 | `maintien.yml` | le 1er de chaque mois | commit vide, pour que GitHub ne coupe pas les tâches planifiées d'un dépôt sans activité |

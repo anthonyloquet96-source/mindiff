@@ -533,7 +533,7 @@ function c2Home() {
   const champ = amb?.type === "champion" ? p.games.filter(g => String(g.champion).toLowerCase() === amb.champion.toLowerCase()) : [];
   const recent = (champ.length ? champ : p.games).slice(0, 3);
   const card = c2V1Card(p), own = !amb || picking ? "" : amb.type === "rang" ? c2AmbGaps(V, amb) : amb.type === "point" ? c2AmbCurve(amb, c2AmbRole(p)) : amb.type === "champion" ? c2AmbChampion(amb) : "";
-  return `${c2ui.switching ? c2Connect(true) : ""}${err}${c2ProfileCard(p)}${C2_EXTRAS ? c2Live(p) : ""}${picking ? c2AmbPicker(p) : known ? c2AmbBanner(p) : ""}${picking && !opened ? "" : card}${own}${c2V1Progress()}${amb?.type === "champion" && C2.path?.champ === amb.champion ? "" : c2PathLine()}${c2Ready(p)}${C2_EXTRAS ? c2Goal(p) : ""}
+  return `${c2ui.switching ? c2Connect(true) : ""}${err}${c2ProfileCard(p)}${C2_EXTRAS ? c2Live(p) : ""}${picking ? c2AmbPicker(p) : known ? c2AmbBanner(p) : ""}${picking && !opened ? "" : card}${own}${c2V1Progress()}${amb?.type === "champion" && !picking && c2Same(C2.path?.champ, amb.champion) ? "" : c2PathLine()}${c2Ready(p)}${C2_EXTRAS ? c2Goal(p) : ""}
     <a class="c2-ready c2-bilan-link" href="${c2Href("bilan")}">${icon("tiers")}<span><b>Mon bilan complet</b><span class="fine">Tes erreurs qui reviennent, tes forces et les adversaires à préparer, sur une vingtaine de tes dernières parties</span></span>${icon("chevron")}</a>
     ${recent.length ? `<section class="sec">${secHead(champ.length ? c2L(`Tes parties avec ${c2Name(amb.champion)}`, `Your games with ${c2Name(amb.champion)}`) : "Dernières parties", seeAll(c2Href("parties"), "Toutes"))}${c2Games({ ...p, games: recent })}</section>` : ""}
     <p class="fine c2-foot">Données officielles de Riot Games${p.benchmark ? ` · référence : ${c2n(p.benchmark.games)} parties ${esc(p.benchmark.level)} (patch ${esc(c2Patch(p.benchmark.patch))})` : ""}</p>${c2V1Erase()}`;
@@ -798,9 +798,19 @@ function c2AmbCurve(a, role) {
   return `<section class="c2-card c2-prog"><p class="label">${esc(c2PointName(a.point, role))}</p><p><b>${esc(s.label)}</b></p><svg class="c2-prog-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${c2L(`Tes ${vals.length} dernières parties`, `Your last ${vals.length} games`)}"><line x1="0" x2="${W}" y1="${y(s.me)}" y2="${y(s.me)}" class="base"/><polyline points="${vals.map((v, i) => `${x(i)},${y(v)}`).join(" ")}"/></svg><p class="fine">${esc(c2L(`Tes ${vals.length} dernières parties. D'habitude : ${s.me_text}${c2V1Unit(s)}. Ta meilleure : ${c2V1Fmt(s, best)}${c2V1Unit(s)}.`, `Your last ${vals.length} games. Usual: ${s.me_text}${c2V1Unit(s)}. Best: ${c2V1Fmt(s, best)}${c2V1Unit(s)}.`))}</p></section>`;
 }
 // Ambition « champion » : le portrait, ses parties, et le chemin vers sa fiche
+// Ambition « champion » et « Apprendre un champion sur 10 parties » : une seule démarche (31/12, proposition de ChatGPT du 20/12).
+// Choisir le champion comme ambition lance l'apprentissage dès que son poste est connu ; lancer l'apprentissage en fait l'ambition.
+const c2Same = (a, b) => !!a && !!b && String(a).toLowerCase() === String(b).toLowerCase();
+function c2PathFor(champ, role) {
+  role ||= c2V1Champs().find(x => c2Same(x.id, champ))?.role;
+  if (!role || (C2.path && c2Same(C2.path.champ, champ) && C2.path.role === role)) return;
+  C2.path = { champ, role, at: Date.now() }; c2ui.matches = null; c2Save();
+}
 function c2AmbChampion(a) {
   const id = c2Id(a.champion) || a.champion, c = c2V1Champs().find(x => x.id.toLowerCase() === a.champion.toLowerCase());
-  return `<a class="c2-ready" href="${c2Href("champions", id)}">${c2Img(id)}<span><b>${esc(c2L(`Ta fiche ${c2Name(id)}`, `Your ${c2Name(id)} page`))}</b><span class="fine">${esc(c ? c2L(`${c.n} ranked en ${c2RoleName(c.role)}, ${c.won} victoire${c.won > 1 ? "s" : ""} · conseils, build et matchups`, `${c.n} ranked as ${c2RoleName(c.role)}, ${c.won} win${c.won > 1 ? "s" : ""} · tips, build and matchups`) : c2L("Conseils, build et matchups", "Tips, build and matchups"))}</span></span>${icon("chevron")}</a>`;
+  const path = c2Same(C2.path?.champ, a.champion) ? c2PathLine()
+    : c ? `<div class="c2-path"><button class="btn ghost sm" data-action="c2-v1-path-start" data-id="${esc(c.id)}" data-role="${esc(c.role)}">${esc(c2L(`Apprendre ${c2Name(id)} en ${c2RoleName(c.role)} sur 10 parties`, `Learn ${c2Name(id)} as ${c2RoleName(c.role)} over 10 games`))}</button></div>` : "";
+  return `<a class="c2-ready" href="${c2Href("champions", id)}">${c2Img(id)}<span><b>${esc(c2L(`Ta fiche ${c2Name(id)}`, `Your ${c2Name(id)} page`))}</b><span class="fine">${esc(c ? c2L(`${c.n} ranked en ${c2RoleName(c.role)}, ${c.won} victoire${c.won > 1 ? "s" : ""} · conseils, build et matchups`, `${c.n} ranked as ${c2RoleName(c.role)}, ${c.won} win${c.won > 1 ? "s" : ""} · tips, build and matchups`) : c2L("Conseils, build et matchups", "Tips, build and matchups"))}</span></span>${icon("chevron")}</a>${path}`;
 }
 // Mode Découverte : moins de 15 parties au poste. Ce que le coach sait déjà, à chaque étape, au lieu d'une carte vide.
 //   0 : ce qui va se passer · 1 à 4 : un conseil du poste · 5 à 9 : premières mesures · 10 à 14 : mesures et repères
@@ -968,7 +978,8 @@ const C2_V1_TIPS = {
   vision_per_min: { themes: ["vision", "methode"], match: /\bwards?\b|vision|balise|trinket|contr[ôo]le|sweep|oracle|lentille/i },
   farm_15_25: { themes: ["vagues", "macro", "lane"], themesRole: { JUNGLE: ["jungle", "macro", "vagues"] }, match: /^(?=.*\b(farm\w*|sbires?|cs|vagues?|camps?)\b)(?=.*(phase de lane|milieu de partie|mid[- ]?game|side ?lanes?|lanes? de côté|lanes? latérales?|voies latérales|vagues latérales|dead time|temps mort))/i, matchRole: { JUNGLE: /^(?=.*\b(camps?|clear\w*|farm\w*)\b)(?=.*(dead time|temps mort|refais|après avoir fini|milieu de partie|lanes? de côté|vagues? latérales?))/i }, avoid: /baron|nashor|inhib|atakhan|ancien|elder|\bwards?\b|balise|jungler adverse|half roam|demi-décalage|rage split\w*/i },
   // Nouveaux objectifs du 01/11 (catalogue metrics-2), mêmes motifs que coach/metrics.mjs
-  ward_kills_20: { themes: ["vision", "methode"], match: /\bwards?\b|vision|balise|trinket|oracle|lentille|sweep|contr[ôo]le/i },
+  // Détruire, pas poser (31/12)
+  ward_kills_20: { themes: ["vision", "methode"], match: /nettoy\w* (la |les |des )?(vision|wards?)|d[ée]trui\w* (la |les |des |ses )?(wards?|vision)|d[ée]-?ward\w*|\bsweep\w*|brouilleur|lentille|oracle|supprim\w* (la |les )?(vision|wards?)|casse\w* (la |les |des |ses )?wards?|clear (la |de la )?vision/i },
   control_wards_20: { themes: ["vision", "methode"], match: /control ward|pink|balise de contr[ôo]le|\bwards?\b|vision/i },
   first_item_min: { themes: ["lane", "vagues", "build"], match: /\bback\b|retour|recall|objet|item|achat|tempo|\bor\b|gold/i, avoid: C2_V1_LATE },
   gold_idle_share: { themes: ["lane", "vagues", "macro"], match: /\bback\b|retour|recall|achat|tempo|\bor\b|gold/i, avoid: C2_V1_LATE },
@@ -1935,7 +1946,7 @@ function c2Path(id, pick) {
   const P = C2.path, name = esc(c2Name(id)), role = C2_V1_ROLE[pick.role] || pick.role;
   if (!P || P.champ !== id || P.role !== pick.role) {
     const other = P ? ` Remplace ton apprentissage de ${esc(c2Name(P.champ))}.` : "";
-    return `<div class="c2-path"><button class="btn ghost sm" data-action="c2-v1-path-start" data-id="${esc(id)}" data-role="${esc(pick.role)}">Apprendre ${name} en ${esc(role)} sur 10 parties</button><p class="fine">Tes 5 premières parties fixent ton point de départ, les 5 suivantes montrent ce qui bouge. Ton objectif en cours ne change pas.${other}</p></div>`;
+    return `<div class="c2-path"><button class="btn ghost sm" data-action="c2-v1-path-start" data-id="${esc(id)}" data-role="${esc(pick.role)}">Apprendre ${name} en ${esc(role)} sur 10 parties</button><p class="fine">Tes 5 premières parties fixent ton point de départ, les 5 suivantes montrent ce qui bouge. ${name} devient aussi ton ambition : tes prochains objectifs se mesureront sur ce champion. Ton objectif en cours ne change pas.${other}</p></div>`;
   }
   const games = c2PathGames();
   if (!games) return `<div class="c2-path c2-loading"><span>Ton apprentissage de ${name}…</span></div>`;
@@ -2371,10 +2382,10 @@ document.addEventListener("click", async e => {
   if (a.dataset.action === "c2-v1-amb-libre") c2AmbitionSet({ type: "libre" });
   if (a.dataset.action === "c2-v1-amb-rang") c2AmbitionSet({ type: "rang", tier: a.dataset.id });
   if (a.dataset.action === "c2-v1-amb-point") c2AmbitionSet({ type: "point", point: a.dataset.id });
-  if (a.dataset.action === "c2-v1-amb-champ") c2AmbitionSet({ type: "champion", champion: a.dataset.id });
+  if (a.dataset.action === "c2-v1-amb-champ") { c2PathFor(a.dataset.id); c2AmbitionSet({ type: "champion", champion: a.dataset.id }); }
   if (a.dataset.action === "c2-v1-amb-name") {
     const id = c2Id(document.querySelector("#c2-amb-champ")?.value.trim() || "");
-    if (id) c2AmbitionSet({ type: "champion", champion: id }); else { c2ui.amb = { step: "champion", msg: c2L("Champion introuvable : choisis un nom dans la liste.", "Champion not found: pick a name from the list.") }; render(false); }
+    if (id) { c2PathFor(id); c2AmbitionSet({ type: "champion", champion: id }); } else { c2ui.amb = { step: "champion", msg: c2L("Champion introuvable : choisis un nom dans la liste.", "Champion not found: pick a name from the list.") }; render(false); }
   }
   if (a.dataset.action === "c2-v1-rel" || a.dataset.action === "c2-v1-side") {
     const F = ((V.fb ||= {})[a.dataset.id] ||= { side: [] });
@@ -2406,7 +2417,7 @@ document.addEventListener("click", async e => {
     render(false);
   }
   if (a.dataset.action === "c2-v1-restart") { c2ui.v1 = {}; c2V1Load(true); }
-  if (a.dataset.action === "c2-v1-path-start") { C2.path = { champ: a.dataset.id, role: a.dataset.role, at: Date.now() }; c2ui.matches = null; c2Save(); render(false); }
+  if (a.dataset.action === "c2-v1-path-start") { C2.path = { champ: a.dataset.id, role: a.dataset.role, at: Date.now() }; c2ui.matches = null; c2Save(); const cur = c2Ambition(); if (V.pid && !(cur?.type === "champion" && c2Same(cur.champion, a.dataset.id))) c2AmbitionSet({ type: "champion", champion: a.dataset.id }); else render(false); }
   if (a.dataset.action === "c2-v1-path-stop") { C2.path = null; c2Save(); render(false); }
   if (a.dataset.action === "c2-cme-role") { (c2ui.champMe ||= {})[`${a.dataset.id}:role`] = a.dataset.role; render(false); }
   if (a.dataset.action === "c2-v1-win-ok") { (C2.wins ||= {})[a.dataset.id] = Date.now(); c2Save(); render(false); }

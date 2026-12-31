@@ -5,7 +5,7 @@
 | Couche | Fichiers | Où ça tourne |
 |---|---|---|
 | Interface | `coach.js` (onglet Coach), `coach-select.js` (sélection des conseils), `admin.html` + `admin.js` (contrôle) | Navigateur, GitHub Pages (statique, sans secret) |
-| Collecte et analyse planifiées | `coach/discover.mjs`, `coach/revalidate.mjs`, `coach/analyze.mjs` | GitHub Actions `veille.yml` (toutes les 6 h) ou poste local |
+| Collecte et analyse planifiées | `coach/discover.mjs`, `coach/revalidate.mjs`, `coach/analyze.mjs` | GitHub Actions `veille.yml` (toutes les 3 h) ou poste local |
 | Stockage des connaissances | `coach/kb/*.json` (versionnés), `data/coach.json` (publié) ; textes consultés dans `coach/cache/` (privé, jamais publié) | Dépôt Git + cache des workflows |
 | Personnalisation | `coach-select.js`, règles de `coach/prompts/recommandation.v1.md` | Navigateur du joueur, sans appel payant |
 

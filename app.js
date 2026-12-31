@@ -1533,8 +1533,9 @@ function sheetHtml(game, key) {
 
 function syncPanelHtml() {
   if (!AUTO) return `<div class="sheet-head"><h2 class="sheet-title" id="sheet-title">Sources</h2><button class="icon-btn" data-action="close-sheet" aria-label="Fermer">${icon("close")}</button></div><p class="inline-empty">Aucune donnée chargée.</p>`;
-  return `<div class="sheet-head"><div><p class="label">Données</p><h2 class="sheet-title" id="sheet-title">Sources et synchronisation</h2></div><button class="icon-btn" data-action="close-sheet" aria-label="Fermer">${icon("close")}</button></div>
+  return `<div class="sheet-head"><div><p class="label">MINDIFF</p><h2 class="sheet-title" id="sheet-title">Aide et sources</h2></div><button class="icon-btn" data-action="close-sheet" aria-label="Fermer">${icon("close")}</button></div>
     <div class="sheet-body">
+      ${route.game ? `<div class="help-acts"><button class="btn sm" data-action="guide-tour">${icon("help")}Visite de cette page</button><button class="btn ghost sm" data-action="guide-stories">Revoir la présentation</button></div>` : ""}
       <dl class="kpis compact"><div><dt>Dernière vérification</dt><dd>${ago(AUTO.generatedAt)}</dd></div><div><dt>Sources en ligne</dt><dd>${AUTO.sources.filter(s => s.ok).length} / ${AUTO.sources.length}</dd></div></dl>
       <p class="fine">La synchronisation indique quand le site a interrogé les sources. Chaque contenu affiche sa propre date de publication.</p>
       <ul class="srclist">${AUTO.sources.map(s => `<li><span class="dot ${s.ok ? "ok" : "warn"}"></span><span>${esc(s.name)}</span><span class="fine">${s.ok ? `${s.count}` : esc(s.error)}${s.keptFrom ? ` · données du ${fmtDay(s.keptFrom)} conservées` : ""}</span></li>`).join("")}</ul>
@@ -1624,7 +1625,7 @@ function renderHeader() {
         ${g ? `<button class="icon-btn ${prefs.noSpoil ? "on" : ""}" data-action="spoil" aria-pressed="${prefs.noSpoil}" aria-label="Mode sans spoilers${prefs.noSpoil ? " activé" : ""}" title="Mode sans spoilers">${icon(prefs.noSpoil ? "eyeOff" : "eye")}</button>
         <a class="icon-btn" href="${href(g, "favoris")}" aria-label="Favoris" ${route.view === "favoris" ? 'aria-current="page"' : ""}>${icon("star")}</a>
         <button class="icon-btn ${prefs.notif?.push ? "on" : ""}" data-action="notif-panel" aria-label="Notifications" title="Notifications">${icon("bell")}</button>
-        <button class="icon-btn" data-action="sync-panel" aria-label="Sources et synchronisation">${icon("info")}</button>` : ""}
+        <button class="icon-btn" data-action="help-panel" aria-label="Aide, sources et synchronisation" title="Aide">${icon("help")}</button>` : ""}
         <button class="icon-btn lang-btn" data-action="lang" data-id="${window.LANG === "en" ? "fr" : "en"}" aria-label="${window.LANG === "en" ? "Language: English. Switch to French" : "Langue : français. Passer en anglais"}" title="${window.LANG === "en" ? "Français" : "English"}" translate="no">${window.LANG === "en" ? "EN" : "FR"}</button>
         <button class="icon-btn" data-action="theme" aria-label="${THEMES[prefs.theme]?.[1] || THEMES.auto[1]}" title="${THEMES[prefs.theme]?.[1] || THEMES.auto[1]}">${icon(THEMES[prefs.theme]?.[0] || "contrast")}</button>
       </div>
@@ -1746,6 +1747,9 @@ document.addEventListener("click", e => {
     case "more": ui.limit += 20; break;
     case "tabs-scroll": { const nav = el.parentElement.querySelector(".tabs"); nav.scrollBy({ left: Number(id) * nav.clientWidth * 0.6, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); return; }
     case "sync-panel": route.sheet = "__sync"; syncSheet(); return;
+    case "help-panel": route.sheet = "__sync"; syncSheet(); return;
+    case "guide-tour": route.sheet = null; syncSheet(); setTimeout(guideTour, 50); return;
+    case "guide-stories": route.sheet = null; syncSheet(); setTimeout(guideStories, 50); return;
     case "notif-panel": ui.notifMsg = ""; route.sheet = "__notif"; syncSheet(); return;
     case "notif-on": pushOn(); return;
     case "notif-test": pushOn(true); return;
@@ -1798,13 +1802,13 @@ function connectLive() {
 
 // ============================================================ Guide : présentation animée et visite de chaque page
 // Demande d'Anthony (27/10/2026). Au premier lancement (un jeu choisi), une présentation en « stories » : chaque rubrique
-// s'allume dans une barre du bas animée, avec une phrase. Le bouton « ? » (en bas à droite) lance la visite de la page
+// s'allume dans une barre du bas animée, avec une phrase. Le bouton « ? » de la barre du haut lance la visite de la page (31/12 : il flottait en bas à droite et recouvrait « Tout voir »)
 // en cours : chaque partie est éclairée tour à tour, avec Précédent / Suivant. Un élément absent de la page est sauté.
 
 const GUIDE_STORIES = [
   { nav: "coach", icon: "coach", kicker: "MINDIFF", title: "Ton coach LoL", text: "Il lit tes ranked et te donne une seule chose à travailler. Puis il vérifie, partie après partie." },
   { nav: "meta", icon: "tiers", kicker: "Autour du coach", title: "Méta, esport, actus", text: "Les champions du moment, les compétitions et les news, toujours avec la source." },
-  { nav: null, icon: "help", kicker: "Astuce", title: "Un doute ?", text: "Le bouton en bas à droite explique la page. Les mots du jargon en orange s'expliquent au toucher." },
+  { nav: null, icon: "help", kicker: "Astuce", title: "Un doute ?", text: "Le bouton « ? » en haut explique la page. Les mots du jargon en orange s'expliquent au toucher." },
 ];
 
 const GUIDE_TOURS = {
@@ -1940,17 +1944,10 @@ function guideTour() {
   go(0);
 }
 
-// Bouton « ? » flottant ; présentation au premier lancement, une fois un jeu choisi
+// Présentation au premier lancement, une fois un jeu choisi ; ensuite, menu « ? » de la barre du haut
 function guideButton() {
-  let b = document.getElementById("gd-help");
-  if (!route.game) { b?.remove(); return; }
-  if (!b) {
-    b = document.createElement("button");
-    b.id = "gd-help"; b.className = "gd-help"; b.setAttribute("aria-label", "Aide : visite de cette page"); b.title = "Aide";
-    b.textContent = "?";
-    b.addEventListener("click", guideTour);
-    document.body.appendChild(b);
-  }
+  document.getElementById("gd-help")?.remove();
+  if (!route.game) return;
   if (!guideSeen() && dataLoaded && !document.querySelector(".gd-stories")) setTimeout(() => guideStories(), 400);
 }
 

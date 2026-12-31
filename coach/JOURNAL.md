@@ -2,6 +2,18 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2026-12-31 — cinq améliorations de l'appli et de la veille
+
+Demandé par Anthony le 30/12 : « Vas-y, fais pour tout » (les 5 points proposés).
+
+- **Wards adverses détruites** : le filtre des conseils (`coach/metrics.mjs` kbMatch et sa copie dans `coach2.js`) gardait tout ce qui parle de wards : 68 conseils, presque tous sur la pose. Il ne garde plus que la destruction (nettoyer, détruire, casser, lentille, brouilleur, sweep…) : 3 conseils (Coach Violet, Yamato Natsuna, JapaneseKoreanUG). Un support ou un jungler peut n'en avoir qu'un seul : aucun conseil plutôt qu'un conseil hors sujet.
+- **Ambition « champion » et « Apprendre sur 10 parties »** (proposition de ChatGPT du 20/12) : choisir un champion comme ambition lance l'apprentissage dès que son poste est connu ; lancer l'apprentissage depuis la fiche en fait l'ambition (pour les objectifs suivants, l'objectif en cours ne change pas). La carte d'ambition de « Mon suivi » montre l'avancement de l'apprentissage (avant, elle le cachait). Vu en mode démo (Démo#EUW, Ahri puis Syndra).
+- **Bouton « ? »** : il flottait en bas à droite et recouvrait « Tout voir » (Esport) sur l'accueil. Rangé dans la barre du haut à la place du bouton « i » : panneau « Aide et sources » avec « Visite de cette page » et « Revoir la présentation ». Vérifié : plus de bouton flottant, visite lancée depuis le panneau.
+- **Confidentialité** : ambition et apprentissage ajoutés à ce qui est gardé dans le navigateur ; ambition ajoutée au texte anglais ; date du 31/12. Restent à Anthony : adresse de contact, date de fin du test, accord Cloudflare.
+- **Veille plus rapide, gratuite** : chaque conseil tiré d'une vidéo était revérifié par une demande Gemini à part (la plus grosse part du quota gratuit). Les extraits d'une même vidéo (5 au plus) passent maintenant dans une seule demande, avec reprise un par un si la demande groupée échoue ; réponses moins souvent coupées (8 000 jetons au lieu de 2 000). Essai réel sur 3 conseils déjà vérifiés : 1 demande au lieu de 3, mêmes verdicts. Veille toutes les 3 h au lieu de 6 h (dépôt public : minutes GitHub gratuites), plafonds relevés (40 analyses et 7,5 h de vidéo par jour, Google en permet 8).
+- **Farm entre 15 et 25 min** : recherche de sources. games.gg (guides ADC et Top) et Mobalytics renvoient HTTP 403 : écartés, aucun contournement. Ajoutés (lot `coach/kb/batches/2026-12-31-claude-farm-15-25.mjs`, citations exactes, contrôle critique : exploitables) : MetaBot.GG (2026, ramasser les vagues des lanes de côté entre les objectifs) et combo (Dignitas, 2020, Top : camps adverses quand la vague est poussée à la tour 2). Nouvelle source « metabot-guides » (crédibilité faible). Manque toujours : farm des camps par un ADC, ne pas perdre de farm en groupant.
+- **Vérifié** : 61 tests réussis sur 63, 2 ignorés faute de cache. Base : 2 027 conseils (1 044 exploitables). **Pas vérifié** : l'espace connecté avec un vrai compte, et un vrai passage de la veille avec la vérification groupée (le prochain le montrera).
+
 ## 2026-12-30 — passage de la veille relancé à la main
 
 Demandé par Anthony. Passage GitHub 52748073532, terminé sans erreur.

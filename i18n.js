@@ -140,6 +140,7 @@ if (typeof document !== "undefined") { try{var t=JSON.parse(localStorage.getItem
     "Un seul objectif": "Just one goal", "suivi de partie en partie, avec les vidéos de coachs qui l'expliquent.": "tracked game after game, with coaching videos that explain it.",
     "Ton coach personnel": "Your personal coach", "Comptes récents": "Recent accounts", "Annuler": "Cancel", "Actualiser mes parties": "Refresh my games", "Changer de Riot ID": "Change Riot ID",
     "Voir ce compte": "View this account", "Analyser mes parties": "Analyze my games", "Région": "Region", "Riot ID": "Riot ID",
+    "Seules des données de jeu publiques sont lues. Ton Riot ID et tes parties sont gardés pour le test, et tu peux tout effacer quand tu veux.": "Only public game data is read. Your Riot ID and games are kept for the test, and you can delete everything whenever you want.",
     "Seules des données de jeu publiques sont lues. Ton Riot ID reste sur cet appareil.": "Only public game data is read. Your Riot ID stays on this device.",
     "Riot ID attendu sous la forme Pseudo#TAG (le TAG est visible dans le client, sous ton pseudo).": "Riot ID expected as Name#TAG (the TAG is shown in the client, under your name).",
     "Pseudo": "Name", "Tag": "Tag", "Serveur": "Server", "Pseudo attendu : de 3 à 16 caractères, tel qu'il apparaît dans le client.": "Name expected: 3 to 16 characters, as shown in the client.",

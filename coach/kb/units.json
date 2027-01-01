@@ -154426,7 +154426,1092 @@
    },
    "version": 1,
    "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-xp257vGQk5c-1",
+   "claim": "Selon 쭌베  : vex fonctionne très bien contre les champions à forte mobilité et les corps-à-corps, car chaque ruée ennemie applique sa marque de passif, augmentant les dégâts de tes attaques et rechargeant plus vite ta peur.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "matchup",
+    "champion",
+    "lane"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vex/passive"
+   ],
+   "conditions": [
+    "L'adversaire utilise des ruées ou compétences de déplacement fréquentes"
+   ],
+   "limits": [
+    "Vex a une faible portée et souffre lourdement contre les mages à longue portée comme Orianna ou Syndra"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[01:15]",
+     "lang": "ko",
+     "passage": "패시브의 정말 좋은 점은 상대방이 이제 이동기가 많은 애들이 있잖아요. 야스오나 이렐리아 같이 Q 타거나 E 타는 거, 그때 탈 때마다 이 패시브가 계속 돌기 때문에 그런 애들 상대로 카운터긴 합니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2027-01-01",
+      "window": "55-115s",
+      "said": true,
+      "supported": true,
+      "gap": "L'auteur ne mentionne pas de contre-indication concernant le blind pick ou les mages à longue portée dans cet extrait."
+     }
+    },
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[00:17]",
+     "lang": "ko",
+     "passage": "상대방에 물몸 챔피언이 많거나 들어오는 챔피언 및 근거리 챔피언이 많을 때 적극 추천드리고요."
+    }
+   ],
+   "mentions": [
+    "Yasuo (exemple)",
+    "Irelia (exemple)",
+    "Yone (exemple)",
+    "Akali (exemple)",
+    "Galio (exemple)",
+    "Ahri (exemple)",
+    "Orianna (exemple)",
+    "Syndra (exemple)",
+    "Hwei (exemple)",
+    "Mel (exemple)"
+   ],
+   "action": "Attends qu'un champion mobile utilise une ruée pour déclencher la marque de Ruine avec une attaque de base et réduire le délai de ta Peur.",
+   "observe": "La vitesse à laquelle la jauge de passif (Peur) se recharge après avoir consommé des marques sur des ennemis mobiles.",
+   "use": {
+    "when": "Face à un champion utilisant fréquemment des dashs (comme Yasuo ou Irelia) en phase de laning ou en escarmouche.",
+    "why": "Chaque ruée adverse réapplique le passif de Vex, permettant d'infliger de lourds dégâts renforcés à l'auto-attaque et d'accélérer la disponibilité du contrôle de foule.",
+    "who": "Joueur de Vex au mid affrontant des champions corps-à-corps ou à forte mobilité.",
+    "how": [
+     "Laisse l'adversaire utiliser sa compétence de déplacement",
+     "Attaque-le pour consommer la marque de Morbidité",
+     "Profite de la réduction du délai de Peur pour préparer ton prochain contrôle"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "mention",
+     "injection"
+    ],
+    "why": "La liste des champions mentionnés inclut Mel, Hwei, Galio, Ahri, Yone et Akali qui ne sont pas cités dans les passages sources (seuls Yasuo et Irelia le sont) ; Mel est une injection probable issue des données existantes."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-xp257vGQk5c-2",
+   "claim": "Selon 쭌베  : sur Vex, les interactions avec le Saut éclair permettent le combo A-Flash (Q-Flash) et R-Flash, mais interdisent le Z-Flash et E-Flash qui nécessitent de Flash avant de lancer le sort.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vex/Q",
+    "Vex/W",
+    "Vex/E",
+    "Vex/R",
+    "summoner:Flash"
+   ],
+   "conditions": [
+    "Saut éclair disponible"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[02:02]",
+     "lang": "ko",
+     "passage": "벡스는 그리고 Q 플 가능합니다 여러분들. 그리고 W 플 안 되고요, 플 W 해야 합니다. 그리고 이제 E 플 안 되고요. 그리고 이제 궁 플은 됩니다 여러분들. 궁 플 이런 식으로.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2027-01-01",
+      "window": "102-162s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[02:11]",
+     "lang": "ko",
+     "passage": "그래서 이거는 이제 깜짝 킬각 잡으실 때 쓰시면 될 것 같아요. 이런 경우는 라인전 하시다가 궁이 있을 때 궁 플, E, Q, W, 궁 쓰고 마무리하는 느낌으로 하시면 좋을 것 같습니다."
+    }
+   ],
+   "mentions": [],
+   "action": "Tester le buffer Q-Flash et R-Flash dans l'outil d'entraînement pour surprendre une cible avec un angle imprévu.",
+   "observe": "L'absence de temps de réaction pour la cible quand le sort part pendant l'animation du Flash.",
+   "use": {
+    "when": "En phase de voie ou en embuscade pour surprendre un adversaire avec une fenêtre de kill rapide.",
+    "why": "Le A et le R permettent d'annuler ou buffer l'animation via le Saut éclair, alors que le Z et le E ne peuvent pas être castés avant le Saut éclair sans annulation.",
+    "who": "Joueur de Vex cherchant à optimiser la vitesse d'exécution de ses combos de burst.",
+    "how": [
+     "Lancer le R ou le A",
+     "Appuyer immédiatement sur Saut éclair vers la direction souhaitée",
+     "Enchaîner avec le reste des compétences (E, A, Z) pour burst"
+    ],
+    "notWhen": "N'essaye pas de faire Z-Flash ou E-Flash : tu dois impérativement utiliser le Flash avant d'appuyer sur Z ou E."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Mécanique de buffer confirmée par la transcription et cohérente avec les interactions classiques du Saut éclair sur ce kit."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-xp257vGQk5c-3",
+   "claim": "Selon 쭌베  : pendant le vol de réactivation de l'ultime de Vex, utiliser la Ceinture-roquette Hextech ou le Saut éclair interrompt immédiatement la trajectoire pour éviter de s'écraser au milieu de l'équipe adverse.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "survie",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vex/R",
+    "item:Hextech Rocketbelt",
+    "summoner:Flash"
+   ],
+   "conditions": [
+    "Avoir réactivé l'ultime (R2) et disposer de la Ceinture-roquette ou du Saut éclair"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[02:45]",
+     "lang": "ko",
+     "passage": "궁 탔을 때 이렇게 이제 벨트를 쓰거나 이렇게 플을 쓰면 궁이 이제 타지면서 끊길 수 있는 거 알면 좋을 것 같고요. 근데 궁 눌렀는데 상대 다 있어, 이때는 이제 벨트나 플래시 써가지고 이제 빠져라 주는 거지 이런 식으로 하면 되겠죠?",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2027-01-01",
+      "window": "145-205s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "En vol sur R2 vers une cible devenue dangereuse, activer la Ceinture-roquette ou le Flash pour couper l'élan.",
+   "observe": "L'arrêt net du dash au point d'activation de l'objet ou du sort d'invocateur.",
+   "use": {
+    "when": "Tu as réactivé l'ultime pour foncer sur une cible, mais tu constates que tous les ennemis se sont regroupés sur elle pour t'attendre.",
+    "why": "Le dash de réactivation du R t'enverrait au suicide ; couper le déplacement préserve ta survie.",
+    "who": "Joueur de Vex équipé d'une Ceinture-roquette Hextech ou ayant son Saut éclair.",
+    "how": [
+     "Réactiver le R pour entamer le vol vers la cible touchée",
+     "Constater le regroupement dangereux de l'équipe ennemie",
+     "Activer la Ceinture-roquette ou le Saut éclair en vol pour briser la course et se repositionner à distance"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Interaction technique documentée permettant d'annuler un dash dangereux, confirmée par le visuel et la parole."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-xp257vGQk5c-4",
+   "claim": "Selon 쭌베  : sur Vex, l'animation du projectile de l'ultime est lente et facile à esquiver : il faut impérativement lancer son ultime depuis une zone non éclairée en nettoyant continuellement la vision avec le Brouilleur optique.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "champion",
+    "macro",
+    "teamfight"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vex/R",
+    "item:Oracle Lens"
+   ],
+   "conditions": [
+    "Posséder le Brouilleur optique dès l'obtention de la priorité ou en transition vers les sidelanes"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[02:31]",
+     "lang": "ko",
+     "passage": "렌즈도 계속 시야를 지워야 되는 게 벡스가 궁이 모션이 너무 느려요. 다 피할 수 있단 말이에요. 그래가지고 한타나 라인전 때도 항상 안 보이는 시야에서 이럴 때 궁을 써줘야지 상대가 반응하기 힘들다라고 알면 좋을 것 같습니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2027-01-01",
+      "window": "131-191s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[05:46]",
+     "lang": "ko",
+     "passage": "와드 쓰다가 주도권 잡으셨다면 렌즈, 사이드 갔을 때도 렌즈, 무조건 벡스 시야를 숨기고 궁을 써야 되기 때문에 렌즈가 필수입니다."
+    }
+   ],
+   "mentions": [],
+   "action": "Remplacer sa balise par le Brouilleur optique dès la prise de priorité pour purger la vision adverse avant de sniper au R depuis le brouillard de guerre.",
+   "observe": "Le taux d'esquive des ennemis lorsque l'ultime est lancé à découvert par rapport au brouillard.",
+   "use": {
+    "when": "Avant d'engager un combat d'équipe, de gank ou d'initier un kill sur une voie latérale.",
+    "why": "L'animation de l'ultime est lente et permet aux adversaires d'esquiver s'ils voient le départ du projectile.",
+    "who": "Joueur de Vex au mid en phase de transition milieu de partie.",
+    "how": [
+     "Activer le Brouilleur optique pour nettoyer les balises ennemies dans les buissons et zones d'ombre",
+     "Attendre hors du champ de vision adverse",
+     "Lancer l'ultime depuis le brouillard pour empêcher l'ennemi de réagir à temps"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de macro-jeu pertinent lié à la lenteur du projectile de l'ultime, bien étayé par les passages cités."
+   },
+   "published": null,
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-xp257vGQk5c-5",
+   "claim": "Selon 쭌베  : avec le rappel accéléré du Baron ou du Héraut de la Faille, Vex peut toucher une cible avec son ultime, canaliser son retour en base accéléré, acheter un objet dans la boutique puis réactiver son ultime pour foncer sur la cible.",
+   "champions": [
+    "Vex"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "KR"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Vex/R",
+    "system:baron-recall"
+   ],
+   "conditions": [
+    "Posséder le buff de rappel accéléré (Main du Baron ou Œil du Héraut) et toucher son ultime R1"
+   ],
+   "limits": [
+    "Nécessite une exécution très rapide dans la boutique avant l'expiration du délai de réactivation du R"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-xp257vGQk5c",
+     "locator": "[03:37]",
+     "lang": "ko",
+     "passage": "벡스가 뭐 전령 귀환을 먹거나 바론 귀환을 먹었을 때 집 가는 게 빨라지잖아요. 그래서 궁을 맞추고 집을 누르신 다음에 찰나의 시간대 이때 템 사시고 궁 쓸 수 있습니다. 이렇게 잡기술이 있습니다.",
+     "autoChecked": {
+      "by": "gemini-3-flash-preview",
+      "at": "2027-01-01",
+      "window": "197-257s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sous rappel renforcé, toucher le R1 à longue distance, rappeler immédiatement, acheter un composant dans la fraction de seconde disponible et activer R2.",
+   "observe": "La fenêtre temporelle restante sur le timer de réactivation de l'ultime à l'arrivée en fontaine.",
+   "use": {
+    "when": "Après avoir récupéré le buff du Baron ou du Héraut, lorsqu'une opportunité d'ultime se présente avant de rentrer en base.",
+    "why": "Le rappel accéléré dure moins longtemps que la fenêtre de réactivation de l'ultime, permettant d'acheter un objet pour augmenter sa puissance avant de foncer au combat.",
+    "who": "Joueur de Vex sous buff de rappel d'objectif neutre.",
+    "how": [
+     "Toucher un ennemi à longue distance avec l'ultime R1",
+     "Lancer instantanément le rappel renforcé",
+     "Acheter rapidement ton objet en fontaine et réactiver le R2 avant la fin du délai"
+    ],
+    "notWhen": "Ne pas tenter sans le rappel renforcé du Baron ou du Héraut (le rappel standard de 8 secondes est trop long et fait expirer le R)."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [
+     "contexte-manquant"
+    ],
+    "why": "Il s'agit d'une technique de niche (잡기술) dont la fenêtre d'exécution est extrêmement courte, ce qui la rend risquée sans une pratique spécifique."
+   },
+   "published": null,
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-1",
+   "claim": "Selon Shok : lissandra est un bon choix à l'aveugle (blind pick) car elle s'adapte bien au chaos de la solo queue et peut gérer les assassins populaires comme Akali, Sylas ou Yone.",
+   "champions": [
+    "Lissandra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "champion",
+    "matchup"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [],
+   "conditions": [
+    "Méta avec des assassins à forte menace",
+    "Besoin d'un choix sûr en premier"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[00:00]",
+     "lang": "en",
+     "passage": "I've decided Lissandra is actually a pretty good blind now, and kind of fits in well to the chaos of solo queue.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "0-40s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[00:12]",
+     "lang": "en",
+     "passage": "So, something you guys have probably seen is there's a lot of really strong counter picks in the meta, you know, things like Akali, Sylas, Yone, etc. And I think blind picking at the moment is very, very difficult",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Akali (exemple)",
+    "Sylas (exemple)",
+    "Yone (exemple)",
+    "Alistar (exemple)"
+   ],
+   "action": "Sélectionner Lissandra en premier (blind pick) sur la voie du milieu.",
+   "observe": "Capacité à stabiliser la partie malgré les contre-choix adverses.",
+   "use": {
+    "when": "Tu dois choisir ton champion en premier sur la voie du milieu.",
+    "why": "Elle s'adapte bien au chaos de la solo queue et gère les menaces directes des assassins méta.",
+    "who": "Joueur de Lissandra Mid",
+    "how": [
+     "Sélectionne Lissandra sans attendre de voir ton vis-à-vis",
+     "Utilise son kit de contrôle pour punir les plongeons (dives) adverses"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [],
+    "why": "Le terme 'excellent' est une légère sur-généralisation par rapport au 'pretty good' (assez bon/bon) utilisé par l'auteur."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-4",
+   "claim": "Selon Shok : lorsque tu possèdes l'avantage de la Téléportation contre un adversaire qui ne l'a pas, tu peux effectuer ton rappel en premier pour le forcer à rester sur sa ligne et créer un avantage de tempo.",
+   "champions": [],
+   "roles": [
+    "mid",
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "summoner:Téléportation"
+   ],
+   "conditions": [
+    "Posséder la Téléportation",
+    "L'adversaire n'a pas de Téléportation"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[03:14]",
+     "lang": "en",
+     "passage": "Specifically when you're playing TP vs no TP, you can base first and lock them in lane, which I think is what we're going to do here.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "174-234s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Effectuer un rappel forcé avant l'adversaire pour utiliser son TP.",
+   "observe": "L'adversaire est coincé sur la lane avec peu de ressources pendant que tu reviens avec un avantage d'équipement.",
+   "use": {
+    "when": "Tu as ton sort de Téléportation disponible et ton adversaire direct ne l'a pas (ou l'a déjà utilisé).",
+    "why": "Cela te permet de revenir avec de la vie et des objets, forçant l'adversaire à rester avec peu de PV ou à perdre une vague entière s'il rentre à pied.",
+    "who": "Joueur de Mid ou Top avec avantage de TP",
+    "how": [
+     "Pousse la vague de sbires sous la tour adverse",
+     "Utilise ton rappel immédiatement",
+     "Utilise ta Téléportation pour revenir instantanément sur la lane"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Principe de macro-jeu intemporel sur l'avantage de la Téléportation."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-5",
+   "claim": "Selon Shok : une règle de base efficace pour la vision consiste à pousser la toute première vague de sbires de la partie (ou la première en arrivant sur la lane) pour aller poser une balise dans la rivière.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "vagues"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Retour de rappel"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[03:52]",
+     "lang": "en",
+     "passage": "A good rule of thumb to follow is your very first wave on the map, just push and set up vision.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "212-272s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Pousser la première vague après un rappel et poser une ward.",
+   "observe": "Contrôle de la rivière établi tôt après le retour en lane.",
+   "use": {
+    "when": "Tu viens de revenir sur ta lane après ton tout premier rappel à la base.",
+    "why": "Cela sécurise tes flancs contre les décalages ou le jungler adverse dès ton retour.",
+    "who": "Joueur de Mid",
+    "how": [
+     "Utilise tes sorts pour vider rapidement la première vague de sbires",
+     "Dirige-toi vers un buisson de la rivière (côté bot ou top)",
+     "Pose une balise de vision ou une balise de contrôle"
+    ],
+    "notWhen": "Si l'auteur précise qu'il y a des moments où l'on peut être plus gourmand (greedy), mais il note que ce n'est généralement pas rentable."
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'expression 'very first wave on the map' désigne généralement la toute première vague de la partie (Wave 1) plutôt que chaque retour de rappel."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-6",
+   "claim": "Selon Shok : si le support adverse n'est pas visible sur la carte, il est plus sûr de maintenir la vague de sbires au milieu de la lane plutôt que de la pousser, afin d'éviter de s'exposer à un gank.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vagues",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Support adverse manquant (missing)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[05:00]",
+     "lang": "en",
+     "passage": "I'm just going to leave this wave in the middle, I think, rather than pushing. And the reason is just because I do feel a tiny bit unsafe, like Ali's still not showing bot.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "280-340s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Alistar (exemple)"
+   ],
+   "action": "Maintenir la vague au milieu si le support adverse est absent.",
+   "observe": "Réduction de l'exposition aux ganks latéraux.",
+   "use": {
+    "when": "Tu es sur ta lane et tu remarques que le support adverse n'est plus visible sur la voie du bas.",
+    "why": "Pousser la vague t'obligerait à t'avancer, te rendant vulnérable à une intervention du support adverse.",
+    "who": "Joueur de Mid",
+    "how": [
+     "Contente-toi de donner le dernier coup (last hit) aux sbires",
+     "Garde la position de la vague au centre de la lane",
+     "Attends que le support adverse réapparaisse avant de reprendre une pression agressive"
+    ],
+    "notWhen": "Si tu es en totale sécurité ou si tu as une vision parfaite des alentours."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de gestion de vague basé sur la lecture de la carte (support adverse manquant)."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-7",
+   "claim": "Selon Shok : compléter ses bottes (comme les Chaussures du sorcier) est recommandé quand le Saut Éclair est en récupération, car le gain de vitesse de déplacement facilite le positionnement et la survie.",
+   "champions": [
+    "Lissandra"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "survie"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Chaussures du sorcier",
+    "summoner:Saut éclair"
+   ],
+   "conditions": [
+    "Saut Éclair en récupération"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[08:24]",
+     "lang": "en",
+     "passage": "I like Sorcs, especially when you have no Flash, because it helps you live the no Flash window. So I'm going to be really careful, obvious any mid, but Lissandra included.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "484-544s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter des Chaussures du sorcier pour compenser l'absence de Flash.",
+   "observe": "Meilleure capacité d'esquive et de repositionnement grâce à la vitesse de déplacement.",
+   "use": {
+    "when": "Ton Saut Éclair est en recharge et tu dois choisir tes bottes.",
+    "why": "La mobilité accrue aide à compenser l'absence de ton sort d'échappatoire principal.",
+    "who": "Joueur de Mid (Lissandra incluse)",
+    "how": [
+     "Priorise l'achat des bottes complètes",
+     "Joue avec une prudence accrue tant que ton Saut Éclair n'est pas revenu"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "Le conseil s'applique à tous les mids selon l'auteur ; Lissandra ne doit pas être dans 'champions' (règle v3). De plus, c'est le bonus de vitesse des bottes complétées qui aide à la survie."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-8",
+   "claim": "Selon Shok : si ton équipe ne peut pas contester les Larves du Néant, la réponse stratégique consiste à effectuer une rotation à quatre joueurs sur le côté opposé de la carte (voie du bas) pour obtenir un avantage ailleurs.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "system:larves-du-neant"
+   ],
+   "conditions": [
+    "Larves du Néant non contestables"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[09:07]",
+     "lang": "en",
+     "passage": "One set play you can do is like whenever the enemy team does Grubs, if you cannot contest it, you just 4-man the other side of the map.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "527-587s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Lancer un décalage à 4 joueurs au bot quand les Larves sont perdues.",
+   "observe": "Prise de kill ou de tour sur la voie du bas pour compenser la perte de l'objectif neutre.",
+   "use": {
+    "when": "L'équipe ennemie a commencé les Larves du Néant et ton équipe n'est pas en position de se battre pour l'objectif.",
+    "why": "Cela permet de punir l'investissement adverse au top en créant un surnombre massif de l'autre côté.",
+    "who": "Toute l'équipe",
+    "how": [
+     "Abandonne l'idée de contester les Larves",
+     "Regroupe-toi avec le jungler et le support vers la voie du bas",
+     "Force une action agressive à 4 contre 2 ou 4 contre 3"
+    ],
+    "notWhen": "Si tu as la possibilité de contester l'objectif en toute sécurité."
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Stratégie de compensation (cross-map) classique et bien expliquée."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-j3lMNqvCz2U-9",
+   "claim": "Selon Shok : il est crucial de surveiller les pics de puissance (power spikes) des objets adverses, comme le Cyclosabre voltaïque sur Zed, pour ne pas se faire surprendre par une augmentation soudaine de leurs dégâts.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "Master",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "item:Cyclosabre voltaïque"
+   ],
+   "conditions": [],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-j3lMNqvCz2U",
+     "locator": "[10:52]",
+     "lang": "en",
+     "passage": "So that's kind of what I mean where you need to be really aware of those key windows, because like he had just hit his Voltaic spike. Now, admittedly, I didn't check that.",
+     "autoChecked": {
+      "by": "gemini-3.5-flash-lite",
+      "at": "2027-01-01",
+      "window": "632-692s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Zed (exemple)"
+   ],
+   "action": "Vérifier l'inventaire adverse à chaque retour en lane.",
+   "observe": "Meilleure anticipation des dégâts adverses lors des échanges.",
+   "use": {
+    "when": "Un adversaire revient sur la lane après un achat.",
+    "why": "Ignorer qu'un adversaire a complété un objet clé peut mener à une mort évitable par sous-estimation de ses dégâts.",
+    "who": "Tous les rôles",
+    "how": [
+     "Ouvre régulièrement le tableau des scores (Tab)",
+     "Identifie les objets complétés par ton vis-à-vis",
+     "Adapte ton placement et ton agressivité en fonction de sa nouvelle puissance"
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil de méthode fondamental sur la surveillance des inventaires et des pics de puissance."
+   },
+   "published": "2026-10-29",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.6-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T00:05:28.932Z"
+ "updatedAt": "2027-01-01T07:11:20.931Z"
 }

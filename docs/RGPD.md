@@ -56,7 +56,7 @@ Aucun compte, aucun traceur, aucune mesure d'audience. Le Riot ID saisi, les fav
 | Donnée | Durée proposée | État aujourd'hui |
 |---|---|---|
 | Parties, mesures, objectifs, avis d'un testeur | Jusqu'à « Supprimer mes données du coach », sinon jusqu'à la fin du test | Le bouton existe et efface tout de suite |
-| Compte de connexion (e-mail) et trace du consentement | Jusqu'à la suppression du compte, sinon fin du test | **Manque : le bouton n'efface pas le compte ni la ligne de consentement** (voir § 5) |
+| Compte de connexion (e-mail) et trace du consentement | Jusqu'à la suppression du compte, sinon fin du test | « Supprimer mon compte » efface les deux (voir § 5) |
 | Toutes les données du test | Effacées à la fin du test : c'est promis dans les conditions | **Manque : aucune date de fin n'est fixée** [date de fin du test à décider] |
 | Comptes inactifs, après l'ouverture au public | [12 mois sans connexion], puis suppression | Rien d'automatique |
 | Abonnements aux notifications | Jusqu'à désactivation ou révocation | En place |
@@ -71,10 +71,10 @@ Aucun compte, aucun traceur, aucune mesure d'audience. Le Riot ID saisi, les fav
 
 ## 5. Ce qui manque avant d'inviter les testeurs
 1. **Page de confidentialité : corrigée le 23/11.** `confidentialite.html` a une section « Test privé du coach » (données gardées, hébergement, suppression) et ne dit plus « ni compte, ni inscription ». À relire par Anthony.
-2. **Suppression du compte : ajoutée le 23/11.** Bouton « Supprimer mon compte » dans le coach (`DELETE /api/v1/account`) : données de jeu, inscription au test, accord et compte (e-mail). Vérifié sur la base de test, **pas sur un vrai compte** : à essayer une fois par Anthony avec un compte jetable.
+2. **Suppression du compte : ajoutée le 23/11.** Bouton « Supprimer mon compte » dans le coach (`DELETE /api/v1/account`) : données de jeu, inscription au test, accord et compte (e-mail). Depuis le 01/01/2027, le bouton est aussi sur l'écran du code d'invitation, avant d'avoir relié un Riot ID, après un retrait du test et une fois les données effacées ; il vide aussi ce qui était gardé dans le navigateur. Vérifié sur la base de test et à l'écran avec un faux service, **pas sur un vrai compte** : à essayer une fois par Anthony avec un compte jetable.
 3. **Fin du test.** Les conditions annoncent « environ deux semaines » et « tout est effacé à la fin du test ». Il faut une date de fin, et un script d'effacement qu'Anthony lance (la suppression en masse est bloquée pour Claude). Si le test doit durer plus longtemps pour mesurer une progression, il faut changer le texte, ce qui redemande l'accord de chaque testeur.
 4. **Adresse de contact privée**, à la place des tickets GitHub.
-5. **Accord de traitement des données de Cloudflare** : à accepter dans le compte Cloudflare, et à vérifier pour l'offre gratuite (`coach/CONFORMITE.md`). Celui de Supabase fait partie de ses conditions d'utilisation.
+5. **Accord de traitement des données de Cloudflare : réglé le 01/01/2027, rien à signer.** L'accord est inclus d'office dans leurs conditions (cloudflare.com/terms, § 6.1, lues le 01/01), qui couvrent aussi les services gratuits (§ 2.6). Une nouvelle version de ces conditions s'applique le 15/01/2027 : la relire à ce moment-là. Celui de Supabase fait partie de ses conditions d'utilisation.
 
 ## 6. Avant l'ouverture au public (plus tard)
 - Remplacer la page de confidentialité par `coach/confidentialite-v1.md`, complétée.

@@ -34,7 +34,7 @@ Audit du 26/10/2026, branche `coach-v1`. Chaque point renvoie au texte consulté
 
 **Sous-traitants et DPA**
 - **Supabase** : le [DPA](https://supabase.com/legal/dpa) (version du 01/08/2026) fait partie des conditions d'utilisation ; son acceptation vaut signature des clauses contractuelles types. Projet à créer en région Europe.
-- **Cloudflare** : le [DPA](https://www.cloudflare.com/cloudflare-customer-dpa/) (version 6.4) s'applique « from the date on which Customer signed or the parties otherwise agreed ». À accepter explicitement, et à vérifier pour l'offre gratuite.
+- **Cloudflare** : le [DPA](https://www.cloudflare.com/cloudflare-customer-dpa/) (version 6.4) s'applique « from the date on which Customer signed or the parties otherwise agreed ». Inclus d'office dans les conditions des comptes en libre-service (cloudflare.com/terms, § 6.1), offre gratuite comprise (§ 2.6) : rien à signer (lu le 01/01/2027). Nouvelle version de ces conditions le 15/01/2027, à relire.
 - **Google (Gemini)** : seulement si le tuteur est activé, et sur l'offre payante.
 
 **Âge**

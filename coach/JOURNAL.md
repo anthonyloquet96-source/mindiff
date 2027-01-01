@@ -2,6 +2,18 @@
 
 Chaque passage d'amélioration y est consigné : ce qui a été lu, ajouté et corrigé, ce qui reste incertain, et les changements de règles proposés (jamais appliqués sans votre relecture).
 
+## 2027-01-01 — préparer l'arrivée des testeurs
+
+Demandé par Anthony : « C'est quoi ce qu'il reste à faire, tu peux t'en occuper ? »
+
+- **Sécurité** : aucune valeur secrète de `.env` dans le dépôt ni dans son historique. Avec la clé publique, un inconnu obtient 0 ligne sur les 11 tables. Ce n'est pas un audit complet.
+- **Défaut corrigé, « Supprimer mon compte »** : le bouton n'apparaissait qu'une fois un Riot ID relié. Il est maintenant sur l'écran du code d'invitation, avant le Riot ID, après un retrait du test et une fois les données effacées. Le navigateur gardait aussi l'historique, l'ambition et les comptes récents après la suppression : tout est vidé. Une panne est affichée et ne déconnecte pas.
+- **Phrase fausse corrigée** : sous la saisie du Riot ID, un testeur lisait « Ton Riot ID reste sur cet appareil » alors qu'il est gardé pour le test.
+- **Cloudflare** : l'accord de traitement des données est inclus d'office dans leurs conditions (§ 6.1). Rien à signer. Conditions mises à jour le 15/01/2027 : à relire.
+- **Format téléphone** (mode démo, 360 et 390 px) : 7 pages sans débordement ni erreur, panneau d'aide compris.
+- **Veille** : le passage de 17 h 14 du 31/12 a accepté 8 conseils (2 035 au total), sans message de quota. Le passage lancé à la main pendant qu'il tournait a échoué à l'enregistrement (conflit, mêmes vidéos) : ne pas lancer un passage à la main quand un autre tourne.
+- **Vérifié** : 61 tests sur 63, 2 ignorés faute de cache ; suppression essayée à l'écran avec un faux compte et un faux service. **Pas vérifié** : la suppression d'un vrai compte, un vrai téléphone.
+
 ## 2026-12-31 — cinq améliorations de l'appli et de la veille
 
 Demandé par Anthony le 30/12 : « Vas-y, fais pour tout » (les 5 points proposés).

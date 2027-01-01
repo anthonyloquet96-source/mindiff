@@ -235,7 +235,7 @@ function c2PilotGate() {
       <button class="btn ghost" type="button" data-action="c2-pilot-mode">${P.mode === "signup" ? "J'ai déjà un compte" : "Créer un compte"}</button>
       ${msg}
     </form></section>${c2Showcase()}`;
-  if (c2Session.revoked) return `<section class="c2-card c2-pilot">${head}<p>Tu as quitté le test. Pour revenir, demande à la personne qui t'a invité.</p><button class="btn ghost sm" data-action="c2-pilot-out">Me déconnecter</button></section>`;
+  if (c2Session.revoked) return `<section class="c2-card c2-pilot">${head}<p>Tu as quitté le test. Pour revenir, demande à la personne qui t'a invité.</p><button class="btn ghost sm" data-action="c2-pilot-out">Me déconnecter</button> ${c2AccountErase()}</section>`;
   return `<section class="c2-card c2-pilot">${head}
     <form id="c2-pilot-join" class="c2-form" novalidate>
       <label class="field"><span>Code d'invitation</span><input name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" required></label>
@@ -251,7 +251,7 @@ function c2PilotGate() {
       <button class="btn primary" type="submit" ${P.busy ? "disabled" : ""}>Rejoindre le test</button>
       <button class="btn ghost" type="button" data-action="c2-pilot-out">Me déconnecter</button>
       ${msg}
-    </form></section>`;
+    </form>${c2AccountErase()}</section>`;
 }
 async function c2PilotRun(fn) {
   const P = (c2ui.pilot ||= {});
@@ -955,12 +955,18 @@ function c2V1Verdict(g, evs) {
   return `${state}<p class="fine">Seules tes ranked ${c2AsRole(g.role)} comptent : les parties à un autre poste ne font pas avancer le compteur.</p>`;
 }
 // Suppression RGPD de tout ce que le coach garde sur le joueur (DELETE /players/:id), confirmée dans la page
+// Suppression du compte : proposée sur tous les écrans d'une personne connectée au test, même sans code accepté ni Riot ID
+// relié, après un retrait du test ou une fois les données effacées (01/01)
+function c2AccountErase() {
+  if (!C2_PILOT || !c2Session?.access_token) return "";
+  if (!c2ui.v1?.eraseAccount) return `<button class="btn ghost sm c2-v1-erase" type="button" data-action="c2-v1-account">Supprimer mon compte</button>${c2ui.v1?.eraseError ? `<p class="fine" role="alert">${esc(c2ui.v1.eraseError)}</p>` : ""}`;
+  return `<div class="c2-v1-erase-confirm"><p class="fine">Tout sera effacé définitivement : tes parties, mesures, objectifs et avis, ton inscription au test et ton compte (adresse e-mail). Tu seras déconnecté.</p>
+    <button class="btn primary sm" type="button" data-action="c2-v1-account-yes">Oui, supprimer mon compte</button> <button class="btn ghost sm" type="button" data-action="c2-v1-account-no">Annuler</button></div>`;
+}
 function c2V1Erase() {
   const V = c2ui.v1 || {};
-  if (!V.pid) return "";
-  if (V.eraseAccount) return `<div class="c2-v1-erase-confirm"><p class="fine">Tout sera effacé définitivement : tes parties, mesures, objectifs et avis, ton inscription au test et ton compte (adresse e-mail). Tu seras déconnecté.</p>
-    <button class="btn primary sm" data-action="c2-v1-account-yes">Oui, supprimer mon compte</button> <button class="btn ghost sm" data-action="c2-v1-account-no">Annuler</button></div>`;
-  if (!V.erase) return `<button class="btn ghost sm c2-v1-erase" data-action="c2-v1-erase">Supprimer mes données du coach</button>${C2_PILOT ? ` <button class="btn ghost sm c2-v1-erase" data-action="c2-v1-account">Supprimer mon compte</button>` : ""}`;
+  if (!V.pid || V.eraseAccount) return c2AccountErase();
+  if (!V.erase) return `<button class="btn ghost sm c2-v1-erase" data-action="c2-v1-erase">Supprimer mes données du coach</button> ${c2AccountErase()}`;
   return `<div class="c2-v1-erase-confirm"><p class="fine">Tes parties, mesures, objectifs et avis seront effacés définitivement. Ton Riot ID reste enregistré sur cet appareil.</p>
     <button class="btn primary sm" data-action="c2-v1-erase-yes">Oui, tout supprimer</button> <button class="btn ghost sm" data-action="c2-v1-erase-no">Annuler</button></div>`;
 }
@@ -1171,7 +1177,8 @@ function c2Connect(switching = false) {
       ${switching ? `<button class="btn ghost" type="button" data-action="c2-switch">Annuler</button>` : ""}
       <p class="form-msg fine" role="status" aria-live="polite">${c2ui.error ? esc(c2ui.error) : ""}</p>
     </form>
-    <p class="fine">Seules des données de jeu publiques sont lues. Ton Riot ID reste sur cet appareil.</p>`}
+    <p class="fine">${C2_PILOT ? "Seules des données de jeu publiques sont lues. Ton Riot ID et tes parties sont gardés pour le test, et tu peux tout effacer quand tu veux." : "Seules des données de jeu publiques sont lues. Ton Riot ID reste sur cet appareil."}</p>`}
+    ${switching ? "" : c2AccountErase()}
   </section>`;
 }
 
@@ -2407,13 +2414,17 @@ document.addEventListener("click", async e => {
     try { await c2V1(`/players/${V.pid}`, "DELETE"); c2ui.v1 = { deleted: C2.account?.riotId }; } catch (err) { V.error = err.message; V.erase = false; }
     render(false);
   }
-  if (a.dataset.action === "c2-v1-account" || a.dataset.action === "c2-v1-account-no") { V.eraseAccount = a.dataset.action === "c2-v1-account"; render(false); }
+  if (a.dataset.action === "c2-v1-account" || a.dataset.action === "c2-v1-account-no") { V.eraseAccount = a.dataset.action === "c2-v1-account"; V.eraseError = null; render(false); }
   if (a.dataset.action === "c2-v1-account-yes" && !V.busy) {
     try {
-      await c2V1("/account", "DELETE");
-      // Compte supprimé : plus rien à garder sur cet appareil non plus
-      c2Session = null; c2SessionSave(); C2.account = null; C2.profile = null; C2.reviews = {}; c2Save(); C2_API = null; c2ui.pilot = { mode: "login" }; c2ui.v1 = {};
-    } catch (err) { V.error = err.message; V.eraseAccount = false; }
+      // Adresse du service prise dans C2_PILOT : C2_API est vide tant que le code d'invitation n'est pas accepté
+      const r = await fetch(`${C2_PILOT.api}/api/v1/account`, { method: "DELETE", headers: await c2AuthHeaders() }).catch(() => null);
+      if (!r) throw new Error("Pas de connexion au service du coach.");
+      if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error?.message || `Erreur ${r.status}`);
+      // Compte supprimé : plus rien à garder sur cet appareil non plus (historique, ambition, comptes récents compris)
+      c2Session = null; c2SessionSave(); for (const k of Object.keys(C2)) delete C2[k];
+      Object.assign(C2, { account: null, profile: null, profileAt: 0, reviews: {}, face: { me: "", vs: "", role: "" }, history: {}, goals: {}, role: null, seen: null, pool: {}, draft: null }); c2Save(); C2_API = null; c2ui.pilot = { mode: "login" }; c2ui.v1 = {};
+    } catch (err) { V.eraseError = err.message; V.eraseAccount = false; }
     render(false);
   }
   if (a.dataset.action === "c2-v1-restart") { c2ui.v1 = {}; c2V1Load(true); }

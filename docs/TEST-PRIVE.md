@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | Tour de l'espace connecté sur téléphone : connexion, Riot ID, objectif, bilan d'une partie, Champions, suppression | Anthony | À faire : jamais vérifié par Claude, qui ne se connecte pas |
 | 2 | Builds et fiches champions sur le patch 26.22 | Claude | Collecte lancée le 10/11 au soir |
-| 3 | Points RGPD de `docs/RGPD.md` § 5 | Anthony décide, Claude applique | 5 points ouverts |
+| 3 | Points RGPD de `docs/RGPD.md` § 5 | Anthony décide, Claude applique | Au 01/01 : restent la date de fin, l'adresse de contact et un essai de « Supprimer mon compte » |
 | 4 | Date de fin du test | Anthony | À décider |
 | 5 | Où envoyer les retours (groupe Discord, WhatsApp, message privé) | Anthony | À décider |
 

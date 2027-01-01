@@ -11,7 +11,7 @@ Ce fichier dit ce qui est fait et ce qui reste à faire, pour Anthony comme pour
 ## Vérifié automatiquement
 
 <!-- AUTO:début -->
-_Vérifié automatiquement le 31/12/2026 08:02:17 par `coach/etat.mjs`._
+_Vérifié automatiquement le 31/12/2026 21:33:59 par `coach/etat.mjs`._
 
 | | Point | Constat |
 |---|---|---|
@@ -57,6 +57,7 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | Fait le 20/12 : batterie de simulation `coach/simulate.mjs` (800 joueurs inventés, 12 cycles). Défaut corrigé : après un échec ou une alerte, un Top ou un ADC ne recevait plus jamais d'objectif ; la mise de côté dure maintenant 10 parties au poste. | 20/12 | JOURNAL 20/12 (soir) |
 | Fait le 20/12 : séance avec ChatGPT (brief + 839 conseils). 9 conseils corrigés et 1 retiré après relecture des sources ; sous un objectif, conseils classés par qualité et jamais remontrés tant qu'il en reste de nouveaux (simulation : 2 conseils déjà vus 33 % → 2 %). Pas vérifié : l'affichage dans l'espace connecté. Propositions design, produit et Riot de ChatGPT : à décider avec Anthony | 20/12 | JOURNAL 20/12 (nuit) |
 | Fait le 31/12 : « wards adverses détruites » ne montre plus que des conseils sur la destruction de wards (3 dans la base au lieu de 68 sur la pose) ; ambition « champion » et « Apprendre sur 10 parties » réunies (choisir l'un lance l'autre) ; bouton « ? » rangé dans la barre du haut (il recouvrait « Tout voir ») ; page de confidentialité complétée (ambition, apprentissage) ; veille : vérifications d'une même vidéo groupées en une demande Gemini, passage toutes les 3 h au lieu de 6 h ; 2 conseils sourcés sur le farm entre 15 et 25 min. Vu en mode démo, pas avec un vrai compte | 31/12 | JOURNAL 31/12 |
+| Fait le 01/01 : « Supprimer mon compte » accessible à toute personne connectée (avant : seulement une fois un Riot ID relié) et navigateur vidé à la suppression ; phrase fausse corrigée sous la saisie du Riot ID ; accord Cloudflare : rien à signer ; contrôle des secrets (aucun dans le dépôt ni son historique) et de la base (un inconnu ne lit rien) | 01/01 | JOURNAL 01/01 |
 | Fait le 20/12 : collecte Diamant+ 26.24 terminée (18 500 parties en cache), builds, fiches champions et repères sur le patch 16.24, envoyés au service. Texte de la clé personnelle mis à jour sur le portail Riot et relu après enregistrement | 20/12 | JOURNAL 20/12 (fin) |
 
 ## Ce qui attend Anthony
@@ -68,10 +69,10 @@ Les testeurs n'ont **pas** besoin de clé Riot. Ils ont besoin du **code d'invit
 | Documents RGPD : registre des traitements et durée de conservation | 03/11 | JOURNAL 03/11 |
 | Décision sur le tuteur | 03/11 | JOURNAL 03/11 |
 | Site, avant la relecture de Riot : tuile Valorant « Bientôt » : la garder ou la cacher. (Tier list Ranked : mise à jour le 07/11 sur le patch 26.22 à la demande d'Anthony, voir JOURNAL 07/11 ; à refaire à chaque patch) | 05/11 | tour du site par Claude le 05/11 |
-| Avant d'inviter les testeurs : faire le tour de l'espace connecté sur téléphone (jamais vérifié par Claude), et trancher les 5 points de `docs/RGPD.md` § 5 (page de confidentialité fausse pour un testeur, suppression du compte, date de fin du test, adresse de contact, accord Cloudflare). Relire `docs/TEST-PRIVE.md` (message d'invitation, guide) | 10/11 | JOURNAL 10/11 |
+| Avant d'inviter les testeurs : faire le tour de l'espace connecté sur ton téléphone (format téléphone vu par Claude le 01/01 en mode démo seulement) et relire `docs/TEST-PRIVE.md` (message d'invitation, guide) | 10/11 | JOURNAL 10/11 et 01/01 |
 | Clé de production (app 895430) : toujours « Pending Review ». Ticket envoyé au support développeurs de Riot le 22/12 (demande n° 142250184) : attendre la réponse et la lire sur « My Tickets » | 22/12 | `coach/riot-ticket-relecture-2026-12-20.md`, JOURNAL 22/12 |
 | Site : esport arrêté au Play-In des Worlds (19/10). À la reprise de la saison (janvier), décider comment remettre le calendrier. La tier list Ranked est à jour au 20/12 (patch 26.24) ; à refaire à chaque patch | 20/12 | JOURNAL 20/12 |
-| Essayer « Supprimer mon compte » avec un compte jetable (jamais vérifié sur un vrai compte), et relire la page de confidentialité corrigée. Restent à décider : date de fin du test, adresse de contact, accord Cloudflare | 23/11 | `docs/RGPD.md` § 5, JOURNAL 23/11 |
+| Essayer « Supprimer mon compte » avec un compte jetable (jamais vérifié sur un vrai compte). Décider : date de fin du test, adresse de contact | 23/11 | `docs/RGPD.md` § 5, JOURNAL 23/11 et 01/01 |
 | Clé de production : choisir comment Riot pourra essayer le coach (code de démonstration envoyé par message sur le portail, ou vidéo du parcours) | 05/11 | règles Riot lues le 05/11 (developer.riotgames.com/docs/lol) |
 
 ## Ce qui attend Claude

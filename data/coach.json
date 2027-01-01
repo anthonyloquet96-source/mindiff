@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T07:11:30.641Z",
+ "generatedAt": "2027-01-01T17:49:32.801Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -1671,17 +1671,18 @@
    },
    "Shaco": {
     "role": null,
-    "units": 6,
+    "units": 7,
     "themes": [
      "champion",
      "matchup",
      "vision",
      "survie",
-     "jungle"
+     "jungle",
+     "lane"
     ],
-    "actions": 1,
+    "actions": 2,
     "official": 4,
-    "coaching": 2
+    "coaching": 3
    },
    "Shen": {
     "role": null,
@@ -1943,17 +1944,18 @@
    },
    "Tryndamere": {
     "role": null,
-    "units": 8,
+    "units": 9,
     "themes": [
      "champion",
      "matchup",
      "vagues",
      "macro",
-     "lane"
+     "lane",
+     "survie"
     ],
-    "actions": 2,
+    "actions": 3,
     "official": 6,
-    "coaching": 2
+    "coaching": 3
    },
    "Twisted Fate": {
     "role": null,
@@ -2078,7 +2080,7 @@
    },
    "Viktor": {
     "role": null,
-    "units": 28,
+    "units": 30,
     "themes": [
      "champion",
      "matchup",
@@ -2093,9 +2095,9 @@
      "methode",
      "jungle"
     ],
-    "actions": 23,
+    "actions": 25,
     "official": 4,
-    "coaching": 24
+    "coaching": 26
    },
    "Vladimir": {
     "role": null,
@@ -2640,16 +2642,16 @@
    }
   },
   "themes": {
-   "lane": 396,
-   "survie": 117,
+   "lane": 397,
+   "survie": 119,
    "teamfight": 87,
    "synergie": 18,
-   "matchup": 108,
-   "methode": 153,
+   "matchup": 109,
+   "methode": 155,
    "vagues": 198,
-   "vision": 81,
-   "macro": 353,
-   "jungle": 235
+   "vision": 82,
+   "macro": 358,
+   "jungle": 240
   },
   "partial": [
    "Ashe"
@@ -3646,7 +3648,8 @@
    "u-ai-yt-qvLfW8osQ1w-4",
    "u-ai-yt-qvLfW8osQ1w-5",
    "u-ai-yt-j3lMNqvCz2U-8",
-   "u-ai-yt-j3lMNqvCz2U-9"
+   "u-ai-yt-j3lMNqvCz2U-9",
+   "u-ai-yt-x9Fn7i9CJ8Q-3"
   ]
  },
  "sources": [
@@ -20885,7 +20888,7 @@
    "published": "2026-09-04",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 51000,
+   "views": 52000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -28055,11 +28058,11 @@
    "lang": "en",
    "published": "2026-10-26",
    "retrievedAt": "2026-10-26",
-   "patch": null,
+   "patch": "26.20",
    "views": 10000,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 30 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Start climbing today\n➡️ https://junglegap.gg\n\n📈 TESTIMONIALS ⬇️\n https://tinyurl.com/jggaptestimonials",
    "triage": {
     "score": 7,
@@ -28072,6 +28075,29 @@
     "entertainment": [],
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-01",
+    "sha256": "41601aa45509ce5c1606f10aebce3b40a85eb697c1d0f57de7742d78d889b066",
+    "segments": 24,
+    "observations": 30,
+    "duration": "23:37",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 133803
+   },
+   "analyzedAt": "2027-01-01",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Ce contenu explique comment gérer son tempo de jungler en alternant uptime et downtime en milieu de partie, comment se positionner en pivot sous buff Baron, et comment préparer le A de Xin Zhao sur les monstres neutres avant un combat.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Analyse éducative claire d'une partie professionnelle de haut niveau (Worlds 26) avec des concepts transposables, mais reposant sur une transcription automatique issue d'une rediffusion compétitive."
    }
   },
   {
@@ -29915,6 +29941,59 @@
    },
    "learn": null,
    "rejectedForQuality": true
+  },
+  {
+   "id": "c-yt-x9Fn7i9CJ8Q",
+   "sourceId": "yt-coach-kirei",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=x9Fn7i9CJ8Q",
+   "title": "IS AGURIN THE BETTER JUNGLER? (Micro broken down)",
+   "author": "Coach Kirei",
+   "lang": "en",
+   "published": "2026-10-27",
+   "retrievedAt": "2026-10-28",
+   "patch": null,
+   "views": 15000,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "https://kirei.gg/courses Jungle Courses with Permanent access and updates\nhttps://kirei.gg for personalized 1 on 1 sessions \n\nSign up on bootcamp how to play like a pro individually and how to play midgame - tinyurl.com/2f54hvb7\n\nFree course videos\nSpacing - https://kirei.gg/cour",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Vi",
+     "jungle",
+     "jungler",
+     "mid",
+     "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-01",
+    "sha256": "87a07fd2e7c752aee934908b29bf2d2609c0569d44290119882d6f8577ee9c44",
+    "segments": 41,
+    "observations": 40,
+    "duration": "27:00",
+    "videoKind": "analyse-de-partie",
+    "gameplayShown": true,
+    "tokens": 152991
+   },
+   "analyzedAt": "2027-01-01",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Évaluer rigoureusement la priorité de tes voies avant de contester un carapateur et concevoir le retard de farm en jungle comme une perte nette de vagues de sbires.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Revue VOD tactique par Coach Kirei apportant des principes généraux précis sur le tempo et la gestion de carapateur, mais issue d'une transcription assistée par IA sur une seule partie analysée sans patch explicité."
+   }
   },
   {
    "id": "c-yt-5y3JonvBwko",
@@ -32738,7 +32817,7 @@
    "ageMonths": 5,
    "retrievedAt": "2026-11-01",
    "patch": "null",
-   "views": 9700,
+   "views": 9800,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.5-flash-lite : transcription et 17 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -32944,7 +33023,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 556,
+   "views": 558,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -50728,7 +50807,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-23",
    "patch": null,
-   "views": 36000,
+   "views": 37000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52406,7 +52485,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 8900,
+   "views": 9000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -53987,7 +54066,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 8900,
+   "views": 9000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -54546,7 +54625,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-05",
    "patch": null,
-   "views": 14000,
+   "views": 15000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61350,7 +61429,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 6100,
+   "views": 6200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61722,7 +61801,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": "null",
-   "views": 15000,
+   "views": 16000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.5-flash-lite : transcription et 32 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -61801,7 +61880,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 4400,
+   "views": 4500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62152,7 +62231,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 2500,
+   "views": 2600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62459,7 +62538,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-18",
    "patch": "14.24",
-   "views": 36000,
+   "views": 37000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 29 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -62675,7 +62754,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 25000,
+   "views": 26000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62755,7 +62834,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 11000,
+   "views": 12000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62810,7 +62889,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-19",
    "patch": null,
-   "views": 7600,
+   "views": 7700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62893,7 +62972,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 41000,
+   "views": 42000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 36 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63004,7 +63083,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 34000,
+   "views": 35000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63581,7 +63660,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "14.1",
-   "views": 20000,
+   "views": 21000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 28 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63633,7 +63712,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "non mentionné",
-   "views": 8600,
+   "views": 8700,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63686,7 +63765,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 8300,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63713,7 +63792,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": "14.10",
-   "views": 17000,
+   "views": 18000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63824,7 +63903,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-25",
    "patch": null,
-   "views": 4900,
+   "views": 5000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63850,7 +63929,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-26",
    "patch": "14.1",
-   "views": 23000,
+   "views": 24000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 38 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63907,7 +63986,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-26",
    "patch": null,
-   "views": 5,
+   "views": 6,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63986,7 +64065,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-27",
    "patch": null,
-   "views": 30000,
+   "views": 31000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 25 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64038,7 +64117,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-27",
    "patch": null,
-   "views": 21000,
+   "views": 22000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64066,7 +64145,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-28",
    "patch": "null",
-   "views": 20000,
+   "views": 21000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 16 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64118,7 +64197,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-28",
    "patch": null,
-   "views": 7600,
+   "views": 7800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64177,7 +64256,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-28",
    "patch": null,
-   "views": 4200,
+   "views": 4300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64256,7 +64335,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-29",
    "patch": null,
-   "views": 5300,
+   "views": 5800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64284,7 +64363,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": null,
-   "views": 4100,
+   "views": 4300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64311,7 +64390,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": "non mentionné",
-   "views": 14000,
+   "views": 15000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64368,7 +64447,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": null,
-   "views": 6100,
+   "views": 6900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64471,7 +64550,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 4000,
+   "views": 5300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64499,7 +64578,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 4700,
+   "views": 6300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64527,7 +64606,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 1100,
+   "views": 1200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64554,7 +64633,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 3700,
+   "views": 4200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64581,7 +64660,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 2400,
+   "views": 3900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64590,6 +64669,113 @@
     "matched": [
      "Hwei",
      "how to"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt--Omfq824_eM",
+   "sourceId": "yt-hybradge",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=-Omfq824_eM",
+   "title": "40 Minutes to Become a BETTER Jungler (Complete Jungle Guide)",
+   "author": "hybradge",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-01",
+   "patch": null,
+   "views": 173,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 4,
+    "matched": [
+     "jungle",
+     "jungler",
+     "guide"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt--9DNg1-EEoo",
+   "sourceId": "yt-mysteriaslol",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=-9DNg1-EEoo",
+   "title": "How to Play Viktor Mid Lane Explained",
+   "author": "Mysteriaslol",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-01",
+   "patch": "aucun",
+   "views": 121,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "triage": {
+    "score": 9,
+    "matched": [
+     "Vi",
+     "Viktor",
+     "mid",
+     "how to",
+     "explained"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-01",
+    "sha256": "dc799ff48d9b9a9d29cd1ce38e34ba1491b92a5d4882a8464889adbdb532a061",
+    "segments": 77,
+    "observations": 39,
+    "duration": "18:01",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 105757
+   },
+   "analyzedAt": "2027-01-01",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 3,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "Adapter son agressivité et son warding de niveau 1 selon la menace du jungler adverse, et maintenir Viktor sur le côté fort de la carte en milieu de partie.",
+   "quality": {
+    "level": "moyenne",
+    "why": "Partie commentée avec de bonnes réflexions sur le tracking de jungle précoce et le choix d'objets, mais sans rang ni patch précisés, et reposant sur une seule partie personnelle."
+   }
+  },
+  {
+   "id": "c-yt-AYokEZl-Y-U",
+   "sourceId": "yt-fmmwh9er3z",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=AYokEZl-Y-U",
+   "title": "Gold Tier Coaching 1:1",
+   "author": "유한 U Han",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-01",
+   "patch": null,
+   "views": 2,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 2,
+    "matched": [
+     "coaching"
     ],
     "entertainment": [],
     "patchMentioned": null,
@@ -195068,6 +195254,749 @@
     {
      "code": "source-unique",
      "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--9DNg1-EEoo-1",
+   "claim": "Selon Mysteriaslol : face à un jungler aux timings de gank très précoces comme Shaco, pose une ward de vision au niveau 1 sur ses Corbins pour repérer son départ et modère ton agressivité sur la lane pour éviter d'être puni.",
+   "champions": [],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "vision",
+    "lane",
+    "jungle"
+   ],
+   "matchup": {
+    "vs": "Shaco"
+   },
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Jungler adverse ayant des timings d'intervention très précoces (ex. Shaco)"
+   ],
+   "limits": [
+    "Dépend de la capacité à s'avancer sans danger au niveau 1 pour poser la balise"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--9DNg1-EEoo",
+     "locator": "[00:11]",
+     "lang": "en",
+     "passage": "So, we can't play as aggressive as we usually do because Shaco's gank timers are so early that he can just completely mess us up if we make a mistake. So, we're going to try to ward level one onto the raptors just to see where he starts.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "0-51s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [
+    "Shaco (exemple)"
+   ],
+   "action": "Poser une balise sur les Corbins ennemis au niveau 1 face à un jungler agressif en tout début de partie.",
+   "observe": "Le camp de départ du jungler et la sécurité de tes trades sur les premières vagues.",
+   "use": {
+    "when": "Au niveau 1 avant l'arrivée des waves, face à un jungler susceptible de ganker très tôt.",
+    "why": "Ses timings d'intervention sont si rapides qu'une erreur de sur-agression sur la wave peut immédiatement coûter la vie.",
+    "who": "Joueur mid contre un jungler à gank niveau 2 ou 3 rapide.",
+    "how": [
+     "Pose une ward sur le camp des Corbins adverses au niveau 1.",
+     "Observe si le jungler y démarre pour déduire sa trajectoire.",
+     "Joue moins agressivement que d'habitude sur les premières waves."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2027-01-01",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--9DNg1-EEoo-2",
+   "claim": "Selon Mysteriaslol, lorsque son équipe manque d'autres sources de dégâts fiables, Viktor a intérêt à privilégier les Chaussures du sorcier aux Sandales de Mercure même face à d'importants dégâts magiques adverses.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "build",
+    "champion"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "conditions": [
+    "L'équipe alliée manque d'autres sources de dégâts magiques majeures (multithreat)"
+   ],
+   "limits": [
+    "Renonce à la résistance magique et à la ténacité défensive"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--9DNg1-EEoo",
+     "locator": "[08:45]",
+     "lang": "en",
+     "passage": "They've got a lot of magic damage in their team. I think the value of Mercs is kind of high, but I don't think I can go Mercs. We don't have enough multithreat for it. I think I actually need Sorcerer's Shoes this game.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "505-565s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Acheter les Chaussures du sorcier plutôt que des bottes défensives quand ta composition dépend de tes dégâts.",
+   "observe": "L'impact de ta pénétration magique lors des escarmouches suivantes.",
+   "use": {
+    "when": "Au moment de compléter tes bottes face à une équipe ennemie à dominante magique mais où ton équipe manque de dégâts.",
+    "why": "L'équipe n'a pas assez de menaces diverses pour se permettre de perdre la pénétration magique apportée par les Chaussures du sorcier.",
+    "who": "Viktor mid principal pourvoyeur de dégâts magiques de son équipe.",
+    "how": [
+     "Vérifie la composition alliée pour évaluer le nombre de menaces offensives.",
+     "Si l'équipe manque de dégâts, choisis les Chaussures du sorcier au lieu des Sandales de Mercure."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne, sans contexte d'usage complet ou dépendant de la méta."
+    },
+    {
+     "code": "sur-generalisation",
+     "why": "Contrôle critique : L'affirmation découle de la réflexion ponctuelle de l'auteur sur une seule partie précise (« this game ») et transforme un choix circonstanciel en règle générale."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt--9DNg1-EEoo-3",
+   "claim": "Selon Mysteriaslol : en milieu ou fin de partie, en jouant Viktor, place-toi sur le côté fort (strong side) de la carte plutôt que de t'isoler sur une lane sans couverture.",
+   "champions": [
+    "Viktor"
+   ],
+   "roles": [
+    "mid"
+   ],
+   "themes": [
+    "macro",
+    "champion",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Phase de mid/late game lors des mouvements sur voies latérales"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt--9DNg1-EEoo",
+     "locator": "[14:30]",
+     "lang": "en",
+     "passage": "As Viktor you want to be on the strong side of the map. Now there's a small chance that I'm getting collapsed upon here. So even though I really want to 1v1 this guy, I'm not going to 1v1 this guy.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "850-910s",
+      "said": true,
+      "supported": false,
+      "gap": "L'auteur ne formule pas cette explication sur le côté faible et l'analyste extrapole une consigne de duel à partir de la mort imprévue du joueur."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Choisir la voie latérale où ton équipe a le contrôle ou peut intervenir rapidement.",
+   "observe": "Le positionnement de tes alliés avant de t'engager dans un duel ou une avancée sur une voie latérale.",
+   "use": {
+    "when": "En phase de milieu ou fin de partie lors de la répartition sur les side lanes.",
+    "why": "",
+    "who": "Viktor mid.",
+    "how": [
+     "Identifie le côté de la carte où tes alliés ont l'avantage ou de la présence.",
+     "Déploie-toi sur cette lane plutôt que du côté isolé.",
+     "Refuse un duel tentant si tes coéquipiers sont trop lents à réagir ou hors de portée."
+    ],
+    "notWhen": ""
+   },
+   "published": null,
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt--9DNg1-EEoo : l'extrait 850-910s ne dit pas exactement cela (L'auteur ne formule pas cette explication sur le côté faible et l'analyste extrapole une consigne de duel à partir de la mort imprévue du joueur.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x9Fn7i9CJ8Q-1",
+   "claim": "Selon Coach Kirei : en tant que jungler, si tes lanes adjacentes (milieu et bas) n'ont pas la priorité, n'essaie pas de contester le Scuttle : rentre immédiatement à la base et cours prendre le Scuttle opposé.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Premier carapateur de la rivière",
+    "Aucune priorité sur la voie du milieu et sur la voie adjacente"
+   ],
+   "limits": [
+    "Nécessite que le carapateur de la voie opposée ne soit pas déjà pris ou menacé par le jungler adverse"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x9Fn7i9CJ8Q",
+     "locator": "[02:05]",
+     "lang": "en",
+     "passage": "He should look at mid lane, obviously no priority. He should look at bot lane, obviously no priority as well.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "105-165s",
+      "said": true,
+      "supported": true,
+      "gap": "L'explication selon laquelle les adversaires arriveront les premiers pour éliminer le jungler n'est pas formulée par le coach dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-x9Fn7i9CJ8Q",
+     "locator": "[02:18]",
+     "lang": "en",
+     "passage": "And because of that, he should already be like, 'Well, I cannot get this. I'll just base, run to the top crab,' right? Usually that would be the correct play, but he didn't look."
+    }
+   ],
+   "mentions": [
+    "Kha'Zix (exemple)",
+    "Jarvan IV (exemple)",
+    "Vladimir (exemple)",
+    "Senna (exemple)"
+   ],
+   "action": "Vérifier la priorité de la midlane et de la botlane avant d'engager le carapateur du bas ; si aucune n'a la prio, back pour aller chercher le carapateur du haut.",
+   "observe": "La position des vagues de sbires et les déplacements des laners vers la rivière.",
+   "use": {
+    "when": "Tu approches du Scuttle de la rivière inférieure au premier cycle de jungle alors que tes lanes du milieu et du bas se font pousser sous tour.",
+    "why": "",
+    "who": "Tout jungler lors de la première rotation sur les carapateurs.",
+    "how": [
+     "Regarder l'état des waves sur la mid lane et la bot lane avant d'entrer dans la rivière.",
+     "Constater l'absence de priorité et renoncer immédiatement au combat ou au Scuttle.",
+     "Rappeler à la base puis se diriger directement vers le Scuttle opposé."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-x9Fn7i9CJ8Q : le vérificateur note un écart sur l'extrait 105-165s (L'explication selon laquelle les adversaires arriveront les premiers pour éliminer le jungler n'est pas formulée par le coach dans l'extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-x9Fn7i9CJ8Q : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([02:18])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x9Fn7i9CJ8Q-2",
+   "claim": "Selon Coach Kirei : retarder le nettoyage de tes camps de jungle de 30 secondes équivaut à perdre l'or et l'expérience d'une wave entière en tempo de jeu.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "jungle",
+    "macro",
+    "methode"
+   ],
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Camps de jungle prêts à réapparaître ou disponibles"
+   ],
+   "limits": [
+    "Règle générale d'évaluation de tempo, à mettre en balance avec un objectif majeur garanti ou un kill à 100%"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x9Fn7i9CJ8Q",
+     "locator": "[21:24]",
+     "lang": "en",
+     "passage": "The moment you're not able to take your camps, okay, for let's say 30 seconds, that is one wave lost. Think of like it is that as a jungler. Now guess what, on top of dying he still has to walk to his camps, so that takes at least 15 extra seconds, okay?",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "1264-1324s",
+      "said": true,
+      "supported": false,
+      "gap": "La situation et les gestes inventent une hésitation à ganker ou à attendre passivement, alors que l'extrait analyse le temps perdu causé par une mort lors de l'accès aux camps."
+     }
+    }
+   ],
+   "mentions": [
+    "Jarvan IV (exemple)"
+   ],
+   "action": "Chronométrer tes retards de farming et calculer l'équivalent en vagues perdues pour évaluer la rentabilité d'une action prolongée.",
+   "observe": "Le temps écoulé entre la réapparition d'un camp et le moment où il est nettoyé.",
+   "use": {
+    "when": "Tu hésites entre continuer à errer pour chercher un gank incertain ou retourner farmer tes camps réapparus.",
+    "why": "Chaque tranche de 30 secondes sans farm équivaut à une wave perdue pour un laner, et y ajouter une mort impose en outre 15 secondes de trajet supplémentaires qui creusent l'écart de ressources.",
+    "who": "Tout jungler cherchant à optimiser son tempo et sa rentabilité d'or et d'XP.",
+    "how": [
+     "Vérifier la disponibilité des camps de jungle.",
+     "Renoncer aux attentes passives de plus de quelques secondes si aucun gank n'est immédiatement garanti.",
+     "Nettoyer les camps dès leur cycle pour préserver ton tempo par rapport aux laners."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-x9Fn7i9CJ8Q : l'extrait 1264-1324s ne dit pas exactement cela (La situation et les gestes inventent une hésitation à ganker ou à attendre passivement, alors que l'extrait analyse le temps perdu causé par une mort lors de l'accès aux camps.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x9Fn7i9CJ8Q-3",
+   "claim": "Selon Coach Kirei : face à un Tryndamere qui active son ult Rage inextinguible (durant au moins 5 secondes), ne gaspille ni Saut éclair ni burst offensif : suis simplement sa trajectoire pour l'achever dès que l'invulnérabilité se termine.",
+   "champions": [],
+   "roles": [
+    "all"
+   ],
+   "themes": [
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Tryndamere"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Tryndamere a déclenché son ultime (Rage inextinguible)"
+   ],
+   "limits": [
+    "Valable si Tryndamere ne dispose pas de dégâts suffisants pour te tuer avant la fin de son ultime"
+   ],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x9Fn7i9CJ8Q",
+     "locator": "[15:36]",
+     "lang": "en",
+     "passage": "He just used ultimate, okay, and this lasts for at least five seconds. So, Jarvan right now should know that, well, he's not dying anytime soon. What should he do? He should just make sure whichever side he goes to, he just follows him, right?",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "916-976s",
+      "said": true,
+      "supported": false,
+      "gap": "Le coach conseille de suivre la trajectoire de Tryndamere sans lui porter d'attaques de base inutiles, sans jamais parler de Saut éclair ni de burst."
+     }
+    },
+    {
+     "content": "c-yt-x9Fn7i9CJ8Q",
+     "locator": "[16:33]",
+     "lang": "en",
+     "passage": "And now the Jarvan had to use his Flash ultimate, which is fucking bad by the way, which he didn't have to use, and he could do exactly the same without using his Flash."
+    }
+   ],
+   "mentions": [
+    "Jarvan IV (exemple)",
+    "Jayce (exemple)"
+   ],
+   "action": "Pendant les 5 secondes de l'ultime de Tryndamere, conserver son Saut éclair et se positionner pour le couper sans envoyer de sorts de burst.",
+   "observe": "L'effet visuel et sonore de l'ultime de Tryndamere ainsi que sa jauge de vie verrouillée.",
+   "use": {
+    "when": "Tu combats ou gankes un Tryndamere qui vient d'enclencher son ult pour survivre sous une tour ou en skirmish.",
+    "why": "",
+    "who": "Tout joueur affrontant Tryndamere sous ultime.",
+    "how": [
+     "Repérer le déclenchement de l'ult de Tryndamere.",
+     "Suivre ses mouvements sans consommer de Saut éclair ou de sorts à long délai de récupération.",
+     "Appliquer le burst final uniquement à l'expiration des 5 secondes."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-27",
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-x9Fn7i9CJ8Q : l'extrait 916-976s ne dit pas exactement cela (Le coach conseille de suivre la trajectoire de Tryndamere sans lui porter d'attaques de base inutiles, sans jamais parler de Saut éclair ni de burst.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-x9Fn7i9CJ8Q : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([16:33])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x4fTJaiD0Xg-1",
+   "claim": "Selon Coach Leo : lorsque tu joues Xin Zhao et que tu attaques un objectif neutre susceptible d'être contesté, charge au préalable les attaques de ton A (Frappe des trois serres) sur le monstre pour pouvoir immédiatement retourner le combat et projeter l'adversaire s'il approche.",
+   "champions": [
+    "Xin Zhao"
+   ],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "champion",
+    "jungle"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.20"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Être en train d'attaquer un objectif neutre (dragon, larves, héraut)",
+    "Anticiper une contestation par l'équipe adverse"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x4fTJaiD0Xg",
+     "locator": "[08:18]",
+     "lang": "en",
+     "passage": "So there's a little Xin Zhao thing, this just shows his mastery again, which is something that I teach all my students. When you play Xin Zhao, right, you need to prep your Q on the objective.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "478-538s",
+      "said": true,
+      "supported": false,
+      "gap": "Coach Leo indique de préparer le A sur l'objectif sans expliciter la mécanique de projection (bump) ni la raison associée."
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Donner deux coups de Frappe des trois serres sur le dragon pour garder la troisième attaque prête à projeter un adversaire qui conteste.",
+   "observe": "Vérifier si le troisième coup chargé permet de punir immédiatement l'entrée du jungler ou du support adverse dans l'enclos.",
+   "use": {
+    "when": "Tu es en train de frapper un objectif neutre et l'équipe adverse menace de contester.",
+    "why": "",
+    "who": "Joueurs de Xin Zhao en jungle.",
+    "how": [
+     "Active ton A (Frappe des trois serres) en attaquant l'objectif",
+     "Conserve le coup de projection chargé sur le monstre",
+     "Retourne-toi immédiatement sur l'ennemi dès qu'il tente de contester"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-26",
+   "analyzedAt": "2027-01-01",
+   "status": "a-revalider",
+   "lifespan": "meta",
+   "nuance": "Conseil de 2026 (patch 26.20) : l'équilibrage a changé depuis, vérifie que ça s'applique encore.",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "sur-generalisation",
+     "why": "c-yt-x4fTJaiD0Xg : l'extrait 478-538s ne dit pas exactement cela (Coach Leo indique de préparer le A sur l'objectif sans expliciter la mécanique de projection (bump) ni la raison associée.)."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    },
+    {
+     "code": "patch-incompatible",
+     "why": "Xin Zhao/Q modifié au patch 26.21, après 26.20."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x4fTJaiD0Xg-2",
+   "claim": "Selon Coach Leo : pendant le dead time (« downtime ») où tes coéquipiers effectuent leur back en base, deux choix s'offrent à toi : rappeler immédiatement avec eux si tu as beaucoup d'or pour synchroniser ton tempo d'action, ou rester sur la carte pour vider tes camps de jungle pendant qu'ils se régénèrent et posent la vision.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle",
+    "methode"
+   ],
+   "context": {
+    "queue": "tous",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.20"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Phase de transition où plusieurs coéquipiers sont contraints de rappeler en base"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x4fTJaiD0Xg",
+     "locator": "[10:10]",
+     "lang": "en",
+     "passage": "In downtime, you have two options. While your team is basing or, you have two options: if you have a lot of gold, right, if you have a lot of gold, you should base with your team and play uptime instantly, like you should instantly just sync with your team.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "590-650s",
+      "said": true,
+      "supported": true,
+      "gap": "La contre-indication déconseillant de farmer pour rappeler en retard n'est pas formulée dans l'extrait."
+     }
+    },
+    {
+     "content": "c-yt-x4fTJaiD0Xg",
+     "locator": "[10:10]",
+     "lang": "en",
+     "passage": "But the other option you have as a jungler actually is while your support is getting the wards, while your mid laner and AD carry are basing to get their health back, you can farm."
+    }
+   ],
+   "mentions": [],
+   "action": "Consulter ton montant d'or dès que tes laners canalisent leur rappel : rappeler immédiatement si l'or est élevé, ou enchaîner sur tes camps sans décaler leur prochain tempo de sortie.",
+   "observe": "Regarder si ton timing de sortie de base ou de fin de camp coïncide avec l'arrivée de tes coéquipiers sur les objectifs.",
+   "use": {
+    "when": "Tes laners et ton support rappellent en base pour dépenser leur or ou régénérer leurs points de vie.",
+    "why": "Rappeler avec beaucoup d'or permet d'attaquer la prochaine phase active (« uptime ») synchronisé avec son équipe, tandis que farmer sans rappeler permet de maximiser ses ressources sans perdre de tempo.",
+    "who": "Tout jungler en milieu de partie lors des temps morts d'équipe.",
+    "how": [
+     "Évalue ton or au moment où tes alliés entament leur back",
+     "Si tu as beaucoup d'or à dépenser, rappelle immédiatement en même temps qu'eux",
+     "Si tu n'as pas besoin d'acheter, reste sur la carte pour farm tes camps pendant leur déplacement"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-26",
+   "analyzedAt": "2027-01-01",
+   "status": "provisoire",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "ecart-signale",
+     "why": "c-yt-x4fTJaiD0Xg : le vérificateur note un écart sur l'extrait 590-650s (La contre-indication déconseillant de farmer pour rappeler en retard n'est pas formulée dans l'extrait.)."
+    },
+    {
+     "code": "lecture-ia",
+     "why": "c-yt-x4fTJaiD0Xg : lu par gemini-3.8-flash (1 image/s) ; passage à vérifier sur la vidéo ([10:10])."
+    },
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-x4fTJaiD0Xg-3",
+   "claim": "Selon Coach Leo : lors d'un siège sous buff du Baron Nashor, le rôle du jungler est d'accompagner et pousser les waves si les coéquipiers ne le font pas, ou de se placer en position intermédiaire dans la jungle entre les deux lanes poussées si l'équipe avance déjà les sbires.",
+   "champions": [],
+   "roles": [
+    "jungle"
+   ],
+   "themes": [
+    "macro",
+    "jungle"
+   ],
+   "context": {
+    "queue": "competition",
+    "rank": "non précisé",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": true,
+    "value": "26.20"
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Posséder le buff du Baron Nashor",
+    "Être en phase de siège sur les tourelles ennemies"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "pro",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-x4fTJaiD0Xg",
+     "locator": "[20:47]",
+     "lang": "en",
+     "passage": "If your team isn't pushing the waves, you should push the waves with Baron. But if your team is pushing the waves, your job is to be in-between here. You see where Inspired is going. Your job is to be in-between the two lanes where you're pushing.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "1227-1287s",
+      "said": true,
+      "supported": true
+     }
+    }
+   ],
+   "mentions": [],
+   "action": "Sous buff Baron, naviguer dans le brouillard entre les deux lanes assiégées pour assurer la rotation et couvrir tes alliés.",
+   "observe": "Observer si ta position de pivot dissuade les flancs ennemis et te permet de basculer instantanément d'une voie à l'autre.",
+   "use": {
+    "when": "Ton équipe détient le buff du Baron Nashor et avance sur les structures ennemies.",
+    "why": "Si les waves sont délaissées, il faut apporter le buff aux sbires ; si tes coéquipiers s'en chargent, se tenir en pivot entre les deux lignes permet de sécuriser le siège et d'intervenir rapidement.",
+    "who": "Tout jungler lors d'un siège sous buff du Baron Nashor.",
+    "how": [
+     "Observe si tes coéquipiers poussent activement les waves",
+     "Si les sbires ne sont pas accompagnés, va leur appliquer le buff du Baron",
+     "Si les waves avancent déjà, positionne-toi dans la jungle entre les deux lanes pour servir de pivot"
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-26",
+   "analyzedAt": "2027-01-01",
+   "status": "exploitable",
+   "lifespan": "intemporel",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
     }
    ]
   }

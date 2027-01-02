@@ -156544,7 +156544,104 @@
    },
    "version": 1,
    "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-VYyfXe5kU-I-1",
+   "claim": "Selon Veigar v2 : erreur fréquente en support : s'avancer vers un buisson occupé par le support adverse en perdant le 1v1, alors que son coéquipier est bloqué par la vague de sbires et le bot laner adverse. Veigar v2 explique que cela isole le support dans un 1v2 perdu d'avance.",
+   "champions": [],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [],
+   "conditions": [
+    "Le support adverse est positionné dans un buisson de la voie",
+    "Le support ne gagne pas le duel 1v1 contre le support adverse",
+    "Le bot laner allié ne peut pas intervenir immédiatement (bloqué par les sbires ou l'adversaire)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-VYyfXe5kU-I",
+     "locator": "[00:18]",
+     "lang": "en",
+     "passage": "Why? Aphelios is blocking me and there's a wave. So I can't hit Lux and you lose 1v1 to Lux and she's in the bush. So then you're 1v2.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2027-01-02",
+      "window": "0-58s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-VYyfXe5kU-I",
+     "locator": "[00:07]",
+     "lang": "en",
+     "passage": "because if you lose 1v1 to Lux, you need me to hit her, right? But you lose 1v1, so it stops there. If you if you can win if I can hit, and I can hit, then it's good. I can't hit.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Lux (exemple)",
+    "Aphelios (exemple)",
+    "Sona (exemple)",
+    "Veigar (exemple)"
+   ],
+   "action": "Avant de t'avancer vers un buisson contesté en lane, vérifie que tu peux gagner le 1v1 contre le support adverse ou que ton coéquipier a une ligne de frappe dégagée.",
+   "observe": "",
+   "use": {
+    "when": "Le support adverse s'est installé dans un buisson de la voie du bas et ton coéquipier est bloqué derrière la vague de sbires",
+    "why": "Si tu perds le 1v1 et que ton coéquipier ne peut pas t'aider à toucher l'adversaire, t'avancer te place dans un combat en 1v2 défavorable.",
+    "who": "Support en phase de voie",
+    "how": [
+     "Identifie si tu gagnes le 1v1 contre le support adverse caché dans le buisson.",
+     "Regarde si ton bot laner a la possibilité d'attaquer ce support ou s'il est bloqué par les sbires et le carry adverse.",
+     "Si tu perds le 1v1 et que ton coéquipier ne peut pas frapper, reste en retrait au lieu de cliquer vers l'avant."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "L'unité décrit fidèlement la leçon donnée dans l'extrait, mais reste provisoire du fait de son origine issue d'une lecture de vidéo par IA sans seconde passe de validation."
+   },
+   "published": "2026-10-18",
+   "proposedStatus": "provisoire",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.8-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-02",
+   "validity": {
+    "checkedAt": "2027-01-02",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-02",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-02"
   }
  ],
- "updatedAt": "2027-01-02T06:31:40.046Z"
+ "updatedAt": "2027-01-02T16:57:54.316Z"
 }

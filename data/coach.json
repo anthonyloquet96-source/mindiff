@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:35:46.027Z",
+ "generatedAt": "2027-01-02T16:57:56.362Z",
  "rules": {
   "version": "v1",
   "prompts": {
@@ -237,7 +237,7 @@
      "Milio",
      "Nami"
     ],
-    "units": 68
+    "units": 69
    }
   },
   "champions": {
@@ -2645,8 +2645,8 @@
    }
   },
   "themes": {
-   "lane": 399,
-   "survie": 120,
+   "lane": 400,
+   "survie": 121,
    "teamfight": 87,
    "synergie": 18,
    "matchup": 111,
@@ -13016,9 +13016,9 @@
    "retrievedAt": "2026-10-21",
    "patch": "non spécifié",
    "views": 5616,
-   "access": "metadonnees",
-   "analysis": "non-analysee",
-   "note": "Transcription absente de ce cache : la vidéo sera relue.",
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Lue par gemini-3.8-flash : transcription et 8 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
    "descriptionExcerpt": "Want to get coaching from me? Go to: https://shorturl.at/82ckB Watch full coaching sessions: https://ko-fi.com/veigarv2\n\nDownload my LoL Recording software Ascent! https://tryascent.gg/veigarv2\n\nSocials:\nhttps://ko-fi.com/veigarv2 Go here to watch full coaching sessions and more!",
    "triage": {
     "score": 7,
@@ -13032,7 +13032,30 @@
     "patchMentioned": null,
     "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
    },
-   "videoAttempts": 0
+   "videoAttempts": 0,
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-02",
+    "sha256": "3a5c6549222c57a149d2f7049d669338331606e351b0b2a7aa3d7eeb63fcaff8",
+    "segments": 11,
+    "observations": 8,
+    "duration": "00:49",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 5980
+   },
+   "analyzedAt": "2027-01-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 1,
+   "unitsRejected": 0,
+   "alertes": [],
+   "learn": "En support sur la voie du bas, il faut évaluer si l'on gagne le 1v1 ou si son coéquipier peut intervenir avant de s'avancer vers un buisson occupé par l'adversaire.",
+   "quality": {
+    "level": "élevée",
+    "why": "Démonstration pédagogique et claire d'une erreur de prise de décision en support avec l'explication logique sous-jacente."
+   }
   },
   {
    "id": "c-riot-champion-insights-akshan",
@@ -19603,7 +19626,7 @@
    "published": "2026-07-29",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 71000,
+   "views": 72000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -20843,6 +20866,48 @@
    "quality": {
     "level": "élevée",
     "why": "Commentaire pédagogique détaillé dans une partie de niveau Master expliquant concrètement la prise de décision, la gestion des vagues et la mentalité nécessaire en Solo Queue."
+   }
+  },
+  {
+   "id": "c-yt-NuyuD4qmIwc",
+   "sourceId": "yt-ramyaura",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=NuyuD4qmIwc",
+   "title": "Is Deathfire Touch the New BEST Teemo Rune?",
+   "author": "RamyAura",
+   "lang": "en",
+   "published": "2026-10-16",
+   "retrievedAt": "2026-10-21",
+   "patch": "none",
+   "views": 26000,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.7-flash : transcription et 38 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Challenger Rank 1 Teemo EUW vs Sett top\n\nLeave a like if you enjoyed and subscribe for more :)\nLive every day on: https://www.twitch.tv/ramyaura\nFollow twitter!: https://x.com/RamyAura\nJoin the discord for teemo talk and coaching!: https://discord.gg/Y3DJ7NBdUE\nCheck out my Teemo",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Sett",
+     "Teemo",
+     "top",
+     "coaching"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.7-flash",
+    "fps": 1,
+    "at": "2027-01-02",
+    "sha256": "02b9cdd5d1048c9bcd0e43517290e68588cdb6684cf5eda3380cf866dab0637a",
+    "segments": 40,
+    "observations": 38,
+    "duration": "29:34",
+    "videoKind": "guide",
+    "gameplayShown": true,
+    "tokens": 170440
    }
   },
   {
@@ -22149,6 +22214,57 @@
    }
   },
   {
+   "id": "c-yt-d1c1v6zOHxA",
+   "sourceId": "yt-sinerias",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/d1c1v6zOHxA",
+   "title": "IMAGINE BEING A SHACO PLAYER",
+   "author": "Sinerias",
+   "lang": "en",
+   "published": "2026-10-19",
+   "retrievedAt": "2026-10-21",
+   "patch": null,
+   "views": 17117,
+   "access": "transcription+visuel",
+   "analysis": "analysee",
+   "note": "Écarté : contenu jugé de faible qualité (Extrait très court de 13 secondes issu d'un stream, sans explications détaillées sur le build ou l'état de la partie.).",
+   "descriptionExcerpt": "► JUNGLE COURSE - https://sinerias.podia.com/the-complete-climbing-course\n► I ALSO ACCEPT CRYPTO PAYMENTS ► DM me on Discord\n► SOLO COACHING - DM me on Discord\n► Discord - https://discord.gg/we-are-sinerias-664154813453434901\n\n► Business inquiries - [e-mail]\n\n► Str",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Shaco",
+     "jungle",
+     "coaching",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-02",
+    "sha256": "21a24912695a2ff4d96538f56fad3c4a577c2428c2622ab6e356a6f408b22f75",
+    "segments": 5,
+    "observations": 4,
+    "duration": "00:13",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 2585
+   },
+   "analyzedAt": "2027-01-02",
+   "analyst": "gemini-3.8-flash",
+   "unitsAccepted": 0,
+   "quality": {
+    "level": "faible",
+    "why": "Extrait très court de 13 secondes issu d'un stream, sans explications détaillées sur le build ou l'état de la partie."
+   },
+   "learn": null,
+   "rejectedForQuality": true
+  },
+  {
    "id": "c-yt-GCxyN8Iaj_A",
    "sourceId": "yt-sinerias",
    "type": "video",
@@ -22406,6 +22522,48 @@
    },
    "learn": null,
    "rejectedForQuality": true
+  },
+  {
+   "id": "c-yt-B0PlSN__UB4",
+   "sourceId": "yt-makkro",
+   "type": "video",
+   "url": "https://www.youtube.com/shorts/B0PlSN__UB4",
+   "title": "THIS IS WHY IGNITE TOP OP",
+   "author": "Makkro",
+   "lang": "en",
+   "published": "2026-10-18",
+   "retrievedAt": "2026-10-21",
+   "patch": null,
+   "views": 25102,
+   "access": "transcription+visuel",
+   "analysis": "en-attente",
+   "note": "Lue par gemini-3.8-flash : transcription et 19 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
+   "descriptionExcerpt": "Please like and subscribe and type MAKKOR 🗿in the comments algorithm gang.\n► Become a PatreOrnn and get the Bible - https://www.patreon.com/Makkro\n► Coaching: https://metafy.gg/@makkro\n► Makkor Twitch - https://www.twitch.tv/makkro0 📺\n► TikTok - https://www.tiktok.com/@makkro0\n",
+   "triage": {
+    "score": 7,
+    "matched": [
+     "Twitch",
+     "top",
+     "coaching",
+     "comment"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   },
+   "reader": {
+    "kind": "ia",
+    "tool": "gemini-3.8-flash",
+    "fps": 1,
+    "at": "2027-01-02",
+    "sha256": "54b085738a9631b3ef89d214670b5e168daa53b648a3d40e0e4116b7823a0330",
+    "segments": 18,
+    "observations": 19,
+    "duration": "02:37",
+    "videoKind": "court",
+    "gameplayShown": true,
+    "tokens": 17011
+   }
   },
   {
    "id": "c-yt-dgU-0VEFP-w",
@@ -23570,7 +23728,7 @@
    "published": "2026-03-28",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 813,
+   "views": 814,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -24515,7 +24673,7 @@
    "published": "2026-09-13",
    "retrievedAt": "2026-10-21",
    "patch": null,
-   "views": 146000,
+   "views": 147000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -33233,7 +33391,7 @@
    "ageMonths": 2,
    "retrievedAt": "2026-11-01",
    "patch": null,
-   "views": 564,
+   "views": 570,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -44331,7 +44489,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-14",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -52874,7 +53032,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-11-27",
    "patch": null,
-   "views": 85000,
+   "views": 86000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -54086,7 +54244,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-04",
    "patch": null,
-   "views": 64000,
+   "views": 65000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -55077,7 +55235,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-06",
    "patch": null,
-   "views": 24000,
+   "views": 25000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -60875,7 +61033,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-10",
    "patch": null,
-   "views": 6300,
+   "views": 6400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61694,7 +61852,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-13",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61824,7 +61982,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-14",
    "patch": null,
-   "views": 9700,
+   "views": 9800,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -61983,7 +62141,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-15",
    "patch": null,
-   "views": 19000,
+   "views": 20000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -62414,7 +62572,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-16",
    "patch": null,
-   "views": 7300,
+   "views": 7400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63319,7 +63477,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 9400,
+   "views": 9500,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63346,7 +63504,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-20",
    "patch": null,
-   "views": 10000,
+   "views": 11000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63373,7 +63531,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": null,
-   "views": 51000,
+   "views": 52000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63458,7 +63616,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-22",
    "patch": "non mentionné",
-   "views": 6800,
+   "views": 6900,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 21 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63732,7 +63890,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 5800,
+   "views": 5900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63816,7 +63974,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-23",
    "patch": null,
-   "views": 42000,
+   "views": 43000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63843,7 +64001,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 13000,
+   "views": 14000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -63870,7 +64028,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "14.1",
-   "views": 21000,
+   "views": 22000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 28 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63922,7 +64080,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": "non mentionné",
-   "views": 8900,
+   "views": 9100,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 15 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -63975,7 +64133,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-24",
    "patch": null,
-   "views": 8500,
+   "views": 8600,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64196,7 +64354,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-26",
    "patch": null,
-   "views": 6,
+   "views": 7,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64275,7 +64433,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-27",
    "patch": null,
-   "views": 31000,
+   "views": 32000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.6-flash : transcription et 25 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64355,7 +64513,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-28",
    "patch": "null",
-   "views": 22000,
+   "views": 23000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3-flash-preview : transcription et 16 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64407,7 +64565,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-28",
    "patch": null,
-   "views": 8100,
+   "views": 8400,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64573,7 +64731,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": null,
-   "views": 4700,
+   "views": 4900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64600,7 +64758,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": "non mentionné",
-   "views": 15000,
+   "views": 16000,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 40 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64657,7 +64815,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-30",
    "patch": null,
-   "views": 7000,
+   "views": 7100,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64760,7 +64918,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 6500,
+   "views": 7200,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64788,7 +64946,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 7700,
+   "views": 8000,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64843,7 +65001,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 5200,
+   "views": 5700,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64870,7 +65028,7 @@
    "ageMonths": 0,
    "retrievedAt": "2026-12-31",
    "patch": null,
-   "views": 5500,
+   "views": 6300,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64897,7 +65055,7 @@
    "ageMonths": 0,
    "retrievedAt": "2027-01-01",
    "patch": null,
-   "views": 4900,
+   "views": 6900,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64925,7 +65083,7 @@
    "ageMonths": 0,
    "retrievedAt": "2027-01-01",
    "patch": "aucun",
-   "views": 4100,
+   "views": 5100,
    "access": "transcription+visuel",
    "analysis": "analysee",
    "note": "Lue par gemini-3.8-flash : transcription et 39 observation(s) d'images à 1 image/s. Lecture par IA, à vérifier sur la vidéo grâce aux horodatages.",
@@ -64978,7 +65136,7 @@
    "ageMonths": 0,
    "retrievedAt": "2027-01-01",
    "patch": null,
-   "views": 15,
+   "views": 1,
    "access": "metadonnees",
    "analysis": "non-analysee",
    "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
@@ -64986,6 +65144,118 @@
     "score": 2,
     "matched": [
      "coaching"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-k9cTQV-FUQ4",
+   "sourceId": "yt-coach-leo",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=k9cTQV-FUQ4",
+   "title": "Every Decision Explained - Challenger Jungle Gameplay Guide",
+   "author": "Coach Leo (JungleGap)",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-02",
+   "patch": null,
+   "views": 116,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "jungle",
+     "guide",
+     "explained"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-0iMqu3jFEpY",
+   "sourceId": "yt-shok",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=0iMqu3jFEpY",
+   "title": "THIS IS HOW TO CLIMB WITH AURORA *EDUCATIONAL*",
+   "author": "Shok",
+   "lang": "en",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-02",
+   "patch": null,
+   "views": 1100,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 6,
+    "matched": [
+     "Aurora",
+     "how to",
+     "climb"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-KL2GATravQ8",
+   "sourceId": "yt-fl7vob_qbs",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=KL2GATravQ8",
+   "title": "The Mid Syndra Guide That Will Definitely Boost Your LoL Rank",
+   "author": "챌린저 미드김홍주",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-02",
+   "patch": null,
+   "views": 499,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "Syndra",
+     "mid",
+     "guide"
+    ],
+    "entertainment": [],
+    "patchMentioned": null,
+    "basis": "métadonnées seules (titre et description) : fixe une priorité, ne prouve pas le contenu"
+   }
+  },
+  {
+   "id": "c-yt-dj67x_9sjG8",
+   "sourceId": "yt-fl7vob_qbs",
+   "type": "video",
+   "url": "https://www.youtube.com/watch?v=dj67x_9sjG8",
+   "title": "[When should you take Ignite, Teleport, or Ghost?][A Mid Lane Summoner Spell guide to climb your ...",
+   "author": "챌린저 미드김홍주",
+   "lang": "ko",
+   "published": null,
+   "ageMonths": 0,
+   "retrievedAt": "2027-01-02",
+   "patch": null,
+   "views": 3,
+   "access": "metadonnees",
+   "analysis": "non-analysee",
+   "note": "Transcription inaccessible par une voie autorisée : l'API YouTube ne permet de télécharger les sous-titres que pour ses propres vidéos ou avec l'autorisation du propriétaire. Import administrateur possible (coach/import-transcript.mjs).",
+   "triage": {
+    "score": 5,
+    "matched": [
+     "mid",
+     "guide",
+     "climb"
     ],
     "entertainment": [],
     "patchMentioned": null,
@@ -196401,6 +196671,91 @@
     {
      "code": "sur-generalisation",
      "why": "Contrôle critique : L'énoncé omet de préciser Teemo, généralisant à tort à tous les champions une contrainte d'espacement qui concerne spécifiquement Teemo face à la portée du E de Sett."
+    }
+   ]
+  },
+  {
+   "id": "u-ai-yt-VYyfXe5kU-I-1",
+   "claim": "Selon Veigar v2 : erreur fréquente en support : s'avancer vers un buisson occupé par le support adverse en perdant le 1v1, alors que son coéquipier est bloqué par la wave et le bot laner adverse. Veigar v2 explique que cela isole le support dans un 1v2 perdu d'avance.",
+   "champions": [],
+   "roles": [
+    "support"
+   ],
+   "themes": [
+    "lane",
+    "survie"
+   ],
+   "context": {
+    "queue": "non précisé",
+    "rank": "non précisé",
+    "region": ""
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "conditions": [
+    "Le support adverse est positionné dans un buisson de la voie",
+    "Le support ne gagne pas le duel 1v1 contre le support adverse",
+    "Le bot laner allié ne peut pas intervenir immédiatement (bloqué par les sbires ou l'adversaire)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "non-precise",
+   "usage": "correction",
+   "evidence": [
+    {
+     "content": "c-yt-VYyfXe5kU-I",
+     "locator": "[00:18]",
+     "lang": "en",
+     "passage": "Why? Aphelios is blocking me and there's a wave. So I can't hit Lux and you lose 1v1 to Lux and she's in the bush. So then you're 1v2.",
+     "mentionOnly": true,
+     "autoChecked": {
+      "by": "gemini-3.6-flash",
+      "at": "2027-01-02",
+      "window": "0-58s",
+      "said": true,
+      "supported": true
+     }
+    },
+    {
+     "content": "c-yt-VYyfXe5kU-I",
+     "locator": "[00:07]",
+     "lang": "en",
+     "passage": "because if you lose 1v1 to Lux, you need me to hit her, right? But you lose 1v1, so it stops there. If you if you can win if I can hit, and I can hit, then it's good. I can't hit.",
+     "mentionOnly": true
+    }
+   ],
+   "mentions": [
+    "Lux (exemple)",
+    "Aphelios (exemple)",
+    "Sona (exemple)",
+    "Veigar (exemple)"
+   ],
+   "action": "Avant de t'avancer vers un buisson contesté en lane, vérifie que tu peux gagner le 1v1 contre le support adverse ou que ton coéquipier a une ligne de frappe dégagée.",
+   "observe": "",
+   "use": {
+    "when": "Le support adverse s'est installé dans un buisson de la bot lane et ton coéquipier est bloqué derrière la wave",
+    "why": "Si tu perds le 1v1 et que ton coéquipier ne peut pas t'aider à toucher l'adversaire, t'avancer te place dans un combat en 1v2 défavorable.",
+    "who": "Support en phase de lane",
+    "how": [
+     "Identifie si tu gagnes le 1v1 contre le support adverse caché dans le buisson.",
+     "Regarde si ton bot laner a la possibilité d'attaquer ce support ou s'il est bloqué par les sbires et le carry adverse.",
+     "Si tu perds le 1v1 et que ton coéquipier ne peut pas frapper, reste en retrait au lieu de cliquer vers l'avant."
+    ],
+    "notWhen": ""
+   },
+   "published": "2026-10-18",
+   "analyzedAt": "2027-01-02",
+   "status": "provisoire",
+   "lifespan": "meta",
+   "review": {
+    "human": "en attente"
+   },
+   "flags": [
+    {
+     "code": "source-unique",
+     "why": "Avis d'une seule personne : présenté comme tel."
     }
    ]
   }

@@ -156329,7 +156329,214 @@
    },
    "version": 1,
    "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-U8i6wlJBtz4-1",
+   "claim": "Selon RamyAura : en tant que Teemo contre Sett, évite d'attaquer Sett avec des attaques de base lorsqu'il est sous sa propre tourelle, car le poison te fait prendre le ciblage de la tourelle et lui permet de t'attirer puis de t'ultimer sous sa tour.",
+   "champions": [
+    "Teemo"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup",
+    "survie"
+   ],
+   "matchup": {
+    "vs": "Sett"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": false,
+   "dependsOn": [
+    "Teemo/E",
+    "Sett/E",
+    "Sett/R"
+   ],
+   "conditions": [
+    "Sett est sous sa tour et dispose de ses sorts ou de son Saut éclair/ultime",
+    "Teemo applique son poison passif"
+   ],
+   "limits": [
+    "Vaut particulièrement tant que Sett a son Saut éclair ou son ultime disponibles"
+   ],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-U8i6wlJBtz4",
+     "locator": "[06:15]",
+     "lang": "en",
+     "passage": "I can't auto him under tower, cuz if I auto him, he'll Flash E me, right, and I'll start tanking cuz of poison, and he'll ult me into the tower.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "355-415s",
+      "said": true,
+      "supported": false,
+      "gap": "L'analyste conseille de frapper la tourelle ou ses plaques, un geste non mentionné par le joueur qui explique au contraire ne pas pouvoir s'avancer."
+     }
+    },
+    {
+     "content": "c-yt-U8i6wlJBtz4",
+     "locator": "[06:34]",
+     "lang": "en",
+     "passage": "That's one thing against Sett as well, you can't auto Sett under tower, cuz he'll Flash E you and Flash ult you under tower."
+    },
+    {
+     "content": "c-yt-U8i6wlJBtz4",
+     "locator": "[10:35]",
+     "lang": "en",
+     "passage": "Okay, we can't auto him under tower, but we can auto the plate while there's still minions around, cuz he won't auto us when the minions are here."
+    }
+   ],
+   "mentions": [],
+   "action": "Ne pas lancer d'attaque de base sur Sett sous sa tour ; taper les plaques de tourelle uniquement tant que des sbires alliés absorbent les tirs.",
+   "observe": "Sett ne peut pas te projeter sous sa tourelle via Flash E/R pendant que tu prends l'aggro du poison.",
+   "use": {
+    "when": "Sett est acculé sous sa propre tourelle alors que ta vague de sbires s'écrase.",
+    "why": "L'attaque de base applique le poison de Teemo, ce qui déclenche immédiatement le ciblage de la tourelle sur toi, permettant à Sett de te punir avec un Saut éclair combiné à son E et son R.",
+    "who": "Teemo toplane contre Sett.",
+    "how": [
+     "Arrête de cibler Sett lorsqu'il recule sous la portée de sa tour.",
+     "Frappe uniquement la tourelle ou ses plaques tant que tes sbires sont présents pour tanker.",
+     "Recule dès que la vague de sbires s'épuise ou si Sett s'avance agressivement."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "garder",
+    "flags": [],
+    "why": "Conseil tactique et mécanique précis, parfaitement soutenu par les citations et doté d'un contexte d'usage complet."
+   },
+   "published": "2026-10-26",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "id": "u-ai-yt-U8i6wlJBtz4-2",
+   "claim": "Selon RamyAura : en tant que Teemo face à un Sett équipé de Jeu de jambes, respecte sa portée au moment où il frappe un sbire pour ne pas te faire surprendre par son accélération et son E (Casse-tête).",
+   "champions": [
+    "Teemo"
+   ],
+   "roles": [
+    "top"
+   ],
+   "themes": [
+    "lane",
+    "matchup"
+   ],
+   "matchup": {
+    "vs": "Sett"
+   },
+   "context": {
+    "queue": "solo",
+    "rank": "Grandmaster",
+    "region": "non précisé"
+   },
+   "patch": {
+    "known": false
+   },
+   "metaDependent": true,
+   "dependsOn": [
+    "Sett/E",
+    "rune:Jeu de jambes"
+   ],
+   "conditions": [
+    "Sett joue avec la rune Jeu de jambes (Fleet Footwork)"
+   ],
+   "limits": [],
+   "nature": "opinion",
+   "levelContext": "grand-maitre",
+   "usage": "reference",
+   "evidence": [
+    {
+     "content": "c-yt-U8i6wlJBtz4",
+     "locator": "[01:50]",
+     "lang": "en",
+     "passage": "He has Fleet Footwork, so when he autos a minion, and he's going to hit level 2 here, he gets movement speed, right? So he can auto the minion, get the movement speed and run towards me, and then E me.",
+     "autoChecked": {
+      "by": "gemini-3.8-flash",
+      "at": "2027-01-01",
+      "window": "90-150s",
+      "said": true,
+      "supported": false,
+      "gap": "Le joueur indique simplement de respecter Sett quand il frappe un sbire, sans détailler la surveillance de la charge de la rune ni la reprise du harcèlement."
+     }
+    },
+    {
+     "content": "c-yt-U8i6wlJBtz4",
+     "locator": "[02:16]",
+     "lang": "en",
+     "passage": "Just have to respect when he autos a minion. He'll get all that movement speed and run at me."
+    }
+   ],
+   "mentions": [],
+   "action": "Surveiller les attaques de Sett sur les sbires et reculer au moment où il déclenche le bonus de vitesse de Jeu de jambes.",
+   "observe": "Sett ne peut pas combler la distance pour t'attirer avec son E.",
+   "use": {
+    "when": "Sur la voie du haut, face à un Sett qui utilise la rune Jeu de jambes et s'apprête à frapper un sbire.",
+    "why": "L'attaque sur un sbire confère un surcroît de vitesse de déplacement qui permet à Sett de foncer sur Teemo pour le ramener au corps à corps avec son E.",
+    "who": "Teemo toplane affrontant un Sett avec Jeu de jambes.",
+    "how": [
+     "Surveille quand l'effet de Jeu de jambes de Sett est chargé.",
+     "Maintiens tes distances et recule au moment où il tape le sbire pour consommer la rune.",
+     "Reprends le harcèlement à distance une fois le bonus de vitesse dissipé."
+    ],
+    "notWhen": ""
+   },
+   "aiReview": {
+    "verdict": "corriger",
+    "flags": [
+     "sur-generalisation"
+    ],
+    "why": "L'énoncé omet de préciser Teemo, généralisant à tort à tous les champions une contrainte d'espacement qui concerne spécifiquement Teemo face à la portée du E de Sett."
+   },
+   "published": "2026-10-26",
+   "proposedStatus": "exploitable",
+   "analyst": "gemini-3.8-flash (extraction v3 + critique v3) · vidéo lue par gemini-3.7-flash",
+   "origin": "analyse-automatique",
+   "promptVersions": {
+    "extraction": "v3",
+    "critique": "v3"
+   },
+   "analyzedAt": "2027-01-01",
+   "validity": {
+    "checkedAt": "2027-01-01",
+    "checkedPatch": "26.24"
+   },
+   "verified": {
+    "at": "2027-01-01",
+    "passages": true
+   },
+   "version": 1,
+   "firstSeen": "2027-01-01"
   }
  ],
- "updatedAt": "2027-01-01T17:49:30.700Z"
+ "updatedAt": "2027-01-02T00:08:06.441Z"
 }
